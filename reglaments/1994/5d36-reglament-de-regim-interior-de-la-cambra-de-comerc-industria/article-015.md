@@ -1,0 +1,7 @@
+# Article 15
+Les sessions del Ple i del Comitè Executiu comencen amb la lectura de l'acta de la sessió anterior, llevat que juntament amb la convocatòria se n'hagi tramès l'esborrany; en aquest cas es pot considerar llegida.
+Les votacions del Ple i del Comitè Executiu s'efectuen normalment en veu alta, llevat que el mateix òrgan acordi que siguin escrites i secretes. En cas d'existir diversos candidats, les votacions per a provisió de càrrecs són sempre secretes.
+Aprovada l'acta, el president informa sobre les gestions realitzades per donar compliment als acords presos amb anterioritat.
+A continuació, es procedeix a examinar i a debatre els assumptes que figurin a l'ordre del dia per cadascun dels quals el president obre un torn d'intervencions. Tenen dret a intervenir-hi tots els membres i també els vocals cooperadors, si han estat convocats. Les intervencions es produeixen seguint l'ordre de petició d'ús de la paraula i durant el temps que permeti el bon desenvolupament de la sessió; el president pot limitar a una sola les intervencions de cada membre o vocal per cada assumpte, llevat dels casos en què es tracti de precisar o rectificar, breument, fets o conceptes atribuïts a una anterior intervenció seva.
+El president resumeix les intervencions que hagi motivat cada assumpte, proposa al Ple l'acord que cregui procedent i el sotmet a la votació corresponent.
+Els membres poden demanar que consti en acta un resum de les seves respectives intervencions.

@@ -1,0 +1,4 @@
+# Article 12
+Les sessions del Ple i del Comitè Executiu són convocades, com a mínim, amb set dies d'anticipació. Quan la sessió sigui sol.licitada amb caràcter extraordinari pels membres de l'òrgan, ha de ser convocada en un termini màxim de vint dies. De la tramesa de la convocatòria, en dóna fe la inscripció al Registre de Sortides de la Cambra.
+L'ordre del dia del Ple, que s'ha d'acompanyar amb la convocatòria, el fixa el Comitè Executiu, i especifica els informes, les propostes i els assumptes que hagin de tractar-se a la data de la sessió.
+Figuren necessàriament a l'ordre del dia els assumptes la inclusió dels quals hagi estat demanada per un nombre de membres que representi, com a mínim, la cinquena part dels qui, de fet, constitueixin el Ple o bé per tres components del Comitè Executiu. En tot cas, cal formular les sol.licituds per escrit, amb una anticipació mínima de cinc dies hàbils a la data de la convocatòria.

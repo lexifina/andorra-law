@@ -1,0 +1,3 @@
+# Article 11
+Perquè els acords siguin vàlids tant del Ple com del Comitè Executiu, cal l'assistència mínima, en primera convocatòria, de la meitat del total dels membres de l'òrgan i, en segona convocatòria, de qualsevol nombre d'assistents. La segona covocatòria ha de tenir lloc, en tot cas, mitja hora després de la primera.
+Altrament, queden vàlidament constituïts tant el Ple com el Comitè Executiu i poden tractar els temes que proposi la Presidència o bé que els reunits decideixin quan, tot i no haver-se emès cap convocatòria, es trobin reunits tots els seus components i així ho acordin per unanimitat.
