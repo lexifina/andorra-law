@@ -1,0 +1,2 @@
+# Article 7
+La classificació d'un establiment de lloguer d'apartaments d'allotjament turístic és obligatòria, de manera que tot establiment de lloguer d'apartaments d'allotjament turístic ha d'exhibir la placa identificativa corresponent, d'acord amb les disposicions de la secció 6 del present Reglament, en la qual ha de figurar, com a mínim, la denominació comercial de l'establiment de lloguer d'apartaments d'allotjament turístic i la seva categoria.
