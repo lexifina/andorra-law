@@ -1,0 +1,2 @@
+# Article 5
+El cobrament dels rebuts s'efectuarà mitjançant una entitat bancària. El rebut que, per qualsevol causa no sigui satisfet, restarà dipositat a la secretaria del Comú a disposició de l'interessat per un període de vuit dies, transcorreguts els quals s'aplicarà al contribuent moros un recàrrec del 10% sobre la totalitat del rebut i per un període de 30 dies, passat el qual, el Comú procedirà per la via executiva, d'acord amb el procediment administratiu en vigor.
