@@ -1,0 +1,2 @@
+# Disposició addicional
+Les disposicions que es reprenen en els articles 59 b i 75 del Codi de Duana i que permeten efectuar la declaració a la duana utilitzant un procediment informàtic amb el consentiment i en les condicions fixades per la duana, com també les disposicions d'aplicació d'aquest principi als articles 29, 30 i 31 de la quarta part i als articles 5 i 6 de la segona part, completen "mutatis mutandis" l'article 1b del Reglament de gestió de l'IMI del 25 de juliol de 1991.
