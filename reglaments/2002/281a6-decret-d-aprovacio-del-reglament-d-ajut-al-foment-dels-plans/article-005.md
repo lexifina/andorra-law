@@ -1,0 +1,13 @@
+# Article 5
+Criteris d'atorgament de l'ajut
+1. Les inversions efectuades dins d'un pla de millora de l'explotació agrària, susceptibles de rebre ajut, han d'estar dirigides a alguns dels objectius següents:
+a) fomentar la millora de la rendibilitat econòmica. En aquest sentit les inversions no han de tenir com a efecte l'increment de la producció en l'explotació de productes agraris que no siguin rendibles econòmicament o que
+no estiguin adaptats a les necessitats del país, o bé que no siguin competitius
+en condicions de lliure mercat. S'admeten aquells plans de millora d'activitats ramaderes en els quals millori la competitivitat de l'explotació, sempre que siguin viables econòmicament realitzant el càlcul comptant amb els ajuts reglamentàriament establerts.
+b) fomentar pràctiques que siguin respectuoses amb el medi ambient, com ara l'adaptació de les explotacions per tal d'estalviar aigua o energia, incorporar noves tecnologies més respectuoses amb l'entorn, millorar la gestió de residus,
+o bé accions destinades a millorar i protegir el sòl, la coberta vegetal o mantenir la biodiversitat.
+c) fomentar la millora de les condicions sanitàries de les explotacions agràries. S'inclouen en aquest apartat mesures de millora del maneig de l'explotació i aquelles que milloren el benestar dels animals.
+2. Els plans de millora destinats als objectius b) i c) del punt anterior que no superin un valor de les inversions previstes de 12.000 euros, que a partir d'ara s'anomenen plans de millora parcials, hauran de complir els requisits i seguir
+els processos establerts en el capítol II del present Reglament.
+3. Els plans de millora amb accions dirigides, encara que sigui parcialment, als apartats b) i c) del punt 1 del present article que tinguin un valor de les inversions previstes superior als 12.000 euros, a partir d'ara plans de millora integrals, o bé els plans de millora en els quals les accions previstes, sigui quin sigui el seu valor, estiguin dirigides a l'objectiu a) del punt 1 del present article, hauran de procedir segons l'establert al capítol III del present Reglament.
+4. Amb la finalitat de fomentar la millora de la qualitat dels productes resultants, sigui la millora qualitativa, sigui la reorientació de la producció i de fomentar pràctiques que permetin obtenir, transformar o comercialitzar productes de qualitat controlada, entenent-se com a qualitat controlada el que s'especifica en l'article 4 punt f) de la Llei d'agricultura i ramaderia, el present Reglament preveu un ajut als plans de millora presentats per agrupacions d'explotacions destinats a aquesta finalitat.
