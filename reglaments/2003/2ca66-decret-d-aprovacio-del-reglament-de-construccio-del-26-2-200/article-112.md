@@ -1,0 +1,16 @@
+# Article 112
+Moviments de terra amb finalitats determinades
+1. Quan el moviment de terra tingui per objecte destinar els terrenys a usos agrícoles o tingui una finalitat industrial, com ara l'establiment de pedreres, tarteres, graveres, préstecs de material o abocadors, per atorgar la llicència, el comú ha de disposar de l'informe favorable dels ministeris responsables d'ordenament del territori i, de medi ambient de conformitat amb el reglament
+de modificació de l'estat natural del terreny i previ informe favorable del ministeri responsable d'agricultura o indústria, segons la finalitat agrícola o industrial de l'activitat que es projecti.
+2. Les sol·licituds de llicències de moviments de terra amb les esmentades finalitats s'han de resoldre en el termini de dos mesos a comptar des de la presentació de la sol·licitud. L'esmentat termini pot ser prorrogat per l'òrgan comunal competent en els termes que preveu l'art. 114.3 del Codi de l'Administració.
+3. A efectes de l'autorització governamental indicada en l'apartat 1 d'aquest article, el titular de la llicència ha de formular la seva sol·licitud, amb el nombre d'exemplars que determini el comú, el qual eleva la sol·licitud, al ministeri responsable de l'ordenament del territori.
+4. El ministeri responsable de l'ordenament del territori ha de remetre sense dilació al ministeri responsable del medi ambient la documentació requerida per
+a la l'avaluació de l'impacte ambiental així com al ministeri responsable d'agricultura o d'indústria, segons la finalitat agrícola o industrial de l'activitat que es projecti perquè emeti un informe en relació amb els aspectes que
+afecten les seves competències i ha de procedir posteriorment a emetre el seu propi informe. Un cop efectuada l'avaluació de l'impacte ambiental i emesos els altres informes ministerials exigibles, el ministeri responsable de l'ordenament del territori eleva l'expedient a la resolució del Govern. A la vista dels informes ministerials emesos i de la proposta del ministeri responsable de l'ordenament territorial, el Govern emet l'informe favorable o desfavorable a la realització dels moviments de terra projectats i notifica l'acord adoptat al Comú. Si l'acord del Govern és favorable a l'autorització, ha de fixar el terminis d'inici, interrupció i acabament de les obres.
+5. El comú a la vista de la resolució del Govern i dels informes tècnic i jurídic emesos pels serveis comunals en relació amb l'adequació del moviments de
+terra projectats amb el planejament aprovat atorga la llicència de moviments de terra amb les condicions que s'assenyalen en l'informe del Govern i en els informes comunals.
+6. Quan la resolució del Govern i/ o els informes tècnic i jurídic de què disposi el comú són contraris a la sol·licitud de la llicència, en base a motius de legalitat, el comú en denega, motivadament, l'atorgament
+7. La manca de resolució dins del termini de 2 mesos o dins del que resulti de
+la pròrroga prevista en l'apartat 1 d'aquest article comporta la denegació tàcita de la llicència.
+8. Correspon al comú i als ministeris responsables de l'ordenament territorial i del medi ambient, en l'àmbit de les seves respectives competències, la
+inspecció i la vigilància de l'execució de les activitats i els treballs autoritzats.

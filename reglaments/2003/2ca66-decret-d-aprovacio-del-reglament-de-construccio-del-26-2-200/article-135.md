@@ -1,0 +1,6 @@
+# Article 135
+Direcció facultativa
+1. La direcció de l'obra ha de ser assumida per un tècnic amb la titulació adient, al qual correspon vetllar perquè les obres, les instal·lacions o els treballs s'executin d'acord amb el projecte aprovat, perquè es respectin les reglamentacions vigents i perquè en la seva realització s'adoptin totes les mesures necessàries per salvaguardar la seguretat de les persones i dels béns.
+2. En especial, correspon al director de l'obra verificar els replantejaments del projecte, i emetre el certificat final d'obra, proposar les modificacions del projecte que vinguin exigides per la marxa de l'obra i elaborar i subscriure la documentació de l'obra executada El director d'obra, també ha de dirigir l'execució material de l'obra i dels treballs, amb materials i mitjans adequats, i seguint les regles de l'art.
+3. El comú no és responsable tot i haver atorgat la seva autorització administrativa de possibles deficiències en el projecte o execució dels treballs d'obra que aniran a càrrec dels tècnics, constructors o altres agents de la construcció implicats.
+4. Si durant el transcurs dels treballs autoritzats es produeix algun canvi en la direcció facultativa, cal comunicar-ho al comú.

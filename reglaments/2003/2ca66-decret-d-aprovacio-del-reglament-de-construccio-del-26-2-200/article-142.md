@@ -1,0 +1,5 @@
+# Article 142
+Finalització de les obres
+1. Un cop acabats els treballs autoritzats s'han de fer de les operacions necessàries per restituir els vials i els altres elements urbans o naturals de l'entorn a l'estat anterior a l'execució dels treballs o al que s'hagi previst en l'estudi d'impacte ambiental.
+2. Concloses les obres i efectuades les operacions de restitució de l'entorn, el constructor ha de lliurar l'edifici al propietari, que n'ha de fer la recepció, i el director de l'obra ha d'emetre el certificat final d'obra visat, si escau, pel Col·legi Oficial d'Arquitectes.
+3. El titular de la llicència ha de comunicar al comú la finalització de les obres mitjançant un escrit acompanyat del certificat final d'obres signat pel director de l'obra i visat si escau pel Col·legi Oficial d'Arquitectes en el qual s'acrediti que les obres, les instal·lacions i els treballs s'han executat d'acord amb les previsions del projecte i les condicions establertes en la llicència atorgada i que l'edificació està en condicions de ser utilitzada.
