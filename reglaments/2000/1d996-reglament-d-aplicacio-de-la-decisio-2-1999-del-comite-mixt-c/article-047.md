@@ -1,0 +1,4 @@
+# Article 47
+En la mesura que sigui necessari per a l’aplicació uniforme de la present normativa, veterinaris especialistes nomenats pel Subgrup Veterinari, poden realitzar inspeccions "in situ". Representants de la Comunitat Europea, i en qualsevol cas, representants dels ministeris encarregats de l’agricultura i de la sanitat poden acompanyar els inspectors que realitzin aquestes inspeccions de conformitat amb el procediment citat.
+Les autoritats competents en el territori on s’efectuï una inspecció, han de prestar tota l’ajuda necessària als especialistes per al compliment de la seva missió.
+Tenint en compte els resultats de les verificacions realitzades pels veterinaris especialistes, s’han d’adoptar les mesures necessàries per a la millor execució dels controls oficials i per garantir la salut pública, que han de ser comunicades, mitjançant el procediment que acordi el Subgrup Veterinari per a la seva avaluació.

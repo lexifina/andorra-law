@@ -1,0 +1,2 @@
+# Article 115
+1- El ministeri encarregat de l’agricultura, per tal de salvaguardar la puresa de les diferents races equines, determinarà, si escau, els criteris bàsics per a la reglamentació dels llibres i registres genealògics, així com per al control dels rendiments i valoració dels reproductors inscrits en aquests, en especial, quan es consideri d’interès general la salvaguarda de la puresa de les diverses races en el territori del Principat d’Andorra.

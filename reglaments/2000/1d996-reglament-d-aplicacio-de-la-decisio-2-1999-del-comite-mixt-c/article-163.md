@@ -1,0 +1,2 @@
+# Article 163
+Els establiments que estan autoritzats a realitzar intercanvis poden estar sotmesos a inspeccions in situ per experts veterinaris nomenats pel procediment que s’acordi en el si del Subgrup Veterinari per verificar el compliment dels requisits establerts per aquest Reglament. En aquest cas, representants de les autoritats competents han d’acompanyar els experts veterinaris i prestar-los tot l’ajut necessari per al compliment de la seva missió.

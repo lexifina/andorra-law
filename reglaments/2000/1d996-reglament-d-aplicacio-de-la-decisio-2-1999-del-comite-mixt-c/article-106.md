@@ -1,0 +1,2 @@
+# Article 106
+Són d’aplicació per al present títol, les regles previstes en el títol III, i especialment les que fan referència als controls a l’origen i a l’organització i al seguiment dels controls que efectuï l’estat membre de destí, o el Principat d’Andorra si aquest fora el lloc de destí, així com les mesures de salvaguarda que hagin d’aplicar els estats membres o les decisions sobiranes que el Principat d’Andorra pot adoptar, partint d’alguna de les causes enumerades en l’apartat 2.b) de l’article 101 i en l’apartat 3.b) de l’article 6 del present Reglament.

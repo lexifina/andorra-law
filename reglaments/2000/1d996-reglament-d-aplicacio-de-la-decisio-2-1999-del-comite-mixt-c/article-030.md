@@ -1,0 +1,2 @@
+# Article 30
+El present capítol estableix les mesures de control i la seva organització relatives a les substàncies o als seus metabòlits i als grups de residus enumerats en l’annex V.II.1 que puguin administrar-se als animals, per a la seva detecció en qualsevol fase, tant en l’elaboració dels productes que s’han d’administrar als animals vius, com en qualsevol fase de la seva obtenció o en la transformació dels productes obtinguts.

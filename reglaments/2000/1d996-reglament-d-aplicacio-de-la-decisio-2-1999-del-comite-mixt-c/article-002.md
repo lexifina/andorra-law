@@ -1,0 +1,5 @@
+# Article 2
+1- Als efectes de les importacions, el Principat d’Andorra accepta les importacions d’animals vius i productes alimentaris d’origen animal, originaris de la Comunitat Europea, sempre que compleixin les condicions que regulen els intercanvis, segons l’establert en el títol III del present Reglament.
+2- El Principat d’Andorra aplica a les importacions d’animals vius i productes alimentaris d’origen animal procedents de països tercers les normes establertes en el títol II del present Reglament.
+3- Sense perjudici d’una ampliació posterior, mitjançant modificació expressa del text, el Principat d’Andorra aplica el present Reglament al seu tràfic intern, així com als intercanvis amb la Comunitat Europea i les exportacions cap a països tercers d’animals
+vius de les espècies bovina, porcina, ovina, cabruna i equina, així com els productes alimentaris d’origen animal obtinguts d’aquestes espècies, segons l’establert per la Decisió 2/99 de la Comunitat Europea-Principat d’Andorra, de 22 de desembre de 1999.

@@ -1,0 +1,3 @@
+# Article 51
+1- Segons el que disposa el present capítol, s’han d’aplicar les normes que regulen el procediment sancionador del Codi de l’Administració del Principat d’Andorra i la seva legislació de desenvolupament. En qualsevol cas, regeix el principi d’actuació per escrit, tret que la natura dels actes exigeixi o permeti altres formes més adequades d’expressió o constància.
+2- La instrucció de la causa penal davant dels tribunals de justícia del Principat suspèn la tramitació del procediment administratiu sancionador que hagi estat incoat de conformitat amb el que disposa l’article 61.2 de la Llei general de sanitat, de 20 de març de 1989.

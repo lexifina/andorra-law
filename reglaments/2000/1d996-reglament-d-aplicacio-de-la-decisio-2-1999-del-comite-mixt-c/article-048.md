@@ -1,0 +1,2 @@
+# Article 48
+Quan es descobreixin substàncies o productes no autoritzats, o bé substàncies mencionades en el Grup A i en el Grup B-1 i B-2 de l’annex V.II.1, en mans de persones o entitats no autoritzades, aquestes substàncies o productes no autoritzats queden sota control oficial fins que els ministeris encarregats de l’agricultura i de la sanitat adoptin les mesures apropiades, sense perjudici de les eventuals sancions administratives o penals a l’infractor o infractors.

@@ -1,0 +1,7 @@
+# Article 46
+1- A efectes del present capítol, s’ha d’aplicar el que disposa el títol IV del present Reglament pel qual s’estableixen les condicions relatives a l’assistència mútua entre les autoritats administratives dels estats membres de la Unió Europea i la col·laboració entre ells i la Comissió Europea amb el Principat d’Andorra per assegurar una bona aplicació de les legislacions veterinària i zootècnica.
+2- Quan es consideri que els controls previstos en el present Reglament han deixat de realitzar-se en un estat membre, l’autoritat competent en cada cas, n’ha d’informar l’autoritat central de l’estat membre en qüestió, sempre a través del procediment que acordi el
+Subgrup Veterinari, i l’Estat en qüestió ha de comunicar-ne les decisions adoptades i els motius, després de la investigació a la qual es refereix l’apartat 2 de l’article 42.
+En cas que aquestes mesures siguin insuficients, s’ha de tractar de trobar la manera de corregir la situació, si escau, mitjançant una visita "in situ" i, en cas que no s’arribi a un acord, s’ha de recórrer, en un termini de temps raonable, a través del procediment previst pel Subgrup Veterinari, a la Comissió Europea, que encarrega a un o més experts l’emissió
+d’un dictamen.
+3- Mentre s’esperi el dictamen dels experts, s’han de controlar els productes objecte de la controvèrsia procedents de l’establiment o establiments, o de l’explotació o les explotacions, i en cas que els resultats siguin positius, s’adopten mesures similars a aquelles previstes en el títol III.

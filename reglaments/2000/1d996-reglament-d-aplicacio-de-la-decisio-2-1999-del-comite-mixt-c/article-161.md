@@ -1,0 +1,2 @@
+# Article 161
+L’autoritat competent ha de classificar, segons el que disposen els articles 159 o 160, tots els establiments inclosos en l’àmbit d’aplicació d’aquest capítol. A aquest efecte, cal que els titulars dels establiments formulin la petició corresponent per escrit. Fins que un establiment no hagi estat classificat i autoritzat, només pot comercialitzar els seus productes dintre del Principat d’Andorra i no pot disposar de la marca sanitària prevista en el paràgraf a) del punt 4 del capítol VI de l’annex X.III.2.

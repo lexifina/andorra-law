@@ -1,0 +1,2 @@
+# Article 111
+Les organitzacions i associacions reconegudes al Principat d’Andorra, ja sigui com a associacions que hi estiguin registrades o com a associacions que poden operar-hi perquè hi ha un acord entre elles i el Principat, de conformitat amb el que es disposa a l’apartat 2 de l’article anterior, es posen en coneixement de la Comissió Europea per mitjà del procediment que es determini en el si del Subgrup Veterinari.
