@@ -1,0 +1,3 @@
+# Article 5
+Per als animals de renda de declaració simplificada, com a mínim una vegada a l'any, entre l'1 de maig i el 15 de juny, el titular de l'explotació presenta la sol·licitud d'inscripció al Padral, que lliura al Departament d'Agricultura degudament emplenada.
+El titular de l'explotació agrària està obligat a fer la sol·licitud d'inscripció al Padral dels animals de renda adscrits a la seva explotació agrària segons el procediment establert en el present Reglament. Si el titular de l'explotació d'origen i el propietari de l'animal són persones diferents, es demana la signatura de conformitat del propietari i s'adjunta la signatura del propietari de l'animal.
