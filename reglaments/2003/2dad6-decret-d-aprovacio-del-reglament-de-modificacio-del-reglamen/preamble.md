@@ -1,0 +1,12 @@
+Decret
+d'aprovació del Reglament de modificació del Reglament pel qual es regulen
+les activitats alimentàries
+Exposició de motius
+Vista la progressiva entrada en vigor de les normes sanitàries que regulen la producció i la comercialització d'aliments, que ha constituït un repte important per a les empreses alimentàries, les quals han d'adequar-ne les instal·lacions i els sistemes de producció;
+Vist el Reglament pel qual es regulen les activitats alimentàries, del 19 de juliol del 2000, que té per objecte fixar les condicions tècniques i higienicosanitàries generals que s'han de complir en l'exercici de les activitats alimentàries i establir les bases legals per instaurar un sistema de vigilància alimentària caracteritzat per un control més integral (prospectiu i retrospectiu), continu, global, tecnificat i científic, amb més responsabilitat de les empreses i de tipus bàsicament preventiu i més eficaç;
+Vist que el Reglament esmentat i la resta de normes específiques del sector de
+la carn i de la restauració estableixen que les empreses alimentàries i els organismes encarregats del seu control sanitari hauran d'adreçar les seves actuacions a l'anàlisi de riscs i a la identificació i el control dels punts crítics, considerant aquestes actuacions com les més idònies per a la prevenció i el control dels riscs associats als aliments;
+Considerant que l'experiència assolida en aquestes tasques de control, que
+s'han portat a terme en execució dels capítols quart i cinquè de la Llei general de sanitat, del 20 de març de 1989, desenvolupada pel Reglament pel qual es regulen les activitats alimentàries, del 12 de juliol del 2000, aconsella fixar uns llibres de visites de control sanitari, a l'efecte d'homogeneïtzar la tasca que duen a terme els inspectors sanitaris en els diferents tipus d'establiments alimentaris. En aquests llibres, hi figuren impresos els principals punts que, d'acord amb la normativa específica de cada sector alimentari, han de ser controlats periòdicament pels inspectors oficials.
+Alhora, s'afegeixen nous articulats per tal de simplificar i harmonitzar el sistema d'inspecció, s'inclouen millores d'alguns apartats de la norma que actualment estan poc definits o queden confusos per facilitar-ne la comprensió i aplicació i s'aboleixen al mateix temps aquells articles i títols que han d'estar o ja estan regulats per altres normes generals.
+A proposta del Ministeri de Salut i Benestar, el Govern en la sessió del 30 d'abril de 2003 acorda:
