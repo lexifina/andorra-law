@@ -1,0 +1,4 @@
+# Article 6
+Gestió dels sistemes d'identificació
+1) La gestió dels sistemes d'identificació és realitzada pel Departament d'Agricultura, el qual ha de controlar l'assignació del codi, l'aplicació del tatuatge o transponder i l'arxiu de les dades, de forma que es garanteixi la seva fiabilitat i confidencialitat.
+2) Són vàlides les identificacions dels animals que provinguin de fora d'Andorra sempre que s'ajustin als sistemes que estableix l'article 3, quan hagin estat realitzades per entitats o persones autoritzades i d'acord amb la normativa aplicable en el lloc de procedència de l'animal, i quan se n'acrediti la identificació mitjançant un document que estableixi, almenys, les dades que preveu l'article 4.2. En cas contrari els animals s'han d'identificar segons els sistemes i en els terminis fixats en el present Reglament.
