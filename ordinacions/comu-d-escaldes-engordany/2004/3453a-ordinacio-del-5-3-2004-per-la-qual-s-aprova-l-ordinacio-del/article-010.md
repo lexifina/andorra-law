@@ -1,0 +1,42 @@
+# Article desè
+Excepcions al tràmit de fiscalització
+S'exceptuen del tràmit de fiscalització prèvia, els expedients relatius a les despeses següents:
+a) Els expedient relatius a les despeses no superiors a 1.000 euros, que es refereixen a béns i serveis corrents, sense perjudici de fiscalització en fase de liquidació.
+b) Les despeses que originen ordres de pagament a justificar, que han de ser fiscalitzades en la fase d'autorització i en la justificació posterior preceptiva. Article onzè
+Regim de concessió de transferències
+Les transferències corrents nominatives es lliuren trimestralment i/o a mesura que les Entitats afectades les demanin. Un cop aprovada la liquidació de
+comptes de les Entitats beneficiaries de transferències nominatives i sempre
+que no s'hagi compromès en la seva totalitat la despesa pressupostada,
+aquests organismes han de retornar al Comú la part de la transferència no utilitzada durant l'exercici pressupostari.
+Aquestes transferències van destinades a fer front a despeses de funcionament que comportin un pagament. En cap cas es subvencionen despeses
+d'amortitzacions ni provisions de l'exercici.
+Article dotze
+Retribucions del personal
+D'acord amb el que preveu la disposició addicional segona de l'Ordinació de la funció pública, es fixen els augments de tots els conceptes retributius inclosos a l'estructura salarial establerta a l'article núm. 60 de la mateixa Ordinació amb l'Índex de preus al consum (2,88) de l'any 2003. Aquest increment s'aplicarà a les retribucions dels funcionaris i agents de l'Administració de caràcter indefinit, Agents de l'Administració de caràcter eventual i personal de relació especial. Article tretzè
+Contractació d'Agents de l'administració
+13.1. Per a procedir a la contractació de personal eventual s'estarà al que preveu l'article núm. 84 de la Llei de la funció pública, previ l'informe favorable del Cap de Recursos Humans i de l'Interventor.
+13.2. El Comú pot contractar temporalment personal eventual. Cas que no
+existís disponibilitat pressupostària, les contractacions eventuals es compensen mitjançant reducció, pel mateix import, d'altres conceptes pressupostaris dels capítols de despeses corrents. Aquestes contractacions no poden implicar una ampliació de crèdit dins del pressupost.
+Article catorzè
+Despeses plurianuals
+14.1. D'acord amb l'article núm. 77 de la Llei de les finances comunals i vista la previsió a llarg termini establerta en el Pla de gestió forestal de la Parròquia, s'aprova una despesa plurianual per a finançar els treballs relatius a control, seguiment i neteja de boscos, conforme al detall següent:
+1. Exercici 2004: 54.614,16 euros
+2. Exercici 2005: 52.603,60 euros
+3. Exercici 2006: 49.126,22 euros
+4. Exercici 2007: 54.797,45 euros
+14.2. D'acord amb l'article núm. 77.2 de la Llei de les finances comunals i vista la previsió per a la construcció de l'aparcament de les Boïgues, s'aprova una despesa plurianual per a finançar aquests treballs, conforme al detall següent:
+1. Exercici 2004: 2.000.000,00 euros
+2. Exercici 2005: 2.000.000,00 euros
+3. Exercici 2006: 612.025,00 euros
+Article quinzè
+Procediment administratiu de l'execució dels drets econòmics: fases.
+15.1. En aplicació del que permet l'article 79 de la Llei de les finances públiques, s'inclouen en un sol acte administratiu les fases corresponents a proposta de despesa, autorització de despesa i compromís de despesa quan
+calgui la fiscalització de l'Interventor.
+15.2. Quan no procedeixi la fiscalització de l'Interventor, s'inclouen en un sol acte administratiu, les fases d'execució establertes a l'apartat anterior, així com la proposta de liquidació.
+15.3. En el cas dels rebuts domiciliats per les Entitats FEDA, STA i CAPEESA,
+es consideren, incloses en un sol acte administratiu totes les fases d'execució de la despesa.
+Article Setzè
+Ordenació de pagaments. Pagaments a justificar
+Els pagaments a justificar s'admeten exclusivament pels següents supòsits:
+1. Desplaçaments (Corporació o personal)
+2. Pagaments en efectiu metàl·lic.
