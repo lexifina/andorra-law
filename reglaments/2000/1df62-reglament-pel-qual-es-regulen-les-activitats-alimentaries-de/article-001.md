@@ -1,0 +1,7 @@
+# Article 1
+De conformitat amb els capítols quart i cinquè de la Llei general de sanitat, de 20 de març de 1989, i tenint en compte les disposicions més recents de l'ordenament jurídic del Principat d'Andorra en matèria alimentària, particularment les relacionades amb l'entrada en vigor del Protocol sobre qüestions veterinàries complementari de l'acord entre la Comunitat Europea i el Principat d'Andorra, així com l'evolució de les normes tècniques i higienicosanitàries relatives a les activitats alimentàries, l'objecte d'aquest Reglament és:
+a) Fixar les condicions higienicosanitàries a què han d'ajustar-se els aliments i productes alimentaris.
+b) Determinar les condicions higienicosanitàries que han de reunir els establiments i les indústries dedicades a l'activitat alimentària, sense perjudici de les disposicions relatives a seguretat industrial, obertura i funcionament de locals públics i qualsevol altra normativa vigent aplicable.
+c) Establir les condicions higienicosanitàries generals en què s'ha d'exercir l'activitat alimentària i les que són exigibles a les persones que hi intervinguin.
+d) Establir els principis de les funcions del control i la vigilància alimentària oficials, així com dels autocontrols que han de realitzar les mateixes empreses.
+e) Fixar els requisits administratius de caràcter sanitari per al funcionament dels establiments i indústries dedicats a activitats alimentàries.
