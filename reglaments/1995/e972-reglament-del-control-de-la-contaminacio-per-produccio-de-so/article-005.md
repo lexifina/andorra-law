@@ -1,0 +1,2 @@
+# Article 5
+D'acord amb el que disposa l'article 23 de la Llei sobre la contaminació atmosfèrica i els sorolls, les activitats o situacions generadores d'un alt nivell de soroll han de posseir l'aïllament acústic necessari o, en tot cas, reduir els nivells sonors, per evitar la transmissió dels nivells indicats als articles 3 i 4, relatius, respectivament, a la producció de sorolls en el medi ambient exterior i en l'interior.
