@@ -1,0 +1,3 @@
+# Article 9
+En circumstàncies de necessitat de substitució per a prestacions sanitàries pròpies d'especialistes en períodes de curta durada i sense possibilitat de disposar d'un/a especialista, de forma excepcional es pot autoritzar un/a professional no titulat/ada en l'especialitat amb coneixements específics de l'especialitat equivalents als adquirits l'últim any de formació en l'especialitat a substituir, sota la tutoria d'un especialista oficialment acreditat al Principat i admès pel col.legi professional corresponent.
+En aquest cas ha de quedar reflectit a l'expedient administratiu exposat a l'article 7 en un apartat en què han de constar les dades de l'especialista-tutor.

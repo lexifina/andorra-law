@@ -1,0 +1,2 @@
+# Article 11
+La resolució de la sol.licitud d'autorització de substitució ha de ser raonada i justificada i comunicada a la persona interessada dins el termini dels 15 dies següents de l'entrada de la sol.licitud al ministeri encarregat de la Sanitat. L'autorització de substitució no pot ser superior als tres mesos consecutius ni a 180 dies en diferents períodes en el transcurs d'un any. En el cas que se superin els límits establerts en el present article se n'ha de raonar la necessitat i s'ha d'aportar la documentació necessària per a la valoració de l'excepcionalitat.
