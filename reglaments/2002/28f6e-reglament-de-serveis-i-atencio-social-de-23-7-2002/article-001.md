@@ -1,0 +1,3 @@
+# Article 1
+Es crea la Comissió de Serveis i Atenció Social, de caràcter permanent; que té per objecte la proposta d'establiment d'uns principis d'actuació i d'un sistema organitzat d'actuacions per tal de contribuir al desenvolupament equilibrat de la població, al benestar general i a la qualitat de vida de tots els ciutadans i ciutadanes de la parròquia d'Ordino.
+El seu objectiu està fonamentat en un model en el qual els individus, les famílies i les institucions hagin d'assumir les seves responsabilitats de forma solidària per tal d'assolir que totes les persones puguin viure amb dignitat i autonomia, de forma que contribueixin i alhora frueixin del progrés social.
