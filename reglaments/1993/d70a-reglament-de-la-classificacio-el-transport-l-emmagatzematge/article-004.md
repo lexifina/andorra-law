@@ -1,0 +1,2 @@
+# Article 4
+A l'efecte d'aquest Reglament, es consideren deixalles sanitàries les incloses en els grups II i III, els citostàtics i els medicaments del grup IV de l'article 3. Les altres deixalles compreses en el grup IV, resten excloses de l'àmbit d'aplicació d'aquest Reglament, malgrat que s'hagin produït en un centre de salut i es regulen segons la seva naturalesa per la legislació que en cada cas sigui d'aplicació.

@@ -1,0 +1,2 @@
+# Article 29
+En el cas que la infracció sigui imputada a una persona jurídica, també poden ser considerades subsidiàriament com a responsables les persones físiques que n'integren els òrgans rectors o de direcció si, per acció o omissió en l'exercici de llurs funcions, en resulta una infracció prevista en aquesta Llei. En cap cas no es pot exigir l'esmentada responsabilitat a les persones físiques que hagin dissentit dels acords o no hi hagin participat.

@@ -1,0 +1,3 @@
+# Article 33
+33.1 Com a mesura de caràcter preventiu, i mentre se substancia el procediment, l'autoritat sanitària competent, en cas de risc per a la salut pública, pot ordenar el comís dels productes contaminants o nocius.
+33.2 Quan per causes únicament imputables a l'Administració no s'hagi resolt definitivament l'expedient sancionador en el termini de sis mesos des de la incoació de l'expedient, l'autoritat que ha decretat la immobilització o el comís dels productes ha de procedir, atenent al risc de llur alteració, a aixecar la mesura imposada, llevat que persisteixin els greus perills per a la salut pública.
