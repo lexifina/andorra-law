@@ -1,0 +1,8 @@
+# Article 8
+1. a) Durant un període de cinc anys i més enllà si no es pot realitzar un acord segons el que estableix el punt b), el Principat d'Andorra autoritza la Comunitat a assegurar la posada en lliure pràctica, en nom i a favor del Principat d'Andorra, dels productes que provenen dels països tercers destinats al Principat d'Andorra. Aquesta posada en lliure pràctica serà efectuada per l'intermediari de les oficines de duana comunitàries enumerades a l'annex I.
+b) Després d'aquest període i dins el marc de l'article 20, el Principat d'Andorra es reserva el dret d'exercir la posada en lliure pràctica, desprès de l'acord de les parts contractants.
+2. Els drets a la importació recaptats sobre les mercaderies en aplicació del paràgraf 1 ho són a favor del Principat d'Andorra. El Principat d'Andorra es compromet a no reemborsar les sumes percebudes directament o indirectament dels interessats.
+3. Seran determinats en el si del comitè mixt establert a l'article 17:
+a) la modificació eventual de la llista de les oficines de duana de la Comunitat competents per treure de la duana les mercaderies incloses en el paràgraf 1 així com el procediment de la reexpedició d'aquestes mercaderies cap al Principat d'Andorra de què tracta en el paràgraf 1;
+b) les modalitats de la posta a disposició del tresor andorrà de les quantitats percebudes en virtut del paràgraf 2, així com el percentatge que pugui ésser deduït per la Comunitat com a despeses d'administració segons el que preveu la reglamentació en aquesta matèria en vigor en el si de la Comunitat;
+c) qualsevol altra modalitat que sigui necessària per al bon funcionament de les disposicions del present article.

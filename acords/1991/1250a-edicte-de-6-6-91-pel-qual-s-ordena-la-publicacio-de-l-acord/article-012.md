@@ -1,0 +1,3 @@
+# Article 12
+1. El règim aplicat a la importació en el Principat d'Andorra respecte a mercaderies que provenen dels països tercers no pot ésser més favorable que el règim aplicat respecte a les importacions de productes comunitaris.
+2. Els productes que pertanyen als codis del sistema harmonitzat 24.02 i 24.03 manufacturats en la Comunitat a partir de tabac brut, d'acord amb les condicions de l'article 3 paràgraf 1, es beneficien, en el moment de llur importació al Principat d'Andorra, d'un percentatge preferencial corresponent al 60% del percentatge aplicat en el Principat d'Andorra, pel que fa a aquests mateixos productes respecte a països tercers.
