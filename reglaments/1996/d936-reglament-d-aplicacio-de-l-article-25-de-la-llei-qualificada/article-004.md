@@ -1,0 +1,2 @@
+# Article 4
+Transcorregut el termini que fixa l'article 25 de la Llei qualificada de la nacionalitat sense que la persona interessada hagi aportat els documents provatoris a què fa referència el present Reglament, el Govern, mitjançant Decret, acordarà la pèrdua de la nacionalitat andorrana, i la persona interessada resta obligada a entregar el seu passaport andorrà al Servei de Passaports del Govern.
