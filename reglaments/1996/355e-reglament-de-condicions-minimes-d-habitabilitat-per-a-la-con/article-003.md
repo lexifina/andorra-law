@@ -1,0 +1,3 @@
+# Article 3
+El sòl trepitjable de tota habitació o casa destinada a habitatge ha d'estar convenientment pavimentat, no ser polsegós i no implicar perill per a les persones. Les parets i els sostres han d'estar enguixats, arrebossats, pintats o coberts amb un material idoni.
+L'alçada mínima interior -de terra acabat a sostre acabat- dels habitatges és de 2,50 metres. No obstant això, en plantes sotacoberta es permet, excepcionalment, una alçada lliure inferior a 2,50 metres en un 25% de la superfície de cada habitatge o habitació. Cap superfície mínima habitable pot tenir una alçada inferior a 2 metres.
