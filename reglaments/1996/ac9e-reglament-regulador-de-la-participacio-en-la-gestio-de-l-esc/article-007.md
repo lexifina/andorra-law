@@ -1,0 +1,3 @@
+# Article 7
+En el termini màxim de deu dies, des de la data de la constitució de les diferents Juntes d'Escola, el director general de l'Escola Andorrana ha de convocar a tots els membres, per a l'elecció d'aquells de cada sector que els ha de representar en el si del Consell de les Escoles. L'elecció es farà per majoria de vots presents o representats, per cada un dels sectors. Sols les persones que formin part d'un sector poden presentar-se com a candidat i tenir dret a vot en l'elecció dels representants d'aquest sector.
+Efectuada l'elecció del Consell, el director general de l'Escola Andorrana ha de trametre els resultats al president del Consell, qui ho ha de notificar als diferents directors, que han de publicar els resultats en el tauler d'anuncis del seu centre.

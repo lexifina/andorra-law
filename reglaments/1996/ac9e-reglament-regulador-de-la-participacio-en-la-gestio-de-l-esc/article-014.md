@@ -1,0 +1,2 @@
+# Article 14
+Perquè la Junta d'Escola es constitueixi vàlidament, cal l'assistència, en primera convocatòria, de la majoria absoluta dels membres. La Junta d'Escola queda vàlidament constituïda en segona convocatòria mitja hora després de la primera i sigui quin sigui el nombre d'assistents. Els acords s'adoptaran per majoria simple i en cas d'empat, el vot del president serà diriment. Tots els acords s'han de fer constar en un llibre d'actes i el president i el secretari les han de signar.
