@@ -1,0 +1,9 @@
+# Article 21
+21.1. Les companyies de transport han de complir i respectar el següent:
+a) Complir els horaris i les rutes detallades en l'expedient signat a l'inici del curs, així com les modificacions que puguin sorgir al llarg del curs. Els vehicles han de cobrir totes les rutes marcades. La responsabilitat de la companyia no s'eximeix fins que els alumnes hagin arribat a la destinació que consta als seus carnets respectius.
+b) Efectuar les inspeccions dels vehicles, mantenir-los en les condicions establertes pel Codi de circulació vigent i per aquest Reglament.
+c) Posar en servei tots els vehicles contractats sense cap tipus d'excepció. La no posada en marxa d'un vehicle pot significar la rescissió del contracte.
+d) Ser localitzables per l'STE des de trenta (30) minuts abans de l'hora de sortida fins a trenta (30) minuts després de l'hora d'arribada, marcades ambdues en l'expedient. L'empresa ha de tenir un mitjà de comunicació amb els seus respectius vehicles per tal d'actuar ràpidament en cas de necessitat.
+e) Comunicar al Ministeri encarregat de l'Educació amb quinze dies (15) d'antelació qualsevol canvi previst per les companyies (canvi de ruta, d'horari o de vehicle), tant si és per comoditat, com si és per economia o per qualsevol altre motiu. La decisió última correspon al Ministeri encarregat de l'Educació.
+f) Si per causes de força major (pana o accident) s'efectua un canvi, s'ha de comunicar al Ministeri encarregat de l'Educació tan aviat com sigui possible i, en un termini màxim de vint-i-quatre hores (24),a més d'avisar les entitats descrites en l'article 60 del Codi de la circulació segons l'incident produït.
+g) En el cas que l'avís no es faci efectiu, s'imposa una penalització que queda regulada en el contracte signat a l'inici del curs escolar pel Ministeri encarregat de l'Educació i per les companyies de transport.
