@@ -1,0 +1,10 @@
+## Títol I. De les empreses i les sales de joc del bingo
+# Article 1
+Procediment de presentació, tramitació, resolució i notificació de les autoritzacions
+1. La sol.licitud d'autorització de les activitats d'una sala de joc del bingo, juntament amb la documentació legalment prescrita, s'ha de presentar per triplicat al Govern.
+La sol.licitud ha d'anar signada pel representat legal de la societat conforme a l'article 4 de la Llei, i s'hi ha d'adjuntar una certificació dels acords de la societat sol.licitant acreditatius de la decisió de sol.licitar l'autorització administrativa interessada i de la delegació de facultats a favor del signant de la sol.licitud.
+2. Si la sol.licitud d'autorització és incompleta o defectuosa, es requerirà a la societat sol.licitant, a través del seu representant legal, perquè en un termini que no excedeixi els deu dies reparin els defectes observats.
+3. Amb caràcter preceptiu, el Govern sol.licita, ultra els requisits necessaris per a l'obertura d'un local de concurrència pública, els informes necessaris sobre l'homologació i la idoneïtat del material i de les instal.lacions que s'han d'emprar en el joc del bingo, en especial sobre les boles, les màquines d'extracció de les boles i el programa informàtic que s'ha d'utilitzar en la pràctica del joc.
+4. El Govern, després d'obtenir els informes anteriors i qualsevol altre que consideri convenient, procedeix a la inspecció física de la sala de joc del bingo i a la verificació de les informacions que estimi oportunes. El Govern ha de resoldre, en un termini no superior a dos mesos, sobre la concessió o la denegació de l'autorització sol.licitada.
+5. La resolució s'ha de notificar a la societat sol.licitant a través del seu representant legal i, si és positiva, ha d'especificar la capacitat màxima de la sala de joc. La seva vigència està subjecta en tot moment al compliment de les disposicions establertes per la Llei.
+6. El Govern no tramita els expedients de transferència, reforma o baixa d'establiments, ni el canvi de domicili, si les persones interessades no han justificat abans el pagament de tots els deutes acreditats per la taxa del joc del bingo.
