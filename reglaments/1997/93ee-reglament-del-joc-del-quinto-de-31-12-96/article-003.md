@@ -1,0 +1,2 @@
+# Article 3
+Entitats titulars de l'autorització administrativa L'autorització per organitzar el joc del quinto només es concedeix per part del Govern a favor d'aquelles entitats culturals, esportives, benèfiques, recreatives o similars, que tinguin un objecte social o una finalitat d'actuació no lucrativa i que hagin estat reconegudes oficialment al Principat abans de realitzar la corresponent sol.licitud d'autorització.
