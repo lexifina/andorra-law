@@ -1,0 +1,4 @@
+# Article 3
+1. No es pot iniciar cap de les activitats a què es refereixen els articles 1 i 2 sense haver obtingut l'autorització prèvia del Govern.
+2. Per obtenir la dita autorització, el titular dels actes i de les activitats indicats als articles anteriors han de presentar mitjançant sol·licitud al ministeri responsable de l'ordenament territorial els documents tècnics indicats als articles següents. Tots els documents presentats han de ser signats pel sol·licitant, pel propietari dels terrenys on s'ubicarà l'activitat i pels tècnics redactors dels informes tècnics.
+3. Correspon als ministeris responsables de l'ordenament territorial i del medi ambient, i segons les seves competències respectives, la inspecció de tots els treballs i les activitats que estiguin sotmesos al present Reglament, per verificar que es duen a terme a l'empara de l'autorització preceptiva.
