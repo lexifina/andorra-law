@@ -1,0 +1,2 @@
+# Article 9
+Pel que fa a l'exportació, totes les persones que han d'efectuar tràmits duaners per treure mercaderia del territori andorrà han de presentar la mercaderia i la declaració d'exportació al despatx de Duana del Pas de la Casa. Els agents de Duana enregistren la declaració, controlen, si escau, la mercaderia i donen un termini per escrit a la persona perquè presenti la mercaderia al despatx de Duana del Baladrà. L'absència de presentació de la mercaderia en el lloc i el termini indicats dóna lloc a l'aplicació de les disposicions repressives vigents.

@@ -1,0 +1,3 @@
+# Article 4
+1. D'acord amb l'establert a l'article 4 del Conveni entre el Govern del Principat d'Andorra i el Govern de la República Francesa relatiu als despatxos de controls nacionals juxtaposats, signat a París l'11 de desembre del 2001, els agents de Duana apliquen a la zona del Baladrà les disposicions legals, reglamentàries i administratives del Principat d'Andorra com s'apliquen en territori andorrà i amb les mateixes conseqüències.
+2. Quan com a conseqüència d'un control es constati que s'infringeixen a la zona del Baladrà les disposicions legals, reglamentàries i administratives andorranes, els òrgans corresponents de l'Estat andorrà són competents i es considera que la infracció s'ha comès en territori andorrà.
