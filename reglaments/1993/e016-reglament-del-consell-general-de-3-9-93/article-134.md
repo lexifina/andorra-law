@@ -1,0 +1,3 @@
+# Article 134
+1. Prèvia sol.licitud del Cap de Govern poden celebrar-se debats sobre l'acció política i de govern. També poden sol.licitar-los una quarta part dels Consellers Generals, cadascun dels quals només en podrà instar un en cada període de sessions. El Síndic General convocarà el Ple a aquests efectes en els quinze dies següents. Igualment podran tenir lloc aquests debats si així ho decideix la Sindicatura d'acord amb la Junta de Presidents, a iniciativa d'un Grup Parlamentari.
+2. El debat s'iniciarà en tots els casos amb la intervenció d'un membre del Govern i es realitzarà d'acord amb allò que disposa l'article anterior.

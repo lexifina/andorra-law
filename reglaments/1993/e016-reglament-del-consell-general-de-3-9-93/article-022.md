@@ -1,0 +1,2 @@
+# Article 22
+Realitzades de manera ininterrompuda totes les votacions i escrutinis per cobrir els càrrecs de la Sindicatura, el Síndic General electe prestarà jurament o promesa d'acatament a la Constitució i a continuació ocuparà el seu lloc. Després prestaran jurament o promesa el Subsíndic General i els dos Secretaris, que ocuparan tot seguit el seu lloc. Finalment, després de prestar el jurament o promesa la resta de Consellers Generals presents, el Síndic General aixecarà la sessió constitutiva.

@@ -1,0 +1,3 @@
+## Capítol vuitè. De l'elecció de persones
+# Article 84
+Per a les eleccions de persones que la Constitució o les lleis encomanin al Consell General i que no estiguin previstes de manera expressa en aquest Reglament, els Grups Parlamentaris podran presentar en el Registre de la Secretaria General, fins quatre dies abans del Ple en què s'hagi de procedir a la votació, les candidatures que reuneixin els requisits establerts en cada cas, juntament amb un currículum de les persones proposades. El Síndic General n'informarà als Consellers Generals el dia següent, els quals podran formular-hi objeccions en les següents vint-i-quatre hores. El dia abans del Ple la Sindicatura proclamarà els candidats.

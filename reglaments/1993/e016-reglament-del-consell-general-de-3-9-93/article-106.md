@@ -1,0 +1,2 @@
+# Article 106
+Si el Govern hagués plantejat la sol.licitud esmentada en l'article anterior, un Grup Parlamentari o un Conseller General amb la signatura de dos més podrà proposar, mitjançant escrit adreçat al Síndic General fins dos dies abans del Ple, que aquest s'oposi a la sol.licitud amb una moció motivada acordada per majoria absoluta. Si la moció prosperés, l'esmena afectada serà debatuda en el Ple.
