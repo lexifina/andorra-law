@@ -1,0 +1,4 @@
+## Capítol IV. L'aparell de control
+# Article 13
+Les condicions d'homologació dels aparells de control i dels fulls de registre, així com les condicions de construcció d'assaig, d'instal.lació i verificació de l'aparell de control són les que en cada moment estiguin vigents en l'Acord europeu de l'1 de juliol de 1970, relatiu al treball dels conductors dels vehicles que efectuen transports internacionals per carretera. Disposicions transitòries
+Fins que Andorra signi l'Acord europeu de l'1 de juliol de 1970, relatiu al treball dels conductors dels vehicles que efectuen transports internacionals per carretera, les homologacions dels aparells de control i dels fulls de registre, així com les condicions de verificació de l'aparell de control han de ser efectuades per països signants de l'esmentat Acord.
