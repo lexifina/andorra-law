@@ -1,0 +1,3 @@
+# Article 6è
+Els propietaris i/o titulars administratius d'establiments que produeixin les escombraries industrials compreses a l'apartat a/ de l'article 4t, estan obligats a emprar contenidors de plàstic rígid per dipositar a la via pública les deixalles provinents dels respectius establiments. Aquests contenidors han d'adaptar-se al tipus homologat, que subministra el Comú. Els usuaris d'aquests contenidors estan obligats a mantenir-los en un correcte estat de conservació i de desinfecció.
+Els contenidors s'han de dipositar a la via pública durant la mateixa franja horària establerta per a les escombraries domèstiques, i han d'ésser retirats de la via pública abans de les 8 h del dia següent.
