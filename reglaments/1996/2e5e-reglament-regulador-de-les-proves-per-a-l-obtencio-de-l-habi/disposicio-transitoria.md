@@ -1,0 +1,2 @@
+# Disposició transitòria
+Amb caràcter excepcional, el Govern, en el termini més breu possible, convocarà les proves esmentades al títol II del present Reglament, per a l'obtenció de l'habilitació professional de la traducció i la interpretació jurades al Principat d'Andorra, per a aquelles persones que a l'entrada en vigor del present Reglament ja gaudeixen de l'autorització per a l'exercici de la professió liberal de la traducció i/o la interpretació.
