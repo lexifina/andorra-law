@@ -1,0 +1,2 @@
+# Article 36
+El Director general de l'Organització de les Nacions Unides per a l'Educació, la Ciència i la Cultura ha d'informar els Estats membres de l'Organització, els Estats no membres als quals fa referència l'article 32, i també l'Organització de les Nacions Unides, sobre el dipòsit de tots els instruments de ratificació, d'acceptació o d'adhesió esmentats en els articles 31 i 32, i sobre les denúncies previstes en l'article 35.

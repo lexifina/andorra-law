@@ -1,0 +1,2 @@
+# Article 33
+El present Conveni entrarà en vigor tres mesos després de la data del dipòsit del vintè instrument de ratificació, d'acceptació o d'adhesió, únicament però pel que fa als Estats que hagin dipositat els seus instruments respectius de ratificació, d'acceptació o d'adhesió en aquella data o amb anterioritat. Entrarà en vigor per a qualsevol altre Estat tres mesos després del dipòsit del seu instrument de ratificació, d'acceptació o d'adhesió.

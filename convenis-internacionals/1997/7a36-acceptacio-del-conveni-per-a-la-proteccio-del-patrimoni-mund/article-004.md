@@ -1,0 +1,2 @@
+# Article 4
+Cadascun dels Estats part en el present Conveni reconeix que l'obligació d'assegurar la identificació, la protecció, la conservació, l'apreciació i la transmissió a les generacions futures del patrimoni cultural i natural al qual fan referència els articles 1 i 2 i situat en el seu territori li incumbeix en el grau més alt. S'han d'esforçar doncs, amb els recursos disponibles i, si s'escau, mitjançant l'assistència i la cooperació internacionals de les quals es pugui beneficiar, especialment en els àmbits financer, artístic, científic i tècnic.

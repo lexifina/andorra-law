@@ -1,0 +1,2 @@
+# Article 24
+Una assistència internacional molt important només pot ésser atorgada després d'un estudi científic, econòmic i tècnic detallat. Aquest estudi ha de servir-se de les tècniques més avançades de protecció, de conservació, d'apreciació i de recuperació del patrimoni cultural i natural i correspondre als objectius del present Conveni. L'estudi ha de cercar també els mitjans d'emprar de manera racional els recursos disponibles de l'Estat interessat.
