@@ -1,0 +1,3 @@
+# Article 6
+El director gerent és l'òrgan unipersonal de govern del Centre Hospitalari Andorrà. El director gerent exerceix la representació legal de l'organisme i també les funcions de direcció, gestió i inspecció interna de les activitats desenvolupades al Centre Hospitalari Andorrà.
+El director gerent pot delegar explícitament les seves funcions de forma prèvia, per escrit, especificant la persona o el càrrec en qui delega, la matèria delegada i el període que hagi de durar la delegació. Ha de notificar aquesta delegació al Consell Directiu del SAAS d'acord amb els articles 34 i 46 del Codi de l'Administració.
