@@ -1,0 +1,2 @@
+# Article 1r
+S'aprova un crèdit Extraordinari per un import de 4.606,03 euros a la partida pressupostària d'inversió de nova creació 80301/603000 (Centre Esportiu dels Serradells/Instal·lacions tècniques), per fer front al pagament de la factura corresponent a l'increment de pressupost del concurs adjudicat en data 19 de desembre del 2002, referent a la integració de les fases I i II a la centraleta de detecció d'incendis del Centre Esportiu dels Serradells.
