@@ -1,0 +1,2 @@
+# Article 22
+Supòsits d'inclusió del criteri de possessió de titulacions acadèmiques anteriors Si en una convocatòria d'ajuts a l'estudi per a nivells postobligatoris es preveu l'atorgament de beques amb imports parcials, es pot aplicar, d'acord amb l'article 19 anterior, el criteri de possessió d'una titulació acadèmica prèvia previst a l'article 17,4 de la Llei d'ajuts a l'estudi, de tal forma que els sol·licitants que no tinguin cap títol acadèmic de nivell postobligatori, amb les excepcions que preveu la mateixa Llei, tenen preferència sobre els que ja en tinguin.
