@@ -1,0 +1,2 @@
+# Article 6
+Els titulars dels vehicles són responsables davant de les autoritats competents, del manteniment al dia dels distintius ITV, mitjançant la presentació dels vehicles a la inspecció dins els terminis establerts. L'incompliment d'aquesta obligació donarà lloc a la imposició de les sancions previstes en les normes vigents de tipificació d'infraccions i règim de sancions administratives corresponents al Codi de la Circulació.

@@ -1,0 +1,2 @@
+# Article 8
+Sense perjudici de les inspeccions tècniques voluntàries, que poden ésser considerades vàlides com a inspeccions tècniques periòdiques, en què es computarà la data de venciment del distintiu ITV a partir de la data d'inspecció del vehicle, com a norma general, els vehicles podran passar la inspecció un mes abans de la data de venciment. En aquest cas, el termini de la següent inspecció es comptarà a partir de la data en què el vehicle havia estat inspeccionat, d'acord amb la data de venciment assenyalada en la targeta ITV.
