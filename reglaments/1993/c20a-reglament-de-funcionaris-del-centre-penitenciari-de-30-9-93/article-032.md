@@ -1,0 +1,2 @@
+# Article 32
+Els oficials o els agents de primera ha de tenir cura del sector de serveis on tinguin comandament i responsabilitat; han d'executar fidelment les ordres i les instruccions rebudes; vigilar l'exacte compliment dels diversos serveis i del resultat de totes les actuacions; ser responsables de la disciplina que han d'exigir als seus subordinats, i informaran el Director de les faltes que observin.

@@ -1,0 +1,2 @@
+# Article 19
+Els funcionaris, estiguin o no de servei, han d'abstenir-se de qualsevol acte que desprestigiï el Servei al qual pertanyen. La condició més important del Servei de Vigilància del Centre Penitenciari rau en la bona conducta, la disciplina i les qualitats morals de les persones que el componen. Per salvaguardar la independència del Servei no poden realitzar cap tipus d'activitat o propaganda política.

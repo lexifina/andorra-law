@@ -1,0 +1,2 @@
+# Article 10
+La formació permanent tendeix a actualitzar els coneixements dels agents i a millorar-ne el professionalisme. El director sotmet al Govern els programes de cursos i les estades de formació i aquest en decideix la realització i les modalitats. El director i el director adjunt han de seguir uns cursos de formació als països veïns i eventualment a d'altres, abans de l'inici de les seves funcions.

@@ -1,0 +1,2 @@
+# Article 37
+Els vigilants solament poden fer ús de l'arma en cas de legítima defensa pròpia, d'altri o de l'edifici del Centre o lloc de custòdia. També poden fer-ho per evitar una evasió, sempre que el que intenta fer-se escàpol no es deturi amb l'ordre de parar-se, donada d'una manera especial quan es tracti de joves internats i, en cas de fer ús de les armes, han de procurar fer-ho amb el fi d'atemorir o, en cas extrem, de ferir de manera lleu.
