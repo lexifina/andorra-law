@@ -1,0 +1,3 @@
+# Article 7
+En el termini màxim de quinze dies, des de la data de la constitució de les diferents Juntes d'Escola, el Director General de les Escoles convocarà a tots els seus membres, per a l'elecció d'aquells de cada sector que els hauran de representar en el si del Consell de les Escoles. L'elecció es farà per majoria de vots presents, o representats, per cada un dels sectors. Sols les persones que formin part d'un sector podran presentar-se com a candidat i tenir dret a vot en l'elecció dels representants d'aquest sector.
+Efectuada l'elecció del Consell, el Director General de les Escoles trametrà els resultats al President del Consell, qui ho notificarà als Directors dels diferents Centres. Aquests resultats es publicaran en el tauler d'anuncis de cada escola.

@@ -1,0 +1,2 @@
+# Article 5
+El Consell de les Escoles per a ésser vàlidament constituït requerirà l'assistència, en primera convocatòria, de la majoria absoluta dels seus membres. Si no s'aconsegueix aquest nombre, es celebrarà, mitja hora més tard, una segona convocatòria sigui quin sigui el nombre d'assistents. Els acords s'adoptaran per majoria. El President gaudeix de la facultat de dirimir els empats. Tots els acords es faran constar en un llibre d'actes i aquestes seran signades pel President i pel Secretari.

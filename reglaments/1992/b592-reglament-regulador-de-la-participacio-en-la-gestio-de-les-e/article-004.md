@@ -1,0 +1,2 @@
+# Article 4
+El Consell de les Escoles es reunirà en sessió ordinària dues vegades a l'any, una a l'inici del curs escolar i l'altra en finalitzar-se. El President, per petició escrita d'almenys una tercera part dels membres del Consell o per pròpia decisió, podrà convocar sessió extraordinària amb un mínim de 8 dies d'antelació, excepte si l'afer a tractar sigui de la màxima urgència, cas en el qual es podrà convocar en un termini inferior.

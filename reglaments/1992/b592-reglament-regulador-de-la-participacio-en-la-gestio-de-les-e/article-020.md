@@ -1,0 +1,2 @@
+# Article 20
+Sols es podrà votar un candidat de les llistes i sortiran elegits com a representants els que obtinguin més vots. La votació serà personal i directa, sense admètre's la delegació de vot. Realitzat l'escrutini s'aixecarà acta que es trametrà al Director General de les Escoles Andorranes i el Director del Centre s'encarregarà de publicar en el tauler d'anuncis els resultats dels escrutinis.
