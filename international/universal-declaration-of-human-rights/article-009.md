@@ -1,0 +1,2 @@
+# Article 9
+No one shall be subjected to arbitrary arrest, d etention or exile.
