@@ -1,0 +1,2 @@
+# Article 8
+La presentació de candidatures es fa per escrit, formalitzant un imprès que facilita el Departament de Comerç del Ministeri d'Economia, i personalment per un, com a mínim, dels signataris de la candidatura, els quals certifiquen, per declaració jurada o per promesa, que totes les firmes són verídiques, sota la seva responsabilitat. Les firmes il.legibles han de reproduir-se, a sota de cada una, amb caràcters de lletra llegibles. Cap candidatura no és vàlida si no és avalada per dos electors del mateix col.legi electoral.
