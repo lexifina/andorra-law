@@ -1,0 +1,12 @@
+# Disposició final
+Croquis núm. 1 al 12
+Plànols núm. 1 al __
+Exposició de motius
+Els habitants de la parròquia d'Ordino han posat reiteradament de manifest la voluntat de preservar el territori de la parròquia d'un creixement urbanístic anàrquic i descontrolat. Així s'ha reflexat en les successives normatives que, en aquesta matèria, el Comú ha disposat des de fa molts anys.
+L'esforç col.lectiu ha aconseguit que, en l'actualitat i des de fa anys, la parròquia d'Ordino sigui percebuda com un indret privilegiat, on el creixement urbanístic és mesurat, respectuós amb l'entorn mediambiental i ha garantit una bona qualitat de vida tant dels seus habitants com dels visitants cada dia més nombrosos.
+Però aquest esforç ha de continuar per poder mantenir i millorar el que fins a l'actualitat s'ha aconseguit.
+És amb aquesta finalitat que el Comú, recollint la sensibilitat dels habitants de la parròquia, ha volgut revisar l'Ordinació general d'urbanisme i construcció per fer-la més eficaç i adaptar-la a l'evolució que, en els darrers anys, ha sofert la construcció.
+Ha estat, així mateix, voluntat del Comú que tots els ciutadans de la parròquia poguessin donar el seu parer i oferir propostes per incorporar a la nova redacció i, per això, s'ha sotmès el text a informació pública i s'ha recollit en el text definitiu algunes d'aquestes propostes que el milloren.
+La nova redacció de l'Ordinació general d'urbanisme i construcció no conté un pla viari ni ha pogut regular aspectes importantíssims per a un pla d'urbanisme perquè no es disposa encara de l'eina necessària: una llei del sòl. Resulta cada vegada més evident la necessitat -més urgent cada dia- que el nostre país disposi d'una llei del sòl, entesa com una eina útil i necessària per a polítiques d'urbanisme.
+Formant part de l'entorn de la parròquia hi ha una sèrie d'indrets que requereixen una protecció especial. Es tracta d'un patrimoni que cal qualificar de col.lectiu i que tots els ciutadans de la parròquia senten com a seu i desitgen conservar. La construcció en aquests indrets no pot ésser regulada de la mateixa manera que en d'altres zones, ni tampoc es pot fer d'una manera genèrica. Cada un d'aquests punts mereix una normativa especial que respecti la identitat i la individualitat del lloc aplicant les solucions adients que, probablement, no podran ésser aplicades en d'altres indrets.
+El Comú redactarà, en el termini més breu possible i amb la col.laboració dels Quarts afectats, un pla especial per a cada una d'aquestes zones. Mentrestant, una
