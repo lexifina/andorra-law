@@ -1,0 +1,5 @@
+Reglament
+organitzatiu de la Comissió d'Avaluació de la Documentació (CAD)
+L'Administració central genera un volum documental creixent, el qual, passada la seva vigència administrativa, no és necessari conservar totalment. Un cop expirat el període de vigència als òrgans que els han produït o rebut, els documents han de ser objecte d'una avaluació i una tria, a fi de conservar de forma permanent només aquells que tinguin interès per a la informació i la investigació, o bé siguin de conservació obligada segons la llei.
+D'acord amb aquests principis i amb l'article 4 del Reglament dels Arxius Nacionals, del 22 de desembre de 1975, els objectius d'aquest Reglament són, d'una banda, regular i donar solucions a les necessitats d'avaluació i tria que ara es planteja l'Administració central, i de l'altra, assentar les bases per establir unes taules d'avaluació de documents.
+A proposta del ministre de Cultura i en execució de l'acord del Govern de data 8 de juliol de 1998, s'aprova el Reglament següent:
