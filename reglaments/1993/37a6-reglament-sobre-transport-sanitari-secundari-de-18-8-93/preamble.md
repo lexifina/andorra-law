@@ -1,0 +1,4 @@
+Reglament
+sobre transport sanitari secundari
+Exposició de motius
+Vist l'article 30 de la Constitució del Principat d'Andorra que reconeix el dret a la protecció de la salut i a rebre protecció per atendre altres necessitats personals, així com l'article 13, apartat g) de la Llei General de Sanitat de data 20 de març de 1989, i atenent a la manca d'una normativa que reguli el transport sanitari, el Govern, fent ús de la potestat reglamentària de què és titular, aprova el Reglament de transport sanitari. Esdevé necessari establir els requisits i les condicions que han de complir els centres i els serveis que realitzen aquest tipus de transport per carretera, i cal també establir els requisits tècnics i les condicions mínimes que han de reunir les ambulàncies per tal de millorar la seva qualitat assistencial.
