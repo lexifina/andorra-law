@@ -1,0 +1,3 @@
+# Article 4
+Al moment d'exercir el dret de vot cada elector s'ha de presentar davant de la mesa exhibint el passaport o un altre document acreditatiu d'identitat, si no és notòriament conegut, i s'ha de comprovar la seva inscripció a la llista del grup en què vulgui exercir el sufragi. Comprovada la inscripció se li ha de lliurar el/s sobre/s i les paperetes, s'ha de retirar a la cabina aïlladora i, després, amb l'autorització del president de la mesa, ha de dipositar el/s sobre/s a l'urna.
+Tots els sobres s'han de dipositar en una sola urna de dimensions suficients per al nombre d'inscrits, que s'ha de tancar amb clau a l'obertura de la votació; la clau s'ha de guardar al Ministeri fins a l'hora de l'escrutini.
