@@ -1,0 +1,2 @@
+# Article 12
+Per a poder efectuar qualsevol tipus de treball, reforma o ornamentació en els nínxols o forats, de propietat o arrendats, serà necessària l'autorització del Quart de Sispony i el pagament dels drets corresponents que siguin establerts. Les obres i treballs dins del Cementiri queden reservats al Servei del Quart del Cementiri. Eventualment podrà obrar-hi una empresa privada, prèvia llicència, per compte i càrrec del propietari o arrendatari.
