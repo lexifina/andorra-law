@@ -1,0 +1,8 @@
+# Article 3
+Objectius
+Els objectius del centre d'acolliment d'infants són els següents:
+1. Acollir i protegir els menors que li són confiats, mitjançant la cobertura de les seves necessitats bàsiques, com la seguretat, l'allotjament i la manutenció. Així mateix, es responsabilitza de la seva educació, de l'assistència sanitària i d'altres atencions personals i morals que necessitin, en funció de l'edat i les característiques individuals.
+2. Conèixer les necessitats i possibilitats del menor, efectuant, per a això, els estudis i diagnòstics sobre la seva situació i de la família i entorn, per tal d'establir un pla de treball individualitzat en funció de les seves necessitats i atesa l'etapa evolutiva en què es trobi. Aquest pla s'ha d'avaluar periòdicament per tal d'adaptar-lo a la seva evolució.
+3. Exercir altres funcions complementàries o de substitució temporal de la família, vetllant per la satisfacció de les necessitats dels menors i afavorint-ne el desenvolupament integral.
+4. Promoure la participació del menor en tot el procés d'acollida, especialment tenint en compte la seva opinió en totes les decisions que l'afectin, en funció de l'edat i de la seva maduresa. Així mateix, sempre que sigui possible i convenient, en el termes establerts a l'article 34 de la Llei qualificada de l'adopció i de les altres formes de protecció del menor desemparat, es facilitarà també la participació i col·laboració dels progenitors o representants legals.
+5. Donar suport amb caràcter excepcional a les persones confiades després de complir la majoria d'edat durant el procés d'inserció social, d'acord amb el que estableix l'article 5, apartat 2, del present Reglament.
