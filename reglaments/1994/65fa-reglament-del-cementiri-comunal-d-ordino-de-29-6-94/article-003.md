@@ -1,0 +1,4 @@
+# Article 3
+Concessions de 6 anys i 30 anys: Les concessions de 6 anys i 30 anys es poden renovar per períodes de 6 anys o 30 anys, respectivament, indefinidament mentre que a cada renovació es compleixi amb les condicions financeres previstes en l'article 26.
+Cas que acabats els 6 anys o 30 anys, respectivament, no s'hagi renovat, el Comú ha d'adreçar una comunicació als familiars i/o successors de l'enterrat recordant-li la caducitat de la concessió, i que si no es renova dintre de l'any, a comptar de la data, es declararà la caducitat definitiva, i cas que no es coneguin familiars i/o successors de l'enterrat o no se'ls pugui fer arribar la comunicació, es procedirà per via d'edictes al Butlleti Oficial del Principat d'Andorra i la comunicació es considerarà feta a partir dels trenta (30) dies següents a la publicació de l'edicte.
+El títol de concessió és transmissible, mortis causa, als hereus.
