@@ -1,0 +1,2 @@
+# Article 24
+El Servei Mèdic d'Immigració pot visitar diàriament trenta persones. Tanmateix, la direcció de l'Oficina de Treball pot autoritzar la visita d'un màxim de cinquanta persones en període de gran afluència de treballadors. En aquest darrer supòsit el SAAS haurà de reforçar al Servei Mèdic d'Immigració, de manera provisional, amb el servei d'aquell nombre de facultatius que la direcció de l'Oficina de Treball requereixi.
