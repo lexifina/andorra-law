@@ -1,0 +1,2 @@
+# Article 4
+D'acord amb l'article 3, apartat 3 de la Llei de modificació de la Llei contra el frau en matèria duanera, el detentor de la mercaderia és el responsable de la infracció, sense perjudici de l'aplicació de l'article 11 de la Llei contra el frau de data 11 d'abril de 1996 en matèria de complicitat: l'autor, el còmplice i l'encobridor són aquells definits als articles 15, 16 i 17 del Codi Penal.
