@@ -1,0 +1,4 @@
+Reglament
+regulador del sistema de vigilància electrònica mitjançant control monitoritzat Vista la Llei qualificada de modificació del Codi penal aprovada pel Consell General en data 10 de desembre de 1998, que introdueix les penes d'arrest domiciliari, arrest de cap de setmana i assignació de residència amb control monitoritzat,
+Vista la Llei qualificada de modificació del Codi de procediment penal aprovada pel Consell General en la sessió de 10 de desembre de 1998, que encomana al Govern, en la seva disposició transitòria segona, la redacció del reglament relatiu al sistema de vigilància electrònica mitjançant control monitoritzat, Atesa la voluntat del Govern d'establir formes alternatives a l'empresonament, que facilitin la reinserció social i permetin la permanència dins el nucli familiar de les persones processades o condemnades pels tribunals andorrans,
+El Govern, en data 14 de juny del 2000 aprova el present Reglament.
