@@ -1,0 +1,2 @@
+# Article 11
+A proposta de la Direcció General i amb l'acord del Consell d'Administració, es poden celebrar concursos interns entre el personal de l'STA, per cobrir llocs de treball vacants o de nova creació, prèviament a la realització del concurs extern. La publicitat del concurs es fa mitjançant un edicte intern, on es recullen les exigències necessàries que s'han de complir per tal de poder aspirar al lloc de treball ofert.
