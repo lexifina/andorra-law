@@ -1,0 +1,2 @@
+# Disposició final primera
+El nivell 3 i el nivell 4 de la formació d'educador esportiu es definiran en reglaments posteriors; concretament es definiran l'estructura general de la formació, les assignatures per àrees de coneixement dels blocs generals, les àrees de coneixement dels blocs específics, els programes i la titulació necessària del professorat per poder impartir les classes tant dels blocs generals com dels blocs específics de cadascun d'aquests 2 nivells.
