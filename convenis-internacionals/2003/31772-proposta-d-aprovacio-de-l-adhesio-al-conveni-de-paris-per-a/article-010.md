@@ -1,0 +1,3 @@
+# Article 10
+1) Les disposicions de l'article precedent són aplicables en el cas d'una utilització directa o indirecta d'una indicació falsa en relació amb la procedència del producte o amb la identitat del productor, fabricant o comerciant.
+2) En tot cas, es considera part interessada tot productor, fabricant o comerciant, sigui persona física o jurídica que es dedica a la producció, la fabricació o el comerç d'aquests productes i que està establerta sigui en la localitat que s'ha indicat falsament com a procedència, sigui en la regió on està situada aquesta localitat, sigui en el país que s'ha indicat falsament o en el país on s'utilitza la falsa indicació de la procedència.

@@ -1,0 +1,5 @@
+# Article 2
+1) Els nacionals de qualsevol estat de la Unió gaudeixen en tots els altres països de la Unió, pel que fa a la protecció de la propietat industrial, dels avantatges que les lleis respectives concedeixen actualment o concediran més endavant als nacionals, i això sense perjudici dels drets especialment establerts per aquest Conveni. Consegüentment, tenen la mateixa protecció que aquests i
+els mateixos recursos legals contra qualsevol violació dels seus drets, sempre que compleixin les condicions i les formalitats imposades als nacionals.
+2) Tanmateix, no es pot exigir cap requisit de domicili o d'establiment en el país on se sol·licita la protecció als nacionals de països de la Unió per gaudir de qualsevol dels drets de propietat industrial.
+3) Es fa reserva expressa de les disposicions de la legislació de cadascun dels països de la Unió relatives al procediment judicial i administratiu i a la competència, i també a la designació d'un domicili o al nomenament d'un mandatari, que poden requerir les lleis sobre la propietat industrial.

@@ -1,0 +1,4 @@
+# Article 6 septies
+1) Si l'agent o el representant de la persona titular d'una marca en un dels països de la Unió sol·licita, sense l'autorització del titular, el registre d'una marca al seu propi nom, en un o diversos països de la Unió, el titular té dret a oposar-se al registre sol·licitat o a reclamar la seva cancel·lació o, si la llei del país ho permet, el traspàs al seu favor del registre esmentat, llevat que aquell agent o representant justifiqui la seva actuació.
+2) El titular de la marca té dret, amb subjecció a les disposicions de l'apartat 1) anterior, a oposar-se a la utilització de la seva marca per part del seu agent o representant, si no ha autoritzat aquesta utilització.
+3) Les legislacions nacionals poden establir un termini equitable dins el qual el titular d'una marca ha de fer valer els drets que estableix aquest article.
