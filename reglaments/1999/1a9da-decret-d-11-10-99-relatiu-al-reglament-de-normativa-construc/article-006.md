@@ -1,0 +1,3 @@
+# Article 6
+6.1. Com a criteri genèric, totes les façanes de totes les edificacions han de ser amb pedra de les mateixes textures i aparença, i el mateix paredat que les construccions tradicionals del poble.
+6.2. Sense perjudici d'allò establert en el paràgraf 6.1 es poden estudiar propostes que incloguin altres materials o tractaments (en particular arrebossats i pintats a la calç i fusta). En tot cas han de suposar un valor afegit qualitatiu i expressiu inequívoc i la seva expressió arquitectònica ha de ser sòbria. No han d'ocupar, en cap cas, una superfície superior al 50% de la superfície total aparent de les façanes.
