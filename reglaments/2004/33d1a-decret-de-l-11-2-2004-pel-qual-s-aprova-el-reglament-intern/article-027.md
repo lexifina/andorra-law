@@ -1,0 +1,3 @@
+# Article 27
+Les assignacions de centre escolar i d'àrea o unitat als departaments del ministeri encarregat de l'educació depenen dels directors de departament. Aquestes assignacions signifiquen un canvi d'un lloc de treball a un altre d'igual dins de la mateixa especialitat, o bé un canvi d'un lloc de treball a un altre que el funcionari o l'agent de l'Administració de caràcter indefinit hagi ocupat amb anterioritat i del qual n'hagi superat el període de prova, en els departaments del ministeri encarregat de l'educació.
+En el cas que l'assignació es realitzi a demanda de l'interessat, cal que aquest hagi ocupat un mínim de dos anys el lloc de treball de procedència.
