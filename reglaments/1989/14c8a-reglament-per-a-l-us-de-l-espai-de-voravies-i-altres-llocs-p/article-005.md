@@ -1,0 +1,2 @@
+# Article 5
+Només podran sol.licitar l'atorgament d'una autorització d'ocupació d'una voravia o espai públic, els titulars d'establiments de bar, restaurant, hotel o botiga, en la zona situada immediatament al davant del lloc on s'ubica el comerç, pel que fa a les voravies. En altres llocs públics, el Comú té la facultat discrecional d'atribuir els espais que cregui convenients, poden sol.licitar la seva utilització per ocupació tot comerciant o industrial legalment establert a la Parròquia de Sant Julià de Lòria.

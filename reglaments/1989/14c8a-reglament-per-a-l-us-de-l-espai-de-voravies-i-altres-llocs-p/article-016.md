@@ -1,0 +1,2 @@
+# Article 16
+En el cas d'ocupacions de voravies o espais públics per a bar, restaurants i hotels, amb destí a terrasses d'aquests establiments, l'horari obligatori d'obertura serà de les 10:00 del matí i fins a les 11:00 de la nit, devent el sol.licitant acceptar expressament l'anterior condició d'explotació. Així mateix, aquestes terrasses hauran d'estar obertes al públic, com a mínim, des de l'1 de juliol al 15 de setembre.
