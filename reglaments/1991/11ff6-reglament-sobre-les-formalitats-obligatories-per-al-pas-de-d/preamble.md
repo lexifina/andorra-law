@@ -1,0 +1,4 @@
+Reglament sobre les formalitats obligatòries per al pas de Duana de bestiar i de productes agrícoles.
+Exposició de motius
+D'acord amb l'article 5.9 de la Llei d'Organització de l'Administració General de data 24 de maig de 1985, el Govern acordà, en data 12 de juliol de 1991, comunicar a tots els usuaris de la duana que, en aplicació de l'Acord CEE-Andorra signat el dia 28 de juny de 1990 i en el marc de la Llei reguladora de la importació i de l'exportació de bestiar boví de data 24 de maig de 1988, el Servei de Duana exigirà, en el moment del pas per la Duana, tant a la importació com a l'exportació, i prèvia autorització del Servei Sanitari de Duana, els següents documents que es relacionen en l'articulat d'aquest reglament.
+Amb aquesta disposició reglamentària es pretén aclarir i precisar els tràmits administratius i els documents necessaris per a procedir a l'entrada i sortida d'Andorra de bestiar i de productes agrícoles.
