@@ -1,0 +1,5 @@
+Reglament
+regulador de les proves per a l'obtenció de l'habilitació professional de la traducció i la interpretació jurades al Principat d'Andorra
+Exposició de motius
+Vista la necessitat de regular les proves per a l'obtenció de l'habilitació professional de traductor i/o intèrpret jurats d'altres llengües al català i del català a d'altres llengües, d'acord amb allò que disposa la Llei de la traducció i/o la interpretació jurades, aprovada pel Consell General en data 20 de juny de 1996, s'ha elaborat el Reglament regulador de les proves per a l'obtenció de l'habilitació professional de la traducció i/o la interpretació jurades al Principat d'Andorra.
+El present Reglament, aprovat per acord del Govern de data 30 d'octubre de 1996, vol ser una eina pràctica mitjançant la qual aquelles persones que hagin d'examinar-se d'algun dels àmbits que preveu la Llei de la traducció i/o la interpretació jurades coneguin els requisits, les condicions, els temaris i els perfils de les proves, i el calendari d'execució.
