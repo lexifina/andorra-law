@@ -1,0 +1,4 @@
+# Article 5
+Condicions d'evacuació de les emissions a l'atmosfera
+1. El punt d'emissió de les activitats i situacions que emetin a l'exterior fums, gasos, partícules o olors ha de sobrepassar almenys 1 metre l'alçada de l'edifici més alt en un radi de 15 metres i amb centre a la xemeneia. Si per motius de pendent o per qualsevol altre motiu l'alçada de la xemeneia és superior a 3 metres, el Departament de Medi Ambient ha d'aprovar, en aquests casos, les característiques de la xemeneia.
+2. No es poden llençar a l'exterior fums, gasos o aire amb substàncies en suspensió o a temperatura diferent de l'exterior per façanes i patis de tot tipus. Se n'exceptuen les instal·lacions de refrigeració de potència inferior a 10 kilowatts/hora, sempre que la temperatura del flux d'aire que incideixi en obertures alienes no sigui perceptiblement diferent de la de l'entorn.
