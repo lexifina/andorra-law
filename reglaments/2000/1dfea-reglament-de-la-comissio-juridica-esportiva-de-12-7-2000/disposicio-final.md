@@ -1,0 +1,3 @@
+# Disposició final
+Aquest Reglament entrarà en vigor al cap de quinze dies de ser publicat al
+BOPA.

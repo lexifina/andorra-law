@@ -1,0 +1,6 @@
+# Article 5
+A tots els membres de la Comissió els corresponen les obligacions següents:
+1) Assistir a les reunions.
+2) Observar la diligència necessària en la custòdia dels documents i expedients que els siguin lliurats.
+3) Guardar secret estricte sobre les deliberacions de la Comissió i sobre el contingut dels expedients que s'hi tramitin.
+4) Comunicar immediatament al president qualsevol motiu d'abstenció o la impossibilitat d'assistir a les reunions de la Comissió.
