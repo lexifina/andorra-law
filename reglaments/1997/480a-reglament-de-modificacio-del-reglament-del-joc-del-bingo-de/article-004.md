@@ -1,0 +1,5 @@
+# Article 4
+L'article 14. "Acta de la sessió.", queda modificat com segueix:
+En finalitzar cada sessió diària s'ha de redactar una acta on s'han de descriure totes les partides jugades amb el resultat de cada una, la recaptació produïda i els premis lliurats amb indicació dels números dels cartrons premiats en les combinacions de línia i bingo. La dita acta s'ha de signar per un administrador o per una persona delegada de la societat explotadora i pel cap de sala.
+Les incidències que es produeixen amb relació a l'admissió de jugadors han de recollir-se, amb els màxims detalls, al llibre d'actes de la sessió del dia de la sessió corresponent. Les actes s'estenen en llibres enquadernats i foliats, segellats i diligenciats pel Govern. Les actes també es poden redactar amb suport informàtic, un cop el Govern n'hagi fet la diligència i segellat els folis corresponents.
+El llibre d'actes han d'estar obligatòriament al dia i romandre permanentment a disposició del personal del Govern encarregat de la seva inspecció i anàlisi.
