@@ -1,0 +1,4 @@
+# Article 11
+Tenen consideració d'establiments de concurrència pública als efectes del present Reglament aquells per als quals així ho determina la legislació vigent i en concret el Reglament de seguretat contra incendi en locals públics i aquells que en un futur el substitueixin o el modifiquin. Tenen consideració d'instal.lacions amb risc d'incendi o explosió aquelles ubicades en locals o activitats on es fabriquen, manipulen o emmagatzemen productes que, per les seves característiques, són susceptibles d'inflamació o explosió.
+El tècnic projectista ha de tenir cura d'avaluar el risc, així com el límit de la inflamabilitat, la temperatura d'inflamació i el punt d'encesa de les diferents substàncies, i determinar tots els elements de les instal.lacions per a un servei sense risc.
+Ensems, ha de tenir en compte l'aplicació de la directriu CEE 82/501, coneguda per "Directriu de Seveso", per a l'avaluació de riscos d'accidents majors de certes activitats industrials.
