@@ -1,0 +1,3 @@
+# Article 6
+Les persones que condueixen vehicles amb matrícula estrangera siguin propietaris o conductors dels mateixos, que no siguin residents al Principat hauran de constituir a favor del Comú un dipòsit equivalent a l'import de la sanció des de la constatació de la infracció pels agents de circulació fins i tant la Junta de Govern del Comú no hagi resolt l'expedient.
+En el supòsit que l'interessat no ho pugui complir se li permet que aporti una caució o aval suficient emès per qualsevol entitat bancària del Principat o per qualsevol persona d'acreditada solvència. En cas contrari l'agent comunal podrà immobilitzar el vehicle.
