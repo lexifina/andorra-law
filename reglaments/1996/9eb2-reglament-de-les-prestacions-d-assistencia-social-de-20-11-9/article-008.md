@@ -1,0 +1,3 @@
+# Article 8
+Col.laboració de les entitats cíviques
+El Govern pot establir convenis de col.laboració amb entitats cíviques andorranes que estiguin constituïdes legalment al Principat, experiència acreditada en el camp social i reuneixin els altres requisits que s'estableixin en el corresponent edicte de convocatòria. La col.laboració centra fonamentalment en l'atenció dels casos de persones o famílies amb una problemàtica socioeconòmica molt greu, que exigeixi imprescindiblement una actuació immediata per fer front a la situació peremptòria, sempre a criteri del corresponent diplomat en treball social del Servei Social d'Atenció Primària.

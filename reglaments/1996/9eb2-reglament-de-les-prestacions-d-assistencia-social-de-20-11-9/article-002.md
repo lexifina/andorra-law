@@ -1,0 +1,6 @@
+# Article 2
+Naturalesa i finalitat de les prestacions d'assistència social
+2.1. Totes les prestacions d'assistència social tenen un caràcter subsidiari de qualsevol altra prestació o ajuda que pugui tenir dret la persona sol.licitant, una durada temporal i una naturalesa contractual.
+2.2. La concessió d'aquestes prestacions s'ajusta a les normes i els requisits establerts en el present Reglament, a les circumstàncies que concorren en el cas concret i als límits establerts pels crèdits pressupostaris assignats anualment a aquest concepte.
+2.3. Aquesta prestacions consisteixen en una ajuda econòmica adreçada a garantir la cobertura de les necessitats mínimes bàsiques i la reinserció social i l'autonomia de persones i famílies amb dèficits socials greus.
+2.4. Per a la percepció de l'ajuda, la persona sol.licitant ha d'acceptar com a contraprestació la realització d'un programa de treball, que és recollit en el corresponent contracte. Els beneficiaris efectuaran una declaració de la situació econòmico-familiar, i es comprometran a retornar les quantitats rebudes, si millora suficientment la seva situació econòmica. El Govern pot repetir contra la persona obligada a prestar aliments o als seus hereus, les quantitats rebudes pel beneficiari.
