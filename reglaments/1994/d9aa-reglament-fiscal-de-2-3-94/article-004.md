@@ -1,0 +1,2 @@
+# Article 4
+Les declaracions han d'ésser forçosament retornades, degudament omplertes, abans dels vuit dies següents a comptar de la data que figuri en el full com a venciment. L'infractor se sanciona amb una multa de 1.000.- a 10.000 pessetes. No obstant això, el Comú pot determinar la quantitat en concepte de tribut que el contribuent infractor haurà de satisfer d'acord, sempre, amb el Reglament fiscal.
