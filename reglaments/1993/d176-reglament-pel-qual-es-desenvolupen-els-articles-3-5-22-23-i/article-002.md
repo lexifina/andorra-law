@@ -1,0 +1,6 @@
+## Capítol II. Inscripció al Registre General de Transportistes
+# Article 2
+La demanda d'inscripció al Registre General de Transportistes s'efectua prop del Ministeri encarregat de l'àmbit dels transports, (d'ara endavant Ministeri competent) formalitzant degudament l'imprès oficial que s'adjunta en l'annex núm. 1 i acompanyant-hi la següent documentació:
+a) Fotocòpia de l'atestació de capacitació professional per a l'exercici de transport, en la modalitat corresponent a la secció que es pretengui realitzar, d'almenys una persona de les que de forma efectiva i permanent es comprometen a dirigir l'empresa. L'esmentada persona ha de presentar igualment un certificat de residència expedit pel comú on tingui fixat el seu domicili particular, certificat de bona conducta expedit per la Batllia i fotocòpia del passaport per als andorrans o del document acreditatiu d'identitat per als estrangers.
+b) Quan es tracti d'empreses individuals, certificat de bona conducta de la persona titular de l'empresa, expedit per la Batllia.
+c) En el cas d'empreses col.lectives, certificat de bona conducta, expedit per la Batllia, de la totalitat de les persones que de forma efectiva i permanent dirigeixin l'empresa.
