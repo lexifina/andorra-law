@@ -1,0 +1,2 @@
+# Article 6
+Els habitatges que hagin obtingut el certificat d'habitabilitat o cèdula d'habitabilitat d'acord amb l'establert als articles 2 i 3, han de reunir sempre, com a mínim, les característiques del mateix nivell d'habitabilitat mentre sigui vigent d'acord amb els terminis establerts en l'Ordinació general I. Serveis públics - Cèdula d'habitabilitat, aprovada pel Consell General el dia 31 de juliol de 1981 i en la Llei d'arrendaments de finques urbanes, aprovada pel Consell General el dia 30 de juny de 1999.
