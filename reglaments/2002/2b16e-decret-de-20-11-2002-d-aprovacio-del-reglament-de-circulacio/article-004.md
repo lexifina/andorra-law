@@ -1,0 +1,3 @@
+# Article 4
+D'acord amb l'article 38 del Reglament d'aplicació de la Llei del Codi de Duana en l'àmbit de les disposicions de l'acord entre el Principat d'Andorra i la Comunitat Europea, del 28 de juny de 1990, - quarta part - Introducció, procediments de declaració en duana de mercaderies en el territori duaner del Principat d'Andorra, del 5 de febrer de 1997, es considera un circuit verd o "res per declarar" la utilització del viaducte i del túnel d'Envalira per entrar o sortir del territori andorrà.
+Totes les persones que han d'efectuar tràmits duaners per introduir o treure mercaderia del territori andorrà han de presentar la mercaderia al despatx de Duana fronterer del Pas de la Casa.
