@@ -1,0 +1,10 @@
+# Article 11
+Declaracions i autoliquidacions
+11.1 Dins dels mesos d'abril, juliol i octubre, l'entitat parapública STA haurà de presentar, en relació respectivament amb el primer, segon i tercer trimestre de cada any, unes autoliquidacions a compte de les quantitats percebudes per cànon de telèfons.
+11.2 Dins del mes de gener de cada any l'entitat STA haurà de presentar l'autoliquidació corresponent al quart trimestre juntament a la declaració-resum de l'any anterior, en relació amb el cànon de telèfons.
+Aquestes declaracions-resum hauran de contenir també la determinació del saldo pendent facturat i no percebut a final d'any, així com la relació documentada de les quantitats no percebudes en concepte de cànon.
+11.3 Les quantitats percebudes dels usuaris per l'entitat STA corresponents al saldo pendent de l'any anterior s'hauran d'incorporar a les autoliquidacions del trimestre respectiu.
+Juntament amb la declaració resum del mes de gener de cada any, l'entitat STA haurà de presentar una relació documental per justificar les quantitats encara no percebudes del saldo pendent en la declaració-resum del mes de gener de l'any anterior.
+L'import no justificat del saldo citat es considerarà com a deute tributari líquid de l'entitat i s'haurà d'ingressar en el moment de la presentació de la declaració-resum a què fa referència l'apartat 2 precedent.
+11.4 Una vegada presentada la documentació detallada en l'apartat anterior i quan l'entitat STA rebi eventualment pagaments corresponents a quantitats justificades d'acord amb el procediment que es descriu, haurà d'ingressar el seu import en l'organisme gestor, coincidint amb les autoliquidacions trimestrals a què es refereixen els apartats 1 i 2. Les autoliquidacions s'hauran d'acompanyar en aquest cas d'una relació documentada. L'entitat STA haurà de tramitar davant els òrgans de la Conselleria de Finances la baixa o l'anul.lació dels documents lliurats per a la recaudació per via executiva dels deutes satisfets.
+11.5 Les autoliquidacions a què es refereixen els números 1 i 2 del present article tindran la consideració d'actuacions tributàries impugnables per via econòmico-administrativa.
