@@ -1,0 +1,5 @@
+Decret
+de modificació de l'article 7, apartat 2, del Reglament del Centre d'Acolliment d'Infants la Gavernera
+Exposició de motius
+L'apartat 2 de l'article 7 del Reglament del Centre d'Acolliment d'Infants la Gavernera (CAI), aprovat pel Govern el 14 de novembre del 2001 i publicat al Butlletí Oficial del Principat d'Andorra núm. 101, del 21 de novembre del 2001, estableix que el cap del CAI actua sota les directrius del cap de la Unitat d'Atenció Social a la Infància.
+La modificació de l'estructura orgànica del Ministeri de Salut i Benestar i, concretament, del Departament de Benestar i Família, fa necessària la modificació del Reglament esmentat per adaptar-lo a la nova situació derivada del canvi efectuat en l'estructura orgànica del Ministeri de Salut i Benestar. Per aquest motiu, a proposta de la ministra de Salut i Benestar del Govern, en la sessió del dia 8 d'octubre del 2003, aprova aquest Decret que entrarà en vigor l'endemà de ser publicat al Butlletí Oficial del Principat d'Andorra, amb el contingut següent:
