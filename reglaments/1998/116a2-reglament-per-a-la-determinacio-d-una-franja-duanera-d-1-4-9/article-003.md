@@ -1,0 +1,5 @@
+# Article 3
+a) D'acord amb l'article 3, apartat 1 punt b) de la Llei de modificació de la Llei contra el frau en matèria duanera, en aquesta franja queda prohibida la tinença i/o circulació de mercaderies sensibles.
+b) Queden exclosos els despatxos de duana fronterers de Sant Julià de Lòria i del Pas de la Casa, les carreteres generals 1 i 2 i el nucli urbà del Pas de la Casa. El nucli urbà del Pas de la Casa que queda exclòs queda reproduït en l'annex núm. 2.
+c) Es pot permetre la tinença i/o circulació de mercaderia sensible en aquesta franja amb l'autorització prèvia del Servei de Duana. Tota persona física o jurídica titular d'un local comercial que vulgui procedir a la tinença i/o circulació de mercaderia sensible ha de notificar prèviament al Servei de Duana per a cada operació, la data, el destinatari, la quantitat de mercaderia, l'hora i el mitjà de transport, per tal d'obtenir l'autorització corresponent.
+Unicament es pot autoritzar les persones físiques o jurídiques per a la venda al detall de mercaderies sensibles.
