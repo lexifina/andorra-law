@@ -1,0 +1,9 @@
+Decret
+d'aprovació del Reglament de funcionament intern i del règim d'incompatibilitats de la Comissió Tècnica d'Urbanisme
+Exposició de motius
+L'apartat 5 de l'article 133 de la Llei general d'ordenació del territori i urbanisme, aprovada pel Consell General el 29 de desembre de 2000 (BOPA núm. 10 del
+24 de gener de 2001), disposa que la Comissió Tècnica d'Urbanisme ha de
+redactar i aprovar el reglament de funcionament intern de la Comissió de conformitat amb les disposicions del Títol VIII de la Llei, i l'ha de sotmetre a l'aprovació definitiva del Govern. El reglament ha de preveure el règim d'incompatibilitats dels membres de la Comissió.
+De fet, els aspectes bàsics de funcionament intern de la Comissió s'estableixen als apartats 1 a 4 del mateix article 133 de la Llei, i per consegüent aquest Reglament s'haurà de limitar únicament a completar-lo amb les disposicions necessàries pel que fa a la presidència de la Comissió, el secretariat, les condicions de la convocatòria, els quòrums de constitució i de presa de decisions, l'adopció d'acords i la resta d'aspectes que siguin convenients.
+El règim d'incompatibilitats dels membres de la Comissió i les limitacions que se'n deriven es fonamenta en l'interès general, que l'Administració pública ha de servir amb objectivitat d'acord amb l'article 72.3 de la Constitució, i en l'aplicació dels principis d'igualtat, de neutralitat i d'imparcialitat amb què l'Administració ha de tractar tots els ciutadans d'acord amb l'article 21 del Codi de l'Administració; i pretén també, en benefici de l'interès públic, l'evitació de conflictes d'interès i la col·lisió d'interessos particulars amb aquell.
+A proposta de la Comissió Tècnica d'Urbanisme i d'acord amb el ministre d'Ordenament Territorial, el Govern, en la sessió del dia 9 de juliol del 2003, aprova el present Decret amb el contingut següent:
