@@ -1,0 +1,5 @@
+# Article 37
+Programa d'ajuts extraordinaris
+Si, un cop resoltes les sol·licituds d'ajuts a l'estudi per a un curs iniciat, el ministeri competent en matèria de benestar social esdevé coneixedor que la correcta escolarització d'algun alumne de nivells educatius obligatoris o preobligatoris pot quedar compromesa per causes atribuïbles a la situació socioeconòmica de la seva família, sempre que aquesta situació s'hagi produït
+amb posterioritat al tancament del període de sol·licituds d'ajuts a l'estudi, pot proposar, mitjançant informe social raonat, l'atorgament d'un ajut extraordinari que ha de ser de característiques idèntiques a les establertes per a les beques previstes per als nivells educatius esmentats en la Llei d'ajuts a l'estudi i en aquest Reglament.
+La proposta d'atorgament ha d'identificar el tipus de beca assimilable i el període del curs escolar que cobreix l'ajut proposat. L'atorgament, si correspon, es fa identificant el tipus d'ajut que s'atorga i detallant-ne l'import, que es correspon amb el període de curs escolar que s'hagi justificat a la proposta d'atorgament.

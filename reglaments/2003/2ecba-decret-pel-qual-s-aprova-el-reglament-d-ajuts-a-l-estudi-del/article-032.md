@@ -1,0 +1,3 @@
+# Article 32
+Abandonament dels estudis
+Ultra el que preveu l'article 5 d'aquest Reglament, quan un estudiant beneficiari d'un crèdit d'estudis els abandoni de forma definitiva per causa d'una incapacitat permanent sobrevinguda amb posterioritat a la data d'inici dels estudis, el Govern, a proposta del ministeri competent en matèria educativa, pot condonar, a petició expressa del sol·licitant, la devolució del crèdit. Per a aquesta decisió es té en compte la situació econòmica i familiar de l'estudiant, i a aquests efectes se li pot sol·licitar la documentació que s'estimi pertinent, d'acord amb els criteris que es recullen a la normativa reguladora dels ajuts a l'estudi per a l'atorgament de les beques.
