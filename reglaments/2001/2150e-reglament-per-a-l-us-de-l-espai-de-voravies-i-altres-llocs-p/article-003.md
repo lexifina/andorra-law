@@ -1,0 +1,2 @@
+# Article 3
+El titular d'un permís d'ocupació de voravies o altres espais públics, serà, en tot moment, responsable de tots els danys i perjudicis que es puguin derivar per causa o amb relació a la dita ocupació i/o als materials i articles existents en la mateixa, i això tant a usuaris, vianants, públic en general i al personal dependent, directament o indirecta, del negoci o activitat per la qual s'efectuï l'ocupació.
