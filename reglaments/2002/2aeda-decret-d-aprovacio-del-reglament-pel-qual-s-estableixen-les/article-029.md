@@ -1,0 +1,2 @@
+# Article 29
+L'autoritat sanitària competent pot exigir els exàmens mèdics i les anàlisis que consideri oportunes per preservar la salut dels consumidors. D'acord amb els resultats pot adoptar les mesures necessàries per al control dels malalts o dels portadors, de les persones que hi estiguin o hi hagin estat en contacte, així com de les que consideri necessàries en cas de risc de caràcter transmissible.
