@@ -1,0 +1,2 @@
+# Article 61
+Les persones que vulguin beneficiar-se del retorn de l'impost han de presentar directament al despatx duaner de sortida la declaració d'exportació juntament amb la fotocòpia de la carta groga del vehicle d'ocasió segellada pel Servei de Vehicles, objecte de l'operació d'exportació a posteriori, la valoració efectuada pel Departament d'Indústria, el número de la declaració d'importació, la factura d'exportació i el vehicle que es vol exportar.
