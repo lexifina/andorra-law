@@ -1,0 +1,8 @@
+Ordinació
+Vista la Llei qualificada de delimitació de competències dels Comuns, títol II,
+capítol 2, article 5.1, i l'Ordinació general pressupostària i financera, article 23.1 i concordants,
+Vist l'acord adoptat en el transcurs de la sessió de Consell celebrada el dia 27 de maig de 2004, relatiu a les despeses derivades de la reparació dels caixers i equips de control d'accés als aparcaments Caldea, Fener i Vilars,
+Atesa la necessitat d'efectuar les referides reparacions per tal de poder oferir un correcte servei als usuaris,
+Atès que la dotació pressupostària vigent al respecte és insuficient,
+El Comú d'Escaldes-Engordany, previ informe de la Intervenció, ha aprovat la següent:
+Ordinació
