@@ -1,0 +1,2 @@
+# Article 26
+Dins del període d'un any a comptar del moment en què la Cambra estigui constituïda i els òrgans de govern estiguin en funcions, el Ple haurà d'estudiar, d'ofici i a petició dels interessats, les modificacions a aportar a la distribució de les empreses en cada sector i en cada activitat, i haurà de sotmetre al Ministeri de Comerç i Indústria la revisió a l'efecte d'aprovació, que haurà de recaure en els 30 dies següents.

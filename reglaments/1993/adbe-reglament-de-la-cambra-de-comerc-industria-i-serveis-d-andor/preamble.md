@@ -1,0 +1,5 @@
+Reglament
+de la Cambra de Comerç, Indústria i Serveis d'Andorra
+Exposició de motius
+La Llei de creació de la Cambra de Comerç, Indústria i Serveis d'Andorra, de data 3 de setembre de 1993, disposa que, un cop constituït el Ple de la Cambra de Comerç, Indústria i Serveis d'Andorra, en aplicació de l'apartat i) de l'article 7 de la Llei, haurà d'elaborar el Reglament intern per regular l'estructura del Ple, el nombre i la forma d'elecció dels càrrecs del Comitè Executiu i en general les normes de funcionament dels òrgans de govern, i que l'haurà de sotmetre al Ministeri d'Agricultura, Comerç, Indústria per a la seva aprovació definitiva. Tanmateix, mentre no es constitueixi el Ple de la Cambra que ha d'elaborar l'esmentat Reglament, d'acord amb la disposició final 1ª de la Llei, el Govern ha de procedir, per via reglamentària, a fixar el procés electoral per a la primera elecció del Ple.
+Per les raons exposades i amb caràcter merament transitori, el Govern, en la sessió de data 15 de desembre de 1993, aprova el Reglament provisional de la Cambra de Comerç, Indústria i Serveis d'Andorra mentre no es promulgui el Reglament intern de la Cambra.

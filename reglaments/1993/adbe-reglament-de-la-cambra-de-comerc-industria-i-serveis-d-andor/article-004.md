@@ -1,0 +1,4 @@
+# Article 4
+Transcorreguts els tretze dies previstos en l'article anterior, la Junta Electoral examinarà les peticions presentades, així com els nomenaments de representants de les persones jurídiques i,
+a) Pel que fa a les designacions de modificació de llistes, les admetrà o les rebutjarà, i les modificarà en conseqüència a la llista electoral. Les modificacions de les llistes seran publicades al BOPA dintre dels deu dies posteriors al tretzè dia fixat en l'article anterior.
+b) Pel que fa les informacions sobre la persona que representi les persones jurídiques, el Ministeri examinarà la conformitat de les designacions amb l'article 4,1,b de la Llei de data 3 de setembre de 1993 i determinarà l'admissió o la desestimació de les persones. La comunicació serà adreçada d'ofici a cada persona interessada.
