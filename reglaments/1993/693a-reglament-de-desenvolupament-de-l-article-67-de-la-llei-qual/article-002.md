@@ -1,0 +1,3 @@
+# Article 2
+A cada candidatura li correspondrà tants escons com resulti de dividir el seu nombre de vots pel quocient electoral. Si efectuada aquesta operació no s'haguessin cobert els catorze càrrecs de Conseller, els escons restants s'adjudicaran a aquella o aquelles candidatures que ja tinguessin representació i que tinguessin la resta o restes més elevades i començant la repartició per la resta més elevada. En el supòsit que els escons a repartir siguin superiors al nombre de candidatures amb representació, llur adjudicació s'efectuarà fins a aconseguir-ne l'exhauriment.
+Tot el que es fa públic per a general coneixement i efectes.
