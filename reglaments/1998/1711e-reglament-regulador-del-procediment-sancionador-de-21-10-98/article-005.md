@@ -1,0 +1,2 @@
+# Article 5
+Un cop contestat el plec de càrrecs o transcorregut el termini per fer-ho, l'instructor ha de confirmar o revocar la proposta de sanció que, juntament amb totes les peces que componen l'expedient, s'ha de trametre a l'òrgan que va ordenar l'obertura de l'expedient, per tal que aquest el resolgui o l'elevi a aquell a qui competeixi la decisió, quan aquesta correspongui a un òrgan diferent.
