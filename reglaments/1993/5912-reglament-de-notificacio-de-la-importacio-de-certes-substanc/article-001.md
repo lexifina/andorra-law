@@ -1,0 +1,2 @@
+# Article 1
+Juntament amb la declaració a la Duana i els dos exemplars de la factura, a què fa referència l'article 1. 1 c) del Reglament que desenvolupa l'article 22, apartats 1r i 2n de la Llei de creació de l'IMI de data 26 de juny de 1991, les substàncies inscrites en la llista annexa al present reglament i els preparats que les continguin, que consten en els capítols 29 i 30 del Sistema Harmonitzat de designació i codificació de mercaderies, s'han de presentar relacionats per escrit en un document degudament autenticat per l'empresa expedidora.
