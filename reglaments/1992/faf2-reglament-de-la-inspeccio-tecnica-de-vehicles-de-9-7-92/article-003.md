@@ -1,0 +1,4 @@
+# Article 3
+1. En les inspeccions previstes en l'apartat e) del paràgraf 3 de l'article núm. 1, no s'aplicarà tarifa a aquest servei si, com a conseqüència de la inspecció no s'aprecien deficiències en el vehicle. A petició de l'interessat, serà vàlida com a inspecció periòdica.
+2. Les inspeccions previstes en l'apartat c) del paràgraf 3 de l'article núm. 1 es realitzaran quan la transmissió s'efectuï entre persones físiques o jurídiques, exceptuat el cas que l'adquirent sigui una empresa dedicada a compra-venda de vehicles, i el vehicle en qüestió estigui destinat a la venda. En aquest cas, la inspecció tècnica s'efectuarà abans de procedir a la transmissió del vehicle entre l'empresa de compra-venda i un tercer.
+Les empreses de compra-venda hauran d'estar degudament inscrites per exercir aquesta activitat en el Registre de Comerç i Indústria.
