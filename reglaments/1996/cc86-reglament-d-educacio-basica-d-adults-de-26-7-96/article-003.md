@@ -1,0 +1,7 @@
+## Títol II: L'estructura educativa. Cicles, àrees i mòduls
+# Article 3
+El programa de l'educació bàsica d'adults es presenta subdividit en dos nivells: primer nivell i segon nivell, els quals compten amb una durada orientativa de dos anys cadascun d'acord amb les aptituds de l'usuari i les condicions que l'envolten.
+Primer nivell: és aquell que s'adreça a persones amb coneixements instrumentals molt deficitaris. Inclou l'aprenentatge inicial dels instruments de lectoescriptura, càlcul i l'assoliment significatiu d'un cert grau de destresa. Dóna la possibilitat de reprendre el procés d'ensenyament-aprenentatge tant en els aspectes més acadèmics com en els altres que formen part d'una formació integral de la persona i de tots aquells aspectes que afavoreixen l'autonomia personal, la millora de la comunicació interpersonal i la participació en la societat.
+Es tanca amb l'obtenció d'una certificació que té com a referent acadèmic el nivell d'ensenyament de primera ense-nyança.
+Segon nivell: està orientat a completar, ampliar i aprofundir la formació de l'adult de forma que quan acabi disposi d'un conjunt de coneixements de formació general i de base suficients en relació amb els continguts de les àrees de coneixement que defineixen la segona ense-nyança. Té com a finalitat poder continuar estudis superiors.
+La superació d'aquest programa ofereix la possibilitat d'obtenir el títol de graduat en segona ensenyança.
