@@ -1,0 +1,3 @@
+# Article 48
+En tots casos, l'expedició de certificats ha de realitzar-se per referència exclusiva als llibres manuals del Registre i al seu contingut.
+Quan tingui lloc un esdeveniment dels que fan necessària la reconstitució dels llibres i encara no s'hagi exhaurit el procediment per reconstituir-los, els certificats urgents es lliuren a la vista del microfilm dels llibres o d'altres duplicats i documents que serveixin per a la reconstrucció, si bé en aquest cas es fa constar, en el certificat, la circumstància què el llibre s'està reconstituint i que el certificat no és lliurat d'acord amb el primer apartat del present article.

@@ -1,0 +1,3 @@
+# Article 16
+Si hi ha duplicats o extractes, per escrit, microfilmats o informatitzats, dels llibres que hagin quedat inutilitzats o s'hagin extraviat, la reconstitució de les inscripcions, anotacions i notes marginals s'ha de fer d'acord amb els microfilms duplicats o els extractes corresponents. En cas de discordança entre aquests, i si no hi ha un altre mitjà de comprovació, el microfilm és preferit per reconstituir.
+Les dades fornides pels duplicats o extractes es completen amb les que resultin dels documents arxivats, de les certificacions anteriors i de les informacions que prestin els interessats o que s'obtinguin per altres mitjans.
