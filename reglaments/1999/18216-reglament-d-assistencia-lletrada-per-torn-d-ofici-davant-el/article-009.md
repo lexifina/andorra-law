@@ -1,0 +1,2 @@
+# Article 9
+L'advocat a qui correspon l'assistència lletrada per torn d'ofici no pot excusar-se'n sense motiu personal i just degudament apreciat pel degà del Col.legi d'Advocats. Rebuda la convocatòria del Servei de Policia, o des del moment en què aparegui el motiu d'abstenció o la causa d'incompatibilitat, l'advocat ho ha de comunicar immediatament al Servei de Policia que convoca el suplent. Ho ha de comunicar també, en horari oficial, al degà del Col.legi d'Advocats.

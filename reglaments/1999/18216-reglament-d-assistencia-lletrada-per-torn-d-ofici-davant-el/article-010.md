@@ -1,0 +1,3 @@
+# Article 10
+En el cas que la persona detinguda designi un advocat, el Servei de Policia ho comunica mitjançant fax al Col.legi d'Advocats i a l'advocat que el detingut ha designat. Igualment ho comunica per via telefònica a aquest darrer. El Servei de Policia ha de procurar realitzar la comunicació telefònica de les 9 a les 21 hores. En aquell moment l'advocat designat ha de manifestar si accepta o rebutja la defensa. En cas de no acceptació actua l'advocat d'ofici i es procedeix de la forma assenyalada a l'article següent.
+El Servei de Policia comunica a l'advocat, mitjançant fax, i per via telefònica, si és dins l'horari esmentat al paràgraf anterior, si l'interessat ha estat alliberat o ha passat a disposició judicial.

@@ -1,0 +1,2 @@
+# Article 5
+L'assistència lletrada d'ofici, que es concreta mitjançant un servei de guàrdia localitzable diària, es presta entre les 9 del matí i la 1 de l'endemà, després de convocar l'advocat que correspongui en la forma que es disposa en els articles següents. No obstant això, quan les investigacions ho requereixin, l'advocat ha d'assistir els detinguts en altres hores per continuar garantint el dret a l'assistència.
