@@ -1,0 +1,2 @@
+# Disposició final
+Aquest Reglament entrarà en vigor el mateix dia de la seva publicació en el Butlletí Oficial del Principat d'Andorra, llevat de l'obligació de registre establerta en l'article 4, que entrarà en vigor al cap de trenta dies de la seva publicació, i de les mesures de seguretat i característiques fixades en l'article 3.2 pel que fa a les parets, les tanques i les portes dels llocs que alberguin els gossos potencialment perillosos, que seran aplicables al cap de cinc mesos a comptar de la publicació del Reglament en el Butlletí Oficial del Principat d'Andorra.
