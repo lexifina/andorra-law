@@ -1,0 +1,7 @@
+Reglament
+pel qual es regula l'acreditació dels metges generalistes per expedir certificats per a l'obtenció del permís de conduir de les categories A1, A2 i B1
+Exposició de motius
+La constatació que algunes malalties físiques i/o psíquiques, així com determinats hàbits i minusvàlues, disminueixen o anul.len la capacitat de la persona per conduir vehicles de motor, amb un marge raonable de seguretat per a si mateixa i per a la resta de la comunitat, fa imprescindible un acurat control mèdic de les seves aptituds.
+Per aquesta raó i atès el gran nombre de persones que gaudeixen o volen gaudir de permisos de conducció a Andorra, el Ministeri de Benestar, Sanitat i Treball ha considerat la necessitat de marcar unes pautes en l'actuació dels facultatius als quals correspongui la pràctica de les preceptives revisions mèdiques per a l'obtenció o renovació de dits permisos.
+A aquest efecte, el Ministeri de Benestar, Sanitat i Treball, dins el marc definit pels articles 128 i següents del Codi de la Circulació d'Andorra, organitzarà cursets especialitzats en els quals s'indicaran als metges les proves i els qüestionaris que hauran de practicar i supervisar.
+Les revisions mèdiques efectuades pels facultatius expressament autoritzats, ultra assolir la finalitat intrínseca de determinar la capacitat del subjecte examinat, permetran pel gran nombre de persones afectades, detectar la incidència de determinades patologies i hàbits nocius en la totalitat de la població del Principat.
