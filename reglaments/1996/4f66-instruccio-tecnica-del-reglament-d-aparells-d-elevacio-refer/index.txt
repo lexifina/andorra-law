@@ -1,0 +1,5 @@
+preamble.md
+disposicio-transitoria.md
+signatures.md
+annex-a.md
+annex-b.md
