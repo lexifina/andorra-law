@@ -1,0 +1,2 @@
+# Article 3
+La convocatòria s'efectua mitjançant un avís que es publica al Butlletí Oficial del Principat d'Andorra en què es precisa el dia, l'hora i el lloc en què es realitzarà la prova i el requisits que s'exigeixen per inscriure-s'hi. El termini entre la convocatòria i la realització de la prova no pot ser inferior a quatre mesos a fi que els sol·licitants admesos a participar-hi d'acord amb l'article 5 puguin obtenir la informació complementària oportuna per preparar la prova.
