@@ -1,0 +1,8 @@
+# Article 10
+Control del moviment pecuari
+10.1 En aquelles explotacions de bestiar oví, boví o cabrum, on es constati oficialment la presència d'animals amb reacció positiva, s'ha de mantenir un control i una vigilància oficial, i es prohibeix tot moviment d'animals des de l'explotació o fins a ella, amb l'excepció de les autoritzacions concedides pels serveis veterinaris oficials per a la sortida dels animals amb destinació als escorxadors.
+10.2 L'entrada de nous efectius de bestiar oví, boví o cabrum només podrà efectuar-se un cop realitzat el sacrifici de la totalitat dels animals de reacció positiva i la neteja i desinfecció dels utensilis i locals sota control dels serveis veterinaris oficials del Departament d'Agricultura. Aquests nous efectius hauran de procedir:
+a) En el cas d'animals de l'espècie bovina, d'explotacions qualificades sanitàriament d'oficialment indemnes de tuberculosi, oficialment indemnes de leucosi, i indemnes o oficialment indemnes de brucel.losi.
+b) En el cas d'animals de l'espècie ovina i cabrum, d'explotacions lliures de brucel.losi i d'aquelles malalties que determini el Departament d'Agricultura.
+c) En el cas d'animals procedents d'una explotació andorrana que no hagi assolit la qualificació sanitària hauran d'haver reaccionat negativament a les proves diagnòstiques oficials realitzades en el termini màxim de 30 dies.
+10.3 A l'entrada de nous efectius de bestiar boví, oví o cabrum dins d'una explotació, els serveis veterinaris oficials es reserven el dret d'efectuar una inspecció sanitària així com la realització de les proves diagnòstiques oficials en el termini màxim de 30 dies.

@@ -1,0 +1,6 @@
+Reglament
+de les campanyes de sanejament ramader dins el territori del Principat d'Andorra
+Exposició de motius
+L'article 5è. de la Llei d'Organització de l'Administració General atribueix al Govern la competència reglamentària i d'execució de la legislació general.
+En conseqüència, en l'exercici d'aquestes competències i concretament en matèria de sanitat animal, el Govern, per tal de millorar l'estat dels animals, garantir una millor rendibilitat de la ramaderia, preservar l'home de determinades malalties que li són transmissibles i adequar la política sanitària a les exigències comunitàries per contribuir i fer desaparèixer els obstacles, causats per les diferents situacions que subsisteixen en el comerç de carn fresca o d'animals vius envers els Estats membres de la CEE, procedeix a modificar i actualitzar el Reglament sobre tuberculosi bovina i orientacions profilàctiques, de data 3 de març de 1967 i portar a terme la campanya de sanejament.
+Pels motius exposats, el present Reglament es desenvolupa d'acord amb les directives comunitàries núm. 78/52 i 64/432, que constitueixen les bases d'assentament de les campanyes de sanejament ramader i estableixen els criteris aplicables als plans d'eradicació de la tuberculosi, brucel.losi i leucosi, dels bovins i de Policia Sanitària, en matèria d'intercanvis comunitaris d'animals vius.
