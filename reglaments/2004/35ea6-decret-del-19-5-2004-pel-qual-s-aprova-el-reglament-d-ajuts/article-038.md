@@ -1,0 +1,4 @@
+# Article 38
+Atorgament de beques en situacions de caràcter excepcional
+Sense que pugui anar amb detriment dels drets a l'obtenció d'un ajut a l'estudi que tinguin els alumnes compresos en l'àmbit d'aplicació de la Llei d'ajuts a l'estudi, el ministeri competent en matèria de benestar social pot proposar que s'admetin a tràmit, tant en el període de sol·licitud ordinària com en els supòsits previstos a l'article anterior, peticions d'ajuts a l'estudi adreçades a alumnes que visquin al territori andorrà, tot i no complir els requisits dels apartats a i b de l'article 3.1 de la Llei d'ajuts a l'estudi. Aquests alumnes o, quan sigui el cas, les seves famílies han de complir la resta de requisits exigits per ser mereixedors de les beques corresponents.
+L'informe social ha de ser raonat i ha de basar-se en motius d'interès social clars molt justificats.
