@@ -1,0 +1,3 @@
+# Article 7
+El permís de circulació dels vehicles antics té validesa únicament als efectes de la seva participació en exhibicions, fires, demostracions, competicions i altres esdeveniments públics autoritzats exclusivament per a vehicles d'aquesta naturalesa.
+En cas de circular per les vies públiques, l'interessat ha de lliurar degudament complert a l'Automòbil Club d'Andorra, almenys tres dies abans de la data de circulació, un exemplar del document denominat "Declaració de circulació de vehicles antics". L'Automòbil Club d'Andorra ha de subministrar els impresos de "Declaració de circulació de vehicles antics".
