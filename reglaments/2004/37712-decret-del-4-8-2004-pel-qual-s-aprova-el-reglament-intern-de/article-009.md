@@ -1,0 +1,7 @@
+# Article 9
+1. A l'Escola Andorrana, per cada 12 aules de maternal existeix un
+col·laborador educatiu per assegurar les substitucions de col·laboradors educatius a maternal en cas de baixa laboral de menys de 15 dies naturals i de permís administratiu retribuït.
+2. El col·laborador educatiu que assegura les substitucions cobreix les absències preferentment en el centre escolar que li assigna la Direcció del Departament de l'Escola Andorrana. En cas de necessitat, intervé també en
+altres centres.
+3. Les funcions del col·laborador educatiu que assegura les substitucions són les descrites a l'article 5, tot i que el director del centre on està assignat pot encomanar-li altres tasques de col·laborador educatiu en cas que no estigui realitzant cap substitució.
+4. Si el ministeri no pot posar a disposició d'un centre el col·laborador educatiu que assegura les substitucions a maternal per fer-se càrrec d'una substitució, aquesta substitució la cobreixen altres col·laboradors educatius del centre quan ho demana la Direcció del centre. En aquest cas, el col·laborador educatiu que assegura la substitució percep una prima de 16,67 euros per dia efectuat a comptar del tercer dia laboral substituït. Aquesta prima per substitució no cotitza a la mútua, no és pensionable, és de caràcter no estructural i s'actualitza d'acord amb l'augment general de retribució que s'estableixi a la Llei que aprovi el pressupost.

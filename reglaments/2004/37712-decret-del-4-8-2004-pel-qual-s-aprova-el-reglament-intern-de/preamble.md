@@ -1,0 +1,11 @@
+Decret
+pel qual s'aprova el Reglament intern del personal col·laborador educatiu del Govern d'Andorra
+Exposició de motius
+El Consell General va aprovar en la sessió del 15 de desembre del 2000 la Llei de la funció pública, en el context de modernització de l'Administració general. La disposició addicional tercera de la Llei disposa que s'ha d'aprovar la normativa de funcionament dels cossos especials que sigui necessària. Cal, doncs, adaptar la normativa que actualment regula els drets i els deures del personal col·laborador educatiu, és a dir, l'Estatut dels ajudants de mestre d'ensenyament maternal, del 23 de desembre del 1993, publicat a Butlletí
+Oficial del Principat d'Andorra núm. 71, any 5, del 29 de desembre del 1993, al contingut de la Llei i la normativa que la desenvolupa.
+Donant resposta a les necessitats que han anat sorgint al llarg dels anys, especialment en relació amb l'evolució i el creixement del sistema educatiu andorrà i amb l'augment de la coordinació i la col·laboració entre els tres sistemes educatius, s'ha efectuat un procés de desplegament i de consolidació d'un nou model educatiu andorrà, integral i innovador, orientat al futur, atès que l'educació és un factor clau en la competitivitat internacional dels països i en el desenvolupament sostenible del capital humà, com a actiu fonamental.
+Dins d'aquest procés estratègic, es considera prioritari el desplegament i l'actualització del marc reglamentari que regula la prestació del personal adscrit al Cos Especial d'Ensenyament. En aquest sentit, el personal que actua com a col·laborador educatiu en els diferents sistemes educatius té un paper
+important dins de la tasca educativa i esdevé un pilar fonamental dins de la comunitat educativa i en el funcionament dels centres escolars.
+Així doncs, aquest Reglament té com a finalitat actualitzar les funcions bàsiques dels col·laboradors educatius adequant-les a la realitat derivada d'aquest procés evolutiu i establir-ne el règim professional bàsic. A més, estableix mecanismes que potencien el principi de mobilitat, la carrera professional i la formació continuada establerts en la Llei.
+D'acord amb aquestes consideracions, el Govern, en la sessió del 4 d'agost del 2004, a proposta del ministre d'Educació, Cultura, Joventut i Esports,
+Decreta
