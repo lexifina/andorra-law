@@ -1,0 +1,6 @@
+# Article 23
+1- Sense perjudici del que disposen els apartats a), b) i c) del punt 1 de l’article 21, es pot autoritzar que s’administrin a animals d’explotació medicaments veterinaris d’efecte estrogènic, androgènic o gestagen autoritzats de conformitat amb la legislació que regula els medicaments veterinaris, amb fins de tractament zootècnic.
+Aquesta administració ha d’efectuar-la un veterinari legalment establert en el Principat a animals clarament identificats; el veterinari responsable ha de registrar el tractament de conformitat amb el que disposa el paràgraf a) de l’article 22.1.
+En els casos de sincronització del cicle estral i la preparació de les donants i les receptores per a la implantació d’embrions, s’autoritza que s’efectuïn no directament per un veterinari, sinó sota la seva responsabilitat.
+2- En els casos especificats en el present article, el veterinari ha d’expedir una recepta no renovable, on ha d’especificar el tractament pertinent i la quantitat de producte necessària, i anotar en un registre els productes prescrits.
+3- No obstant això, es prohibeix el tractament zootècnic pel que fa als animals de producció i, en el cas d’animals de reproducció al final de la seva vida fèrtil, durant el seu període d’engreix.

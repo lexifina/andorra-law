@@ -1,0 +1,3 @@
+# Article 79
+Els animals importats d’un país tercer que s’hagin sotmès als controls establerts en el títol II del present Reglament i que romanguin en el territori del Principat, han d’identificar-se mitjançant una marca de conformitat amb els articles 75 i següents en els 30 dies següents als controls mencionats, que es prolonguen en el nombre de dies que s’hagi retardat l’arribada al territori del Principat d’Andorra des del punt d’inspecció fronterera i, en qualsevol cas, abans del seu moviment, excepte si el destí és un escorxador situat dins el Principat d’Andorra i se sacrifica l’animal en aquest termini de 30 o més dies.
+Les marques substituïdes, juntament amb les noves marques que s’assignin, s’han d’anotar en el llibre registre regulat en l’article 74.

@@ -1,0 +1,5 @@
+# Article 100
+33- Només poden destinar-se als intercanvis els animals de sacrifici de les espècies ovina i cabruna que compleixin els requisits establerts en l’article 101.
+34- Només poden destinar-se a intercanvis comunitaris els animals d’engreixament que compleixin les condicions establertes en els articles 101 i 102, i els animals de cria i reproducció que compleixin les condicions establertes en els articles 101, 102 i 103,
+sense perjudici de les garanties exigibles, si escau, de conformitat amb l’article 104. Això no obstant, el ministeri encarregat de l’agricultura pot concedir dispenses generals o limitades per als moviments d’animals de les espècies ovina i cabruna de reproducció, d’engreixament i de cria destinats exclusivament a la pastura, de forma temporal, prop de les fronteres del Regne d’Espanya i de la República Francesa, sempre que aquests països
+ho concedeixin en termes de reciprocitat al Principat d’Andorra. Quan el Principat d’Andorra faci ús d’aquesta excepció, n’informa la Comissió a través del procediment que s’acordi en el si del Subgrup Veterinari.

@@ -1,0 +1,4 @@
+# Article 171
+1- L’autoritat competent ha d’adoptar les mesures necessàries per garantir que els productes d’origen animal esmentats en l’annex X.IV.1 no es trametin, a l’efecte dels intercanvis des d’un establiment situat en una zona objecte de restriccions degudes a l’existència d’una malaltia que pugui afectar l’espècie a partir de la qual s’elabori, ni de cap establiment situat en una zona a partir de la qual el moviment o els intercanvis
+puguin constituir un risc per a la qualificació sanitària del Principat d’Andorra o del lloc de destí, excepte en el cas dels productes tractats tèrmicament de conformitat amb el que disposa el capítol III.
+2- D’acord amb el procediment que s’acordi en el si del Subgrup Veterinari poden aprovar-se garanties particulars que permetin, malgrat el que es disposa en l’apartat 1, el moviment d’alguns de aquests productes.

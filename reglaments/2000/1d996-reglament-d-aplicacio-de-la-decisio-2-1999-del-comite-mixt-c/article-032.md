@@ -1,0 +1,2 @@
+# Article 32
+La vigilància de la cadena de producció dels animals, així com dels productes primaris d’origen animal per a la detecció de residus i substàncies incloses en l’annex V.II.1, es poden realitzar en els animals vius, els seus excrements i líquids biològics, així com en qualsevol òrgan o teixit animal, productes d’origen animal, pinsos, aigua per beure i altres components utilitzats en l’alimentació dels animals i s’ha d’efectuar de conformitat amb el que disposa el present capítol.

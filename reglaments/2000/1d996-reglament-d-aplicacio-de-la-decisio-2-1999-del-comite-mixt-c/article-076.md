@@ -1,0 +1,2 @@
+# Article 76
+Tots els animals de l’espècie porcina s’han de marcar al més aviat possible i, en qualsevol cas, abans de sortir de l’explotació, amb una marca consistent en un cròtal auricular o un tatuatge segons el que estableixi el ministeri encarregat de l’agricultura, de característiques similars a aquelles descrites en l’annex VI.II.1. Aquesta marca determina l’explotació de la qual procedeixin els animals i consisteix com a mínim en la seqüència de lletres i números que s’assigni a l’explotació en l’ordre que apareguin en l’apartat 1 de l’article 73.

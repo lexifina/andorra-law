@@ -1,0 +1,8 @@
+# Article 7
+1- L’autoritat competent ha de prendre les mesures necessàries per garantir en les explotacions, els centres i els organismes que:
+a) Les persones responsables de la tinença d’animals vius i dels seus productes
+compleixin les exigències sanitàries i zootècniques en totes les fases de producció i comercialització.
+b) Els animals vius i els seus productes siguin controlats, des del punt de vista veterinari, almenys amb la mateixa atenció que si estiguessin destinats al mercat nacional, amb l’excepció que en el present Reglament es disposi específicament una altra cosa.
+c) Els animals i els seus productes es transportin en mitjans de transport adequats i que garanteixin les normes d’higiene segons el previst en el present Reglament.
+2- L’autoritat competent que hagi expedit el certificat o document d’origen que acompanya els animals vius o els seus productes, ha de comunicar el dia de la seva expedició a l’autoritat central competent de l’estat membre de destinació o al Principat d’Andorra, mitjançant el sistema informatitzat que s’habiliti amb aquesta finalitat, segons el que disposa l’article 13 i els restants títols del present Reglament.
+3- L’autoritat competent ha d’adoptar les mesures adequades per sancionar les infraccions al present Reglament comeses per persones físiques o jurídiques i en particular quan es comprovi que els certificats, documents o marques d’identificació establerts no es corresponguin a la situació dels animals o a la de les seves explotacions d’origen o a les característiques reals dels productes, conforme a la legislació vigent en matèria d’agricultura i ramaderia.

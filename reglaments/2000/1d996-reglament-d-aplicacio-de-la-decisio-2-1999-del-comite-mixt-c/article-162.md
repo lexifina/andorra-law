@@ -1,0 +1,5 @@
+# Article 162
+1- L’autoritat competent ha d’enviar la relació d’establiments autoritzats que elaboren productes carnis amb un contingut mínim de carn definits en l’apartat 19 de l’article 153 als estats membres de la Unió Europea i a la Comissió Europea a través del
+procediment que s’acordi en el si del Subgrup Veterinari, a través del qual el Principat rep la informació relativa als establiments de la Unió Europea i països tercers.
+2- Si aquests establiments elaboren altres productes alimentaris que no continguin carns, productes carnis o preparats de carn, o en contenen en un percentatge mínim, els locals
+i dispositius que figuren en els apartats 12, 13 i 14 del capítol I de l’annex X.III.1 i 1.c) i 1.d) del capítol I de l’annex X.III.2, així com les instal·lacions incloses en els apartats 5, 7, 9, 10 i 11 del capítol I de l’annex X.III.1 poden ser comuns per a ambdues activitats. 3- Els establiments que elaboren productes carnis amb un contingut mínim de carn, estan obligats a inscriure al Registre Sanitari d’Indústries i Productes Alimentaris del Principat d'Andorra i reben el número corresponent.

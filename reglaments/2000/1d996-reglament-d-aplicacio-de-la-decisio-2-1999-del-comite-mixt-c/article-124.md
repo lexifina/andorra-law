@@ -1,0 +1,2 @@
+# Article 124
+Les normes del títol III, relatiu als controls veterinaris aplicables en els intercanvis comunitaris, s’apliquen en particular pel que fa als controls en origen, a organitzar i continuar fent els controls que ha de fer el Principat d’Andorra, igual que altres estats membres, de destí i a les mesures de salvaguarda que s’han d’aplicar i que, en el cas del Principat d’Andorra, poden concretar-se en decisions sobiranes basades en algunes de les causes enumerades a l’apartat 3.b) de l’article 6 d’aquest Reglament.

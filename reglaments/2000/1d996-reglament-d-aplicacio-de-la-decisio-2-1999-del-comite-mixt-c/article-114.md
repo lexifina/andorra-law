@@ -1,0 +1,3 @@
+# Article 114
+1- El ministeri encarregat de l’agricultura realitza el control tècnic dels llibres genealògics i la supervisió del funcionament de les organitzacions o associacions de criadors de races equines o reconegudes oficialment al Principat d’Andorra.
+2- L’acord de reconeixement d’una organització o associació d’un altre estat membre a la Unió Europea per operar al Principat d’Andorra, determina els requisits de control i supervisió per part del ministeri encarregat de l’agricultura del funcionament d’aquesta, si més no pel que fa a la inscripció dels èquids nascuts o domiciliats al Principat.
