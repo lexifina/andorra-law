@@ -1,0 +1,2 @@
+# Article 13
+Els preus dels serveis han de ser liquidats en efectiu a la recepció del Centre en el moment de fer-ne la reserva o, en cas de la botiga, la compra. En cas de lloguer de material esportiu s'ha de deixar una fiança en dipòsit de 1.000 PTA per peça, la devolució de la qual s'efectua un cop s'hagi retornat el material llogat en les mateixes condicions en què es van entregar i en cas contrari, el llogater ha de fer-se càrrec de la despesa que sigui necessària.
