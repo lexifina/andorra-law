@@ -1,0 +1,2 @@
+# Article 15
+En cas de frau, infracció o abús, les parts contractants tenen el dret, tot i les disposicions del present Conveni, d'emprendre accions legals contra les persones que utilitzen un carnet ATA, per recuperar els drets d'importació i els altres imports exigibles, com també per reclamar les penes que s'haurien d'aplicar a aquestes persones. En aquest cas, les associacions han de col.laborar amb les autoritats duaneres.

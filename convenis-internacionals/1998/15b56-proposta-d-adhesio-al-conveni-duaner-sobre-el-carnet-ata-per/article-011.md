@@ -1,0 +1,2 @@
+# Article 11
+En cas de destrucció, de pèrdua o de robatori d'un carnet ATA relacionat amb mercaderies que es troben en el territori d'una de les parts contractants, les autoritats duaneres d'aquesta part contractant accepten, a petició de l'associació emissora i sota reserva de les condicions que imposen aquestes autoritats, un títol de substitució amb la mateixa data de validesa que la del carnet substituït.
