@@ -1,0 +1,4 @@
+# Article 14
+Organització dels treballs i conducció dels debats en les conferències i altres reunions
+105 1. Per a l'organització de llurs treballs i la conducció de llurs debats, les conferències, les assemblees plenàries i les reunions dels comitès consultius internacionals apliquen el reglament intern que comprèn el Reglament general.
+106 2. Les conferències, el Consell d'administració, les assemblees plenàries i les reunions dels comitès consultius internacionals poden adoptar les regles que considerin indispensables com a complement de les del reglament intern. No obstant això, aquestes regles complementàries han de ser compatibles amb les disposicions del Conveni; si es tracta de regles complementàries adoptades per assemblees plenàries i comissions d'estudis, són publicades en forma de resolució en els documents de les assemblees plenàries.

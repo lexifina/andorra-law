@@ -1,0 +1,3 @@
+# Article 31
+Acords particulars
+151 Els Membres es reserven, per a ells mateixos, per a les explotacions privades reconegudes per ells i per a altres explotacions degudament autoritzades a aquest efecte, la facultat de concertar acords particulars sobre qüestions de telecomunicacions que no interessen la major part dels Membres. No obstant això, aquests acords no han d'anar en contra de les disposicions d'aquest Conveni o dels reglaments administratius annexos, pel que fa a les interferències perjudicials que llur posada en execució seria susceptible de causar en els serveis de radiocomunicació dels altres països.

@@ -1,0 +1,10 @@
+# Article 8
+Consell d'administració
+57 1. (1) El Consell d'administració es compon de quaranta-un Membres de la Unió elegits per la Conferència de plenipotenciaris tenint en compte la necessitat d'un repartiment equitatiu dels escons del Consell entre totes les regions del món. Excepte en cas de vacances que tinguin lloc en les condicions que especifica el Reglament general, els Membres de la Unió elegits al Consell d'administració compleixen llur mandat fins a la data en què la Conferència de plenipotenciaris procedeix a l'elecció d'un nou Consell, i són reelegibles.
+58 (2) Cada Membre del Consell designa per ocupar un escó al Consell una persona que pot ser assistida per un o més assessors.
+59 2. El Consell d'administració estableix el seu propi reglament intern.
+60 3. En l'interval que separa les conferències de plenipotenciaris, el Consell d'administració actua com a mandatari de la Conferència de plenipotenciaris dins els límits dels poders delegats per aquesta.
+61 4. (1) El Consell d'administració s'encarrega de prendre totes les mesures per facilitar l'execució, pels Membres, de les disposicions del Conveni, dels reglaments administratius, de les decisions de la Conferència de plenipotenciaris i, si escau, de les decisions de les altres conferències i reunions de la Unió, com també de complir totes les altres tasques que li assigni la Conferència de plenipotenciaris.
+62 (2) Defineix anualment la política d'assistència tècnica d'acord amb l'objecte de la Unió.
+63 (3) Assegura una coordinació eficaç de les activitats de la Unió i exerceix un control financer efectiu sobre els òrgans permanents.
+64 (4) Afavoreix la cooperació internacional amb vista a assegurar per tots els mitjans a la seva disposició, i sobretot per la participació de la Unió en els programes apropiats de les Nacions Unides, la cooperació tècnica amb els països en via de desenvolupament, d'acord amb l'objecte de la Unió, que és afavorir per tots els mitjans possibles el desenvolupament de les telecomunicacions.

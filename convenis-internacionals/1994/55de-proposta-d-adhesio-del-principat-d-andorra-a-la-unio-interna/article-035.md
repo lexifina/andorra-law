@@ -1,0 +1,5 @@
+# Article 35
+Interferències perjudicials
+158 1. Totes les estacions, qualsevol que en sigui l'objecte, s'han d'establir i explotar de manera que no causin interferències perjudicials en les comunicacions o els serveis radioelèctrics dels altres Membres, de les explotacions privades reconegudes i de les altres explotacions degudament autoritzades a assegurar un servei de radiocomunicació, i que funcionen de conformitat amb les disposicions del Reglament de radiocomunicacions.
+159 2. Tots els Membres es comprometen a exigir l'observança del que prescriu el número 158, pel que fa a les explotacions privades que hagi reconegut i a les altres explotacions degudament autoritzades a aquest efecte.
+160 3. A més, els Membres consideren que és desitjable prendre les mesures possibles a la pràctica per impedir que el funcionament dels aparells i les instal.lacions elèctrics de tota mena causin interferències perjudicials en les comunicacions o els serveis radioelèctrics que esmenta el número 158.

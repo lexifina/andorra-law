@@ -1,0 +1,4 @@
+# Article 44
+Execució del Conveni i dels reglaments
+175 1. Els Membres s'han d'ajustar a les disposicions d'aquest Conveni i dels reglaments administratius annexos en totes les oficines i totes les estacions de telecomunicacions que hagin establert o que explotin i que asseguren serveis internacionals o que poden provocar interferències perjudicials en els serveis de radiocomunicacions d'altres països, excepte pel que fa als serveis que s'escapen d'aquestes obligacions en virtut del que disposa l'article 38.
+176 2. A més, han de prendre les mesures necessàries per imposar l'observança de les disposicions d'aquest Conveni i dels reglaments administratius en les explotacions que hagin autoritzat a establir i explotar telecomunicacions i que asseguren serveis internacionals o exploten estacions que poden causar interferències perjudicials en els serveis de radiocomunicació d'altres països.
