@@ -1,0 +1,2 @@
+# Article 2
+L'STA comunica, mitjançant carta certificada amb avís de recepció, al client que hagi deixat de satisfer qualsevol dels serveis contractats, que disposa d'un termini de 15 dies naturals, a comptar de la data de recepció de la carta, per satisfer la totalitat de l'import pendent, amb l'advertiment que si no realitza aquest pagament quedaran resolts tots els contractes del client i es procedirà a la desconnexió immediata de tots els serveis contractats pel client.

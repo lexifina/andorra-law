@@ -1,0 +1,2 @@
+# Article 8
+Són també executables amb càrrec a aquest dipòsit, i eventualment objecte de reclamació per l'import que per aquesta via no es pugui percebre, les quantitats per les quals el client resulti deutor per pèrdua, destrucció o danys que presenti el material (l'ús del qual li ha estat cedit per l'STA), en el moment de posar fi per qualsevol concepte a la possibilitat del client d'utilitzar aquest material, o de substituir-lo.
