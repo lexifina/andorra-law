@@ -1,0 +1,4 @@
+Reglament de gestió de l'impost de mercaderies indirecte que desenvolupa l'article 22 -apartats 1r i 2n- de la Llei de creació de l'esmentat impost de data 26 de juny de 1991.
+Exposició de motius
+D'acord amb l'article 5.9 de la Llei d'Organització de l'Administració General de data 24 de maig de 1985, i per procedir a la reglamentació de la gestió de l'Impost de Mercaderies Indirecte en les operacions de importació, el Consell Executiu acordà en data 25 de juliol d'enguany l'aprovació d'aquest Reglament que desenvolupa els apartats 1r i 2n de l'article 22 de la Llei de l'Impost de Mercaderies Indirecte de data 26 de juny de 1991, fent referència al Capítol IV-Gestió i Recaptació (articles 11 a 13) i al Capítol V-Comprovació Administrativa (article 14) de la Llei de Taxes sobre el Consum de data 30 de desembre de 1985, que recull la normativa bàsica de la liquidació dels deutes duaners.
+Liquidació
