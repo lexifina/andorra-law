@@ -1,0 +1,6 @@
+# Article 10
+1. El bestiar boví i equí nascut a Andorra es dóna d'alta al Padral en el moment del naixement adjudicant-li un número d'identificació, sempre que s'hagin
+complert els terminis de sol·licitud d'inscripció previstos. Si la sol·licitud d'inscripció es realitza fora dels terminis establerts pel Protocol veterinari es considera com a data d'alta al Padral la data en què es realitza la sol·licitud d'inscripció.
+2. El bestiar oví i cabrum nascut a Andorra es dóna d'alta al Padral en la data que figuri en el Llibre de Ramat de l'explotació. En aquest sentit, el titular de l'explotació està obligat a actualitzar les dades del seu ramat trimestralment i a tenir identificats tots els animals en els terminis previstos pel Protocol veterinari vigent. El Departament emet trimestralment la fitxa de ramat.
+3. El bestiar de renda d'importació es dóna d'alta al Padral en el moment de la seva entrada al país, amb la data que figuri en el certificat de duana, sempre
+que s'hagin complert els terminis de sol·licitud d'inscripció previstos. Si la sol·licitud d'inscripció es realitza fora dels terminis establerts pel Protocol veterinari es considera com a data d'alta al Padral la data de sol·licitud d'inscripció.
