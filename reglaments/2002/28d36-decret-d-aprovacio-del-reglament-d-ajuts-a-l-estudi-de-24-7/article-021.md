@@ -1,0 +1,4 @@
+# Article 21
+Sistema d'acreditació de la responsabilitat de manteniment de tercers per part del sol·licitant d'un ajut a l'estudi
+La responsabilitat de manteniment de tercers per part d'un sol·licitant d'un ajut a l'estudi s'estableix segons la declaració jurada que efectua el mateix sol·licitant. El contingut d'aquesta declaració ha de ser corroborat per una valoració social efectuada pels treballadors socials del ministeri competent en matèria de benestar social; sens perjudici de les facultats de comprovació que corresponen al ministeri competent en matèria educativa. Això no obstant i dins del termini previst per a l'esmena de mancances de mancances de les
+sol·licituds, el ministeri responsable de l'ensenyament pot demanar al sol·licitant l'aportació de documentació acreditativa del contingut de la seva declaració jurada.
