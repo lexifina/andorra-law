@@ -1,0 +1,6 @@
+# Article 7
+Carnet de préstec
+7.1. Qualsevol persona resident al Principat d'Andorra pot utilitzar el servei de préstec de la Biblioteca Comunal d'Encamp.
+7.2. Per poder accedir-hi, l'usuari ha de disposar del carnet de préstec que proporciona la Biblioteca. La persona usuària del servei ha de donar les seves dades personals (nom, cognoms, lloc i data de naixement, adreça, telèfon, professió i número de cens). El/la lector/a ha de comunicar a la Biblioteca qualsevol canvi de les seves dades (domicili, telèfon de contacte, etc.).
+7.3. El carnet de préstec és personal i intransferible i ha de ser presentat sempre que es vulguin utilitzar els serveis de la Biblioteca. El carnet té una validesa de 5 anys. En cas de pèrdua o robatori, la Biblioteca en lliura un duplicat després que l'usuari pagui el valor del carnet.
+7.4. També les persones que es troben de pas a la parròquia tenen dret al préstec. Qualsevol persona que estigui passant uns dies de vacances a la parròquia pot utilitzar puntualment el servei de préstec, havent pagat un dipòsit fixat anualment pel Comú d'Encamp. Aquest dipòsit li serà retornat després d'haver tornat els llibres prestats, i sempre que aquests llibres no es trobin deteriorats.
