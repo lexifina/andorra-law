@@ -1,0 +1,2 @@
+# Article 15
+Els funcionaris amb un any d'antiguetat al Servei, o més, poden sol.licitar l'excedència voluntària, amb causa justificada, que es concedeix sempre que les necessitats del Servei ho permetin. La durada d'aquesta situació no pot ser superior a un any, no es rep cap tipus de remuneració i no compta com antiguitat. L'excedència no pot atorgar-se quan el sol.licitant té en tràmit un expedient disciplinari o no ha complert la sanció imposada en aquest expedient.

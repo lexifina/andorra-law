@@ -1,0 +1,2 @@
+# Article 25
+El director és el responsable general del Servei i ha d'adoptar les disposicions adequades per al bon funcionament i l'eficàcia del Servei, respectant i fent respectar les normes del present Reglament, les altres que siguin d'aplicació i les instruccions que rebi del cap de Govern. En casos excepcionals o de dificultat extraordinària ha de fer les consultes adients als seus superiors abans d'actuar si la naturalesa del servei li permet i, posteriorment, informar els seus superiors.

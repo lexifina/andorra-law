@@ -1,0 +1,2 @@
+# Article 62
+En el cas de faltes greus i molt greus, el director del Centre pot acordar provisionalment la suspensió de feina, notificant-ho, en el termini màxim de 72 hores, al cap de Govern, que ha de ratificar o revocar la mesura, segons estimi escaient. Pot, així mateix, acordar la suspensió del dret a percebre el salari per part del presumpte inculpat, sense perjudici de la resolució definitiva.

@@ -1,0 +1,2 @@
+# Article 63
+Un cop contestat el plec de càrrecs o transcorregut el termini per fer-ho, el director del Centre confirma o revoca la proposta de sanció que, juntament amb totes les peces que componen l'expedient, s'ha de trametre al cap de Govern perquè, en el transcurs de tres setmanes, confirmi o revoqui la proposta de sanció. El silenci guardat pel cap de Govern, transcorregut aquest termini, té valor de decisió d'acceptació.
