@@ -1,0 +1,5 @@
+# Article 38
+Aplicació territorial
+1. Qualsevol estat podrà, en el moment de la signatura o en el moment de dipositar el seu instrument de ratificació, d'acceptació, d'aprovació o d'adhesió, designar aquell o aquells territoris als quals s'ha d'aplicar el present Conveni.
+2. Qualsevol estat podrà, en qualsevol altre moment posterior, mitjançant una declaració adreçada al secretari general del Consell d'Europa, estendre l'aplicació del present Conveni a qualsevol altre territori que es designi a la declaració. Respecte d'aquest territori, el Conveni entrarà en vigor el primer dia del mes posterior a l'expiració d'un període de tres mesos després de la data de recepció de la declaració pel secretari general.
+3. Qualsevol declaració feta en virtut dels dos apartats anteriors es podrà retirar, pel que fa al territori que es designa en aquesta declaració, mitjançant notificació adreçada al secretari general. El retirament esdevindrà efectiu el primer dia del mes següent a l'expiració d'un període de tres mesos després de la data de recepció de la notificació pel secretari general.
