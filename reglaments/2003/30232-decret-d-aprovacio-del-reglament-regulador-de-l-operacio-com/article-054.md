@@ -1,0 +1,2 @@
+# Article 54
+Per derogació de l'establert a l'article 4 del Reglament, els particulars poden realitzar operacions d'exportació amb retorn de l'impost de mercaderies indirecte, referents a vehicles d'ocasió, sempre que es tracti d'una operació amb caràcter ocasional duta a terme per una persona que no exerceix a títol principal i habitualment el comerç, i propietària del vehicle esmentat almenys amb 6 mesos d'anterioritat a comptar de la data d'exportació.
