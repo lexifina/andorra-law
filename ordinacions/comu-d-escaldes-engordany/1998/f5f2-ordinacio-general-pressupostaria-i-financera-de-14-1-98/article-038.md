@@ -1,0 +1,4 @@
+# Article 38
+Control financer
+1. El control financer consisteix a poder comprovar el funcionament econòmicofinancer de les entitats de dret públic comunal de caràcter industrial, comercial, financer o anàleg, de les societats públiques comunals participades per l'administració comunal i de les entitats privades que reben subvencions significatives, préstecs, avals i d'altres ajuts a càrrec del pressupost comunal.
+2. El control financer és dirigit per la Intervenció Comunal, mitjançant procediments d'auditoria que substitueixen la fiscalització prèvia de les operacions corresponents i que se cenyeixen a la comprovació dels ingressos i els pagaments realitzats, la comprovació material de les existències i la verificació dels llibres de comptabilitat, balanços i comptes d'explotació i d'altres comptes i estats que són preceptius.
