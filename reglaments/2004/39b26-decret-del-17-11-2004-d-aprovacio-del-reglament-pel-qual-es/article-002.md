@@ -1,0 +1,3 @@
+# Article 2
+Determinació del valor tipus del sòl
+Atès que tant el sòl de cessió derivada de l'edificació en sòl urbà consolidat o, en general, el de tots els casos en què no sigui possible realitzar-la dins de la unitat- com els terrenys d'una altra unitat reservats a fer efectives les cessions, són sòls desproveïts d'aprofitament urbanístic pel fet que aquest s'ha materialitzat en els solars edificables corresponents, els valors unitaris tipus els ha d'establir el Comú tenint en compte les condicions d'accés des dels vials pròxims, l'emplaçament dins el territori, les característiques topogràfiques i d'assolellament.
