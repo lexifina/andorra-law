@@ -1,0 +1,3 @@
+# Article 21
+1. Per conducte del Consell Econòmic i Social, el Comitè informa anualment l'Assemblea General de l'Organització de les Nacions Unides sobre les seves activitats. També pot presentar suggeriments i recomanacions de caràcter general basats en l'examen dels informes i de les dades que han de trametre els Estats part. Aquests suggeriments i aquestes recomanacions de caràcter general s'han d'incloure en l'informe del Comitè amb les eventuals observacions dels Estats part.
+2. El Secretari General ha de trametre, per al seu coneixement, els informes del Comitè a la Comissió de la Condició Jurídica i Social de la Dona.

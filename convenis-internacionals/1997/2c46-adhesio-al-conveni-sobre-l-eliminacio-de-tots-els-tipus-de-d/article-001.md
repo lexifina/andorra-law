@@ -1,0 +1,2 @@
+# Article 1
+A l'efecte del present Conveni, l'expressió "discriminació envers la dona" significa tot tipus de distinció, exclusió o restricció basada en el sexe i que tingui com a objectiu o resultat comprometre o destruir el reconeixement, el gaudi o l'exercici per les dones sigui quin sigui el seu estat civil, sobre la base de la igualtat de l'home i de la dona, dels drets humans i de les llibertats fonamentals en els àmbits polític, econòmic, social, cultural i civil o en qualsevol altre àmbit.
