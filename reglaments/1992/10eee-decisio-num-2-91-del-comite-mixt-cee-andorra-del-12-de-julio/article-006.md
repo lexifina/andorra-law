@@ -1,0 +1,3 @@
+# Article 6
+1. A petició de l'autoritat sol.licitant, l'autoritat requerida notifica o fa notificar al destinatari, respectant les regles vigents al territori on està establerta, tot acte o decisió de les autoritats administratives referent a l'aplicació de les disposicions.
+2. Les sol.licituds de notificació, on ha de constar l'objecte de l'acte o de la decisió per notificar, estaran acompanyades d'una traducció a la llengua oficial o a una de les llengües oficials del territori on l'autoritat requerida té la seva seu, sens perjudici per a aquesta darrera de la facultat de renunciar a la comunicació de dita traducció.

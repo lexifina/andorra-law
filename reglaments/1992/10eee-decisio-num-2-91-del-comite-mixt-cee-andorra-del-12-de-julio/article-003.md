@@ -1,0 +1,2 @@
+# Article 3
+L'obligació de prestar assistència prevista per la present decisió no inclou la comunicació d'informacions o de documents obtinguts per les autoritats administratives especificades a l'article 1 dins el marc dels poders que exerceixen a requeriment de l'autoritat judicial. Tanmateix, quan es tracta d'assistència a petició, aquesta comunicació s'efectua sempre que l'autoritat judicial, que cal consultar a tal efecte, hi consenteix.
