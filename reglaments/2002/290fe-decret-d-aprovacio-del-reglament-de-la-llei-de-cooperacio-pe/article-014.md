@@ -1,0 +1,3 @@
+# Article 14
+Les entitats del sistema financer tenen l'obligació de conèixer la procedència i el destí dels fons dels seus clients. En conseqüència, quan, per qualsevol motiu, l'entitat del sistema financer sospiti que la persona que demana l'obertura d'un compte o la realització d'una operació, ja sigui client ocasional o habitual, podria no estar actuant per compte propi, demana la presentació de
+tot document o justificant que cregui necessari, per tal d'assabentar-se de la veritable identitat de l'ordenant i del beneficiari. En el cas que no obtingui els justificants esmentats, requerirà del client una declaració signada, en la qual es consignarà la identitat de l'ordenant i la del beneficiari, l'import i el concepte de l'operació.
