@@ -1,0 +1,20 @@
+# Article 23
+Valoració de situacions específiques
+Per elaborar els informes i emetre la valoració d'altres situacions específiques que requereixin les normes reglamentàries de cadascuna de les prestacions, serveis i actuacions, s'han de tenir en compte els barems següents:
+a) Valoració de la necessitat d'assistència d'una altra persona: s'aplica el barem específic establert a l'annex 4.
+b) Valoració de les dificultats de mobilitat: s'aplica el barem específic establert a l'annex 5.
+c) Valoració de la capacitat per treballar: s'aplica el barem específic establert a l'annex 6.
+d) Valoració per a l'accés als serveis i centres de l'àmbit de la discapacitat finançats totalment o parcialment amb fons públics: s'apliquen els criteris tècnics i els barems que estableixin la normativa general, les convocatòries de subvencions corresponents o que es fixin en els convenis de finançament.
+e) Informes previs a la subscripció de determinats contractes: per a l'elaboració dels informes previstos als articles 15.3 i 19.4 f) de la Llei de garantia dels drets de les persones amb discapacitat, relatius a les mesures excepcionals dels contractes d'aprenentatge i als contractes de treball a baix rendiment, a temps parcial o amb horaris flexibles, respectivament, la CONAVA valora el cas particular d'acord amb criteris tècnics i emet un informe sobre si el tipus concret de contracte i el lloc de treball són adequats a les capacitats residuals i a les altres característiques de la persona amb discapacitat.
+f) Altres situacions: en altres casos, per emetre dictàmens o informes o per valorar la situació sol·licitada s'han de tenir en compte criteris tècnics acceptats per les disciplines que hi intervenen i, si és el cas, s'han d'ajustar als barems que aprovi el Govern per accedir a altres prestacions que s'estableixin en el futur.
+Article 24
+Forma i criteris per a la valoració
+La valoració adreçada a qualificar el grau de menyscabament i altres situacions específiques, la fa la CONAVA d'acord amb els criteris següents:
+a) Amb caràcter general la valoració dels menyscabaments de les capacitats físiques, psíquiques i/o sensorials s'efectua a partir dels informes i documents mèdics i psicològics i, en el cas de menors, psicopedagògics, emesos en els models oficials per professionals autoritzats a exercir al Principat, i es fa amb caràcter preceptiu o complementari. De forma excepcional i justificada la
+CONAVA pot admetre informes i documents d'altres professionals.
+b) La valoració dels factors socials complementaris es fa amb els informes i les dades aportades pel treballador social de l'equip tècnic d'atenció social primària del Govern.
+c) D'acord amb l'article 12, la CONAVA pot reclamar a les persones
+interessades l'aportació d'informes mèdics, psicològics o socials
+complementaris que calguin per formular els dictàmens, els informes i les propostes corresponents. Així mateix, quan ho consideri necessari per poder establir adequadament el diagnòstic i la valoració de la situació, pot citar la persona interessada per fer les exploracions i proves mèdiques i/o
+psicològiques necessàries. Aquestes exploracions i proves poden ser fetes per algun dels vocals de la CONAVA i pels assessors esmentats a l'article 4. Quan s'interposi recurs d'alçada, les exploracions i les proves esmentades s'han d'efectuar en tots els casos, amb caràcter previ a l'emissió de l'informe proposta elaborat per la CONAVA amb motiu del recurs.
+d) Els membres de la CONAVA elaboren els dictàmens i les valoracions corresponents a la seva especialitat, que han d'aportar a la reunió de la Comissió per a la posada en comú i la determinació conjunta de les característiques i el grau de menyscabament de les capacitats, i també dels factors socials o la determinació del resultat d'altres situacions específiques sol·licitades. El resultat final es recull a l'acta de la reunió i s'ha de formalitzar com a informe proposta individual, que s'eleva al titular del ministeri d'adscripció de la CONAVA perquè dicti la resolució.
