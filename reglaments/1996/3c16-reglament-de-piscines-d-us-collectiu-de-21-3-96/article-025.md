@@ -1,0 +1,2 @@
+# Article 25
+Fora de l'horari d'ús públic, en piscines descobertes, la direcció de la piscina ha d'assegurar que cap persona no pugui accedir al vas de la piscina de forma involuntària o accidental, mitjançant sistemes de seguretat, com ara un tancament de la instal.lació, amb alçada suficient per impedir l'accés accidental de qualsevol persona i/o la presència d'il.luminació nocturna, suficient per percebre l'existència de persones a l'interior de les instal.lacions.
