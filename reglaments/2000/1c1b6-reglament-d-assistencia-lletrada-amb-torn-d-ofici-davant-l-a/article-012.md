@@ -1,0 +1,4 @@
+# Article 12
+1. L'assistència lletrada d'ofici prop de l'autoritat judicial es concreta mitjançant la presència permanent d'un advocat de guàrdia designat com a titular a les dependències de la Seu de la Justícia, de dilluns a divendres durant les hores laborals judicials, i els dissabtes al matí. La resta del temps, l'advocat ha de ser localitzable.
+2. Juntament amb l'advocat titular el Col·legi d'Advocats designarà un primer i un segon suplent que han d'ésser sempre localitzables. Els advocats suplents o subsidiaris, quan són requerits, tenen l'obligació de presentar-se a la Seu de la Justícia en el termini més breu possible.
+3. En els casos d'impossibilitat d'assumir el dret a l'assistència de l'interessat, l'advocat de guàrdia pot excusar-se'n amb motiu legítim, degudament apreciat pel degà del Col·legi d'Advocats; un cop admesa l'excusa, l'advocat de guàrdia ho comunica immediatament a la Batllia, que convoca el primer suplent.

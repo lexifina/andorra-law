@@ -1,0 +1,4 @@
+# Article 1
+L'Estat andorrà garanteix a tota persona detinguda, inculpada o que pugui resultar inculpada en un procediment penal, el dret a l'assistència lletrada davant l'autoritat judicial des del primer moment, i a partir de les 24 hores de la detenció policial, sempre que aquella persona no hi renunciï expressament.
+En el cas de menors d' edat penal, l'advocat ha d'acudir al Servei de Policia al més aviat possible i, en tot cas, dins del termini de tres hores a comptar del moment de la comunicació a l'advocat designat o a l'advocat de guàrdia.
+En aquest sentit, l'estat assegura un sistema de guàrdies dels advocats, l'organització del qual és a càrrec del Col·legi d'Advocats d'Andorra, per tal que aquelles persones que no designin advocat puguin ser emparades pel dret fonamental a la defensa recollit en l'article 10 de la Constitució.

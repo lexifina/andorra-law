@@ -1,0 +1,5 @@
+# Article 7
+1. Qualsevol modificació o substitució del torn establert pel Col·legi d'Advocats que desitgin efectuar els advocats entre ells ha de ser comunicada immediatament, per escrit, i si és possible amb una antelació suficient, al degà del Col·legi d'Advocats, que n'ha d'informar tot seguit el president de la Batllia i el director del Servei de Policia, també per escrit.
+2. La Presidència de la Batllia, el Servei de Policia i el Col·legi d'Advocats, porten un registre diari d'assistències lletrades d'ofici, on s'esmenten la identitat de l'advocat d'ofici per a cada dia de l'any i dels suplents, així com el nombre d'assistències que cada advocat de guàrdia ha realitzat. En acabar l'assistència diària, els advocats de guàrdia presents i el secretari judicial o l'agent de Policia en cadascuna de les institucions concernides, signen el registre.
+3.1. Els serveis de la Presidència de la Batllia lliuren una còpia mensual del registre al degà del Col·legi d'Advocats.
+3.2. El Servei de Policia lliura una còpia mensual del registre al ministre d'Interior i aquest darrer l'adreça al degà del Col·legi d'Advocats.
