@@ -1,0 +1,4 @@
+# Article 13
+Relacions amb altres organitzacions
+1) L'Organització, si ho considera oportú, estableix relacions de treball i coopera amb altres organitzacions intergovernamentals. Qualsevol acord general passat a aquest efecte amb aquestes organitzacions el conclou el director general, després d'haver-ho aprovat el Comitè de coordinació.
+2) L'Organització pot adoptar, per les qüestions de la seva competència, totes les disposicions adequades amb vista a la consulta dels organismes internacionals no governamentals i, sens perjudici del consentiment dels Governs interessats, de les organitzacions nacionals governamentals o no governamentals, com també amb vista a qualsevol cooperació amb aquestes organitzacions. Aquestes disposicions les adopta el director general, després d'haver-ho aprovat el Comitè de coordinació.
