@@ -1,0 +1,18 @@
+Decret
+d'aprovació del Reglament d'atenció social, de treball i de seguretat social de les persones amb discapacitat
+Exposició de motius
+La Llei de garantia dels drets de les persones amb discapacitat, aprovada pel Consell General en la sessió del dia 17 d'octubre del 2002, va establir un conjunt de mesures que calia desenvolupar en el termini de dos anys. El
+Govern ja ha reglamentat els òrgans bàsics que estableix la Llei, com el
+Consell Nacional de la Discapacitat (CONADIS), el Comitè d'Experts en
+Prevenció de Disfuncions i la Comissió Nacional de Valoració (CONAVA). Així mateix ha determinat els criteris i els barems que s'han d'aplicar per al diagnòstic i per a la valoració de les disfuncions, de les discapacitats i dels handicaps.
+Seguint criteris de normalització legislativa, diverses disposicions de caràcter general han desenvolupat també determinats aspectes previstos a la Llei esmentada, com el títol III de la Llei 8/2003, del 12 de juny, sobre el contracte de treball pel que fa a la regulació dels contractes especials per a la reinserció sociolaboral de persones amb discapacitat per al treball, o el Reglament de selecció, promoció i carrera professional de l'Administració general aprovat per Decret de data 10 de novembre de 2004 pel que fa a les proves de provisió
+dels llocs de treball i la seva adaptació.
+El fet de regular peculiaritats relatives a les persones amb discapacitat en normativa d'àmbit general sembla l'estratègia més adequada per actualitzar
+normes relatives a aquesta matèria. Tanmateix, resten àmbits d'actuació que
+cal regular tenint present que els àmbits relacionats amb la seguretat social es troben en procés de reforma i els relacionats amb l'atenció social estan en procés d'elaboració de la normativa que els ha de regular. Per tant, la vigència d'aquest Reglament pot ser breu en cas d'aprovar-se una nova normativa que
+reguli aquestes matèries.
+Aquest Reglament desenvolupa aspectes bàsics de l'atenció social i sociosanitària, de la pensió de solidaritat, de la seguretat social i dels contractes especials en l'àmbit de la discapacitat.
+Pel que fa a l'atenció social i sociosanitària es regulen els diferents nivells en què s'estructura; els requisits funcionals i materials que han de complir els establiments que presten serveis en l'àmbit de la discapacitat; els procediments d'autorització d'obertura, de modificació i de baixa d'aquests establiments; les responsabilitats de la direcció, del personal i dels usuaris, i les facultats de control que té l'Administració dels dits establiments. D'altra banda, s'estableixen els requisits que les persones discapacitades han de complir per tenir dret a la pensió de solidaritat i la forma d'acreditar-los, i es desenvolupen les previsions que en aquesta matèria efectua la Llei de garantia dels drets de les persones amb discapacitat. El capítol setè desenvolupa els contractes de treball especials com els d'aprenentatge, a baix rendiment i a temps parcial,
+que ja estan previstos en la Llei de garantia dels drets de les persones amb discapacitat i en la Llei sobre el contracte de treball, i el capítol novè regula les disposicions que s'han de complir amb el règim de la seguretat social perquè totes les persones amb discapacitat tinguin uns nivells de cobertura i de protecció adequats.
+Per tot això, atesa la disposició final primera de la Llei de garantia dels drets de les persones amb discapacitat, i escoltat el parer del Consell Nacional de la Discapacitat, a proposta de la ministra de Salut i Benestar, el Govern, en la sessió de 17 de novembre del 2004, aprova el Decret d'aprovació del
+Reglament d'atenció social, de treball i de seguretat social de les persones amb discapacitat.
