@@ -1,0 +1,2 @@
+# Article 23
+Els contenidors, els tonells i les cisternes mòbils utilitzats per al transport de l'aigua destinada al consum humà, des del punt d'origen fins als dipòsits de la xarxa d'abastament o fins als dipòsits del consumidor, han de reunir les condicions d'aïllament, protecció i innocuïtat adequats per no alterar la qualitat sanitària de l'aigua. Aquests contenidors, tonells i cisternes han de ser utilitzats exclusivament per al transport de l'aigua potable i han de ser identificats mitjançant un rètol que indiqui "aigua potable".

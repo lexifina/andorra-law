@@ -1,0 +1,3 @@
+# Article 15
+Totes les canalitzacions, els dipòsits i els accessoris de la xarxa d'abastament d'aigua destinada al consum humà han de ser estancs i garantir la qualitat de l'aigua a les condicions extremes de la pressió de servei. L'estanquitat de les conduccions i dels dipòsits ha d'assegurar que les condicions de l'aigua en els punts de consum siguin similars a les condicions existents a la sortida del sistema de tractament i de desinfecció de l'aigua. En tot cas l'aigua ha de conservar els caràcters de potabilitat.
+Les empreses distribuïdores i/o subministradores han de facilitar les pressions i els cabals de serveis de la totalitat de la xarxa d'alimentació i de la xarxa de distribució

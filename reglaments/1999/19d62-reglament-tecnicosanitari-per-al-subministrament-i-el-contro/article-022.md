@@ -1,0 +1,3 @@
+# Article 22
+El transport i la distribució de l'aigua destinada al consum humà mitjançant contenidors, tonells, cisternes mòbils, així com el subministrament amb altres mitjans de transport públics i/o privats, s'han de realitzar de manera que es compleixin, els requisits exigibles en l'article 5 d'aquesta reglamentació.
+Aquest tipus de subministrament ha de tenir una autorització sanitària del ministeri responsable de la salut amb un informe previ del mateix ministeri i només serà autoritzat en els casos excepcionals de l'article 6-2 i 6-3 d'aquesta reglamentació o altres supòsits excepcionals que així ho aconsellin.
