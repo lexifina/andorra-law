@@ -1,0 +1,8 @@
+Reglament
+de guarderies infantils
+Exposició de motius
+El Consell General en la seva sessió del dia 11 de maig de 1995 va aprovar la Llei de guarderies infantils, que estableix que el Govern ha de dictar les normes i adoptar les mesures oportunes per al seu desplegament i la seva aplicació.
+De l'esmentada Llei es dedueix clarament que les línies rectores d'aquest servei de guarderies se centren en la seva funció social, com a suport de les tasques familiars, i concretament en l'aplicació dels programes educatius i socials que afavoreixin el desenvolupament físic, emocional, social i intel.lectual dels infants a fi d'aconseguir una bona qualitat de la salut i una bona adaptació i integració a l'escola i dins la societat. L'enfocament interdepartamental de l'acció de les guarderies i el caràcter tècnic i multidisciplinari de les intervencions varen motivar que el Govern, amb data 30 d'agost de 1995, creés la Comissió Tècnica de Guarderies Infantils, presidida per la directora de Serveis Socials i composta per tècnics representants dels ministeris competents en les àrees d'Afers Socials, Educació, Sanitat, Indústria i Ordenament Territorial, amb l'objectiu d'elaborar una proposta de desplegament reglamentari de la Llei.
+Atesa la disposició final primera de la Llei de guarderies infantils que obliga el Govern a dictar les normes i adoptar les mesures oportunes per al desplegament i l'aplicació de l'esmentada llei en el termini màxim de sis mesos, i atesa la proposta presentada per la Comissió Tècnica de Guarderies Infantils, el Govern aprova el següent
+Reglament
+de guarderies infantils
