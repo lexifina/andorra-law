@@ -1,0 +1,3 @@
+# Article cinquè
+Transcorregut el termini de 15 dies previst a l'article 2n del present Reglament, sense que la persona interessada hagi presentat al.legacions sobre el o els constats d'infracció que li han estat notificats, es considerarà resolt l'expedient, confirmada i notificada la proposta de sanció.
+Transcorregut el termini de 15 dies, sense que l'interessat hagi procedit al pagament de l'import de la sanció o el total de les sancions confirmades, es procedirà al cobrament del seu import per la via judicial. En aquest cas, cada una de les sancions confirmades sofrirà un recàrrec d'un 20% sobre el seu valor.
