@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+A manera de registre central d'hipoteques, càrregues o gravàmens, la Cambra de Notaris, en el termini màxim d'un any comptat des de la seva constitució, establirà un sistema bàsic d'informació mútua on es faran constar les hipoteques, les càrregues o els gravàmens que pesin sobre els béns mobles i immobles, a partir de la informació documental que estigui en possessió dels notaris i la que els sigui facilitada.

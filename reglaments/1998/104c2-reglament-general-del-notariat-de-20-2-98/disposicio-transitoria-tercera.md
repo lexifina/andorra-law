@@ -1,0 +1,2 @@
+# Disposició transitòria tercera
+S'encarrega a la Cambra de Notaris que redacti i proposi al Govern, en el termini màxim de sis mesos comptat a partir de la seva constitució, el règim deontològic i disciplinari aplicable a la professió, amb la relació de les faltes, les sancions corresponents i les normes de procediment, com també els honoraris, les normes i els reglaments interns a què fan referència els articles 5 i 21 de la Llei del notariat.
