@@ -1,0 +1,5 @@
+## Capítol IV. Aplicació dels plans de gestió en les espècies regulables
+# Article 33
+Es consideren espècies regulables que poden causar danys a les activitats agrícoles, forestals o a la flora en general, en els vedats de caça, les següents espècies:
+El porc senglar (Sus scrofa)
+La taupa (Talpa europaea)
