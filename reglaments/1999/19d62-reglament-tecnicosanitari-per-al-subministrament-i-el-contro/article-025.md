@@ -1,0 +1,2 @@
+# Article 25
+Les instal.lacions destinades a la captació, el tractament, la manipulació i el control de l'aigua de la totalitat de la xarxa d'abastament d'aigua destinada al consum humà han de tenir locals, serveis, materials i utensilis idonis en les seves funcions i en els seus emplaçaments per evitar la contaminació de l'aigua per causes de proximitat o de contacte amb qualsevol classe d'elements que puguin alterar la qualitat de l'aigua, residus, aigua residual, fum, brutícia o materials estranys, o per la presència d'insectes, rosegadors o altres animals.

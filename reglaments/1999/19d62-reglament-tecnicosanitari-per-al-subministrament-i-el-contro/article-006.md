@@ -1,0 +1,5 @@
+# Article 6
+El ministeri responsable de la salut, dins l'àmbit de les seves competències, pot autoritzar excepcions als valors dels paràmetres que figurin en els annexos de l'article 5 i en els supòsits següents:
+1. Quan hi hagi situacions relatives a la natura i a l'estructura dels terrenys de l'àrea de recàrrega del recurs hídric considerat, precisant els motius d'excepció. En aquest supòsit no pot referir-se en cap cas als caràcters microbiològics, definits en l'annex 2, i químics, definits en l'annex 3, ni representar un risc per a la salut pública.
+2. Quan hagi de tenir en compte situacions meteorològiques excepcionals, precisant els motius de l'excepció. En aquest supòsit no pot referir-se en cap cas als caràcters microbiològics, definits en l'annex 2, i químics, definits en l'annex 3, ni representar un risc per a la salut pública.
+3. En el cas de situacions accidentals greus, precisant els motius i el temps de durada de l'excepció, sempre que el subministrament no es pugui fer d'una altra manera i que no existeixi cap risc per a la salut pública.
