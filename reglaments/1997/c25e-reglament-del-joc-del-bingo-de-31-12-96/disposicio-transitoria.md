@@ -1,0 +1,4 @@
+# Disposició transitòria
+Des de l'entrada en vigor de la Llei i fins que no s'hagin imprès els cartrons oficials indicats en aquest Reglament, tots els cartrons existents en les actuals sales explotadores del joc de bingo s'han de lliurar al Govern, després d'inventariar-los.
+Durant el període esmentat, l'adquisició dels cartrons i el pagament de la taxa sobre el joc del bingo al Govern s'acrediten mitjançant la liquidació corresponent, en què s'ha de fer constar la identificació de les sèries i els números dels cartrons adquirits per aquestes sales al Govern.
+Igualment, durant aquest període transitori les empreses que gestionen les sales de bingo hauran de trametre cada dia les actes de les sessions, en què s'ha de fer constar detalladament el nombre de cartrons venuts i el seu valor facial, així com la seva numeració.

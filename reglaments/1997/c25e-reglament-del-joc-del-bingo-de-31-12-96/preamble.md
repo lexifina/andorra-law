@@ -1,0 +1,7 @@
+Reglament
+del joc del bingo
+Exposició de motius
+L'aprovació per part del Consell General, de la Llei del joc del bingo, de data 28 de novembre de 1996, ha establert la regulació de l'activitat de joc del bingo al Principat, i exigeix, per al seu exercici, el desplegament reglamentari de les normes que s'hi preveuen.
+La intervenció de l'Administració és requerida per la Llei de joc del bingo, fonamentalment, per tal de regular les autoritzacions de les sales del joc del bingo i les normes de funcionament de l'esmentat joc, motiu pel qual resulta necessari definir les regles corresponents a la seva pràctica i els premis que es poden atorgar dins del marc establert legalment.
+Igualment, la Llei delega en el Govern la reglamentació de tot allò que fa referència a horaris d'obertura i tancament de les sales, a l'obligació de reserva del personal de les sales, a la gestió de la taxa sobre el joc del bingo i a les condicions en què es pot practicar el tradicional joc del quinto durant el període previst per la Llei.
+Les indicades matèries delegades, a excepció de la reglamentació del joc del quinto, que serà objecte d'un Reglament particular, són objecte d'una regulació específica en el present Reglament de joc del bingo, sense perjudici del desplegament posterior d'aquelles normes que siguin necessàries per garantir un control rigorós i una qualitat permanent del joc del bingo a Andorra.
