@@ -1,0 +1,2 @@
+# Article 9
+Els cartrons i les caixes de fusta o d'altre material s'han de dipositar a la voravia entre les 20 hores, i les 5.30 h del dia següent, separats de la resta d'escombraries, curosament plegats i lligats bé (pel que fa els cartrons), evitant què s'escampin. El cartró i les caixes de fusta o d'altre material dipositats a la via pública mai no podran utilitzar-se com a recipient contenidor d'altres deixalles.
