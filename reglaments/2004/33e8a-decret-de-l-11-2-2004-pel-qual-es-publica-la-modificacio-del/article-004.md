@@ -1,0 +1,7 @@
+# Article 4
+Horari d'obertura al públic
+Amb caràcter general, queden establerts els límits mínims i màxims d'horari de funcionament de les sales de joc del bingo i, si n'hi ha, dels serveis complementaris de bar, cafeteria o restaurant, següents:
+1. De dilluns a dijous i festius, l'obertura a les 11 hores i l'hora màxima de tancament, a les 3 hores de la matinada següent.
+2. Divendres, dissabtes i vigílies de dies festius, l'obertura a les 11 hores i l'hora màxima de tancament, a les 4 hores de la matinada següent.
+3. En ocasió de les revetlles tradicionals de Sant Joan, Sant Pere, nits de Nadal i Cap d'Any, diumenge, dilluns i dimarts de Carnaval i Festa Major de cada vila
+o poble, l'hora màxima de tancament és a les 5 hores de la matinada següent.
