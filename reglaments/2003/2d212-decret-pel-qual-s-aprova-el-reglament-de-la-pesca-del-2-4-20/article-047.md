@@ -1,0 +1,2 @@
+# Article 47
+L'entitat organitzadora d'un concurs de pesca autoritzat ha de fer constar la col·laboració del ministeri responsable de la pesca a tota la documentació editada amb motiu de l'esdeveniment. En aquest sentit i en lloc visible i destacat, s'ha de fer constar el text "Amb la col·laboració del ministeri", segons el model homologat, amb el senyal d'identificació visual del Govern d'Andorra.
