@@ -1,0 +1,1 @@
+# Article 1r. S'aprova un suplement de crèdit per l'import de 17.600.619 PTA (105.781,85 euros), destinat a la reposició de la xarxa de clavegueres i enllumenat de l'av. del Pessebre, i a la construcció de la xarxa separativa d'aigües pluvials i residuals, a la partida pressupostaria 50103 - 60701 "av. del Pessebre" del departament d'Urbanisme i Medi Ambient.
