@@ -1,0 +1,3 @@
+# Article 21
+1. El present Conveni entra en vigor tres mesos després que cinc dels estats esmentats al paràgraf 1 de l'article 20 del present Conveni l'hagin signat sense reserva de ratificació o hagin dipositat el seu instrument de ratificació o d'adhesió.
+2. Per a tot Estat que signi el present Conveni sense reserva de ratificació, que el ratifiqui o que s'hi adhereixi, després que cinc dels estats hagin o bé signat el Conveni sense reserva de ratificació, o bé dipositat el seu instrument de ratificació o d'adhesió, el present Conveni entra en vigor tres mesos després que aquest estat signi sense reserva de ratificació o dipositi el seu instrument de ratificació o d'adhesió.

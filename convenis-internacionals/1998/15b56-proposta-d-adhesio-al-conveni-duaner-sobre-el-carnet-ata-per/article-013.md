@@ -1,0 +1,2 @@
+# Article 13
+S'admeten amb benefici de la franquícia dels drets d'importació i no estan sotmesos a cap prohibició o restricció d'importació els carnets ATA o parts dels carnets ATA destinats a ser lliurats en el país d'importació d'aquests carnets i que són lliurats a associacions emissores per una associació estrangera corresponent, una organització internacional o les autoritats duaneres d'una part contractant. Les mateixes facilitats es concedeixen per a l'exportació.
