@@ -1,0 +1,2 @@
+# Article 20
+Sols es pot votar un candidat de les llistes i surten elegits com a representants els que hagin obtingut més vots. La votació és personal i directa, i no s'admet la delegació de vot. Realitzat l'escrutini s'ha d'estendre una acta que es tramet al director general de l'Escola Andorrana i el director del centre s'encarrega de publicar en el tauler d'anuncis els resultats de l'escrutini.
