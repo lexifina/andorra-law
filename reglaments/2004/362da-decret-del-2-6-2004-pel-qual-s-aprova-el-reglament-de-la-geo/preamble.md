@@ -1,0 +1,15 @@
+Decret
+d'aprovació del Reglament de la geodèsia i de la cartografia bàsica d'Andorra
+Exposició de motius
+L'article 5 de la Llei d'ordenació de la cartografia, del 5 d'octubre de 1995, estableix la competència de l'Administració general en l'establiment i el manteniment de les xarxes geodèsiques i d'anivellament, i l'article 3 diu que la cartografia bàsica es realitza d'acord amb la norma cartogràfica establerta per l'Administració general.
+Aquesta norma cartogràfica especifica el Datum de referència de la xarxa geodèsica i d'anivellament, el sistema de projecció cartogràfica i les dimensions i el sistema de referència dels fulls de la cartografia bàsica d'Andorra. Aquest Reglament defineix les característiques tècniques dels elements geodèsics i les coordenades dels senyals de la xarxa geodèsica d'Andorra
+(XGA) en el sistema de projecció Lambert III (zona sud francesa) i en el sistema ETRS 89 (Sistema europeu de referència terrestre).
+La xarxa geodèsica es defineix genèricament com un conjunt de senyals materialitzats sobre el terreny i mesurats amb la màxima precisió possible, a partir de la qual es referencien els projectes cartogràfics, les obres públiques, l'urbanisme o qualsevol altra planificació que hagi de tenir en compte la seva situació sobre el territori.
+L'establiment de la primera xarxa geodèsica d'Andorra data de l'any 1970, motivat per la necessitat de referenciar geogràficament els primers treballs cartogràfics impulsats pel Consell General.
+La referenciació de la geodèsia Andorrana es va fer enllaçant amb al sistema geodèsic i de representació cartogràfica vigent al sud de França.
+En els anys posteriors aquesta xarxa va anar incorporant més senyals
+geodèsics, en funció de les necessitats dels projectes i de les actualitzacions de la cartografia bàsica. L'ús de tècniques GPS (Sistema de posicionament global determinat amb mesures efectuades a satèl·lits geoestacionaris) emprat en l'observació de nous senyals va posar de manifest inconsistències en la precisió relativa i absoluta de les coordenades d'alguns dels senyals de la xarxa geodèsica.
+Des de l'any 1999 l'Àrea de Cartografia i Topografia del Ministeri d'Ordenament Territorial ha reprès l'observació, el càlcul i la compensació en bloc de tota la xarxa amb receptors GPS, per les coordenades planimètriques (X,Y), i amb
+nivell digital i taquímetre electrònic per a la determinació de l'altitud (H) dels senyals de la xarxa.
+La nova xarxa geodèsica d'Andorra garanteix la perfecta coincidència entre els treballs cartogràfics i els topogràfics que es duen a terme sobre el territori, d'acord amb les precisions que s'indiquen al Decret per a cadascuna de les xarxes segons els mètodes emprats.
+Per poder gaudir dels avantatges tècnics i de les garanties legals derivades que comporta l'ús de la nova xarxa geodèsica d'Andorra, és necessari establir l'obligatorietat de la seva utilització en l'àmbit d'aplicació que s'indica al Decret. A proposta del ministre d'Ordenament Territorial, el Govern, en la sessió del 2 de juny del 2004, aprova el Decret següent:
