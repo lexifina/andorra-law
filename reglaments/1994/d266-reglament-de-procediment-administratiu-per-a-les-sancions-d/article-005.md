@@ -1,0 +1,2 @@
+# Article 5
+Transcorregut el termini de 10 dies, que preveu l'art. 2 del present Reglament, sense que la persona interessada hagi presentat cap tipus d'al.legació, es considera resolt l'expedient, notificada la sanció i ferm l'import. Transcorregut el termini anterior sense que s'hagi fet efectiu l'import corresponent, es procedeix per via executiva, mitjançant tramesa al Batlle competent. En aquest cas l'import s'incrementa en un 10%, que en cap cas podrà ésser inferior a 1.000 PTA.

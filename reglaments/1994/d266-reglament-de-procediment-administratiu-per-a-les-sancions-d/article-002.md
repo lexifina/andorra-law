@@ -1,0 +1,3 @@
+# Article 2
+El procediment s'inicia mitjançant la constatació d'infracció per part dels agents de circulació. Aquesta constatació s'ha de notificar a la persona afectada que disposa d'un termini improrrogable de 10 dies, comptats des de l'endemà de la recepció d'aquesta notificació, per presentar davant del Comú les al.legacions que estimi pertinents.
+La notificació de la constatació d'infracció es podrà fer individualment o conjuntament amb altres de les mateixes característiques i que afectin la mateixa persona, especificant la data de la presumpta infracció, la matrícula dels vehicles, el tipus d'infracció, així com l'import de les sancions que les constatacions poden comportar.

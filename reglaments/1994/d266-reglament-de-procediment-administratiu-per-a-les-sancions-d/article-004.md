@@ -1,0 +1,2 @@
+# Article 4
+La resolució dictada pel Comú es notifica a la persona interessada. Cas que es resolgui imposar les sancions la persona interessada disposa d'un termini de 13 dies per fer efectiu l'import davant del Comú, a comptar de l'endemà de la notificació de la resolució. Transcorregut el termini anterior sense que s'hagi fet efectiu l'import corresponent, es procedeix per via executiva, mitjançant tramesa al Batlle competent. En aquest cas l'import s'incrementa en un 10%, que en cap cas podrà ésser inferior a 1.000 PTA.
