@@ -1,0 +1,5 @@
+Reglament
+regulador de l'operació comercial d'importació/exportació amb taxa de retorn
+Títol preliminar. Disposicions de caràcter general
+Exposició de motius
+D'acord amb el que preveu, d'una banda, l'article 20, i la disposició final de la Llei de taxes sobre el consum de data 30 de desembre de 1985 d'altra banda, Considerant que el concepte del règim duaner de l'operació comercial d'importació/exportació amb retorn parcial del tribut generat a la importació al Principat d'Andorra es confirma com un element dinamitzador del sector econòmic nacional andorrà; el Govern, amb la mateixa ferma voluntat i línia directriu, amplia i ajusta sense excepció pel que fa a les mercaderies que figuren als capítols 1 a 24 del sistema harmonitzat de designació i codificació de mercaderies el concepte ja existent de retorn parcial del tribut generat i fet efectiu a la importació de mercaderies al Principat d'Andorra mitjançant l'adopció d'aquest Reglament regulador de l'operació comercial d'importació/exportació amb retorn de taxa.
