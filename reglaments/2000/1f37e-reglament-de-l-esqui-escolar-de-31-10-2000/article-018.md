@@ -1,0 +1,3 @@
+# Article 18
+1. En finalitzar la temporada d'esquí escolar, cada centre docent ha de presentar un informe sobre els resultats de l'esquí escolar que inclogui com a mínim una valoració global de l'aprenentatge dels alumnes, l'assistència, la valoració de les relacions amb les estacions, els monitors, els acompanyants, el transport, i tots els altres aspectes que consideri adequats.
+2. L'informe al qual es fa referència en l'apartat anterior ha de ser presentat al ministeri competent en educació i esports dins els 30 dies hàbils a comptar a partir de la data de finalització de la temporada d'esquí escolar.
