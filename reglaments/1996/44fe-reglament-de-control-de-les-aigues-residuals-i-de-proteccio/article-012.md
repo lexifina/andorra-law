@@ -1,0 +1,4 @@
+# Article 12
+Els abocaments no permanents
+1. Quan es produeix un abocament no permanent de substàncies de tipus líquid, sòlid o gasós que puguin perjudicar el bon funcionament de les instal.lacions de depuració i/o provocar danys a les persones o a l'ecosistema del riu, el titular de l'activitat que ha generat l'abocament n'és el responsable.
+2. El responsable ha de prendre el més ràpidament possible les mesures necessàries per limitar o reduir al màxim els efectes de l'abocament sobre el medi receptor i ho ha de notificar immediatament al Departament de Medi Ambient. En un termini màxim de 7 dies posteriors a l'abocament, la persona interessada ha d'entregar al Departament de Medi Ambient un informe en el qual es detalli l'hora i la data de l'abocament, la qualitat i la quantitat de substància abocada així com les mesures correctores adoptades i totes les dades que permetran al Departament de Medi Ambient avaluar-ne les conseqüències sobre el medi receptor.
