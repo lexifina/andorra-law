@@ -1,0 +1,3 @@
+# Article 9
+Els programes de formació s'han de desenvolupar i impartir pel mateix establiment alimentari o per mitjà d'un centre de formació degudament
+autoritzat per l'autoritat sanitària competent segons l'establert en el capítol IV del present Reglament. Aquests programes s'han d'incloure en el sistema d'Anàlisi de Perills i Punts de Control Crític (APPCC) de l'establiment. L'autoritat sanitària competent pot tenir en consideració, als efectes de reconeixement de programes de formació en higiene alimentària, els cursos o activitats que s'hagin impartit a manipuladors d'aliments en centres i escoles de formació professional reconeguts per organismes oficials, sempre que s'ajustin als requisits establerts en aquest Reglament.

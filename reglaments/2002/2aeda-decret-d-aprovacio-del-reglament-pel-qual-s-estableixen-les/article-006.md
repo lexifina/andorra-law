@@ -1,0 +1,2 @@
+# Article 6
+Els responsables dels establiments alimentaris, amb presentació prèvia de la certificació mèdica corresponent, estan obligats a excloure temporalment de qualsevol activitat directament relacionada amb els aliments el manipulador que pateixi una malaltia de transmissió alimentària o que sigui portador de gèrmens patògens. Aquesta exclusió s'ha de mantenir fins al seu guariment clínic o bacteriològic o fins a la desaparició de la condició de portador.
