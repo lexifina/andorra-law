@@ -1,0 +1,2 @@
+# Article 20
+Sense perjudici de les disposicions del paràgraf 2 de l'article 13, de l'apartat c) de l'article 22, i de l'article 23, l'assistència internacional prevista pel present Conveni només pot ésser atorgada a béns del patrimoni cultural i natural que el Comitè del Patrimoni Mundial ha decidit o decideix de fer figurar en una de les llistes a les quals fan referència els paràgrafs 2 i 4 de l'article 11.

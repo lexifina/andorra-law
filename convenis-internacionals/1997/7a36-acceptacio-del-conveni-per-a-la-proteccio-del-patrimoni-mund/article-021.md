@@ -1,0 +1,4 @@
+# Article 21
+1. El Comitè del Patrimoni Mundial defineix el procediment d'examen de les demandes d'assistència internacional que se li demana que aporti i precisa especialment els elements que han de figurar en la demanda que ha de descriure l'operació prevista, els treballs necessaris, una estimació del cost, la urgència i les raons per les quals els recursos de l'Estat sol.licitant no li permeten de fer front a tota la despesa. Les demandes, sempre que sigui possible, han de recolzar-se en opinions d'experts.
+2. Per raó dels treballs que pot succeir que s'hagin de dur a terme sense demora, les demandes fonamentades en calamitats naturals o en catàstrofes han d'ésser examinades d'urgència i amb prioritat pel Comitè, el qual ha de disposar d'un fons de reserva que serveixi per a aquest tipus d'eventualitats.
+3. Abans de prendre una decisió, el Comitè procedeix als estudis i a les consultes que consideri necessaris.

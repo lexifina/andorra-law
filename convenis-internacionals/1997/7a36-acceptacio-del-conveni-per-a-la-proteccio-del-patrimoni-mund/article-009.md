@@ -1,0 +1,4 @@
+# Article 9
+1. Els Estats membres del Comitè del Patrimoni Mundial exerceixen el seu mandat a partir de l'acabament de la sessió ordinària de la Conferència General durant la qual han estat elegits fins a l'acabament de la seva tercera sessió ordinària subsegüent.
+2. No obstant això, el mandat d'un terç dels membres designats en la primera elecció s'acaba al final de la primera sessió ordinària de la Conferència General que segueixi a aquella durant la qual han estat elegits, i el mandat d'un segon terç dels membres designats en aquella mateixa ocasió s'acaba al final de la segona sessió ordinària de la Conferència General que segueixi a aquella durant la qual han estat elegits. El President de la Conferència General escull els noms d'aquests membres per sorteig després de la primera elecció.
+3. Els Estats membres del Comitè escullen per representar-los persones qualificades en l'àmbit del patrimoni cultural o del patrimoni natural.
