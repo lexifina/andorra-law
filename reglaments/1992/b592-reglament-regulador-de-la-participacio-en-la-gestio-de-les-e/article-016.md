@@ -1,0 +1,2 @@
+# Article 16
+El Director General de les Escoles andorranes publicarà els diferents censos electorals i convocarà les eleccions dels representants de la Junta d'escola, amb un mínim de quinze dies d'antelació. Les eleccions es celebraran en dies diferents per cadascun dels sectors (personal docent; auxiliars, ajudants i personal administratiu i de serveis; pares d'alumnes i alumnes de segona ensenyança) i s'hauran d'efectuar abans del deu d'octubre.

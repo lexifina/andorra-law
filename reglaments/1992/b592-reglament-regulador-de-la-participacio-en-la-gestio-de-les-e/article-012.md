@@ -1,0 +1,2 @@
+# Article 12
+La Junta d'escola quedarà vàlidament constituïda, en primera convocatòria, amb l'assistència de la majoria absoluta dels seus membres. Si no s'aconsegueix aquest nombre es celebrarà, mitja hora més tard, una segona convocatòria, sigui quin sigui el nombre d'assistents. Els acords s'adoptaran per majoria. En cas d'empat, el vot del President serà diriment. Tots els acords es faran constar en un llibre d'actes i aquestes seran signades pel President i pel Secretari.

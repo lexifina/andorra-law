@@ -1,0 +1,2 @@
+# Article 23
+En l'elecció dels representants dels Pares d'alumnes, la mesa electoral estarà composta pel President i un representant de l'APAEA, que actuarà de Secretari. Podran ser candidats els Pares o tutors legals dels alumnes, per presentar-se han de ser membres d'una Associació de Pares d'Alumnes de l'escola. En el supòsit que la pàtria potestat de l'alumne estigui conferida en exclusiva a un dels pares, sols aquest podrà presentar-se com a candidat i tenir dret a vot.
