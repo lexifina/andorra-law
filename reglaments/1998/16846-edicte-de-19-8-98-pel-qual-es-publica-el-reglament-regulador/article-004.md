@@ -1,0 +1,3 @@
+# Article 4
+La persona encarregada per la Junta de Govern de la instrucció ordenarà la pràctica d'aquelles proves que consideri necessàries, així com també de totes aquelles actuacions que consideri oportunes per l'esclariment dels fets i determinar les responsabilitats susceptibles de sanció, per tal de fornir de tots els elements que permetin a la Junta de Govern del Comú de prendre una decisió amb ple coneixement de causa.
+Una volta finalitzada la instrucció i a la vista de les actuacions practicades es formularà un plec de càrrecs en la qual hi figurarà l'exposició dels fets imputats, la referència dels preceptes legals infringits i la proposta de sanció.
