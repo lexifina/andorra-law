@@ -1,0 +1,2 @@
+# Article 30
+En tots els cortons arrendats queda la llibertat als veïns de la parròquia de poder-hi fer anar el seu bestiar gros pagant la quantitat de 45 PTA per cap a l'arrendatari i a un sol cortó, en cas d'ésser dos cortons tocant haurà de pagar 54 PTA per cap, meitat per cortó. Aquest bestiar ve obligat a pagar la guarda i herba igual que els que segueixen la colla comuna, tenint en compte que les de l'arrendatari del cortó han d'ésser considerades com les altres, amb l'obligació de denunciar el bestiar a l'arrendatari o, del contrari el podrà bandejar.
