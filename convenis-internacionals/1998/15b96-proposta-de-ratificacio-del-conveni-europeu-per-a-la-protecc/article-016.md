@@ -1,0 +1,4 @@
+# Article 16
+1. Qualsevol estat pot, en el moment de la signatura o en el moment del dipòsit del seu instrument de ratificació, d'acceptació, d'aprovació o d'adhesió, designar el territori o els territoris als quals s'aplica el present Conveni (revisat).
+2. Qualsevol estat pot, en qualsevol altre moment posterior, per mitjà d'una declaració adreçada al secretari general del Consell d'Europa, ampliar l'aplicació del present Conveni (revisat) a qualsevol altre territori designat en la declaració. El Conveni (revisat) entrarà en vigor, pel que fa a aquest territori, sis mesos després de la data de recepció de la declaració pel secretari general.
+3. Qualsevol declaració feta en virtut dels dos paràgrafs precedents podrà ésser retirada, pel que fa a qualsevol territori designat en aquesta declaració, per notificació adreçada al secretari general. La retirada es farà efectiva sis mesos després de la data de recepció de la notificació pel secretari general.

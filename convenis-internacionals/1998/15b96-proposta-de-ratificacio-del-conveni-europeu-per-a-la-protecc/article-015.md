@@ -1,0 +1,3 @@
+# Article 15
+1. Després de l'entrada en vigor del present Conveni (revisat), el Comitè de Ministres del Consell d'Europa podrà invitar qualsevol altre estat no membre del Consell i també la Comunitat Econòmica Europea a adherir-se al present Conveni (revisat), per una decisió presa per la majoria prevista a l'article 20.d de l'Estatut del Consell d'Europa, i per unanimitat dels representants dels estats contractants que tinguin dret a participar en el Comitè.
+2. Per a qualsevol estat adherent o per a la Comunitat Econòmica Europea, en cas d'adhesió, el Conveni (revisat) entrarà en vigor sis mesos després de la data del dipòsit de l'instrument d'adhesió en mans del secretari general del Consell d'Europa.
