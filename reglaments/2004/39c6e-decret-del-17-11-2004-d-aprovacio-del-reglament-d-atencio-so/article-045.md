@@ -1,0 +1,8 @@
+# Article 45
+Cotització a la seguretat social
+La cotització a la seguretat social no pot ser inferior a la que correspon a l'import equivalent al salari mínim mensual vigent i s'efectua en els termes que estableix la normativa de la seguretat social i les condicions següents:
+a) El Govern afilia a la seguretat social les persones amb discapacitat que compleixen els requisits establerts a l'article 44 i satisfà la cotització de la part patronal corresponent al salari mínim.
+b) La persona amb discapacitat ha de satisfer la part assalariada de la cotització fins a l'import del salari mínim, ja sigui descomptant-la del salari ja sigui descomptant-la de la pensió que percep, ja sigui amb el seus propis ingressos, salvat que acrediti la manca de mitjans per fer-ho totalment o parcialment mitjançant sol·licitud presentada al Servei de Tràmits segons model oficial que figura a l'annex 3 d'aquest Reglament i acreditant el compliment dels mateixos requisits establerts de forma cumulativa a l'article 33 f).
+c) En cas que la persona discapacitada disposi únicament dels recursos
+procedents de la seva pensió o del seu treball, només ha de cotitzar la part assalariada per l'import del salari o de la pensió que percep, que se li retindrà del salari o de la pensió, i el Govern es fa càrrec de la resta de la cotització fins al salari mínim.
+d) Si la persona discapacitada treballa i percep un salari superior al salari mínim el patró únicament ha de declarar i cotitzar a la seguretat social, en els termes establerts per la normativa de la seguretat social, la part del salari que sobrepassa el salari mínim.
