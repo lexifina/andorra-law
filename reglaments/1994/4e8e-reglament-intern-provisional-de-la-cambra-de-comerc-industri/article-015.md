@@ -1,0 +1,2 @@
+# Article 15
+El Comitè Executiu ha de sotmetre, dins el termini d'uns altres 15 dies, l'Avantprojecte de reglament intern al Ple de la Cambra, el qual deliberarà i prendrà les decisions per majoria absoluta dels assistents. Una vegada aprovat el Projecte de reglament intern, se sotmetrà al Ministeri per a la seva aprovació definitiva en compliment de l'article 7.1.i) de la Llei de la Cambra de Comerç, Indústria i Serveis.

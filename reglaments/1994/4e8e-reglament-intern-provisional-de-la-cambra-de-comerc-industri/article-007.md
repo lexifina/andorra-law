@@ -1,0 +1,2 @@
+# Article 7
+Serà elegit el candidat que tingui la majoria absoluta. En cas que cap dels candidats no obtingui majoria absoluta, s'ha de fer una segona volta entre els dos candidats que hagin obtingut més vots. En cas que a la segona volta hi hagi empat, resultarà elegit el candidat que tingui més antiguitat d'inscripció al Registre de Comerç per a l'activitat per la qual va ésser elegit membre del Ple.
