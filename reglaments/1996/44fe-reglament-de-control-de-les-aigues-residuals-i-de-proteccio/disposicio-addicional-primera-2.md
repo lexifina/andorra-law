@@ -1,0 +1,2 @@
+# Primera
+Totes les persones o entitats que des d'abans de l'entrada en vigor d'aquest Reglament estiguin desenvolupant activitats per a les quals aquest Reglament exigeix autorització, han d'obtenir l'esmentada autorització en el termini màxim de tres anys, a partir de la data de publicació al Butlletí Oficial de la llista d'activitats o de tipus instal.lacions que requereixen aquesta autorització.
