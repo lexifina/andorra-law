@@ -1,0 +1,3 @@
+# Article 105
+Reparcel·lació d'ofici
+Si els propietaris que representin les tres quartes part de la superfície de la unitat d'actuació o del polígon d'actuació no constitueixen l'associació o no elaboren el projecte de reparcel·lació econòmica en els terminis que determinin els acords comunals, el comú ha d'efectuar d'ofici el corresponent projecte de reparcel·lació i ha de girar als propietaris l'import de la indemnització o de les despeses d'urbanització que, segons el cas, correspongui satisfer a cada un d'ells de conformitat amb el que determini el projecte de reparcel·lació econòmica aprovat, i n'ha d'exigir l'abonament, si escau, per la via executiva.
