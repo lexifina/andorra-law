@@ -1,0 +1,3 @@
+# Article 5
+Si transcorre el termini de 10 dies que preveu l'article 2 del present reglament, sense que l'interessat hagi fet ús dels mitjans de defensa que s'hi preveuen, es considera resolt l'expedient, notificada la sanció i ferm l'import.
+Transcorregut el termini anterior, l'interessat disposa del termini de tretze dies per fer efectiu l'import davant el Servei de Policia. Passat aquest termini sense que s'hagi fet efectiu l'import de la sanció es procedeix per via executiva, mitjançant tramesa al Batlle competent. En aquest cas, l'import s'incrementa amb un recàrrec del 20%, que en tot cas no pot ésser inferior a 1000 pessetes.
