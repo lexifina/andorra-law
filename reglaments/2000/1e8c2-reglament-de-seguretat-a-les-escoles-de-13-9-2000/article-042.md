@@ -1,0 +1,15 @@
+# Article 42
+Per a les sortides nacionals, l'autorització l'ha d'atorgar el director del centre a sol·licitud de l'equip docent, un cop hagi verificat les dades següents:
+1. L'adequació de la sortida al projecte d'escola.
+2. La presència obligatòria d'un ensenyant organitzador durant la sortida. Si l'ensenyant organitzador no és l'ensenyant titular de la classe o el professor de l'àrea, cal la presència dels dos durant la sortida.
+3. Que hagi estat prevista la presència mínima de dues persones
+acompanyants, una de les quals ha de ser l'ensenyant organitzador en les proporcions detallades a continuació, sense perjudici de l'article 43:
+a) un acompanyant per cada 8 alumnes de maternal o fracció,
+b) un acompanyant per cada 10 alumnes de primera ensenyança o fracció,
+c) un acompanyant per cada 15 alumnes de segona ensenyança o de nivell
+educatiu superior o fracció.
+4. Que les persones acompanyants disposin d'una assegurança de
+responsabilitat civil pròpia.
+5. La correcta notificació als pares o tutors dels alumnes i la seva autorització escrita si la sortida és facultativa.
+6. El detall de l'itinerari cobert pel grup, document del qual ha de restar una còpia al centre escolar.
+7. La conveniència del mitjà de transport utilitzat.

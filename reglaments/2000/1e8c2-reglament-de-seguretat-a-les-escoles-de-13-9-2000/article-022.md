@@ -1,0 +1,3 @@
+# Article 22
+En el cas que una entitat altra que l'escola organitzi qualsevol servei o activitat dins o fora del recinte escolar i en l'horari de la jornada escolar, aquesta entitat ha de disposar d'una autorització escrita. El centre ha de coordinar la vigilància del lliurament i de la recollida dels alumnes en els límits de l'horari lectiu amb l'entitat organitzadora que n'assumeix la responsabilitat, sense perjudici del que disposa l'article 33 del present Reglament.
+Els organitzadors d'aquests serveis o activitats han d'establir un conveni d'utilització dels serveis o espais amb el ministeri encarregat de l'educació.
