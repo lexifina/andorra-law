@@ -1,0 +1,5 @@
+# Article 8
+Se suposen integrades a la societat andorrana les persones que en el moment de sol.licitar l'adquisició de la nacionalitat es trobin en un dels supòsits següents:
+a) haver acabat l'escolarització obligatòria al Principat. El certificat previst en l'article 26.1.f) de la Llei qualificada de la nacionalitat és suficient per provar aquesta circumstància.
+b) les que acreditin disposar de la certificació, lliurada pel Servei de Formació d'Adults del Ministeri d'Educació, Joventut i Esports, d'haver assolit el nivell A de català i el nivell mitjà de coneixements d'història i d'institucions andorranes
+c) els majors de quaranta-cinc anys quan acreditin una residència efectiva al Principat durant un mínim de vint-i-cinc anys. Als efectes de l'apreciació d'aquest termini no interrompen el còmput les absències de menys de sis mesos en cap cas, ni tampoc les de menys de dos anys quan siguin degudes a motius laborals, d'estudis o d'altres raonablement justificats. La prova d'aquesta situació s'entén completa amb el certificat al qual fa referència l'article 26.1.c). de la Llei qualificada de la nacionalitat.
