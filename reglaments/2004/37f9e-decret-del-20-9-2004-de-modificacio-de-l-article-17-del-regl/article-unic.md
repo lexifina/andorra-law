@@ -1,0 +1,4 @@
+# Article únic
+L'article 17 del Reglament intern del personal col·laborador educatiu del Govern d'Andorra, del 4 d'agost del 2004, queda redactat com segueix:
+1. La retribució del personal col·laborador educatiu es fonamenta en l'estructura retributiva i la taula salarial del Cos Especial d'Ensenyament, d'acord amb la Llei de la funció pública, i s'aplica de manera proporcional a les hores treballades d'acord amb l'article 15 d'aquest Reglament.
+2. No obstant l'exposat en l'apartat anterior, el personal col·laborador educatiu que rebi un salari inferior al salari mínim establert pel Govern, percebrà un complement salarial fins a la quantia del salari mínim. Aquest complement no cotitza a la mútua, no es consolida en l'estructura retributiva i es deixa de percebre quan desapareix la condició que va motivar-ne l'atorgament.
