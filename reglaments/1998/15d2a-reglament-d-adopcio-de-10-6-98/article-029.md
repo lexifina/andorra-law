@@ -1,0 +1,3 @@
+# Article 29
+1. Aquest tipus d'adopcions requereix, a més de l'informe psicosocial conduït pel Servei d'Adopció i dictaminat favorablement per la Direcció de Serveis Socials, i de l'aute d'autorització del batlle, altres informes i documents que, en el seu conjunt, han d'informar l'estat d'origen sobre els següents aspectes referents als candidats a adoptar: identitat; capacitat jurídica i aptitud per adoptar; situació familiar; situació social i mèdica; medi social; motivació i aptitud per assumir l'adopció internacional; nombre i edat dels nens dels quals es puguin fer càrrec.
+2. Així mateix, l'estat d'origen del menor ha d'emetre un informe complet sobre el nen i sobre la seva situació familiar, mèdica i social.

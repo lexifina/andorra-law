@@ -1,0 +1,3 @@
+# Article 35
+Per al reconeixement formal dels efectes de les adopcions internacionals, els adoptants han de comunicar a la Direcció de Serveis Socials l'assignació i el lliurament del menor per part de l'autoritat competent del país d'origen, directament o mitjançant comunicació feta per l'entitat col.laboradora acreditada en el termini de quinze dies.
+L'adopció no serà eficaç a Andorra i no podrà ésser oposable a tercers fins que no sigui inscrita al Registre Civil, mitjançant còpia autèntica de la resolució que la constitueix i amb l'aportació de la certificació literal de naixement de l'infant, legalitzada i traduïda.
