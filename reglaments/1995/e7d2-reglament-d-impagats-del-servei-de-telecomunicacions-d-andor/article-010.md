@@ -1,0 +1,2 @@
+# Article 10
+El director general de l'STA pot acceptar la proposta de liquidació mitjançant un o diversos pagaments del deute contret per tot client pels conceptes recollits als articles precedents, sempre que aquesta proposta comporti la total satisfacció del deute en un termini que no excedeixi sis mesos. En aquest cas els serveis contractats amb aquest client funcionen de forma restringida fins a la liquidació de la suma que es deu.
