@@ -1,0 +1,2 @@
+# Article 14
+De cada sessió se'n aixeca una acta signada pel secretari amb el vist i plau del president de la comissió en la que hi consta, com a mínim, el lloc i data de celebració, l'hora d'inici i d'acabament, els membres assistents, els temes tractats i els acords presos, amb indicació dels vots a favor i en contra i de les abstencions. Tots els membres de la Comissió tenen dret a demanar que consti en acta una manifestació o explicació de vot, a condició que ho facin abans d'expressar-la i, si la llegeixen, que la facilitin per escrit al secretari, en el mateix acte.

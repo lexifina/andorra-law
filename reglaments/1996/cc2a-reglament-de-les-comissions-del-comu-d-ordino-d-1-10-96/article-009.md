@@ -1,0 +1,3 @@
+# Article 9
+1. Les comissions es reuneixen, amb caràcter extraordinari, tantes vegades com ho cregui convenient el seu president, i també a petició de dos qualsevol dels seus membres. En aquest cas, el president ha de cursar la convocatòria dins dels vuit dies naturals següents a la data de recepció de la petició, redactant l'ordre del dia conforme a aquesta, si bé pot afegir, al final, altres temes.
+2. Les reunions extraordinàries han de convocar-se amb una antelació mínima de tres dies. Salvat casos d'extrema urgència o impossibilitat, la convocatòria es farà per escrit i adjuntant-hi la documentació que hagi d'examinar-s'hi.
