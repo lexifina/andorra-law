@@ -1,0 +1,9 @@
+## Capítol 3. El sòl urbanitzable
+# Article 14
+Sòl urbanitzable
+1. Constitueixen el sòl urbanitzable tots els terrenys que el Pla d'ordenació i urbanisme parroquial no inclou en una unitat d'actuació de sòl urbà ni classifica com a sòl no urbanitzable. En tot cas, i d'acord amb el que disposa l'article 29 de la Llei general d'ordenació del territori i urbanisme, el Pla d'ordenació i urbanisme parroquial ha de classificar com a sòl urbanitzable els terrenys que requereixin obres d'urbanització en més del seixanta per cent de la seva superfície i que no es classifiquin com a sòl no urbanitzable.
+2. En atenció a les necessitats de creixement de cada parròquia i d'acord amb
+la facultat que li confereix l'article 79 de la Llei general d'ordenació del territori i urbanisme, el Pla d'ordenació i urbanisme parroquial pot distingir, dins del sòl urbanitzable, entre unitats d'actuació de desenvolupament immediat i unitats d'actuació de desenvolupament diferit.
+a) Dins de les unitats d'actuació de sòl urbanitzable de desenvolupament
+immediat s'hi han d'incloure els terrenys que, per la seva proximitat al perímetre urbà i a les xarxes de serveis existents, siguin més idonis des de la perspectiva de l'ús racional del territori i de l'equilibri ecològic i la sostenibilitat del creixement, per acollir els nous desenvolupaments urbans. També s'hi han d'incloure els terrenys que requereixin obres d'urbanització en més del seixanta per cent de la seva superfície, als quals fa esment l'article 29 de la Llei general d'ordenació del territori i urbanisme.
+b) Dins de les unitats d'actuació de sòl urbanitzable de desenvolupament diferit el Pla d'ordenació i urbanisme parroquial hauria d'incloure-hi els terrenys que, pel fet d'estar més allunyats dels nuclis de població i de les xarxes de serveis existents, no sigui convenient que s'incorporin de forma preferent al procés de desenvolupament urbà.
