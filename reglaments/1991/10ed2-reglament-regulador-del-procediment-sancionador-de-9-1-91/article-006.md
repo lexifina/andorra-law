@@ -1,0 +1,3 @@
+# Article 6è
+1. Constatada, pels agents de Duana, la suposada infracció administrativa, l'interessat haurà de constituir un dipòsit equivalent al valor de la pertinent sanció i al de la taxa defraudada, quan correspongui, fins que no s'hagi resolt l'expedient incoat.
+2. Quan es tracti d'infraccions per contraban, en el cas de no constituir-se el dipòsit a què es refereix l'apartat anterior, els agents de Duana retindran les mercaderies o béns, objecte del contraban, així com els mitjans de transport emprats, fins a la resolució de l'expedient i la liquidació del total pagament de la taxa defraudada i la corresponent sanció.
