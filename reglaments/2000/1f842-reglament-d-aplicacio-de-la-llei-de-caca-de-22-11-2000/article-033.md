@@ -1,0 +1,2 @@
+# Article 33
+En condicions en què la població de porcs senglars necessita unes actuacions acurades per limitar-ne el creixement i els danys causats en propietats agrícoles i ramaderes, dins un vedat temporal de caça, el Departament de Medi Ambient, a demanda del propietari o titular de l'explotació, pot autoritzar la realització de tirs nocturns per part dels Agents del Cos de Banders. El propietari o titular de l'explotació pot participar en l'operació puntual. Les peces capturades queden en propietat del Departament de Medi Ambient.

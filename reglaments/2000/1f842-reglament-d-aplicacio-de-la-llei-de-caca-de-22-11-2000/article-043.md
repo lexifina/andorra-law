@@ -1,0 +1,2 @@
+# Article 43
+Els caçadors que hagin resultat adjudicataris estan obligats a satisfer la quantitat corresponent al preu de la llicència especial de caça acompanyada de l'espècie sotmesa al pla de caça dins el termini establert pel Govern. Si aquest import no es fa efectiu, el sol·licitant perd el dret a la captura. Aquesta unitat no pot ser capturada i no pot ser acumulada a les previsions dels anys següents.

@@ -1,0 +1,8 @@
+# Article 36
+Les captures selectives són de caràcter qualitatiu. Els paràmetres a tenir en compte per determinar si un animal pot ser objecte d'un tir selectiu són:
+Estat sanitari insatisfactori
+Malformació
+Classe d'edat o sexe a limitar
+Els exemplars que poden puntuar com a trofeus, no poden ser objecte de
+captura selectiva.
+Els exemplars identificats amb distintius o equipats d'emissors no poden ser objecte de captura selectiva.
