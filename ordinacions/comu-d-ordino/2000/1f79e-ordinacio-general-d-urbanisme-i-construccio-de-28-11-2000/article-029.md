@@ -1,0 +1,5 @@
+# Article 29
+Suspensió d´obres
+1. Les obres d´urbanització, de treballs de construcció d´intal.lacions i d´edificació s´han d´executar i acabar dins del terminis previstos en la memòria del projecte. No es poden suspendre en condicions que perjudiquin el conjunt paisatgístic, que comportin perill o causin pertorbacions al trànsit, rodat o de vianants. Els serveis tècnics del Comú estableixen, per a cada cas, les condicions en què s´han de deixar les obres o treballs que, per raó justificada, s´hagin d´aturar o suspendre.
+2. S'estableix la figura de garantia bancària que, configurada per una fiança irrevocable a favor del Comú, cauciona l'acompliment de l'obra projectada. Aquesta garantia urbanística és obligatòria per a tot tipus d'obra major i el seu import és del 5% (cinc per cent) del valor total de l'obra autoritzada, amb una quantia mínima de 100.000 PTA i màxima de 10.000.000 PTA. La fiança, en
+part o en la seva totalitat, serà retornada al propietari, una vegada el Comú hagi lliurat el certificat de conformitat d'execució de les obres amb els plànols, el projecte i la memòria tècnica autoritzats.
