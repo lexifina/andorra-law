@@ -1,0 +1,3 @@
+# Article 5
+Realització de la subhasta
+El dia i hora fixats pel president de la Mesa es declararà oberta la subhasta i es procedirà a la licitació pròpiament dita. S'admetran les dites que, de manera gradual, millorin el preu de sortida fins que no se n'efectuï cap altra, i en aquest moment el president adjudicarà provisionalment el bé al millor postor davant aquest darrer satisfer en aquest moment el percentatge sobre el preu que hagi estat fixat . De totes les incidències produïdes durant la realització de la subhasta s'estendrà l'acta corresponent, que serà signada pels components de la mesa i pel millor postor.
