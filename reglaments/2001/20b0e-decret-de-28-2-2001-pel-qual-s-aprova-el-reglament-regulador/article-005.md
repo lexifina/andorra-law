@@ -1,0 +1,10 @@
+# Article 5
+Projectes
+Quan un vehicle, matriculat modifiqui les seves característiques tècniques o funcionals, que afectin o puguin afectar els xassís, els frens, els grups motopropulsors o qualsevol altre element que pugui alterar les condicions de seguretat, es considera reforma d'importància. Les reformes d'importància
+queden determinades en la instrucció tècnica corresponent.
+Quan es vulgui realitzar una reforma d'importància, cal presentar al servei competent un projecte de modificació realitzat per un enginyer competent degudament autoritzat, en el qual es justifiquin les modificacions o les reformes realitzades, i adjuntar-hi els càlculs necessaris, de manera que es pugui comprovar que les accions efectuades en el vehicle no comportin cap perill per
+al vehicle, els seus ocupants i la circulació en general.
+En qualsevol cas, l'autor del projecte n'és l'únic responsable, i és obligació seva comprovar que les mesures efectuades garanteixen la seguretat.
+El projecte ha de ser aprovat pel departament competent abans que siguin iniciades les actuacions. L'aprovació es concedeix en el mateix moment de la presentació sense perjudici de la seva eventual revisió posterior. En el supòsit que en la revisió del projecte es constatin defectes en el projecte la responsabilitat recau en l'autor del projecte.
+Altrament, els vehicles fabricats o modificats dintre del territori andorrà han de disposar del projecte corresponent aprovat pel departament competent, que pot lliurar una homologació tipus per una sèrie determinada, en funció del projecte autoritzat. En qualsevol cas, el projectista ha de fer constar en el projecte si se sol·licita l'homologació i el nombre d'unitats que conté la sèrie.
+Els projectes de reforma d'importància han de presentar-se acompanyats de l'informe de conformitat del fabricant del vehicle de la reforma que se sol·licita o alternativament, pel dictamen emès per un laboratori de vehicles acreditat o escola d'enginyers, en el qual s'assenyali que la reforma no disminueix les condicions de seguretat del vehicle.
