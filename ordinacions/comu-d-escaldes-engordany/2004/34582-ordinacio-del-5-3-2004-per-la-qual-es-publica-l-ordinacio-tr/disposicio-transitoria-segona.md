@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Els obligats tributaris que hagin obtingut una llicència urbanística de construcció d'edificis de nova planta destinats a ús propi o lloguer, en mèrits a l'Ordinació tributària anterior, i que desitgin modificar la destinació per a la venda total o parcial de l'edifici, hauran d'abonar al Comú, en el moment de retirar la nova llicència, l'import de la taxa sobre llicència de modificació d'ús, prevista a l'article 13.3.11 de la present Ordinació.
