@@ -1,0 +1,2 @@
+# Article 16
+En cas d'al·legacions o recursos que es puguin realitzar per discrepància de criteris amb l'Administració per a qualsevol dels ajuts, el ministeri responsable d'agricultura pot reunir una Comissió Tècnica formada per un representant del ministeri responsable d'agricultura, un tècnic de grau mitjà o superior en agricultura i/o ramaderia amb exercici de la professió liberal al Principat i un representant de les associacions que representin els pagesos i els Ramaders d'Andorra, a títol consultiu, per redactar un informe que no s'entendrà vinculant.
