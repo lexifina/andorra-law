@@ -1,0 +1,2 @@
+# Article 11
+Els privilegis i les immunitats s'atorguen als representants dels membres, no per al seu benefici personal, sinó per tal d'assegurar, amb independència total, l'exercici de les seves funcions pel que fa al Comitè de Ministres. En conseqüència, un membre no tan sols té el dret sinó també el deure d'aixecar la immunitat del seu representant en tots aquells casos en què, segons el seu criteri, la immunitat impedeixi que es faci justícia i quan la immunitat es pugui aixecar sense perjudicar la finalitat per a la qual s'ha atorgat.

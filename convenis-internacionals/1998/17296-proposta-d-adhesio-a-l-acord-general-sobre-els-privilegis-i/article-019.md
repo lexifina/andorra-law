@@ -1,0 +1,2 @@
+# Article 19
+Els privilegis, les immunitats i les facilitats s'atorguen als agents en interès del Consell i no per al seu benefici personal. El secretari general pot i ha d'aixecar la immunitat atorgada a un agent en tots aquells casos en què, segons el seu criteri, aquesta immunitat impedeixi l'exercici normal d'una acció de justícia i pugui ser aixecada sense que aquesta mesura perjudiqui els interessos del Consell. Respecte del secretari general i del secretari general adjunt, el Comitè de Ministres té la facultat de pronunciar l'aixecament de les immunitats.
