@@ -1,0 +1,3 @@
+# Article 17
+Personal contractat localment i que no estigui inclòs altrament en aquest Acord Al personal contractat localment per la Cort i que no estigui inclòs altrament en aquest Acord, se li concedeix immunitat judicial en relació amb les declaracions verbals o escrites i amb tots els actes que dugui a terme a títol oficial per a la Cort. Aquesta immunitat roman vigent després de cessar en l'exercici de les
+seves funcions pel que fa a les activitats dutes a terme en representació de la Cort. Durant el període en què aquestes persones estan empleades per la Cort, també se'ls concedeixen les facilitats que siguin necessàries per a l'exercici independent de les seves funcions.
