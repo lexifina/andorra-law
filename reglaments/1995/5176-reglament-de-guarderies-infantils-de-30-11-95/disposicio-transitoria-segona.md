@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Al personal que, en el moment de l'entrada en vigor d'aquest Reglament no gaudeixi de cap títol o diplomatura oficial, però que tingui una experiència mínima de tres anys de treball en una guarderia en funcionament a Andorra, se li ofereix la possibilitat de tenir una acreditació oficial mitjançant la superació dels cursos de reciclatge que organitzen conjuntament els diferents ministeris responsables d'aquesta àrea, abans de la finalització del període d'adaptació establert a la
