@@ -1,0 +1,7 @@
+# Article 35
+Extensió i reforç de la xarxa pública de distribució
+L'extensió o el reforç de la xarxa pública de distribució en vista de llurs embrancaments a nous immobles està subordinada als següents principis:
+El Comú fixarà, al principi de cada any, el volum i naturalesa dels treballs que es proposa emprendre durant el dit any per l'extensió o reforç de la xarxa pública de distribució.
+Per regla general, no es posarà cap conducció d'aigua més que en les vies que figurin al pla d'urbanització i situades a l'interior del perímetre de l'aglomeració. Quan es tractarà de prolongar o de reforçar conduccions per embrancar a un o diversos immobles, el Comú podrà exigir dels interessats una participació en
+les despeses, tenint en compte, en fixar llur import, del programa anyal de treballs, així com l'interès que presenta la conducció per l'alimentació general. La participació dels riberencs a les despeses d'instal·lació d'una conducció pública, no podrà en cap moment donar-los dret a la utilització exclusiva de la conducció d'aigua.
+Per les urbanitzacions s'haurà de construir una xarxa que anirà totalment a càrrec dels propietaris de les mateixes, la realització de la qual serà feta pel servei d'aigües. La propietat haurà de fer l'obertura i tancament de les rases d'acord amb les indicacions del servei d'aigües i aquest procedirà a la col·locació dels tubs. Finalitzats els treballs, aquesta xarxa quedarà propietat del servei d'aigües, que realitzarà els embrancaments de cada parcel·la d'acord amb les condicions generals.

@@ -1,0 +1,5 @@
+# Article 38
+Ubicació dels comptadors. Lectura de comptadors
+Els comptadors s'hauran d'instal·lar en el lloc que determini el Servei d'Aigües i que serà el més a prop possible de l'aixeta de pas exterior de l'immoble o finca. En tots els casos, el comptador haurà d'instal·lar-se dins de l'arqueta homologada que subministrarà i facturarà el servei d'aigües, segons l'annex, la qual es col·locarà de forma que tingui accés directe per efectuar les lectures i reparacions sense dificultat, i en les condicions de protecció contra les gelades, cops i demés actes que puguin malmetre la instal·lació.
+Així mateix, els comptadors d'obra o de finques rústiques hauran d'instal·lar-se en l'arqueta homologada i dins d'una caseta de protecció que es construirà a tal efecte.
+En cas d'incompliment, l'abonat serà requerit per escrit perquè observi les presents prescripcions, i el consum serà avaluat pel servei d'aigües, sense que l'abonat pugui reclamar per aquest concepte. El servei d'aigües podrà també, si ho considera oportú, tallar el subministrament d'aigua.
