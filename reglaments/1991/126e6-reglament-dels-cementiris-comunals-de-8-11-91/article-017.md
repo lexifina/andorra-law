@@ -1,0 +1,2 @@
+# Article 17
+Tot tipus de treball que es vulgui efectuar a l'interior del recinte dels cementiris comunals requerirà la prèvia i preceptiva autorització de l'Hble. Comú, amb el corresponent pagament dels drets que siguin establerts. Les obres i treballs a l'interior dels cementiris comunals queden reservades al servei comunal de cementiris, eventualment, podrà treballar-hi una empresa privada, però sempre amb la prèvia autorització del Comú de Canillo i per compte i càrrec del propietari o arrendatari.

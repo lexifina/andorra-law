@@ -1,0 +1,3 @@
+# Article 12
+Si durant el darrer any de vigència del contracte d'arrendament, l'arrendatari no prorroga la seva efectivitat, procedint al pagament del preu corresponent a un altre període de sis anys, es considerarà que renuncia a la pròrroga i per tant s'entendrà que l'arrendament queda rescindit.
+En aquest cas, el nínxol l'arrendament del qual quedi rescindit, tornarà a la lliure disposició del Comú de Canillo, gaudint aquesta corporació de la facultat de netejar-lo posant les restes a l'ossera comuna, i no podent l'arrendatari que no hagi fet ús del seu dret de pròrroga, segons el que queda establert en el present article, presentar reclamacions sota cap concepte.

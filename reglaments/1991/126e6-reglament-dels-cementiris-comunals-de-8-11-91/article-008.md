@@ -1,0 +1,2 @@
+# Article 8
+Per cedir, traspassar o alienar els nínxols o tombes o forats en propietat serà necessària la prèvia autorització del Comú de Canillo amb el pagament dels drets que es puguin establir, tenint dret preferencial el Comú; queden exceptuats d'aquesta norma els traspassos entre familiars directes (ascendents, descendents, cònjuge i germans) que serà feta a títol gratuït, no es podrà acumular més de 4 forats o 2 tombes.
