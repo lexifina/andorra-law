@@ -1,0 +1,6 @@
+# Article 3
+Tarifes dels serveis
+3.1. Les tarifes diàries, que s'adjunten com annex a aquest Reglament, les fixa i les aprova anyalment el Consell de Comú, i varien segons els serveis demanats.
+3.2. Es considera pensió completa el règim que inclou els serveis de dormitori, esmorzar, dinar i sopar. Quan hom reservi una estada en pensió completa, el primer i el darrer dia es facturen segons els àpats que es facin. Així mateix quan calgui incrementar el nombre d'àpats sol.licitats, aquests s'han de facturar com a serveis suplementaris.
+Quan s'hagi efectuat la reserva per a un nombre concret de persones, i aquest en començar l'estada sigui inferior almenys en 10 places, sense que s'hagi comunicat aquesta qüestió amb 48 hores d'antelació, caldrà liquidar la tarifa de tots els àpats corresponents al primer dia 3.3. Si cal la utilització d'algun servei de l'Hostal, el preu del qual no hagi estat inclòs en el de l'estada (lloguer de tendes de campanya, megafonia...), aquest servei suplementari s'ha de facturar d'acord amb el seu cost, segons les directrius fixades pel Departament de Cultura i Joventut del Comú.
+3.4. El pagament pels serveis utilitzats pot ser requerit en qualsevol moment abans de la marxa del grup, i s'ha de fer obligatòriament en metàl.lic.
