@@ -1,0 +1,6 @@
+# Article 10
+Declaració dels pagaments a compte de l'impost
+1. Els obligats tributaris han de presentar al ministeri encarregat de les finances una declaració dels pagaments a compte de l'impost en la qual es declari
+l'import de la quantitat a ingressar trimestralment a compte de la quota de liquidació de l'impost. La quantitat a ingressar a compte per cada trimestre és la que resulta d'aplicar el percentatge del 25 per 100 sobre la quota de liquidació de l'any natural anterior.
+2. La declaració dels pagaments a compte de l'impost i el corresponent ingrés s'han de realitzar fins als 10 dies naturals següents a l'acabament de cada trimestre i s'ha de formalitzar mitjançant el document que es presenta en
+annex.
