@@ -1,0 +1,2 @@
+# Article 7
+Sense perjudici de l'article 54 del Codi de duana i de les disposicions aplicables en matèria de venda a la duana, la persona que ha fet la declaració sumària o, quan encara no s'ha presentat aquesta declaració, les persones esmentades a l'article 42, paràgraf 2, del Codi de duana, ha de donar curs a les mesures preses per les autoritats duaneres en aplicació de l'article 51, paràgraf 1, del Codi de duana, i ha de fer-se càrrec de les despeses.

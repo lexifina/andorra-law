@@ -1,0 +1,3 @@
+# Article 39
+1. Quan es compleixen les condicions dels articles 36 i 37 del present Reglament, les mercaderies en qüestió es consideren presentades a la duana en el sentit de l'article 61 del Codi de duana, la declaració es considera acceptada i s'atorga el dret a disposar en el moment en que es compleix l'acte esmentat a l'article 38 del present Reglament.
+2. Si un control demostra que es compleix l'acte esmentat a l'article 38 del present Reglament, sense que les mercaderies introduïdes o expedides compleixin les condicions dels articles 36 i 37 del present Reglament, aquestes mercaderies es consideren o bé importades o bé exportades irregularment.

@@ -1,0 +1,2 @@
+# Article 60
+Si, quan expira el termini esmentat a l'article 58 del present Reglament, el declarant no ha lliurat el document que manca, les autoritats duaneres tenen en compte immediatament, d'acord amb els drets aplicables a les mercaderies considerades, l'import de la garantia constituïda de conformitat amb les disposicions de l'article 59, paràgraf 2, segon guió o paràgraf 3, punt a), segon guió i punt b) del present Reglament.
