@@ -1,0 +1,4 @@
+# Article 27
+Treballs d'infraestructura
+1. Amb l'excepció d'habitatges unifamiliars destinats a ús propi, no s'atorga cap llicència d'edificació fins que no hagin estat degudament executats i verificats tots els treballs d'infraestructura i de serveis previstos en el pla parcial d'urbanització aprovat i fins a l'indret afectat per l'edificació interessada.
+2. No obstant això, es pot atorgar l'autorització d'edificar condicionada a l'execució simultània dels treballs d'urbanització, sota els requisits següents: que l'indret afectat per l'edificació disposi d'accés rodat suficient, d'aigua potable, evacuació d'aigües residuals i electricitat i que el propietari o promotor es comprometi a un termini d'acabament i constitueixi una caució bancària, a favor del Comú, per import no inferior al cost total de les obres i treballs d'urbanització pendents d'execució.
