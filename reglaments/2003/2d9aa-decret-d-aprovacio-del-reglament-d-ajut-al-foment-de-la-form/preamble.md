@@ -1,0 +1,13 @@
+Decret
+d'aprovació del Reglament d'ajut al foment de la formació agrària
+Exposició de motius
+Actualment les noves tecnologies han arribat a tots els sectors i estan a l'abast de totes les empreses. El sector agrari no n'és cap excepció. La informàtica és gairebé imprescindible en la gestió correcta de les explotacions agràries, els programes de gestió decideixen des de l'agrupació per lots del bestiar fins a l'interval entre un rec i un altre. La robòtica i els automatismes aplicats a l'agricultura i la ramaderia simplifiquen la feina i les decisions tècniques de l'empresari agrari. La distribució d'aliment concentrat per al bestiar de renda d'algunes explotacions es fa de manera automatitzada. Els canvis en la
+maquinària agrícola han millorat substancialment les condicions de confort i seguretat d'aquells que les utilitzen. I el futur no ha fet més que començar. D'altra banda, el sector agrari es veu afectat per altres línies d'actuació: la conservació del patrimoni natural, la millora en la gestió dels residus agrícoles, el coneixement dels mercats agraris... Tot plegat ha fet que el context de l'empresari agrari actual hagi evolucionat ràpidament en els últims anys.
+Aquest procés comporta un augment de les inversions dins del sector. Un millor coneixement d'aquestes tecnologies facilita la presa de decisions per part dels empresaris agraris.
+La formació és, doncs, l'eina bàsica per a l'adaptació dels equips humans de
+les empreses agràries als canvis que s'esperen. A les empreses en general i
+les explotacions agràries en particular els mitjans tècnics de què disposen són tan importants com l'equip humà que els utilitza.
+Finalment, la Llei d'agricultura i ramaderia, aprovada pel Consell General el 22 de juny del 2000, recull a l'article 11: "Amb l'objectiu de fomentar la millora de la formació de l'equip humà de les explotacions agràries, el ministeri responsable de l'agricultura estableix un ajut a l'explotació agrària per a la formació de l'equip humà de l'explotació agrària".
+Aquest Reglament pretén facilitar l'accés a la formació dels equips humans de
+les explotacions agràries andorranes, alhora que estimula l'organització d'activitats de formació per part de les associacions del sector, mitjançant la concessió d'ajuts. L'organització d'activitats inclou modalitats diverses, des de cursos de formació fins viatges o sortides tècniques. Els temes als quals les accions de formació han d'estar dirigides queden definits a l'article 4 d'aquest Reglament.
+A proposta de la ministra d'Agricultura i Medi Ambient, el Govern en la sessió del 30 d'abril del 2003, aprova el Reglament següent:
