@@ -1,0 +1,2 @@
+# Article 7è
+D'acord amb el que disposa l'article 26 de la Llei de Taxes sobre el Consum, de data 30 de desembre de 1985, transcorregut el termini de dos mesos a comptar des de la data en què la sanció esdevingué ferma i definitiva, sense que aquesta s'hagi fet efectiva, es procedirà a la confiscació i posterior venda en pública subhasta dels béns retinguts, satisfent l'import de la sanció amb el producte de la rematada i retornant-se l'excedent, en el cas que l'esmentat import hagi estat totalment cobert.
