@@ -1,0 +1,8 @@
+# Article 10
+Edificacions
+Els centres d'ompliment, d'envasos mòbils, i els centres d'emmagatzematge de primera i segona categoria, hauran d'estar situats en edificis d'una sola planta, no soterrada, o en un lloc lliure perfectament delimitat, i condicionat en ambdós casos per que la carrega i descarrega es realitzi amb facilitat mitjançant mitjans manuals o mecànics.
+Tant l'edifici, com el paviment, seran de materials no combustibles, no absorbents i l'estructura dels edificis, si existeix, podrà ser de formigó o metàl.lic, amb una estabilitat al foc EF-240, tancada per murs amb un gruix mínim de 0,20 m o per una xarxa metàl.lica resistent.
+Si l'edifici disposa de murs, els tancaments perimetrals disposaran d'obertures permanents a la part baixa i alta dels mateixos, degudament repartits i, amb una superfície útil total dels forats superior a la dècima part de la superfície en planta de l'edificació. A l'efecte d'evitar l'entrada d'animals, aquestes obertures es podran protegir amb una xarxa metàl.lica, però sempre respectant la superfície útil mínima.
+Els fonaments, paviments, estructura, tancaments, així com la resta de l'edifici, es calcularà i dimensionarà per les sol.licitacions mes severes inherents en el lloc previst per la seva implantació i explotació.
+Es preveurà la fàcil sortida del personal en cas de sinistre, disposant del nombre de sortides suficients, distribuïdes de manera que per accedir-hi no s'hagi de recorre una distància superior a 8 metres.
+L'alçada mínima serà de 3,5 m Els locals es podran dividir en compartiments, però s'haurà de mantenir la distancia de seguretat interior.
