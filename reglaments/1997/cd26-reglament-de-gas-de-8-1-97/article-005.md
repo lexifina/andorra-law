@@ -1,0 +1,5 @@
+# Article 5
+Procediments cautelars
+Les instal.lacions, els equips, els materials i els aparells, així com la seva utilització i el seu funcionament han d'ajustar-se als requisits legals i als reglaments que els són d'aplicació.
+En els casos en què, mitjançant la inspecció corresponent, s'observin defectes o deficiències que impliquen un risc greu i imminent de perill per a les persones, els béns o el medi ambient, el ministre titular del departament competent pot acordar deixar fora de servei cautelarment, de manera total o parcial, la instal.lació perillosa, i manar als responsables que procedeixin a l'arranjament de les deficiències o a l'ajustament del funcionament a aquest Reglament, sense perjudici de les sancions que puguin imposar-se per la infracció comesa.
+Els tècnics i els inspectors del Govern, quan observin el risc que es defineix al punt anterior, estan facultats per ordenar de manera immediata la suspensió del servei de les instal.lacions esmentades. Aquesta suspensió ha de ser ratificada en un termini no superior a quaranta-vuit hores pel ministre titular o la persona delegada. Materials i equipaments
