@@ -1,0 +1,2 @@
+# Disposició transitòria
+A les persones que a l'entrada en vigor del present Reglament estiguin gaudint d'un permís administratiu, els són aplicables les condicions més favorables fins al venciment d'aquest permís.
