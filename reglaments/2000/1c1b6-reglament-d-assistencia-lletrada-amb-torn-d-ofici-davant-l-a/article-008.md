@@ -1,0 +1,2 @@
+# Article 8
+Qui utilitza el servei d'assistència lletrada per torn d'ofici ha de pagar l'import que es fixi per aquest servei, sempre que els fets condueixin a un procediment judicial que acabi amb una condemna a pagar les costes, de les quals forma part l'assistència lletrada. En cas contrari, com també per a aquelles persones a qui s'atorgui el benefici de justícia gratuïta, el cost del servei és a càrrec del pressupost general de l'Estat.
