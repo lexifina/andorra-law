@@ -1,0 +1,3 @@
+# Disposició addicional primera
+Als efectes del que estableix l'apartat 3 de la disposició transitòria primera de la Llei dels agents i gestors immobiliaris, es reconeix l'aptitud necessària per a l'exercici de la professió d'agent i gestor immobiliari a les persones que en el moment de l'entrada en vigor de la Llei disposaven d'apoderaments atorgats
+davant de notari inscrits al Registre de Societats, i a les persones que en el moment de l'entrada en vigor de la Llei constaven inscrites en el Registre de Societats amb els càrrecs de president, conseller delegat, administrador únic i qualsevol altre que segons l'article 9.2 del Reglament de societats mercantils, de 19 de maig de 1983, comporti atribució general de facultats de representació de la societat.
