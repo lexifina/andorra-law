@@ -1,0 +1,2 @@
+# Article 26
+El responsable del centre sanitari, segons l'article 5, que origini les deixalles ha de vetllar pel compliment de les disposicions d'aquest Reglament, ha d'informar el personal del centre dels efectes perjudicials que poden derivar-se de les deixalles i de les mesures aplicables per impedir-los, i a la vegada ha de prendre les iniciatives oportunes per aconseguir la manipulació correcta de les deixalles sanitàries originades.
