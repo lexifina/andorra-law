@@ -1,0 +1,4 @@
+# Article 49
+1) L'import de les sancions per infraccions a les lleis tributàries s'ingressarà al tresor públic i es comptabilitzarà en el pressupost de l'Administració General.
+2) Això no obstant, amb càrrec al Pressupost de despeses de l'Administració General, es pagaran premis als denunciants i incentius als funcionaris del Servei de Duana.
+La quantitat cobrada serà dividida en tres parts iguals: Una correspondrà al M.I. Govern, la segona en concepte de premi al denunciant, si existeix, i la tercera, al Servei de la Duana. En el supòsit de no existir denunciant la part a ell reservada s'acumularà a la part que percebrà el mateix Servei de Duana. Les despeses judicials o tècniques que comporti la instrucció i resolució de qualsevulla infracció correran a càrrec del M.I. Govern en la seva totalitat.

@@ -1,0 +1,3 @@
+# Article 17
+a) Els Agents de Duana tindran com a funció pròpia la comprovació i verificació directa de les mercaderies a l'entrada i a la sortida del territori nacional a fi que s'ajustin realment a allò que s'ha declarat. Han de comunicar al seu superior immediat les infraccions descobertes i completar els formularis de declaració, limitant-se a transcriure les dades que l'importador o declarant li hagi facilitat.
+b) En general, han de complir les ordres immediates dels superiors, i també col.laborar, amb tots els mitjans que tinguin al seu abast, en la repressió de les infraccions previstes en les lleis, reglaments i altres disposicions legals en matèria duanera i tributària.

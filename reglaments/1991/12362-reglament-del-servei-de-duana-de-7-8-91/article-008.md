@@ -1,0 +1,5 @@
+## Secció III. Funcions i competències
+# Article 8
+El Director és el responsable general del servei de Duana i en supervisarà, gestionarà i controlarà l'organització. Elaborarà els textos, les normes i els reglaments aplicables en funció de la política duanera del Govern. El Director despatxarà regularment amb el M.I. Conseller de Finances a fi de tramitar els assumptes referents a Duana i informar de les actuacions dels funcionaris adscrits al Servei.
+El Director proposarà, si ho creu oportú, al M.I. Conseller de Finances la promoció que consideri més idònia i raonada per cobrir les places vacants o de nova creació. En el cas de fer-se concurs o oposició, el Director proposarà al M.I. Conseller de Finances els requisits d'admissió, matèries de les proves i criteris de qualificació. A la vista dels resultats, el Govern, a proposta del M.I. Conseller de Finances, efectuarà el nomenament o declararà deserta la plaça.
+Durant el primer trimestre de l'any el Director redactarà per la seva presentació al Govern una memòria del funcionament de la Duana referent a l'any anterior.

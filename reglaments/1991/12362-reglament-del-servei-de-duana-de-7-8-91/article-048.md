@@ -1,0 +1,2 @@
+# Article 48
+Els havers dels funcionaris de Duana es fixaran d'acord amb el Reglament General de Funcionaris i disposicions complementàries. Així mateix, tindran dret a percebre les mateixes prestacions i gaudiran del mateix sistema de vacances que la resta de funcionaris. Els serveis efectuats durant els dies corresponents al calendari festiu de l'Administració seran addicionalment remunerats amb el 70 per 100 de l'haver ordinari corresponent a aquells dies.

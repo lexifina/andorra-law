@@ -1,0 +1,2 @@
+# Article 13
+Les funcions pròpies de l'inspector del Servei Extern són totes aquelles que li designi el Director. Especialment, li correspon vetllar perquè es compleixin les normes de disciplina d'aquest reglament, la correcta aplicació de normatives i reglaments de Duana, la coordinació dels oficials i de les operacions de repressió del frau. Alhora, li correspon atendre els suggeriments, les demandes i els problemes dels oficials, dels agents de duana i dels agents administratius.
