@@ -1,0 +1,6 @@
+# Article 11
+Separació de les fonts d'energia elèctrica
+11.1. Les parts de les obres o instal·lacions sobre les quals s'han d'efectuar treballs fora tensió han de poder ser separats de les fonts d'energia elèctrica. Aquesta separació ha de poder realitzar-se sobre tots els conductors actius. Si es tracta d'obres o instal·lacions de mitjana o alta tensió (MT o AT), aquesta separació ha de ser plenament aparent.
+11.2. Quan el respecte de la prescripció del paràgraf anterior està assegurat
+per la instal·lació d'un aparell de maniobra, aquest aparell ha de poder estar bloquejat en posició d'obertura per mitjà d'un dispositiu apropiat. Aquest dispositiu no s'exigeix per als aparells de baixa tensió (BT) instal·lats en locals d'accés reservat als electricistes i que estan guardats o tancats amb clau o en caixes l'obertura de les quals requereix la utilització d'una eina.
+11.3. Les instal·lacions dels usuaris han de poder ésser separades de la xarxa per un dispositiu de seccionament que pot ser apte pel funcionament sense càrrega. Si els usuaris estan alimentats en mitjana o alta tensió (MT o AT), aquest dispositiu ha de poder estar bloquejat en posició d'obertura per mitjà d'un dispositiu apropiat.
