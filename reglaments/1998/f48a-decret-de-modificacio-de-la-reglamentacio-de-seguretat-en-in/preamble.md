@@ -1,0 +1,7 @@
+Decret
+de modificació de la "Reglamentació de seguretat en instal.lacions i pistes d'esquí" aprovada pel Consell General el dia 8 de febrer de 1979
+Vista la "Reglamentació de seguretat en instal.lacions i pistes d'esquí" aprovada pel Consell General en la sessió de data 8 de febrer de 1979, modificada pel "Decret relatiu a mesures de seguretat en instal.lacions de transport per cable" aprovat pel Govern el dia 8 de juliol de 1987, i en especial els reglaments teleesquís: Reglament d'explotació particular i consignes pel personal i telecadires de dues places amb pinça fixa: Reglament d'explotació particular i consignes pel personal.
+Atesa la conveniència de modificar i completar algunes disposicions de les esmentades reglamentació perquè puguin ser d'aplicació durant la present temporada d'hivern.
+El Govern, fent ús de les facultats reglamentàries que té atribuïdes i en execució de l'acord pres el dia 30 de desembre de 1997, afegeix al Reglament d'explotació particular i consignes pel personal (teleesquís), un nou article en el capítol segon, amb el número 5 bis, i modifica el paràgraf 4 de l'article 4 del capítol segon del Reglament d'explotació particular i consignes pel personal (telecadires de dues places amb pinça fixa), de la forma següent:
+Primer
+S'afegeix un nou article, amb el número 5 bis, al capítol segon del Reglament d'explotació particular i consignes pel personal (teleesquís) de la "Reglamentació de seguretat en instal.lacions i pistes d'esquí" esmentada, amb el contingut següent:
