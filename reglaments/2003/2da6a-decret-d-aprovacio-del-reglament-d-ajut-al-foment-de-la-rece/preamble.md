@@ -1,0 +1,16 @@
+Decret
+d'aprovació del Reglament d'ajut al foment de la recerca i del desenvolupament agrari
+Exposició de motius
+L'agricultura i la ramaderia de muntanya tenen una sèrie de limitacions que no els permeten competir amb les produccions procedents del mercat
+internacional. Si el sector agrari andorrà no reacciona davant d'aquesta realitat anirà quedant relegat a una funció social de gestió i manteniment de l'entorn natural i fràgilment dependent de les ajudes econòmiques per a la seva supervivència. La millor garantia de futur és la competitivitat intrínseca, que cerca els valors o potencialitats diferencials del nostre medi i del nostre entorn socioeconòmic. És a dir, cal diversificar la producció agrària i anar progressivament cap a l'obtenció de productes amb un valor afegit elevat, i si
+és possible, que requereixin condicions específiques pròpies i exclusives de les zones de muntanya.
+La investigació resulta, doncs, imprescindible per al desenvolupament de l'agricultura i la ramaderia modernes. La recerca permet trobar noves
+tècniques, estudiar la viabilitat de la implantació de nous conreus i aplicar noves tecnologies tant en la producció com en la transformació i
+comercialització de productes agropecuaris.
+Si bé la recerca agrària està molt desenvolupada en els països que ens
+envolten, cal fer palès que els estudis disponibles són vàlids per a medis molt concrets, donada la gran quantitat de variables que hi intervenen. En aquest sentit, Andorra té tota una sèrie de condicionants orogràfics, edàfics, climàtics i fins hi tot socioeconòmics que fan necessària la validació i l'adaptació dels resultats obtinguts en àmbits similars a la nostra realitat particular. Les zones de muntanya necessiten uns plans de recerca específics, que respectin l'entorn per al qual estan destinats i que facin que l'activitat agrària sigui econòmicament viable comptabilitzant l'espai ocupat amb les altres activitats econòmiques, i en particular amb el turisme.
+L'experimentació en agricultura i ramaderia té un cost elevat. La recerca i l'experimentació han de precedir sempre la innovació; i quan aquesta no és assumible pels particulars, l'Administració ha de promoure-la, divulgar-la i, si escau, finançar-la.
+La Llei d'agricultura i ramaderia estableix en l'article 12 un ajut a la recerca i el desenvolupament en el sector agrari amb l'objectiu de fomentar pràctiques agràries que siguin respectuoses amb el medi natural i les tradicionals d'alta muntanya. Fer compatible aquestes tècniques amb les més innovadores
+contribueix de manera notable al desenvolupament sostenible de l'agricultura. Aquest Reglament es redacta amb l'objectiu d'establir tant el procediment administratiu per atorgar els ajuts públics destinats a la recerca i el desenvolupament agraris com per posar a disposició de la societat andorrana
+una eina que permeti fomentar els plans de recerca i estudis dins del sector agrari andorrà, minimitzant els riscos de la modernització necessària de les explotacions i especialment aquells derivats de la implantació d'estratègies innovadores per diversificar el sector agrari mitjançant l'obtenció de productes amb més valor afegit.
+A proposta de la ministra d'Agricultura i Medi Ambient, el Govern en la sessió del 30 d'abril del 2003, aprova el Reglament següent:
