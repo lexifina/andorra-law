@@ -1,0 +1,3 @@
+# Article 2
+Aquells establiments que no reuneixin els requisits mínims per a la classificació d'una estrella no poden utilitzar la denominació de càmping i es denominaran "zona d'acampada". S'entén per zona d'acampada aquells establiments que no compleixen les característiques i tipologia dels serveis i dels nivells exigits pels càmpings i s'han d'adaptar, per tant, a les característiques de la zona d'acampada que es descriuen en l'annex I del present Reglament. En cas de
+no complir els mínims establerts a aquest annex I, l'establiment haurà de procedir al tancament de les seves instal·lacions.
