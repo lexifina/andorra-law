@@ -1,0 +1,2 @@
+# Disposició addicional primera
+De conformitat amb el que preveu el segon paràgraf de l'article 5 de la Llei, es delega la signatura pel que fa a la concessió o denegació de sol.licituds inicials, de refús de renovació i d'anul.lació d'autoritzacions de residència passiva, al ministre encarregat d'Interior, i pel que fa a la renovació d'autoritzacions de residència passiva, al director de la Policia.
