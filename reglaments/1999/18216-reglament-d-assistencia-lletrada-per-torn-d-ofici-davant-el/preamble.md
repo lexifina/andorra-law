@@ -1,0 +1,4 @@
+Reglament
+d'assistència lletrada per torn d'ofici davant el Servei de Policia
+Exposició de motius
+L'article 24 del Codi de procediment penal publicat el dia 7 de gener de 1999 garanteix a tota persona sospitosa d'haver comès un delicte que presti declaració davant del Servei de Policia el dret a designar advocat i a sol.licitar-ne l'assistència al cap de 24 hores de la seva detenció, o bé que l'assisteixi d'ofici, llevat de renúncia expressa, l'advocat de guàrdia. L'article 25 del mateix cos normatiu regula de manera general el procediment i la forma en què es procedeix a l'assistència lletrada davant el Servei de Policia. Correspon al Govern, tal com estableix la Disposició transitòria primera del Codi processal, desenvolupar, per via reglamentària, l'assistència lletrada per torn d'ofici, després de consulta al Col.legi d'Advocats i al Consell Superior de la Justícia.

@@ -1,0 +1,4 @@
+# Article 7
+Qualsevol modificació o substitució del torn establert pel Col.legi d'Advocats que desitgin efectuar els advocats entre ells ha de ser comunicada immediatament, per escrit, i si és possible amb una antelació mínima de 72 hores, al degà del Col.legi d'Advocats, que n'ha d'informar tot seguit el Servei de Policia també per escrit.
+El Servei de Policia porta un registre diari d'assistències lletrades d'ofici, on s'esmenta la identitat de l'advocat d'ofici per a cada dia de l'any i del seu suplent o suplents, així com el nombre d'assistències que cada advocat ha realitzat. En acabar l'assistència diària, si hi ha intervingut, l'advocat signa l'esmentat registre.
+El Servei de Policia lliura una còpia mensual del registre al ministre d'Interior i aquest darrer l'adreça al degà del Col.legi d'Advocats.
