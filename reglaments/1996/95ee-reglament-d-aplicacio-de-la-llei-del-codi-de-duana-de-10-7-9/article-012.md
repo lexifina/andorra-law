@@ -1,0 +1,5 @@
+# Article 12
+1. L'autorització es fa efectiva el dia del seu lliurament o en una data posterior, si així ho disposa. Tanmateix, quan en casos excepcionals les autoritats duaneres han comunicat al demandant d'un dipòsit privat el seu acord per lliurar l'autorització, per una via escrita altra que la utilització del formulari esmentat a l'annex núm. 1, aquesta es fa efectiva a partir de la data de la seva comunicació. S'adjunta una còpia d'aquesta comunicació a l'autorització i en forma part integrant.
+2. Sense perjudici de les regles sobre l'anul.lació, la revocació i les modificacions, l'autorització té una durada il.limitada.
+3. L'autorització indica principalment el despatx de duana competent per al control del dipòsit duaner. Indica, si escau, que les mercaderies que presenten un perill, que són susceptibles d'alterar les altres mercaderies o que necessiten, per d'altres motius, instal.lacions particulars, s'han de posar en locals especialment equipats per rebre-les.
+Si es tracta d'un dipòsit privat, també indica les categories de les mercaderies admissibles en aquest dipòsit.

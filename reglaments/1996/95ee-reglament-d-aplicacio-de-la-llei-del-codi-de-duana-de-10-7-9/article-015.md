@@ -1,0 +1,6 @@
+## Secció segona. Registre de mercaderies.
+# Article 15
+1. En els dipòsits dels tipus A, C, D i E, el dipositari ha de portar un registre de mercaderies d'acord amb el que disposa l'article 106 de la Llei del Codi de duana. Aquest registre de mercaderies ha d'estar a la disposició del despatx de control.
+2. En un dipòsit del tipus B, el despatx de control conserva les declaracions de posada utilitzades per a la posada sota el règim a fi de dur a terme el tancament del règim de dipòsit duaner.
+En cas que les mercaderies a les quals fa referència la declaració no hagi rebut una destinació duanera quan expirin els terminis previstos a la Llei del Codi de duana, el despatx de control demana que una d'aquestes destinacions s'atribueixi a aquestes mercaderies o que la declaració o el document inicial de posada sota el règim de les mercaderies se substitueixi per una nova declaració que reprengui tots els elements de la declaració o del document precedents.
+3. En un dipòsit del tipus F, els registres duaners determinen tots els elements enumerats a l'article 106 de la Llei del Codi de duana. Aquests registres substitueixen el registre de mercaderies esmentat a l'article 106 de la Llei del Codi de duana.

@@ -1,0 +1,3 @@
+# Article 8
+1. En cas d'acceptació, l'autorització es comunica al demandant. Aquesta autorització, datada i signada té validesa per cobrir una o diverses posades sota el règim.
+2. Per derogació del paràgraf primer, quan es tracta d'una renovació o d'una modificació d'una autorització ja lliurada, la demanda de la qual s'ha presentat, en aplicació de l'article 6 paràgraf 3 de les presents disposicions d'aplicació, les autoritats duaneres poden, cas per cas, o bé indicar en una decisió els elements que s'han de modificar fent referència a l'autorització que es modifica, o bé lliurar una autorització nova.
