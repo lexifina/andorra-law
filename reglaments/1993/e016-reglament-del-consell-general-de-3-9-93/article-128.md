@@ -1,0 +1,3 @@
+# Article 128
+1. El debat de la qüestió de confiança s'iniciarà amb una exposició del Cap de Govern sense límit de temps, acabada la qual el Síndic General podrà acordar la suspensió de la sessió per un termini no superior a les vint-i-quatre hores. El debat seguirà amb la intervenció dels Grups Parlamentaris, per un temps de quinze minuts. El Síndic General concedirà la paraula als Consellers Generals no adscrits que ho sol.licitin per un màxim de cinc minuts.
+2. Un cop finalitzat el debat, se sotmetrà a votació la qüestió de confiança. La votació ha d'ésser pública i oral per crida. La confiança s'entendrà atorgada quan obtingui la majoria simple.

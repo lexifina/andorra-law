@@ -1,0 +1,3 @@
+# Article 126
+1. El debat de la moció s'iniciarà amb la seva defensa per part d'un dels signataris en una exposició de trenta minuts, a la qual li seguirà una intervenció del Cap de Govern també de trenta minuts. El Síndic General podrà suspendre la sessió per un termini no superior a les vint-i-quatre hores abans de donar pas a les intervencions dels Grups Parlamentaris, que no podran excedir de quinze minuts. El Síndic General concedirà la paraula als Consellers Generals no adscrits que ho sol.licitin per un màxim de cinc minuts.
+2. Finalitzat el debat, es procedirà a la votació, que serà pública i oral per crida. Per tal que la moció de censura prosperi cal el vot favorable de la majoria absoluta del Consell General.

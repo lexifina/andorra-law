@@ -1,0 +1,4 @@
+# Article 54
+1. De totes les sessions del Ple i de les Comissions del Consell General se n'aixecarà una acta que contindrà una relació succinta de les matèries debatudes, de les persones que hi han intervingut, de les incidències esdevingudes i dels acords adoptats.
+2. Les actes seran signades pel Síndic General i un dels Secretaris de la Sindicatura o, en el seu cas, pel President i el Vice-president corresponent, per ésser dipositades en el Consell General i trameses als Consellers Generals. Si en els vuit dies posteriors al dipòsit no existís cap reclamació escrita, l'acta es donarà per aprovada. En cas de reclamació escrita, decidirà la Sindicatura que podrà sotmetre la decisió final a la primera sessió ordinària del Ple o de la Comissió.
+3. Quan una sessió hagi estat secreta, es realitzarà una única acta que serà custodiada pel Síndic General. Per a la seva aprovació se seguirà el mateix procediment de l'apartat anterior.

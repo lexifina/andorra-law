@@ -1,0 +1,4 @@
+# Article 122
+1. La sessió s'iniciarà amb la lectura per un Secretari dels candidats proclamats i dels Consellers Generals que els presenten.
+2. A continuació, cada candidat presentarà, de manera successiva, el seu programa sense límit de temps. Les intervencions seran ordenades segons el nombre de Consellers Generals que el presentin, de major a menor. En cas d'igual nombre, s'ordenaran segons el moment de presentació de la candidatura. Un cop hauran finalitzat les presentacions dels candidats, els Grups Parlamentaris intervindran, per ordre de menor a major nombre de Consellers Generals, durant trenta minuts. A continuació, podran intervenir els Consellers Generals no adscrits per un temps màxim de cinc minuts cadascun.
+3. Els candidats, si ho sol.liciten, podran intervenir novament durant quinze minuts i, en aquest cas, s'obrirà un nou torn de deu minuts per a cada Grup Parlamentari.

@@ -1,0 +1,3 @@
+# Article 25
+1. Els Consellers Generals que en el termini establert no hagin quedat integrats en cap Grup Parlamentari poden incorporar-se a un d'ells, prèvia acceptació del seu President, durant els sis primers dies de cada període de sessions, amb igualtat de drets i deures que els Consellers Generals que l'haguessin constituït.
+2. Els Consellers Generals que no es trobin incorporats a cap Grup Parlamentari són Consellers Generals no adscrits. Quan hi hagi més de dos Consellers Generals que no estiguessin incorporats a un Grup Parlamentari, tots els qui es trobin en la mateixa situació quedaran incorporats a un Grup Mixt. La participació del Grup Mixt en les activitats del Consell General és anàloga a la dels altres Grups Parlamentaris.

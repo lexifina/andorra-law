@@ -1,0 +1,4 @@
+## Secció cinquena. De la reforma constitucional
+# Article 115
+1. Els Coprínceps de forma conjunta, o una tercera part dels membres del Consell General podran presentar propostes de reforma constitucional. Aquestes s'adreçaran per escrit a la Sindicatura i, un cop admeses, es tramitaran com a proposicions de llei pel procediment comú.
+2. Si el Consell General prengués en consideració la proposició, es constituirà una Comissió especial, de la qual en formaran part, en tot cas, els Presidents de Grup Parlamentari, per elaborar l'informe que es debatrà en el Ple. Finit el debat i la votació de les esmenes, dels vots particulars i del text de l'informe, el Síndic General anunciarà amb antelació la votació sobre el conjunt de la reforma que serà pública i oral per crida. Es considerarà aprovada la reforma pel Consell General si obté el vot favorable de les dues terceres parts dels membres de la Cambra.

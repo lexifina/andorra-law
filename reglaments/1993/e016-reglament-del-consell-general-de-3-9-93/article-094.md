@@ -1,0 +1,2 @@
+# Article 94
+En el cas que s'haguessin presentat esmenes a la totalitat, el Síndic General les inclourà en l'ordre del dia de la primera sessió plenària. El debat serà de totalitat i es desenvoluparà d'acord amb allò que estableix aquest Reglament. Un cop finalitzat, el Síndic General sotmetrà a votació les esmenes a la totalitat presentades, començant per aquelles que proposin la devolució al Govern.

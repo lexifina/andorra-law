@@ -1,0 +1,3 @@
+# Article 124
+1. En cas que cap dels candidats hagués obtingut la majoria absoluta, el Síndic General fixarà la data per celebrar una segona votació, que haurà de tenir lloc dins dels set dies següents. A aquest efecte, proclamarà com a candidats els dos que hagin obtingut els millors resultats en la primera votació.
+2. Els dos candidats proclamats presentaran el seu programa davant el Ple sense límit de temps. A continuació, els Grups Parlamentaris fixaran la seva posició durant quinze minuts. Finalitzat el debat, es procedirà a la votació, que serà pública i oral per crida. El candidat que obtingui més vots serà proclamat Cap de Govern. El Síndic General comunicarà als Coprínceps el nom del candidat elegit.
