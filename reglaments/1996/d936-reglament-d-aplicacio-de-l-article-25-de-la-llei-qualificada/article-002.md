@@ -1,0 +1,2 @@
+# Article 2
+La persona que conservi altra o altres nacionalitats diferents de l'andorrana, en el termini màxim de cinc anys a partir de la publicació de la Llei, haurà de provar fefaentment la pèrdua d'aquesta. El mitjà provatori habitual consisteix en l'aportació de sentència judicial ferma o de certificació original o còpia autenticada del Registre Civil, o d'altre organisme que exerceixi les mateixes funcions, acreditant la pèrdua de la nacionalitat.
