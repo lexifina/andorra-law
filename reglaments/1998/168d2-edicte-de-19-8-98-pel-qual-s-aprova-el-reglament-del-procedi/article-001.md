@@ -1,0 +1,2 @@
+# Article 1
+El present reglament regula el procediment aplicable a les sancions per infracció de les normes d'estacionament i circulació del Comú d'Encamp.
