@@ -1,0 +1,2 @@
+# Article 83
+Un cop incoat el procediment i com a mesura de caràcter cautelar, l'autoritat sanitària competent, en cas de risc per a la salut pública, pot acordar la immobilització d'aliments, de begudes, d'aigües i altres productes alimentaris, així com ordenar el comís dels productes contaminats o nocius, a més de qualsevol altra mesura que estimi escaient per tal d'assegurar l'eficàcia de la resolució que pugui recaure, sempre que hi hagi elements de judici suficients.

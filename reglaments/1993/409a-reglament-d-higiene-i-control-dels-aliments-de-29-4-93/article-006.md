@@ -1,0 +1,2 @@
+# Article 6
+Té la consideració d'alterat aquell aliment que durant la seva obtenció, preparació, manipulació, transport, emmagatzematge o tinença, i per causes no provocades deliberadament, hagi sofert variacions en les seves característiques organolèptiques, en la composició química o en el valor nutritiu, en què l'aptitud per a l'alimentació hagi quedat disminuïda, encara que es mantingui innocu.
