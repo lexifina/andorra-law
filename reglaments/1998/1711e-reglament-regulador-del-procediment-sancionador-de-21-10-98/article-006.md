@@ -1,0 +1,6 @@
+## Títol II. Disposicions especials en matèria duanera L'expedient administratiu derivat d'infraccions en matèria duanera ha d'incloure en la seva instrucció les especificacions següents:
+# Article 6
+Retenció
+1. Constatada, pels agents de Duana, la suposada infracció administrativa, i sense perjudici de les disposicions previstes en matèria de contraban, la persona interessada ha de constituir un dipòsit equivalent al valor de la pertinent sanció i als drets i/o imposicions eludides, quan correspongui, fins que no s'hagi resolt l'expedient incoat.
+2. D'acord amb el que disposa l'article 16 de la Llei contra el frau en matèria duanera, de data 11 d'abril de 1996, i sense perjudici de les disposicions previstes en matèria de contraban, en el cas d'una infracció flagrant i de no fer-se efectiu l'import de la sanció, els agents de Duana retenen la mercaderia objecte de frau així com el mitjà de transport emprat fins que es dugui a terme el pagament efectiu de la sanció.
+3. Dins l'àmbit d'un control duaner posterior a la importació i/o l'exportació, i sense perjudici de les disposicions previstes en matèria de contraban, en cas de no fer-se efectiva la sanció, els agents de Duana retenen la mercaderia objecte de frau per un valor igual a l'import de la sanció fins al seu pagament efectiu.
