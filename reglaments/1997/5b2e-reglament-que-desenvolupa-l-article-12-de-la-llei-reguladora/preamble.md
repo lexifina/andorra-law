@@ -1,0 +1,6 @@
+Reglament
+que desenvolupa l'article 12 de la Llei reguladora de la formació professional mitjançant l'aprenentatge a l'empresa
+Preàmbul
+Vista la Llei reguladora de la formació professional mitjançant l'aprenentatge a l'empresa, de data 11 de juliol de 1996 i, en particular, l'article 12, en el què es preveu que, excepcionalment, el Govern pot determinar per via reglamentària i segons la natura de l'aprenentatge, les derogacions parcials a la normativa a què es refereixen els apartats anteriors del present article, quan, segons el seu parer, siguin aconsellables. Vista la demanda de derogació parcial de l'article 12 de l'esmentada Llei, de data 7 de gener de 1997, presentada per la Comissió de formació de la Cambra de Comerç, Indústria i Serveis, a demanda d'alguns dels hotels que participen en el programa de formació d'aprenents.
+Atesa la voluntat del Govern de respondre a les necessitats d'aquest sector i amb la finalitat que l'aprenent pugui conèixer el desenvolupament global de tots els serveis de l'empresa i, alhora, se senti progressivament més integrat dins del col.lectiu de treballadors.
+A proposta de la Comissió Nacional de Formació Professional i en execució de l'acord de Govern de data 19 de febrer de 1997, s'aprova el Reglament que desenvolupa l'article 12 de la Llei reguladora de la formació professional mitjançant l'aprenentatge a l'empresa.
