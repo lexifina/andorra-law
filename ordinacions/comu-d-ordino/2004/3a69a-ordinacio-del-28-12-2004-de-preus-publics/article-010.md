@@ -1,0 +1,26 @@
+## Capítol II. Classificació dels preus públics
+# Article 10
+Tipologia de preus públics
+El Comú d'Ordino estableix els preus públics, per raó dels fets generadors següents:
+A) Per la utilització privativa o aprofitament especial degudament autoritzat del subsòl, sòl o vol d'un bé de domini públic comunal:
+1. Instal·lació de rètols
+2. Instal·lació temporal de grues, bastides, altra maquinària o elements, contenidors i tanques d'obres
+3. Instal·lació de reserves d'estacionament o de guals
+4. Aparcament a espais públics senyalitzats com a zones blaves
+5. Instal·lació temporal de terrasses i expositors comercials
+6. Extracció de pedra
+7. Subministrament d'aigua, de comptadors i de serveis de lampisteria
+8. Concessions per a la utilització d'un lloc d'enterrament als cementiris de la parròquia
+9. Utilització del servei d'abocador
+B) Per la prestació de serveis:
+1. Escola Bressol
+2. Aparcaments comunals
+3. Activitats del Centre d'Interpretació de la Natura Vall d'Ordino
+4. Utilització d'espais i la realització d'activitats que ofereix el Centre Esportiu 5. Activitats del departament de cultura
+6. Activitats del departament de turisme
+7. Lloguer d'espais
+8. Venda de contenidors
+9. Rètol d'autorització d'obra
+C) Per la prestació de serveis administratius:
+1. Venda de publicacions i altres elements
+2. Venda de fotocòpies i servei d'impressió informàtica
