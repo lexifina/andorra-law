@@ -1,0 +1,2 @@
+# Article 9
+L'elecció dels dos llevadors i un secretari es fa en el Consell de Passament de Comptes després de la presentació de candidatures. Les candidatures es poden presentar a la Casa del Quart des de la data de convocatòria del Consell del Passament de Comptes fins a la data de la seva celebració. En cas que dins d'aquest termini no s'hagi presentat cap candidatura, el Quart formularà una proposta de candidatura al Consell de Passament de Comptes.
