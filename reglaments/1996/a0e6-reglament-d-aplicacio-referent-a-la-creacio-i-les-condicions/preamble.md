@@ -1,0 +1,3 @@
+Reglament
+d'aplicació referent a la creació i les condicions d'exercici de l'activitat d'agent de duanes
+D'acord amb el que disposa l'article 5 de la Llei del Codi de duana referent al dret de representació davant les autoritats duaneres per realitzar actes i formalitats de duana, i en particular el que preveu el punt b) del paràgraf segon de l'esmentat article 5, el Govern, amb la voluntat de regular l'estatus d'Agent de duanes, així com els seus drets i els seus deures envers l'Administració de Duana, acorda aprovar el Reglament d'aplicació següent referent a la creació i les condicions d'exercici de l'activitat d'Agent de duanes al Principat d'Andorra
