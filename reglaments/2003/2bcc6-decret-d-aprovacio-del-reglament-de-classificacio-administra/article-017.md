@@ -1,0 +1,17 @@
+# Article 17
+Atorgament de la classificació sense acreditació d'experiència
+1. D'acord amb el que estableix l'article 56 de la Llei de contractació pública, un contractista d'obres pot assolir la classificació en un subgrup determinat sense necessitat d'haver executat obres específiques del subgrup durant els darrers cinc anys, en cas que disposi del personal tècnic qualificat i experimentat amb una antiguitat mínima d'un any a l'empresa del contractista, de maquinària i d'equips d'aplicació especial al tipus d'obra a què el subgrup es refereix i de recursos financers suficients.
+La maquinària i els equips d'aplicació especial de què ha de disposar el contractista per assolir un subgrup determinat figuren especificats a l'annex 10. El contractista ha d'acreditar documentalment si disposa de la maquinària en propietat, lloguer o altre, d'acord amb el que estableix l'article 12.
+2. Igualment, per assolir la classificació en un subgrup determinat sense haver executat obres pròpies d'aquest subgrup el sol·licitant ha de tenir contractat, amb una antiguitat mínima d'un any a l'empresa, el personal següent:
+a) Com a mínim un tècnic universitari de grau superior o mitjà amb experiència superior a cinc anys en l'àmbit de la construcció com a cap d'obra i, a més,
+amb experiència com a cap d'obra de tres obres o més pròpies del subgrup.
+b) Com a mínim un encarregat amb experiència superior a cinc anys en l'àmbit
+de la construcció com a encarregat (i haver estat l'encarregat de tres obres o més pròpies del subgrup).
+3. L'experiència del personal s'acredita mitjançant certificacions emeses per la direcció facultativa de les obres executades, amb la menció que els treballs han estat executats satisfactòriament, des del punt de vista de la qualitat de l'obra.
+4. Als contractistes classificats en un subgrup en les condicions establertes en el present article els correspon la categoria mínima.
+5. La capacitat financera de l'empresa s'acreditarà atenent-se al que estableix l'article 10. En aquest cas la MA, MC, i el MAMC fan referència al darrer any.
+6. Per al cas dels subgrups A.1 i A.2 el contractista ha d'acreditar fefaentment que disposa dels permisos preceptius per a la manipulació d'explosius, emesos pel Departament d'Indústria i Transport en vigència.
+7. Per als contractistes de subministraments en què no tingui aplicació directa la fórmula de l'apartat 4 de l'article 14, per no haver realitzat treballs durant els últims cinc anys, es tindrà en compte el resultat estimatiu de les possibilitats que té l'empresa per a l'execució del tipus de subministraments de què es tractin, deduït de l'examen dels punts següents:
+a) Experiència del personal directiu i tècnic en el tipus de treball que correspon al subgrup sol·licitat.
+b) Immobilitzat material i de lloguer de l'empresa d'aplicació als subministraments de què es tractin.
+c) La capacitat financera de l'empresa s'acreditarà atenent-se al que estableix l'article 10. En aquest cas la MA, MC, i el MAMC fan referència al darrer any. Un cop estimada la procedència de la classificació en el subgrup sol·licitat, es determina la categoria que li correspon en el mateix subgrup, mitjançant l'aplicació de la fórmula de l'apartat 4 de l'article 14, fixant per apreciació el valor que s'ha d'adoptar pel factor MAMS representatiu de l'import anyal màxim que es considera que pot ser executat per l'empresa en els subministraments corresponents al subgrup.
