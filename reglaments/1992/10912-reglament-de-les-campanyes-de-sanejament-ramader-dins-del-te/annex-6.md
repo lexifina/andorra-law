@@ -1,0 +1,3 @@
+# Annex 6
+Barem d'indemnització per sacrifici de bestiar boví, oví i cabrum dintre de les campanyes de sanejament ramader. Els ramaders que, en aplicació de les disposicions del present Reglament, hagin de sacrificar els seus animals, percebran una indemnització que serà del 80% del valor assegurat per la Caixa Andorrana d'Assegurança Agrària per cada tipus de bestiar.
+Els ramaders que, en un termini màxim de 45 dies, facin una substitució efectiva de la bèstia sacrificada, per compra o per recria, segons el que es disposa en l'article 8, percebran una indemnització suplementària del 20% sobre el valor assegurat.
