@@ -1,0 +1,3 @@
+# Article 19
+Cas de produir-se una avaria en un camió-cuba el material contingut en el mateix només podrà ésser abocat dins un altre camió-cuba.
+Els vehicles de transport, que efectuïn els seus serveis en la planta formigonera, en el moment de la sortida procedents de la mateixa, hauran de netejar les rodes de manera que no embrutin les carreteres i els camins pels quals circulin. Igualment, les carrosseries dels referits vehicles i en especial aquells que transportin sorra, grava, o materials en pols, hauran d'ésser degudament tancats i/o coberts amb una vela que asseguri amb eficàcia que dits materials no es desprenguin durant el trajecte.
