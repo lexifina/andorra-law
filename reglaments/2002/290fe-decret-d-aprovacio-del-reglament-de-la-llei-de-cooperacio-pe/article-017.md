@@ -1,0 +1,2 @@
+# Article 17
+Els procediments i òrgans interns de control mencionats a l'article 52 de la Llei són establerts per escrit i s'estimen suficients, quan responen de forma adequada als principis de rapidesa, seguretat, coordinació i eficàcia, tant pel que fa a la prevenció i transmissió internes com pel que fa a l'anàlisi i la comunicació a la UPB. La UPB pot proposar als subjectes obligats mesures correctores d'aquests procediments i òrgans interns.
