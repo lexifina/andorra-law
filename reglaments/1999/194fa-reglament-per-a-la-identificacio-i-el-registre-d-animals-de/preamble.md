@@ -1,0 +1,7 @@
+Reglament
+per a la identificació i el registre d'animals de companyia
+Exposició de motius
+La Llei de tinença i de protecció d'animals aprovada pel Consell General en data 30 de juny de 1998 regula a l'article 18 la identificació i el registre d'animals de companyia.
+La identificació dels animals de companyia permet una localització més ràpida i àgil de la persona responsable de l'animal. Així pretén una tinença responsable amb un doble objectiu: d'una banda, en cas d'abandonament d'un animal, fet tipificat com una infracció greu, poder esbrinar qui n'és el responsable i en conseqüència fer complir la Llei; d'altra banda, en els casos de pèrdua, poder avisar el propietari.
+Els sistemes d'identificació han de ser en tot cas adaptables a la normativa europea, no han de representar cap perjudici per a la salut dels animals i a efectes de registre han d'incorporar, a més de les dades pròpies de l'animal, el nom de la persona que en sigui responsable. Així mateix el registre ha de recollir en un cens únic totes les dades corresponents a l'animal i al seu propietari o posseïdor. Aquest registre centralitza les dades de tots els animals de companyia d'Andorra i permet per tant tenir un coneixement exacte del nombre d'animals i de la seva localització, i facilita l'aplicació d'un programa de lluita sanitari en cas que es detecti alguna malaltia important.
+Per tot l'exposat i d'acord amb l'article 5.9 de la Llei d'organització de l'Administració general de 24 de maig de 1985, s'aprova el Reglament següent:
