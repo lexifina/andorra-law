@@ -1,0 +1,2 @@
+# Article 1
+Els ciutadans d'una de les Parts Contractants que són titulars de passaports en vigor o d'altres documents per viatjar a l'estranger poden entrar sense visat per tots els punts de frontera oberts al trànsit internacional de passatgers, al territori de l'altra Part Contractant i romandre-hi fins a noranta dies durant un any civil i abandonar el territori sense cap autorització especial.

@@ -1,0 +1,3 @@
+# Article 7
+1. Les Parts Contractants s'intercanviaran mostres dels documents nacionals per viatjar a l'estranger a través dels canals diplomàtics al més tard trenta dies abans de l'entrada en vigor d'aquest Acord.
+2. En el cas de qualsevol canvi en els documents per viatjar a l'estranger o de la introducció d'algun nou tipus de document per viatjar a l'estranger, cada Part Contractant subministrarà a l'altra Part Contractant mostres d'aquests, juntament amb totes les dades necessàries per a la validesa d'aquests documents, a través dels canals diplomàtics, al més tard trenta dies abans de la data de la seva introducció.
