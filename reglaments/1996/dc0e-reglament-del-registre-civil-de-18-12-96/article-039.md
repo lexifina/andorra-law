@@ -1,0 +1,4 @@
+# Article 39
+Perquè els sords, els muts o els sordmuts puguin intervenir en actes del Registre Civil s'han de respectar les condicions següents:
+a) Els sords, després de la lectura efectuada pel funcionari, han de llegir l'assentament en veu alta i en presència de testimonis i, si no saben o no poden llegir, han de designar la tercera persona que farà aquesta segona lectura.
+b) Els muts o els sordmuts s'han d'expressar per escrit en resposta a les preguntes que, també per escrit, els siguin formulades pel funcionari. Tant les preguntes com les respostes formulades per escrit resten arxivades. En el cas que no sàpiguen llegir i escriure, el registrador nomena un intèrpret idoni perquè, sota jurament, transmeti les preguntes i les respostes a l'assentament o l'actuació de què es tracti, hi ha constar la intervenció i la identitat de l'intèrpret, i també la seva signatura.

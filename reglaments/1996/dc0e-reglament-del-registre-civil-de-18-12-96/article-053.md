@@ -1,0 +1,3 @@
+## Capítol III. Proclames matrimonials i altres. Edictes i comunicacions
+# Article 53
+Les proclames matrimonials es fan publiques al Butlletí Oficial del Principat d'Andorra, al tauler d'anuncis del mateix Registre Civil on romanen deu dies. Posat cas que un dels contraents sigui resident a l'estranger o hagi tingut residència a l'estranger durant els dos anys anteriors a la incoació de l'expedient, les proclames també s'han de fer al lloc o els llocs de residència d'acord amb les formes del lloc. A aquest darrer efecte el registrador cursa pels canals idonis la petició que s'efectuïn les proclames en aquest lloc de residència.

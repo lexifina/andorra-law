@@ -1,0 +1,3 @@
+# Article 56
+Les respostes a les comissions rogatòries rebudes al Registre Civil andorrà en aplicació de l'article 102 de la Llei del Registre Civil són trameses pel registrador per mitjà del Ministeri de Relacions Exteriors andorrà, seguint la via diplomàtica. No obstant això, en els casos en què a criteri del registrador la via anterior comporti una demora contrària als interessos i la finalitat del Registre Civil, adreça les respostes directament als òrgans estrangers i en dóna notícia simultàniament al Ministeri andorrà de Relacions Exteriors.
+Se segueixen les mateixes vies expressades al paràgraf anterior per a totes les altres comissions rogatòries i comunicacions que el Registre Civil andorrà hagi de rebre i cursar amb els òrgans estrangers.

@@ -1,0 +1,5 @@
+## Secció Segona. Dels llibres i els fitxers i la seva reconstitució
+# Article 8
+Són llibres principals del Registre els que corresponguin a les seccions de Naixements, Matrimoni i Defuncions i a la pràctica en aquests llibres dels assentaments d'estat civil propis de les mateixes seccions.
+Els llibres principals estan formats per llibres relligats o per fulls mòbils, en els quals s'estenen les inscripcions i els altres assentaments registrals en forma manuscrita o mecànica, respectivament.
+El text imprès o encasellat que hagi de figurar als llibres esmentats per les inscripcions o anotacions de suport que obrin un foli registral, s'ha d'ajustar als models que s'estableixin en disposicions complementàries posteriors del present Reglament. El seu format ha d'ésser el que determini l'organisme o el departament de l'Administració central al qual sigui adscrit el Registre Civil. S'hi ha d'expressar la secció i el número de volum que els correspongui, al llom i a la diligència de la seva obertura.

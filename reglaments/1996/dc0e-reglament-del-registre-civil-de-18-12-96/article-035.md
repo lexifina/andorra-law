@@ -1,0 +1,2 @@
+# Article 35
+En les inscripcions d'abandonats que es trobin en territori andorrà, hi han de constar els senyals o les particularitats que els individualitzin, la descripció dels vestits, les robes o els objectes de què siguin portadors i qualsevol altra circumstància que pugui facilitar la seva identificació. Han de restar arxivades les fotografies dels abandonats, dels vestits, les robes i els objectes amb què foren trobats.

@@ -1,0 +1,2 @@
+# Article 14
+Amb l'exclusiva finalitat de facilitar les tasques de recerca, es porta un fitxer manual o informàtic, per ordre alfabètic dels cognoms dels interessats, en què es consignen les dades registrals de localització de les inscripcions i les anotacions que s'hi refereixen. El fitxer es vincula a la Secció de Naixements. No obstant això, el registrador pot establir els altres fitxers que convinguin segons el seu criteri.

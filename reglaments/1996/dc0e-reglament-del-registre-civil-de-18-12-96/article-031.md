@@ -1,0 +1,3 @@
+# Article 31
+Quan es tracti de transcripcions d'assentaments estrangers, a més de les mencions específiques extretes del títol que dóna lloc a la transcripció, s'ha de fer constar la provinença, la natura i la data d'emissió del referit títol,
+Si la transcripció no pot ésser realitzada omplint els models preimpresos en els llibres, s'ha de procedir a la reproducció íntegra del títol estranger amb les dades necessàries per complir el model preimprès. L'eventual mancança d'alguna dada se supleix, sempre que no constitueixi un element essencial de l'assentament, per altres títols o per declaracions de les parts interessades.

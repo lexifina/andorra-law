@@ -1,0 +1,2 @@
+# Article 49
+S'han d'emprar tots els mitjans tècnics a l'abast per garantir la conservació dels llibres, dels documents i de les dades que hi figurin, contra l'alteració deguda al transcurs del temps, contra les pèrdues i el robatori i contra els danys per foc, aigua i altres riscs. Igualment, s'han d'adoptar les mesures tècniques de seguretat adequades per garantir la integritat i la inalterabilitat de les dades introduïdes i emmagatzemades a la memòria informàtica de l'ordinador del Registre.

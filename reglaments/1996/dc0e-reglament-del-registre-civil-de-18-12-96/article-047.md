@@ -1,0 +1,2 @@
+# Article 47
+Com a norma general, es porten per ordinador els mateixos llibres del Registre que s'han de portar manualment; es poden fer tiratges en paper de les dades que s'hi contenen als efectes interns de treball en el Registre. En cas de discrepància preval el contingut dels llibres. De la mateixa manera, els fitxers es porten per ordinador i s'han de prendre totes les precaucions que siguin necessàries per evitar-ne la desaparició i per salvaguardar la reserva i la privacitat de les dades contingudes.

@@ -1,0 +1,2 @@
+# Article 55
+Els altres edictes que s'expedeixin per a notificacions i requeriments, generals o particulars, en actuacions del Registre Civil, n'han d'expressar amb claredat la classe i l'objecte, el seu número d'ordre, les mencions d'identitat dels promotors o interessats coneguts i els terminis que tinguin relació amb les finalitats de cada edicte. El que estigui fixat al tauler corresponent és retirat quan correspongui, amb certificació de l'autoritat o el funcionari competent relativa al seu temps d'exposició.

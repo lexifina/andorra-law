@@ -1,0 +1,2 @@
+# Article 25
+Els documents relatius a inscripcions, anotacions o notes marginals o cancel.lacions, es numeren correlativament i per anys, i es referencien al Llibre registre auxiliar previst a l'apartat e) de l'article 13 del present Reglament el qual es destina exclusivament a aquest efecte, i s'hi especifiquen en cada cas tots els tràmits de què han estat objecte, les resolucions recaigudes i el lloc on han estat arxivats els documents.
