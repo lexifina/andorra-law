@@ -1,0 +1,14 @@
+# Article 28
+1) a) Tot país de la Unió que ha signat aquesta acta pot ratificar-la i, si no l'ha signada, pot adherir-s'hi. Els instruments de ratificació o d'adhesió es dipositen en mans del director general.
+b) Tot país de la Unió pot declarar en el seu instrument de ratificació o d'adhesió que la seva ratificació o adhesió no s'aplica als articles de l'1 al 21 i a l'apèndix; de totes maneres, si aquest país ja ha fet una declaració segons l'article VI.1) de l'apèndix, només pot declarar en l'instrument esmentat que la seva ratificació o adhesió no s'aplica als articles de l'1 al 20.
+c) Tot país de la Unió que, de conformitat amb la lletra b), ha exclòs les disposicions a què aquesta lletra fa referència dels efectes de la seva ratificació o adhesió pot, en qualsevol moment posterior, declarar que estén els efectes
+de la seva ratificació o adhesió a aquestes disposicions. Aquesta declaració es diposita en mans del director general.
+2) a) Els articles de l'1 al 21 i l'apèndix entren en vigor tres mesos després del compliment de les dues condicions següents:
+i) almenys cinc països de la Unió han ratificat aquesta acta o s'hi han adherit sense fer cap declaració segons l'apartat 1)b);
+ii) Espanya, els Estats Units d'Amèrica, França, i el Regne Unit de Gran
+Bretanya i Irlanda del Nord han esdevingut obligats pel Conveni universal sobre els drets d'autor, tal com s'ha revisat a París el 24 de juliol de 1971.
+b) L'entrada en vigor a què fa referència la lletra a) s'aplica a aquells països de la Unió que, almenys tres mesos abans de l'entrada en vigor esmentada, hagin dipositat instruments de ratificació o d'adhesió que no continguin cap declaració segons l'apartat 1)b).
+c) Respecte de qualsevol país de la Unió al qual no és aplicable la lletra b) i que ratifiqui aquesta acta o s'hi adhereixi sense fer cap declaració segons l'apartat 1)b), els articles de l'1 al 21 i l'apèndix entren en vigor tres mesos després de la data en què el director general ha notificat el dipòsit de l'instrument de ratificació o d'adhesió corresponent, llevat que en l'instrument dipositat s'hagi indicat una data posterior. En aquest darrer cas, els articles de l'1 al 21 i l'apèndix entren en vigor respecte d'aquest país en la data així indicada.
+d) Les disposicions de les lletres de la a) a la c) no afecten l'aplicació de l'article VI de l'apèndix.
+3) Respecte de qualsevol país de la Unió que
+ratifiqui aquesta acta o s'hi adhereixi amb declaració o sense, segons l'apartat 1)b), els articles del 22 al 38 entren en vigor tres mesos després de la data en què el director general ha notificat el dipòsit de l'instrument de ratificació o d'adhesió corresponent, llevat que en l'instrument dipositat s'hagi indicat una data posterior. En aquest darrer cas, els articles del 22 al 38 entren en vigor respecte d'aquest país en la data així indicada.
