@@ -1,0 +1,5 @@
+# Article 2
+La residència a Andorra i la situació familiar del sol·licitant
+1. Als efectes de la normativa reguladora del sistema d'ajuts a l'estudi, es considera que una persona estrangera està legalment establerta a Andorra
+quan ella o un dels seus pares o tutors o ambdós, si és menor d'edat, són titulars d'una autorització de residència i treball vigent.
+2. Als efectes d'aquest Reglament es considera que el sol·licitant d'un ajut a l'estudi no forma part de la unitat familiar dels seus pares o tutors quan és major d'edat i s'acredita fefaentment que resideix de forma habitual fora de la llar dels pares o tutors; inicialment aquesta circumstància la verifica d'ofici el ministeri competent en matèria educativa. Això no obstant, es pot instar el sol·licitant a aportar documentació complementària quan les dades obtingudes d'ofici no corroborin les manifestacions contingudes a la petició d'ajut; en aquest cas cal aportar certificat de convivència del Comú corresponent o, si el domicili dels pares o tutors i el de l'estudiant són en parròquies diferents, és necessària l'acreditació coincident d'ambdós comuns.
