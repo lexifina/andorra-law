@@ -1,0 +1,3 @@
+# Disposició transitòria segona
+La tramitació i l'elaboració dels informes psicosocials referents a la capacitat adoptiva de les persones o parelles que sol.liciten l'adopció o referents a l'acoblament de les adopcions nacionals es realitzen segons el procediment anterior al present Reglament fins que tingui lloc l'acreditació d'almenys un professional liberal.
+Igualment, la tramitació i el seguiment de les adopcions internacionals es realitza segons el procediment anterior al present Reglament fins que tingui lloc l'acreditació d'almenys una entitat col.laboradora en matèria d'adopcions internacionals.

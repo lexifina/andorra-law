@@ -1,0 +1,3 @@
+# Article 5
+1. El Govern acredita un o més professionals liberals llicenciats en psicologia, els quals quedaran facultats per fer l'estudi i la valoració de la capacitat adoptiva de les parelles o persones que volen adoptar i per elaborar l'informe psicosocial referent a la capacitat adoptiva, en col.laboració amb treballadors socials del Servei d'Adopció.
+2. En matèria d'adopcions nacionals, el seguiment de la fase de preadopció i l'elaboració dels informes psicosocials referents a l'acoblament dels adoptants i del menor seran realitzats per un dels psicòlegs acreditats, en col.laboració amb treballadors socials del Servei d'Adopció.

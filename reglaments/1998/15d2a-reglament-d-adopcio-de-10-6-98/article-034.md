@@ -1,0 +1,2 @@
+# Article 34
+A partir de l'aute d'autorització del batlle, els futurs adoptants poden viatjar al país d'origen per tal d'iniciar els tràmits d'adopció. L'estat d'origen del nen pot confiar la custòdia del nen als sol.licitants de l'adopció, que la tramiten a l'arribada al Principat, o bé constitueixen l'adopció en aquest país, segons els termes acordats en els convenis internacionals establerts amb l'Estat andorrà.
