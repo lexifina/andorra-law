@@ -1,0 +1,6 @@
+# Article 23
+Desmunts i murs
+Pel desmunt de terres és obligatòria la presentació d'un informe geotècnic que marqui les pautes constructives del futur edifici. El desmunt i l'edificació s'hauran de retirar del límit a veí, els metres que estableixi la normativa de cada zona en vigència, excepte en la zona del casc antic que es regirà per la normativa del present Reglament. En cas d'adossament de l'edifici al terreny excavat, la zona de contacte es composarà única i exclusivament dels espais comunitaris de comunicacions verticals, tal com ascensors, rampes, etc. Aquesta obligació no s'aplicarà en el cas d'una vivenda unifamiliar.
+Les parts visibles del desmunt de terres o talls verticals del terreny aniran recobertes, en la seva totalitat, de pedra natural del país, d'elements vegetals o de tot altre material que respecti l'entorn existent. Els murs de contenció o de tancament, a resultes d'un terraplenat, tindran una alçada màxima de tres metres, comptats des del nivell natural del terreny o des del vial principal.
+En cap cas es permetrà la superposició de dos plans verticals resultants de desmunt i de terraplenat.
+A les zones Residencial i Intermèdia, les porcions de terreny no ocupades pel mur de contenció, però afectades per l'obra, s'hauran de restituir en la forma i nivells naturals originals.

@@ -1,0 +1,2 @@
+# Tercera
+En relació a les obres inacabades i que hagin conegut una suspensió superior a 8 mesos en el decurs dels treballs, s'acorda un termini màxim de 24 mesos per acabar-les de conformitat amb l'autorització inicial atorgada pel Comú. Passat aquest termini, el present Reglament o qualsevulla norma posterior serà d'aplicació a les referides construccions, les quals es veuran aleshores sotmeses, pel seu acabament, a les prescripcions derivades de l'eventual canvi de zonificació instituïda en el present Reglament i en els posteriors.
