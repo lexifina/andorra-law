@@ -1,0 +1,4 @@
+## Capítol V. Les carteres, les motxilles i les maletes
+# Article 18
+Es prohibeix el transport de maletes de viatge en els trajectes de transport escolar, excepte per a aquells alumnes que siguin interns i/o que requereixen
+un equipatge especial. Aquest equipatge es limita als afers personals estrictament necessaris.
