@@ -1,0 +1,2 @@
+# Article 29
+El declarant lliura al despatx duaner de sortida, conjuntament amb la declaració d'exportació, la còpia del document de submissió.

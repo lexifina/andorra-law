@@ -1,0 +1,2 @@
+# Article 82
+Dins el marc de la realització d'operacions comercials d'importacions/exportacions amb retorn d'impost referents a vehicles d'ocasió, sempre que es tracti d'una operació amb caràcter ocasional duta a terme per una persona que no exerceix a títol principal i habitualment el comerç, l'article 3 del títol II del present Reglament no és d'aplicació en els seus apartats b, c, d, e, f, llevat pel que fa referència al punt a i g que continuen essent d'aplicació per a aquest tipus d'operació.

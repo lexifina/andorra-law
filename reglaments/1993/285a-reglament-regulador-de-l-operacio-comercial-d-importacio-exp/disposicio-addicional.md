@@ -1,0 +1,2 @@
+# Disposició addicional
+Referent a les mercaderies que figuren als capítols 1 a 24 del Sistema harmonitzat de designació i codificació de mercaderies, el Govern podrà sotmetre a l'aprovació del Consell General una llei que, amb la condició sine qua non que les mercaderies hagin estat exportades fora del Principat d'Andorra, permetrà el retorn parcial de la taxa sobre el consum feta efectiva al moment de llur importació al Principat.
