@@ -1,0 +1,2 @@
+# Article 9
+El Consell Consultiu del jardí d'infants es reuneix en sessió ordinària dues vegades a l'any. Una d'aquestes reunions ha de celebrar-se dins el quart trimestre de cada any natural. El president, per petició escrita d'almenys una tercera part dels membres del Consell Consultiu del jardí d'infants o per pròpia decisió, pot convocar sessió extraordinària amb un mínim de vuit dies d'antelació, excepte si es tracta d'una qüestió de màxima urgència que es pot convocar en un termini inferior.
