@@ -1,0 +1,7 @@
+## Títol VII. De les autoritzacions i els registres
+# Article 46
+46.1 D'acord amb l'article 37 de la Llei General de Sanitat es crea el Registre Sanitari d'Indústries i Productes Alimentaris.
+46.2 En aquest Registre, s'hi han d'inscriure obligatòriament totes les indústries radicades en el territori nacional que es dediquin a activitats alimentàries consistents en la producció, fabricació i manipulació d'aliments o productes alimentosos. La inscripció és requisit previ i necessari per a l'autorització definitiva d'obertura d'establiment o indústria i la subsegüent inscripció al Registre de Comerç i Indústria.
+46.3 També s'hi han d'inscriure els aliments i els productes alimentaris elaborats per les indústries referides en l'apartat anterior que hom vulgui llançar al mercat. Aquesta inscripció és requisit previ i necessari per a l'autorització de comercialització del producte.
+46.4 Les inscripcions i autoritzacions a què fan referència els paràgrafs anteriors han de ser revalidades cada cinc anys, i cada cop que s'introdueixin modificacions en les instal.lacions o en els processos fonamentals per a l'elaboració del producte.
+46.5 Aquells establiments que es dediquin a activitats alimentàries diferents de les especificades en l'apartat 2 queden dispensats de la inscripció al Registre Sanitari. Tanmateix, per procedir a la seva obertura comercial i per al posterior funcionament, és preceptiu l'informe favorable del Departament de Sanitat.

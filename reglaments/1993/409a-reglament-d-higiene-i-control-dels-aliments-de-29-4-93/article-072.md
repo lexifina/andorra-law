@@ -1,0 +1,5 @@
+# Article 72
+Quan dels resultats de les anàlisis es derivin infraccions a la legislació vigent, són responsables de les infraccions els qui per acció o per omissió hi han participat, amb les particularitats següents:
+a) En les infraccions comeses en productes envasats, la firma o la raó social que figura en l'etiqueta es considera responsable, llevat que es demostri la falsificació, la manipulació o la mala conservació del producte pel tenidor, i que s'especifiquin en l'envàs original les condicions de conservació. Es considera responsable l'envasador si se'n prova la connivència amb el propietari de la marca.
+b) Si el producte envasat no porta les dades necessàries per identificar el responsable, segons el que estableix la normativa vigent, es consideren com a responsables els qui han comercialitzat el producte, llevat que se'n pugui identificar l'envasador.
+c) En les infraccions comeses en productes a l'engròs, el tenidor és considerat com a responsable, llevat que es pugui demostrar la responsabilitat d'un tenidor anterior.
