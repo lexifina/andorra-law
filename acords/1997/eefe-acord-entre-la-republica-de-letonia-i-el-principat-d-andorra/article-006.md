@@ -1,0 +1,3 @@
+# Article 6
+1. Els ciutadans d'una de les Parts Contractants, els documents per viatjar dels quals hagin estat objecte de pèrdua, danys o robatori al territori de l'altra Part Contractant, estan obligats a informar-ne immediatament les autoritats competents de la Part Contractant receptora, la qual els expedirà, sense càrrec, un document que certifiqui l'informe d'aquest fet.
+2. En els casos esmentats al paràgraf anterior d'aquest article, la missió diplomàtica o la representació consular corresponent proveeix els seus ciutadans de nous documents per viatjar a l'estranger, que poden ser utilitzats en el moment de deixar el país.
