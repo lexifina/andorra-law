@@ -1,0 +1,4 @@
+# Article 10
+1. La denominació pròpia de tots els centres docents privats no pot induir a confusió sobre el nivell d'ensenyament que imparteixen, el sistema educatiu que segueixen, la validesa acadèmica dels estudis, la ubicació geogràfica del centre o qualsevol altra qüestió.
+2. La denominació pròpia dels centres docents privats pot ser en llengua estrangera, sempre que prèviament hi consti la denominació genèrica en llengua catalana. En cas que les denominacions pròpies incorporin noms propis en llengua estrangera, aquesta es pot transcriure seguint els criteris ortogràfics de la llengua catalana. En qualsevol cas, la denominació específica és aquella que consta en l'expedient d'autorització.
+3. No obstant els apartats anteriors, la denominació pròpia dels centres docents privats s'ha d'atenir a les disposicions vigents.
