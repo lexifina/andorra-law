@@ -1,0 +1,8 @@
+## Subsecció 4. Execució de la urbanització
+# Article 111
+Formulació i aprovació dels projectes d'urbanització
+1. Dins del termini dels tres mesos següents a l'aprovació del Pla parcial, l'associació de promoció urbanística ha d'encomanar la formulació dels
+projectes d'urbanització que s'hagin de redactar per executar les obres d'urbanització i dins del termini d'un any a comptar de l'aprovació del Pla parcial els ha d'elevar al comú perquè els sotmeti al tràmit d'aprovació administrativa. Quan el Pla parcial hagi previst la seva execució en etapes, els terminis per formular els projectes d'urbanització i elevar-los a aprovació dels comuns són els que estableixi el Pla d'etapes.
+2. Quan els propietaris que hagin promogut el Pla parcial no tinguin interès a executar-lo de manera immediata i es conformin a obtenir la garantia d'aprofitament urbanístic que els reconeixen els articles 34 a 36 de la Llei general d'ordenació del territori i urbanisme pel fet d'haver formalitzat la cessió gratuïta als comuns dels terrenys destinats a vials i del percentatge de terrenys destinats a espais públics, equipaments i serveis col·lectius, correspon al comú l'execució de la vialitat i de la resta dels sistemes locals mitjançant l'aprovació del projecte d'urbanització corresponent. En aquest cas, els costos d'execució són repercutibles entre els propietaris en la forma que determini el projecte de reparcel·lació i el conveni d'urbanització aprovats amb el Pla parcial. Els propietaris poden sol·licitar que el pagament de les despeses d'execució
+s'ajorni fins al moment en què procedeixin a l'edificació. En aquest cas, l'import de les despeses s'incrementa amb l'IPC anual, tal com preveu l'article 116.c)
+de la Llei general d'ordenació del territori i urbanisme.

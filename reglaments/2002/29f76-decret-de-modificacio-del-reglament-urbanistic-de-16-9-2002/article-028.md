@@ -1,0 +1,14 @@
+# Article 28
+Edificabilitat global dels plans d'ordenació i urbanisme parroquial
+1. Els plans d'ordenació i urbanisme parroquial han de determinar l'edificabilitat global de la parròquia expressada en m2 de sostre tenint en compte que,
+d'acord amb l'article 23 de la Llei general d'ordenació del territori i urbanisme, no pot ser superior a l'edificabilitat que s'obtindria de l'aplicació de la normativa urbanística i de la construcció anterior a la vigència de la Llei general d'ordenació del territori i urbanisme.
+2. Per calcular l'edificabilitat resultant de la normativa anterior s'han de respectar les regles següents:
+a) Dins de l'edificabilitat corresponent a la normativa anterior no es computa l'edificabilitat atorgada als terrenys dels comuns i dels quarts, els quals segons el que disposa l'article 38.2 de la Llei general d'ordenació del territori i urbanisme esdevenen sòl no urbanitzable. Tampoc es computa l'edificabilitat
+dels terrenys que pel fet d'estar en zones afectades per riscos naturals són considerats sòl no urbanitzable per l'article 38.2 de la Llei general d'ordenació del territori i urbanisme.
+b) S'han d'excloure del càlcul, les superfícies que el Pla d'ordenació i urbanisme parroquial destini a infrastructura viària. En els àmbits en què no estigui determinada l'ordenació dels carrers, es considera que, com a mínim, es destina a vialitat un 20% de la superfície dels terrenys amb pendent inferior al 30%, un 25% dels que tenen el pendent comprès entre el 30% i el 55%, i un
+35% dels que el tenen superior al 55%.
+c) Els índexs i paràmetres d'edificabilitat aplicables a les zonificacions anteriors s'han de modular tenint en compte les prescripcions de la normativa anterior relatives a les dimensions de les parcel·les, l'altura de les edificacions o a qualsevol altre condicionament edificatori que comporti una restricció de l'edificabilitat dels terrenys. Quan les circumstàncies de la parròquia facin molt difícil la realització d'aquest còmput, el Pla d'ordenació i urbanisme parroquial pot suplir aquesta operació per una reducció del 30% de l'edificabilitat obtinguda sense aplicar els esmentats paràmetres reductors.
+3. El Pla d'ordenació i urbanisme parroquial ha de distribuir l'edificabilitat global calculada segons les regles indicades en els apartats precedents, entre les diverses unitats d'actuació de sòl urbà i de sòl urbanitzable que estableixi.
+4. L'edificabilitat global determinada pel Pla d'ordenació i urbanisme parroquial, d'acord amb les regles indicades en aquest precepte, s'ha de mantenir, segons estableix la disposició transitòria primera, apartat 2 de la Llei general d'ordenació del territori i urbanisme, durant els sis primers anys de la seva vigència. Les revisions del Pla d'ordenació i urbanisme parroquial que es
+duguin a terme després del termini de sis anys esmentat poden reduir la
+susdita edificabilitat global, però en cap cas poden superar-la.
