@@ -1,0 +1,2 @@
+# Article 1
+Es consideren voladures especials les que es produeixen mitjançant la utilització d'explosius, sigui quin sigui el tipus i la quantitat, que per la seva proximitat puguin arribar a afectar nuclis habitats, vies de comunicació, sistemes de transport i producció d'energia, emissores de ràdio, televisió, repetidors de ràdio-freqüències, infrastructures de serveis i canalitzacions diverses, etc.
