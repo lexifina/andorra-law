@@ -1,0 +1,2 @@
+# Article 2
+Estan subjectes a les disposicions d'aquest Reglament tots aquells treballs o activitats que modifiquin de qualsevol manera l'estat actual del terreny, tals com l'execució de desmunts o terraplens per edificar, per urbanitzar, per a ús agrícola o industrial, o amb qualsevol altra finalitat; les específiques d'activitats industrials, com pedreres, tarteres, graveres, préstecs de material o abocadors, i l'enderroc d'obra existent.

@@ -1,0 +1,3 @@
+# Article 4
+El programes de restauració a què es refereix l'article 3 hauran d'incloure una anàlisi de l'estat en què es troben el lloc de les eventuals activitats i el seu entorn, especialment pel que fa referència als recursos naturals, definir les mesures a prendre per prevenir i compensar les conseqüències perjudicials sobre el medi de les activitats desenvolupades i incloure el conjunt de mesures de restauració a executar a les diverses fases de l'explotació, o en finalitzar aquesta.
+A l'annex A-2 es determina la documentació integrant del programa de restauració, quant als aspectes que ha de preveure i les dades que ha d'incloure.
