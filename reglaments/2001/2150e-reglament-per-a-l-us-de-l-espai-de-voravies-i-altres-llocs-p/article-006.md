@@ -1,0 +1,4 @@
+# Article 6
+Tota persona física o jurídica interessada en obtenir un lloc públic per al seu ús, haurà de sol·licitar-ho per escrit al Comú, adjuntant a la seva demanda un plànol, a escala, del seu negoci i de l'espai de la voravia a ocupar, pel que fa a altres llocs públics, el plànol indicarà la zona a ocupar i la superfície interessada, especificant la finalitat de l'ocupació. Amb la sol·licitud d'atorgament d'autorització d'ocupació d'una voravia o espai públic, els titulars de l'establiment interessat adjuntaran un certificat d'ampliació d'assegurança per l'espai ocupat, quina cobertura
+ha de resultar suficient per garantir plenament les eventuals responsabilitats civils en que es pugui incórrer amb motiu de l'ús del referit espai.
+Així mateix en el moment de lliurar la sol·licitud de la demanda d'utilització d'espais públics, li serà lliurada una còpia del present reglament que haurà de signar-lo conforme l'ha rebut.
