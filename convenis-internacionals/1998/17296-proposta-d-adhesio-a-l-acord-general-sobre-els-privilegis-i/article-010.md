@@ -1,0 +1,2 @@
+# Article 10
+Amb l'objecte de garantir als representants al Comitè de Ministres una completa llibertat de paraula i una completa independència en el compliment de les seves funcions, la immunitat de jurisdicció, pel que fa a les paraules o als escrits o als actes que emanin d'ells en el compliment de les seves funcions, se'ls continua atorgant, àdhuc després que el càrrec d'aquestes persones hagi finalitzat.
