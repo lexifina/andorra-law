@@ -1,0 +1,4 @@
+# Article 8
+Intercanvi d'informació
+1. La UPB pot intercanviar informació directament o mitjançant organitzacions internacionals amb les autoritats d'altres estats que exerceixen competències anàlogues. La col·laboració i/o l'intercanvi d'informació està condicionada al que estableixin els convenis internacionals i, en tot cas, al principi general de reciprocitat en l'intercanvi d'informació, al compromís per part de l'estat receptor de no utilitzar la informació per cap altra finalitat que no sigui la que persegueix la Llei de cooperació penal internacional i de lluita contra el blanqueig de diners o valors producte de la delinqüència internacional, i que els serveis estrangers receptors de la informació estiguin sotmesos, sota sanció penal, al manteniment del secret professional.
+2. En l'acompliment de les sol·licituds d'informació d'altres estats es valoren els aspectes relatius de sobirania, de seguretat, política nacional i altres interessos nacionals.
