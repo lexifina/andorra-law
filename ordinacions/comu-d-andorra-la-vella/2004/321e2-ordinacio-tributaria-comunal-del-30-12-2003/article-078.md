@@ -1,0 +1,4 @@
+# Article 78
+Base de tributació
+La base de tributació d'aquest impost està constituïda per la suma de les
+rendes efectivament acreditades per l'obligat tributari, durant el període impositiu.
