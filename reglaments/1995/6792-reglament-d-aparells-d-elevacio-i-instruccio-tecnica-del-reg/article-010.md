@@ -1,0 +1,8 @@
+# Article 10
+Activitat d'inspecció i control
+L'activitat d'inspecció i control consisteix a realitzar el control de l'actuació de les empreses instal.ladores i dels projectistes i directors d'obra mitjançant els estudis dels projectes, la inspecció de les instal.lacions realitzades i l'assistència a les proves previstes en les instruccions tècniques corresponents com a obligatòries abans de la posada en servei, seguint les instruccions que dicti el Departament d'Indústria i Transports. En les instruccions esmentades es pot fixar el nivell d'inspecció i tipus de control segons els resultats històrics de les inspeccions i els controls. Per exercir l'activitat d'inspecció i control en l'àmbit d'aparells elevadors s'ha de presentar una sol.licitud al M.I. Govern acompanyada de la documentació següent:
+a) L'autorització del Govern com a tècnic autoritzat i competent en l'àmbit d'aquest Reglament.
+En el cas que el titular sigui una persona jurídica, ha de disposar del tècnic esmentat anteriorment com a responsable tècnic de l'activitat, amb poders per actuar. L'Administració pot sol.licitar l'aportació documental d'aquests poders.
+b) Declaració expressa i escrita de no projectar, dirigir, realitzar o mantenir les instal.lacions o aparellament inclosos al present Reglament, per part de la mateixa empresa o del personal adscrit.
+c) Una assegurança que cobreixi el risc de la responsabilitat de les actuacions professionals per un import no inferior a cent milions de pessetes (100.000.000 PTA) contractada amb una empresa legalment establerta al Principat.
+d) L'autorització de l'activitat d'inspecció i control en l'àmbit d'aquest Reglament es pot cancel.lar en qualsevol moment si es comprova que ha deixat de complir els requisits esmentats.
