@@ -1,0 +1,4 @@
+# Article 6
+El batlle pot, mitjançant aute motivat, estimar la sol·licitud o desestimar-la perquè considera que el sol·licitant no reuneix els requisits per beneficiar-se d'aquest dret o pot suspendre-la provisionalment perquè considera que la informació facilitada és incompleta o insuficient.
+En aquest últim cas, el batlle atorga un termini suplementari per completar la sol·licitud. Un cop transcorregut aquest termini sense cap resposta del sol·licitant, el batlle arxiva la demanda.
+El sol·licitant pot recórrer contra l'aute motivat de desestimació o d'arxivament de la demanda i el Ministeri Fiscal pot recórrer, a més de les decisions abans esmentades, contra l'aute motivat d'estimació de la demanda davant el president del Tribunal de Corts segons les normes fixades per l'article 194 del Codi de procediment penal.
