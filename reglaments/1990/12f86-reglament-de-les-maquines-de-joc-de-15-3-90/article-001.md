@@ -1,0 +1,2 @@
+# Article primer
+La instal.lació i explotació de màquines de joc dins la jurisdicció del Comú d'Escaldes-Engordany requereix l'expressa autorització del Comú. Aquesta autorització serà preceptiva tant per a l'empresa propietària de la màquina (exercici de l'activitat comercial dins la Parròquia) com per l'explotació individual de cada màquina instal.lada en un local comercial. L'autorització serà especial, i en cap cas, s'entendrà com a complementària de qualsevol altra activitat comercial o industrial autoritzada.
