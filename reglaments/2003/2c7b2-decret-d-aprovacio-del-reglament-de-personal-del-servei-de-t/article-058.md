@@ -1,0 +1,6 @@
+# Article 58
+L'empleat en situació d'excedència voluntària ha de sol·licitar la seva reincorporació per escrit, com a mínim 30 dies abans de la data d'acabament
+de l'excedència. En el moment en què es produeixi una vacant en la plantilla de la seva categoria professional o d'una categoria similar se li oferirà la possibilitat de reincorporar-se. Si en el moment de sol·licitar el reingrés no hi ha cap plaça vacant o de nova creació d'un lloc de treball del mateix nivell de classificació que el que va deixar en el moment de l'excedència, l'empleat pot optar per:
+a) Presentar-se, mitjançant un edicte intern, a una plaça vacant o de nova creació d'un lloc de treball de nivell de classificació superior al lloc de treball que va deixar en el moment de l'excedència.
+b) Sol·licitar el reingrés en una plaça vacant o de nova creació d'un lloc de treball de nivell de classificació inferior al lloc de treball que va deixar en el moment de l'excedència. En aquest supòsit, l'empleat percep les retribucions corresponents al lloc de treball de classificació inferior.
+En cas de refús de totes les opcions proposades, i si no existeix la possibilitat de perllongament de la situació d'excedència, s'extingirà tot vincle entre l'STA i l'empleat.
