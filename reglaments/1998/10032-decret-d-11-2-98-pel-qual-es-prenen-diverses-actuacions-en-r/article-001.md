@@ -1,0 +1,2 @@
+# Article 1
+La substitució o l'eliminació d'aparells que consumeixen gas, que té la consideració de modificació de la instal.lació de gas a efectes de la reglamentació vigent. No es considera modificació la substitució o l'eliminació d'aparells que consumeixin gas butà, que siguin alimentats per un únic envàs de capacitat màxima inferior a 15 kg de gas, sempre que l'envàs no alimenti simultàniament altres aparells de consum i no es trobin instal.lats en locals de concurrència pública.
