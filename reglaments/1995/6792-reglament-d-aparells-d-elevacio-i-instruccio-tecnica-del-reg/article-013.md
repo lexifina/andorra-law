@@ -1,0 +1,7 @@
+## Capítol IV. Instal.lació i posada en servei
+# Article 13
+Instal.lació
+1. La instal.lació dels aparells inclosos en aquest Reglament requereix la presentació d'un projecte d'instal.lació signat per un tècnic autoritzat i competent, segons el que especifiqui cada instrucció tècnica, davant del Departament d'Indústria i Transports.
+2. El projecte queda automàticament aprovat en el moment de la seva presentació al Departament d'Indústria i Transports, tot i que l'autorització esmentada no pressuposa que el projecte compleix les exigències reglamentàries.
+La responsabilitat en cas d'incompliment de les disposicions d'aquest Reglament pel que fa al projecte recau sobre el tècnic autoritzat i competent signant del projecte i sobre l'empresa instal.ladora.
+3. El Departament d'Indústria i Transports, fent ús de les seves competències, pot revisar els projectes o els estudis tècnics en qualsevol moment o mitjançant empreses d'inspecció i control, per comprovar el compliment de les disposicions d'aquest Reglament, d'ofici o a instància de part interessada. Les despeses corresponents van a càrrec de la persona física o jurídica que hagi presentat el projecte o l'estudi tècnic. Les despeses corresponents van a càrrec de la persona esmentada si es comprova que no es compleix totalment el present Reglament amb la seva instrucció tècnica aplicable i a càrrec de l'Administració en cas contrari.

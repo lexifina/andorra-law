@@ -1,0 +1,2 @@
+# Article 2
+S'entén per aparells d'elevació a l'efecte d'aquest Reglament aquells que serveixen per a aquestes finalitats, sigui quina sigui la seva modalitat d'accionament, tals com ascensors, muntacàrregues, escales mecàniques, andanes mòbils, muntamaterials per a la construcció, grues, aparells d'elevació i transport continus, transelevadors, plataformes elevadores, carretons de manutenció i altres aparells similars.

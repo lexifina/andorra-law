@@ -1,0 +1,2 @@
+# Article 6
+En cas que el Departament d'Indústria i Transports comprovi que la utilització d'un tipus homologat resulta manifestament perillosa, pot ordenar per precaució que es posin fora de servei l'aparell o els aparells en què s'hagi manifestat la situació perillosa, i pot iniciar seguidament un expedient de cancel.lació d'homologació i, al seu torn, elevar la proposta corresponent al Govern, que pot cancel.lar aquesta homologació.
