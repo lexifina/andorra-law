@@ -1,0 +1,1 @@
+# Disposició addicional quarta. Manual funcional d'ocupacions professionals tipus El Consell de Comú, a proposta de la Junta de Govern, haurà d'aprovar, en el termini d'un any a partir de la publicació de la present Ordinació, el Manual funcional d'ocupacions professionals tipus.
