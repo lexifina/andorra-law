@@ -1,0 +1,3 @@
+# Article 12
+12.1. El revestiment en façana ha de ser amb paredat tradicional del país en un mínim del 50% de la superfície total de les façanes (la distribució del 50% mínim en les façanes serà lliure, el que permetrà tractar mòduls de manera unitària pel que fa als revestiments).
+12.2. Es poden utilitzar, a més del paredat tradicional, altres materials en el 50% màxim de la superfície restant de façanes. En qualsevol cas aquests materials (fusta, arrebossats de calç, aplacats naturals,...), així com les seves textures i tonalitats han de contribuir inequívocament i de manera clara a l'harmonia entre edificació, paisatge i patrimoni històric edificat.
