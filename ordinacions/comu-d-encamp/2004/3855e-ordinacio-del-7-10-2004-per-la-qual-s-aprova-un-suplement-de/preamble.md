@@ -1,0 +1,10 @@
+Ordinació
+de suplement de crèdit
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II,
+capítol 2, article 5.1 i la Llei 10/2003 de les Finances Comunals, article 72 i concordants.
+Atesa la necessitat de reformar la planta baixa de l'edifici La Residència del Pas de la Casa.
+Atès que la dotació pressupostària és insuficient.
+Vist l'informe de l'Interventor Comunal.
+El Comú d'Encamp, en la sessió del Consell de Comú celebrada el dia 6
+d'octubre del 2004, ha acordat aprovar la següent:
+Ordinació
