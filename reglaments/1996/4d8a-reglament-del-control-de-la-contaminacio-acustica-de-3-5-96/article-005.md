@@ -1,0 +1,2 @@
+# Article 5
+El nivell de sorolls procedents de les activitats generadores i mesurades a l'interior d'un edifici receptor no pot superar els límits de 35 dBA durant el dia i els 28 dBA durant la nit, sigui quina sigui la zona de recepció a l'habitatge. En les zones comunes de l'edifici s'admet un augment del nivell sonor de 5 dBA. Aquests valors s'han de reduir a 30 dBA durant el dia i a 27 dBA durant la nit en els dormitoris d'habitatge. En tot cas, s'admeten els nivells d'increment sonor que s'especifiquen en el punt 4.10 de l'annex núm. 2.

@@ -1,0 +1,2 @@
+# Article 24
+Tant l'òrgan responsable de medi ambient com el Govern, abans de prendre una decisió relativa a un expedient sancionador, poden demanar a les persones interessades, a altres òrgans de l'Administració pública o, si és el cas, a tercers que siguin experts o tècnics, tota mena de dictàmens, informes i aclariments o complements d'informació, necessaris per a la instrucció o la resolució de l'expedient de què es tracti. En aquests supòsits queden prorrogats els terminis legals o reglamentaris establerts.

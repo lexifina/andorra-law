@@ -1,0 +1,25 @@
+# Annex núm. 4
+Locals públics destinats a activitats d'oci, d'espectacle o recreatives que disposin d'equip de música o que facin activitats musicals
+1. Totes les activitats que disposin d'equip de música o que facin activitats musicals que produeixen nivells sonors interiors iguals o superiors a 85 dBA han d'instal.lar obligatòriament un limitador de potència acústica.
+La regulació del limitador l'ha de realitzar un tècnic autoritzat i competent, sense perjudici de les verificacions que pot dur a terme el Ministeri responsable de medi ambient. El limitador ha de permetre un nivell màxim interior de 110 dBA. Aquest nivell pot ser disminuït, d'acord amb el Reglament, en el cas que existeixi una denúncia.
+A aquest efecte s'ha de presentar el Ministeri responsable de medi ambient un certificat de regulació del limitador que precisi el nivell sonor màxim permès per l'equip, signat per un tècnic autoritzat i competent. El dispositiu limitador de la potència acústica ha d'instal.lar-se obligatòriament en les condicions que a continuació es determinen:
+Els senyals elèctrics provinents dels diferents dispositius com micròfons, magnetòfons, video-reproductors, etc. han de connectar-se únicament i exclusiva a les taules de barreja de sons, d'on han de sortir els senyals als dispositius limitadors.
+Queda prohibit modificar la situació i la direccionalitat dels altaveus o substituir-los per altres models una vegada s'hagi procedit al precinte de la instal.lació. Els equips limitadors han d'estar instal.lats en un lloc del local on es desenvolupa l'activitat fàcilment localitzable i inspeccionable a simple vista, sense necessitat de desmuntar cap element.
+El limitador instal.lat ha de complir els requisits mínims següents:
+mesurar contínuament en dBA la pressió acústica existent, mitjançant un captador del senyal de so instal.lat a l'interior del local.
+disposar d'un nivell màxim d'alarma que ha de permetre limitar el nivell d'emissió interna del local, amb un temps de penalització que pugui ser programat.
+disposar d'un registrador i d'un comptador d'incidències i d'intents de manipulació indeguts del limitador o del seus components, fins i tot de factors externs, com instal.lació d'equips musicals no lligats al limitador. disposar d'un sistema que garanteixi una màxima inviolabilitat total.
+disposar d'un sistema autònom de subministrament d'energia.
+Abans de ser instal.lat, el limitador ha de ser autoritzat pel Ministeri responsable de medi ambient, després de la presentació prèvia de la documentació tècnica adequada,.
+L'avaria del limitador comporta la prohibició cautelar de l'activitat musical entre les 22 hores i les 8 hores.
+2. Tots els locals amb nivell sonor musical interior igual o superior a 85 dBA han de fer la seva activitat amb les portes i les finestres tancades. Amb aquesta finalitat s'exigeix la instal.lació de doble porta amb tancament automàtic i aire condicionat.
+3. En locals de nova implantació, en locals on es realitzin reformes importants (modificacions dels tancaments interiors...), o en locals existents que es destinin a activitats d'oci, d'espectacle i recreatives que disposin d'equip de música o que facin activitats musicals que produeixen nivells sonors interiors iguals o superiors a 85 dBA ha d'assegurar-se el compliment d'aquest reglament, considerant-se un nivell acústic interior de 110 dBA.
+A aquest efecte, s'ha de presentar al Ministeri responsable de medi ambient:
+el projecte o estudi tècnic justificatiu de l'aïllament acústic corresponent signat per un tècnic autoritzat i competent, segons el que preveu el present Reglament
+en finalitzar les obres d'adequació, un certificat signat un per tècnic autoritzat i competent
+Amb la presentació d'aquesta documentació queda autoritzada l'activitat, sense necessitat de la revisió per part dels serveis del Govern, l'autorització esmentada no pressuposa que l'Administració ratifiqui que les instal.lacions estan en conformitat amb les exigències del present Reglament.
+4. Qualsevol activitat que disposi d'equip de música o que faci activitats musicals que produeixi un nivell sonor interior inferior a 85 dBA ha d'instal.lar un equip limitador en cas que no compleixin les especificacions definides en aquest Reglament.
+5. En el cas que no compleixi les normes especificades en l'article 5 d'aquest Reglament, queden prohibides com a mesura cautelar les audicions en directe en locals tancats.
+6. S'ha de procedir a una revisió acústica del local, realitzada per un tècnic autoritzat i competent, cada cinc anys.
+7. El Ministeri responsable de medi ambient pot revisar en qualsevol moment els projectes i els estudis corresponents i les instal.lacions en fase d'execució o acabades, ell mateix o mitjançant empreses d'inspecció i control, per comprovar el compliment de les disposicions del present Reglament.
+El personal del Ministeri responsable de medi ambient està facultat per precintar en qualsevol moment els limitadors de potència acústica a fi de garantir el compliment del present Reglament.
