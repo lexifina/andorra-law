@@ -1,0 +1,2 @@
+# Article 1
+El present Reglament té per objecte el desenvolupament de l'Ordinació núm. 1, apartat 6, de 13 de juliol de 1987, modificada per l'Ordinació 1, apartat 3, de 28 de juny de 1989, amb la finalitat d'establir les mesures adients per protegir els interessos particulars, públics i del medi ambient que puguin resultar afectats per la realització de treballs o activitats que modifiquin l'estat del terreny.
