@@ -1,0 +1,2 @@
+# Disposició transitòria. Mesures transitòries relatives als materials específics de risc
+Les disposicions de l'apartat A de l'annex XI s'apliquen a partir de la data d'entrada en vigor del present Reglament i fins que, de conformitat amb l'establert al punt 2 de l'article 5, el Principat d'Andorra no disposi de la classificació corresponent respecte l'EEB atorgada per les instàncies internacionals, data a partir de la qual l'article 8 entra en aplicació.

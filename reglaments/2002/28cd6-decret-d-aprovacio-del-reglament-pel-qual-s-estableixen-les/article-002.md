@@ -1,0 +1,3 @@
+# Article 2
+Separació dels animals vius i de productes d'origen animal
+Per tal d'evitar una contaminació creuada o una substitució entre els animals vius o els productes d'origen animal que consten al punt 1 de l'article 1 i els productes d'origen animal que consten als apartats a), b) i c) del punt 2 de l'article 1 o els animals vius que consten a l'apartat d) del punt 2 de l'article 1, els primers han d'estar constantment separats dels segons, excepte si aquests animals vius o productes d'origen animal s'han elaborat en unes condicions de protecció sanitària respecte de les EET com a mínim iguals.
