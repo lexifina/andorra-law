@@ -1,0 +1,4 @@
+# Article 9
+Destinació del dipòsit en cas de pèrdua de la condició de persona a càrrec, de baixa voluntària al Servei d'Immigració, o de resolució ferma d'anul.lació o de no renovació de l'autorització de residència passiva d'una persona a càrrec
+1. Posat cas que una persona a càrrec del titular principal causi baixa per pèrdua d'aquesta condició, baixa voluntària al Servei d'Immigració, o resolució ferma d'anul.lació o de no renovació de l'autorització de residència passiva, es restitueix el dipòsit al titular principal amb la reserva de les retencions que es puguin produir per incompliment de les obligacions davant de l'Administració.
+2. El titular principal ha de demostrar documentalment que la(les) persona(es) afectada(ades) que causin baixa no tenen deutes pendents prop del Govern, de l'Administració de Justícia, dels comuns ni de les entitats parapúbliques.
