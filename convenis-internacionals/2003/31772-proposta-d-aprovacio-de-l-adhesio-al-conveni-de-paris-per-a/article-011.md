@@ -1,0 +1,4 @@
+# Article 11
+1) Els països de la Unió han de concedir, de conformitat amb la seva legislació interna, una protecció temporal a les invencions patentables, als models d'utilitat, als dissenys industrials i a les marques, per als productes que s'exhibeixen a les exposicions internacionals oficials o oficialment reconegudes, organitzades en el territori d'un d'aquests països.
+2) Aquesta protecció temporal no es pot prolongar més enllà dels terminis establerts a l'article 4. Si més tard s'invoca el dret de prioritat, l'administració de cada país podrà establir que el termini comenci en la data de la introducció dels productes en l'exposició.
+3) Cada país pot exigir, com a prova de la identitat de l'article exposat i de la data de la seva introducció, les proves documentals que consideri necessàries.

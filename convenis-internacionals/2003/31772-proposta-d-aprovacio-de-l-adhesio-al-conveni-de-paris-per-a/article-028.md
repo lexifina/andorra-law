@@ -1,0 +1,5 @@
+# Article 28
+1) Qualsevol controvèrsia entre dos o diversos països de la Unió relativa a la interpretació o l'aplicació d'aquest Conveni que no es pugui solucionar per la via de la negociació pot ser portada per qualsevol dels països davant de la Cort Internacional de Justícia mitjançant una demanda de conformitat amb l'Estatut
+de la Cort, llevat que els països interessats acordin un altre mètode de solució. El país que porti la controvèrsia davant la Cort n'ha d'informar l'Oficina Internacional, la qual en dóna coneixement als altres països de la Unió.
+2) Cada país pot, en el moment de signar aquesta Acta o de dipositar el seu instrument de ratificació o d'adhesió, declarar que no es considera obligat per les disposicions de l'apartat 1). Pel que fa a qualsevol controvèrsia entre aquest país i qualsevol altre país de la Unió, no són aplicables les disposicions de l'apartat 1).
+3) Tot país que ha fet una declaració de conformitat amb les disposicions de l'apartat 2) pot, en qualsevol moment, retirar aquesta declaració mitjançant una notificació adreçada al director general.
