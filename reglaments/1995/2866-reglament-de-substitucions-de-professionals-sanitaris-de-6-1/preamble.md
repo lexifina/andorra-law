@@ -1,0 +1,3 @@
+Reglament
+de substitucions de professionals sanitaris
+Considerant que el Govern és competent per elaborar i executar la política sanitària, de conformitat amb el que disposa l'article 5 de la Llei general de sanitat, aprovada pel Consell General en data 20 de març de 1989, i amb la finalitat de promoure la cobertura adequada de necessitats d'assistència sanitària a la població del Principat, en circumstàncies en què temporalment a un/a professional sanitari/ària responsable de prestacions assistencials no li sigui possible efectuar-les, que assumeixi transitòriament aquelles competències i responsabilitats professionals d'acord amb el text següent:
