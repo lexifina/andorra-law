@@ -1,0 +1,2 @@
+# Article 2
+Cada Estat contractant ha d'eximir de legalització els documents als quals s'aplica aquest Conveni i que s'hagin de presentar en el seu territori. La legalització, en el sentit d'aquest Conveni, nomès cobreix la formalitat per la qual els agents diplomàtics o consulars del país en el territori del qual el document hagi de tenir efecte certifiquin l'autenticitat de la signatura, la qualitat en què el signatari del document ha actuat, i, si s'escau, la identitat del segell o timbre que porti el document.

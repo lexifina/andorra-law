@@ -1,0 +1,3 @@
+# Article 3
+L'única formalitat que es pot exigir per certificar l'autenticitat de la signatura, la qualitat en què el signatari del document ha actuat i, si s'escau, la identitat del segell o timbre que porta el document és la fixació de la postil.la descrita en l'article 4, expedida per l'autoritat competent de l'Estat del qual provingui el document.
+Tanmateix, la formalitat esmentada en el paràgraf precedent no es podrà exigir si les lleis, els reglaments o els usos en vigor en l'Estat en què el document ha de tenir efecte, o bé un acord entre dos o més Estats contractants, la rebutgen, la simplifiquen o bé dispensen de legalització el document mateix.
