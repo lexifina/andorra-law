@@ -1,0 +1,10 @@
+Decret
+d'aprovació del Reglament de modificació del Reglament de substàncies
+explosives
+Exposició de motius
+L'any 1976 va ser aprovat el Reglament de substàncies explosives pel Consell General, i al llarg d'aquests anys ha estat modificat set vegades per adaptar-lo (a la realitat socioeconòmica del Principat) a l'evolució socioeconòmica. L'expansió urbanística dels darrers anys ha comportat que molts dels dipòsits existents es trobin limitats de capacitat, a causa de les distàncies mínimes de seguretat que han d'observar aquestes instal·lacions respecte a les vies de comunicació o als nuclis urbans.
+Altrament, la gestió d'aquests tipus d'instal·lacions i la quantitat de substàncies explosives utilitzades anualment pels usuaris, així com les condicions especials de seguretat que han de complir els vehicles per transportar aquests productes fins al lloc on han de ser utilitzats, fan que el cost del producte en el punt d'utilització pugui ser fins a quatre o cinc vegades superior al preu en l'origen. Pels motius esmentats, les mateixes empreses que utilitzen aquests productes
+han mostrat interès, des de fa temps, perquè hi hagi un únic dipòsit central d'aquestes substàncies i que el transport fins als llocs d'utilització sigui realitzat pels mateixos serveis del dipòsit, atès que actualment hi ha més de sis vehicles ADR autoritzats per transportar aquests productes i que amb un sistema
+integral poden ser reduïts fins a dos, amb una disminució important dels costos. A més, el fet de centralitzar en un únic punt l'emmagatzematge d'aquestes substàncies permet que les instal·lacions siguin més efectives en matèria de seguretat contra la intrusió i la manipulació i que hi hagi més control de les existències de manera que es redueixin els riscos potencials, tal com preveu l'article 8.2 de la Llei de seguretat i qualitat industrial, aprovada pel Consell General el dia 22 de juny del 2000.
+A proposta del ministre d'Economia, el Govern, en la sessió del dia 18 de juliol del 2001, aprova el Decret d'aprovació del Reglament de modificació del
+Reglament de substàncies explosives.
