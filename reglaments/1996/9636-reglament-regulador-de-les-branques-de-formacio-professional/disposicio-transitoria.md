@@ -1,0 +1,2 @@
+# Disposició transitòria
+La formació a què fa referència l'article d'aquest Reglament es desenvoluparà des del gener de 1997 fins al desembre de 1998 com a primera experiència d'aplicació de la citada Llei a fi d'efectuar una avaluació completa, així com determinar la qualitat formativa i les possibilitats d'ampliació de les esmentades branques professionals. Consegüentment, no es crearan noves branques professionals fins a la tardor de 1998.
