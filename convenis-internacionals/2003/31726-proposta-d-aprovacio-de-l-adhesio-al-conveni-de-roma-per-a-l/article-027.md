@@ -1,0 +1,4 @@
+# Article 27
+1. Tot estat, en el moment de la ratificació, de l'acceptació o de l'adhesió, o en qualsevol moment posterior, pot declarar, mitjançant una notificació adreçada al secretari general de les Nacions Unides, que el present Conveni s'ha
+d'estendre al conjunt o a un qualsevol dels territoris de les relacions internacionals del qual és responsable, a condició que el Conveni universal de drets d'autor o el Conveni internacional per a la protecció de les obres literàries i artístiques siguin aplicables en els territoris de què es tracti. Aquesta notificació tindrà efecte tres mesos després de la data de la seva recepció.
+2. Les declaracions i les notificacions a què fa referència l'apartat 3 de l'article 5, l'apartat 2 de l'article 6, l'apartat 1 de l'article 16 i els articles 17 i 18 es poden estendre al conjunt o a un qualsevol dels territoris a què fa referència l'apartat 1 d'aquest article.
