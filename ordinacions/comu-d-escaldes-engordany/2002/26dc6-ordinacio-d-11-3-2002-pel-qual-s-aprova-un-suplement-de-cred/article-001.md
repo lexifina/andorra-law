@@ -1,0 +1,1 @@
+# Article 1r. S'aprova un suplement de crèdit en la partida pressupostària 50202-60780 "noves àrees verdes", per tal de fer un tancament de jardineria entre el cementiri i la zona de pas que comunica l'av. del Pessebre amb el c/ Josep Viladomat, per un import de 9.015 euros.
