@@ -1,0 +1,2 @@
+# Article 19
+Sense perjudici de les sancions previstes als articles 31 a 37, ambdós inclosos, de la Llei sobre contaminació atmosfèrica i acústica, el Ministeri responsable de medi ambient pot ordenar l'adopció de mesures necessàries o convenients per prevenir, corregir o eliminar els efectes danyosos o les conseqüències lesives per als interessos públics o privats, dels fets o actes determinants d'alguna infracció tipificada a la Llei sobre la contaminació atmosfèrica i acústica.
