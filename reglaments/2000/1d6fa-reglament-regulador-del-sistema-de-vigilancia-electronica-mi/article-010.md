@@ -1,0 +1,2 @@
+# Article 10
+A més del control monitoritzat, el Servei de Policia pot realitzar altres formes de control complementàries que consisteixen en visites a domicili i trucades de telèfon a la persona interessada. El Servei de Policia també pot controlar l'assistència al treball o a qualsevol altra activitat que el batlle o tribunal hagués ordenat, mitjançant un interlocutor responsable del treball o de l'activitat que realitza la persona interessada.

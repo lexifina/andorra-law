@@ -1,0 +1,3 @@
+# Article 11
+El Servei de Policia ha d'informar mensualment el batlle o tribunal competent i sempre que sigui requerit per aquests sobre el compliment de la mesura. Igualment, el Servei de Policia ha de comunicar immediatament al batlle o tribunal competent totes les incidències i els incompliments de les obligacions imposades que es produeixin durant l'execució de les mesures de control monitoritzat, per tal que aquests puguin adoptar les decisions oportunes, d'acord amb les disposicions del Codi de procediment penal.
+En cas d'incompliment greu d'una mesura de control monitoritzat, si aquest es produeix en dies o hores inhàbils, el Servei de Policia n'ha d'informar immediatament el batlle de guàrdia.
