@@ -1,0 +1,8 @@
+# Article 14
+Aprovació de l'expedient de formació
+1. Recursos Humans trametrà l'expedient de formació a la Junta de Govern que aprovarà o denegarà la formació en funció de les disponibilitats pressupostàries i amb criteris d'urgència, de necessitat, d'oportunitat i d'idoneïtat.
+2. L'aprovació, en el cas de formació no planificada, pot ser total o parcial. En el cas d'aprovació parcial, la Junta de Govern fixarà el percentatge del cost que anirà a càrrec del Comú.
+El cost de la formació no planificada sol·licitada a instància de la persona interessada, en el cas que s'aprovi l'expedient de formació, serà avançat per la persona interessada. Posteriorment, el Comú li reemborsarà les quantitats aprovades per la Junta de Govern, en les condicions fixades, prèvia
+presentació dels justificants, títols, diplomes o documents acreditatius dels resultats que certifiquin de manera fefaent l'aprofitament de la formació seguida, i segons les condicions aprovades en Junta de Govern. En cas de no aprofitament de la formació, el Comú no reemborsarà dit cost.
+3. En el cas de formacions demanades pel mateix interessat o interessada i autoritzades i que el cost a satisfer pel Comú sigui igual o superior a 1.500 ?, s'hauran d'amortitzar durant un termini de tres anys. Les condicions hauran de quedar establertes mitjançant la signatura d'un document entre l'interessat i el Comú que integrarà l'expedient de formació.
+El càlcul de l'amortització es durà a terme prèvia divisió del cost a satisfer pel Comú en 36 mensualitats. En el cas que la persona que hagi rebut la formació trenqui la relació laboral unilateralment amb el Comú abans del termini de tres anys, haurà de satisfer la diferència del que resti per amortitzar.
