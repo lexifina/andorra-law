@@ -1,0 +1,5 @@
+# Article 4
+Usos escrits a l'Administració
+1. Tota la documentació interna dels organismes públics i tota la documentació generada en els organismes públics i que està adreçada a l'interior del país,
+tant a l'administrat com al treballador propi, ha d'estar redactada en català, tal com estableix l'article 8.1.b de la Llei d'ordenació de l'ús de la llengua oficial.
+2. En els escrits emesos pels organismes públics i adreçats a l'exterior del país a territoris on el català no té reconeixement legal o administratiu, s'aplica el que estableix l'article 8.2 de la Llei d'ordenació de l'ús de la llengua oficial. Els escrits emesos pels organismes públics i adreçats a l'exterior del país, tant si s'adrecen a una persona física o una persona jurídica, inclosos organismes jurídics, han d'estar redactats en català si s'envien a un territori on el català té estatus de llengua oficial o cooficial, o si està reconegut per l'Administració pública d'aquest territori o pel marc legal d'aquest territori.
