@@ -1,0 +1,2 @@
+# Disposició transitòria
+Tenint en compte els paràmetres actuals de l'activitat econòmica andorrana i l'adaptació de l'estructura administrativa, són d'aplicació immediata a partir de la data d'entrada en vigor d'aquest Reglament els dipòsits duaners dels tipus A i C definits a l'article 2 de les presents disposicions. L'ampliació del camp d'aplicació de la resta dels dipòsits duaners dels tipus B, D, E i F s'ha d'efectuar mitjançant la modificació del present Reglament.
