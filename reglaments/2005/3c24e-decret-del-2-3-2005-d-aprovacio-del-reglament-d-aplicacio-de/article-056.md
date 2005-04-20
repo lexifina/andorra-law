@@ -1,0 +1,6 @@
+# Article 56
+Denegació del dret a disposar
+1. Quan no es pot atorgar el dret a disposar per un dels motius indicats a l'article 85, punt a) segon o tercer guió del Codi, les autoritats duaneres fixen un termini al declarant per regularitzar la situació de les mercaderies.
+2. Quan, en els casos esmentats a l'article 85, punt a), segon guió del Codi, el declarant no ha presentat els documents requerits abans de l'expiració del termini esmentat a l'apartat 1 del present article, la declaració en qüestió queda sense efectes i les autoritats duaneres la invaliden. S'apliquen les disposicions de l'article 76, apartat 3, del Codi.
+3. En els casos esmentats a l'article 85, punt a), tercer guió del Codi, i sense perjudici de l'aplicació eventual dels articles 76, apartat 1, primer paràgraf, o 178 del Codi, quan el declarant no ha ni pagat ni garantit l'import dels drets deguts abans de l'expiració del termini esmentat a l'apartat 1 del present article, les autoritats duaneres poden emprendre les formalitats prèvies a la venda de les mercaderies. En aquest cas, es procedeix a la venda si mentrestant no es regularitza la situació. Les autoritats duaneres n'informen el declarant.
+Les autoritats duaneres poden traslladar, a compte i risc del declarant, les mercaderies en qüestió a un lloc especial sota la vigilància d'aquestes.
