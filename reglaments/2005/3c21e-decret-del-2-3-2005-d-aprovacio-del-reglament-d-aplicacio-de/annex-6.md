@@ -1,0 +1,5 @@
+# Annex núm. 6
+Aplicació dels principis de comptabilitat generalment admesos per a la determinació del valor a la duana (article 22)
+1. Els "principis de comptabilitat generalment admesos" són els que són l'objecte, en un país i en un moment donat, d'un consens reconegut o d'una àmplia adhesió de fonts que són llei i que determinen quins són els recursos i les obligacions econòmics per enregistrar a l'actiu i al passiu; quins són els canvis que intervenen en l'actiu i el passiu que s'haurien d'enregistrar; com l'actiu i el passiu, així com els canvis intervinguts, s'haurien de mesurar; quines informacions s'haurien de divulgar, i de quina manera i quins estats financers s'haurien d'establir. Aquestes normes poden consistir en amplis principis directors d'aplicació general igual que en pràctiques i procediments detallats.
+2. A l'efecte de l'aplicació de les disposicions relatives al valor a la duana, les autoritats duaneres referides han d'utilitzar les informacions establertes d'una manera compatible amb els principis de comptabilitat generalment admesos en
+el país adequat segons l'article en qüestió.
