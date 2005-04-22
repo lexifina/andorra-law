@@ -1,0 +1,2 @@
+# Article 8
+Obligació de notificació de les modificacions o de trasllat de les instal·lacions Qualsevol modificació o qualsevol ampliació de l'activitat que comporti canvis a les instal·lacions, al trasllat temporal o definitiu de l'activitat o canvis de titularitat han de ser comunicades al Registre mitjançant una sol·licitud genèrica al Departament de Medi Ambient per part del titular a qui fa referència el Registre.
