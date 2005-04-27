@@ -1,0 +1,1 @@
+# Article 19.2. Sense perjudici de l'anterior, l'autoritat que va declarar el secret o la reserva pot atorgar autorització per accedir als documents d'aquest caràcter. Correspon al/la cap de l'Àrea d'Arxius l'atorgament de l'autorització en la resta de supòsits.
