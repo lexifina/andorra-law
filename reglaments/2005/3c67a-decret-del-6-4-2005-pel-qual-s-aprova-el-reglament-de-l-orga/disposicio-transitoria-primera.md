@@ -1,0 +1,2 @@
+# Disposició transitòria primera
+En el termini d'un any el Govern ha d'aprovar els reglaments i les normes que regulin el funcionament intern dels arxius que en depenguin així com les directrius tècniques relatives a les transferències, les condicions d'accés, els principis de classificació i ordenació, els instruments de descripció i informació, l'homogeneïtzació de suports i restauració, i de les relatives a l'equipament i a les infraestructures dels edificis destinats a arxius.
