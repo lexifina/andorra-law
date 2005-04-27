@@ -1,0 +1,3 @@
+# Article 43
+Demanda de reproducció per escrit
+És decisió del/de la cap d'unitat de l'Arxiu l'acceptació de sol·licituds de reproducció adreçades per escrit pels investigadors per tal d'evitar desplaçaments innecessaris fins a les dependències de l'Arxiu. Cal que la sol·licitud inclogui les dades personals, còpia de la targeta d'investigador o passaport o d'un document d'identitat, tema que investiga i justificació de la demanda. En el cas que la sol·licitud sigui acceptada, les reproduccions se serveixen quan l'interessat ha satisfet l'import de la reproducció i el de les despeses derivades de la seva tramesa.
