@@ -1,0 +1,2 @@
+# Disposició transitòria quarta
+Els agents de Duana que s'han incorporat després de la data de l'entrada en vigor de la Llei de la funció pública, del 15 de desembre del 2000, i que segons el que estableixen les disposicions transitòries anteriors se situen en una nova posició retributiva, han de ser regularitzats. Aquesta regularització té efectes retroactius a comptar del final de cada fase. La regularització es realitza mitjançant pagaments fraccionats durant un període de 12 mesos.
