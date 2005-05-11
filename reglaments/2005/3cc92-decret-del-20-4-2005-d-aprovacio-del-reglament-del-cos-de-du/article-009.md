@@ -1,0 +1,4 @@
+# Article 9
+Sotsdirector
+L'agent de Duana amb grau de sotsdirector és el col·laborador més directe i immediat del director i del director adjunt. El sotsdirector s'encarrega de la gestió, de la coordinació i de la supervisió de les àrees de legislació i fiscalitat, comerç exterior i serveis externs, respectivament. Les funcions pròpies del sotsdirector són les que li assigna el director i/o el director adjunt. Especialment, li correspon vetllar per l'aplicació correcta de les normatives i de la reglamentació de Duana, la coordinació dels comandaments i de les
+operacions de repressió del frau, i perquè es compleixin les normes de disciplina. Alhora, li correspon atendre els suggeriments, les demandes i els problemes dels comandaments, dels agents de Duana i/o del personal del Cos General de l'Administració.

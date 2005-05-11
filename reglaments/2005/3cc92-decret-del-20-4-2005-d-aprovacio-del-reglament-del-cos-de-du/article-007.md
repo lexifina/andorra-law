@@ -1,0 +1,5 @@
+# Article 7
+Designació de responsables
+1. En cas d'absència del director i del director adjunt, la responsabilitat del Cos de Duana recau sobre el sotsdirector de legislació i fiscalitat, el sotsdirector de comerç exterior o el sotsdirector de serveis externs en aquest ordre. Aquesta designació consta per escrit i se'n tramet una còpia al ministre. En aquest cas, el responsable no pot prendre mesures de caire general ni permanent i es limita a tractar els afers en curs.
+2. Setmanalment es designa un comandament en disponibilitat que tracta dels assumptes que sorgeixin en absència dels responsables directes. La persona designada com a responsable ha d'estar localitzable i ha de romandre en territori andorrà.
+3. En els despatxos de Duana en cas d'absència de l'administrador i de l'administrador adjunt, aquests mateixos designen un agent de Duana perquè s'encarregui únicament i exclusivament del servei i tracti els afers en curs. En cas d'absència d'aquesta designació, s'encarrega del servei l'agent amb més antiguitat al Cos.
