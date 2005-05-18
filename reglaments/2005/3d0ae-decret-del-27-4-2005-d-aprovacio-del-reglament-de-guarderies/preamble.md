@@ -1,0 +1,17 @@
+Decret
+del 27 d'abril del 2005 d'aprovació del Reglament de guarderies infantils
+Exposició de motius
+L'any 1995 el Govern d'Andorra va aprovar la Llei i el Reglament de guarderies infantils, essent la primera regulació que es feia en relació amb les guarderies infantils. En aquest sentit, es va optar per l'elaboració d'una normativa detallista i per atorgar un paper important a la Comissió Tècnica de Guarderies Infantils. No obstant això, l'experiència d'aplicació de la normativa en matèria de guarderies infantils, des de la seva entrada en vigor el 1995, ha posat de manifest algunes disfuncions i carències que exigeixen un nou plantejament del Reglament de guarderies infantils.
+Així, s'ha considerat important regular de manera específica les diverses modalitats existents de guarda d'infants, tenint en compte les peculiaritats de cadascuna.
+Igualment, s'han volgut simplificar els requisits establerts i normalitzar els procediments per a les diverses modalitats de guarda d'infants, així com concretar i determinar les responsabilitats, tant de les administracions públiques, com de la persona titular, de la direcció, del personal i dels pares dels infants guardats.
+Es canvia el plantejament i es remet a les normes generals que hi puguin ser aplicables i es regulen només els aspectes específics de les guarderies, tant
+els de caràcter general com els específics de cada tipus de guarda, fet que permet l'actualització automàtica de la normativa general aplicable.
+Finalment, se suprimeix la Comissió Tècnica de Guarderies Infantils i es distribueixen les seves funcions entre els ministeris competents en funció de les matèries implicades.
+Així doncs, ens trobem davant la necessitat de regular de manera específica
+les diverses modalitats de guarderia infantil, per tal de millorar la qualitat de la prestació que reben els infants atesos en les guarderies infantils, a fi de contribuir a millorar la reglamentació existent al Principat en la matèria adaptant-la a la realitat del país i a l'experiència assolida durant els anys d'aplicació de la normativa vigent.
+D'altra banda, el Reglament de guarderies infantils pretén ser una eina per fer efectives les disposicions establertes a la Convenció sobre els drets dels infants, ratificada pel Principat d'Andorra el 22 de novembre de 1995 en què s'estableix concretament, en l'article 18.3, que "els estats parts prenen totes les mesures apropiades per tal d'assegurar als infants els pares dels quals
+treballen el dret a beneficiar-se dels serveis i dels establiments de guarda d'infants per als quals compleixin les condicions requerides".
+Així mateix, pretén contribuir a fer efectives les disposicions establertes al Conveni sobre l'eliminació de tots els tipus de discriminació envers la dona, al qual es va adherir el Principat d'Andorra el 15 de gener de 1997 i que estableix a l'article 11.2 que "els estats part es comprometen a prendre mesures
+adequades que tinguin per objecte (...) fomentar el subministrament dels
+serveis socials de suport necessaris, per tal de permetre als pares poder combinar les obligacions familiars amb les responsabilitats professionals i la participació a la vida pública, afavorint en especial l'establiment i el desenvolupament d'una xarxa de guarderies infantils".
+A proposta de la ministra de Salut i Benestar, el Govern, en la sessió del 27 d'abril del 2005, aprova el Reglament de guarderies infantils.
