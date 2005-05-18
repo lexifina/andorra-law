@@ -1,0 +1,2 @@
+# Disposició addicional primera
+Endemés dels establiments de nova creació que sol·licitin l'autorització sanitària administrativa corresponent, també han de complir els requisits establerts en el present Reglament des de la seva entrada en vigor, tots els establiments per als quals se sol·liciti un canvi o ampliació d'activitat, un trasllat de domicili comercial o un canvi de titular administratiu.

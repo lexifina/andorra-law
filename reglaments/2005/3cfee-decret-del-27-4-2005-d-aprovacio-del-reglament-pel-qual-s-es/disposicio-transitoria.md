@@ -1,0 +1,5 @@
+# Disposició transitòria
+Els establiments degudament autoritzats i que ja es trobin en funcionament
+quan entri en vigor aquest Reglament, s'han d'adaptar als requisits que s'hi estableixen en els terminis següents:
+a) Abans de l'1 de juny del 2007, excepte pel que fa als requisits establerts en l'apartat 1 de l'article 8, en l'apartat 1 de l'article 10, en els apartats 1 i 4 a 10 de l'article 11, en l'apartat 3 de l'article 12, en els articles 15 i 16 del capítol III, relatiu a les condicions generals dels establiments, en els articles 17 a 38 dels Capítols IV, V, VI i VII relatius als requisits dels plats preparats, a les condicions d'emmagatzematge i conservació de les primeres matèries, el condicionament i transport de plats preparats i l'article 43 del Capítol VIII, relatiu a sistemes de control, requisits que són aplicables a partir de la data d'entrada en vigor del present Reglament.
+b) Abans de l'1 de juny del 2008 pel que fa als requisits establerts als articles 40 i 41 del capítol VIII relatiu a l'aplicació de sistemes d'autocontrol basats en els principis de l'anàlisi de perills i punts de control crític (APPCC).
