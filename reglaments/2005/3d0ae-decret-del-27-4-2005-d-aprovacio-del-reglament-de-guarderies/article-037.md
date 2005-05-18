@@ -1,0 +1,8 @@
+## Capítol IX. Inspecció i règim sancionador
+# Article 37
+Control i inspecció
+1. Comprovacions. Abans de l'elaboració dels informes preceptius als quals fa referència l'article 26.d d'aquest Reglament, els representants dels ministeris afectats han de comprovar el compliment dels requisits establerts a la Llei de guarderies i a aquest Reglament.
+2. Els informes preceptius per l'autorització i el seguiment a través de les inspeccions han de ser efectuats pels ministeris competents en les diferents matèries regulades en aquest Reglament.
+3. Objectiu. Els ministeris competents en les matèries a les quals fa referència l'article 26.d d'aquest Reglament poden dur a terme els controls i les inspeccions apropiats. Aquests controls i aquestes inspeccions es poden fer d'ofici o a instància de part en qualsevol moment, i tenen com a objectiu comprovar el compliment de la normativa; vetllar pel respecte dels drets dels infants i assessorar els titulars i els usuaris dels centres.
+4. Obligacions. Els titulars de les guarderies estan obligats a col·laborar en la tasca inspectora i a facilitar totes les dades i els documents que els siguin requerits. Els/les directors/ores de cada centre, sense perjudici del dret a formular recurs en les condicions que estableixi la normativa general, han de seguir les indicacions i les concrecions que s'estableixin a les actes d'inspecció o les que ordeni l'òrgan competent, així com fer revisar bianualment les instal·lacions per part d'un organisme de control acreditat.
+5. Informes periòdics. Cadascun dels ministeris competents en els àmbits d'atenció social, educació, salut, indústria, accessibilitat i medi ambient han d'elaborar periòdicament un informe sobre la situació de cada centre.
