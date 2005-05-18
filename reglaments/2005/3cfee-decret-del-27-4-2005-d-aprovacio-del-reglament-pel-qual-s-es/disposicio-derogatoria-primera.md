@@ -1,0 +1,2 @@
+# Disposició derogatòria primera
+Queden derogats els apartats 26, 27 i 28 de l'article 5 del títol I, disposicions generals, i els articles 21, 22, 23, 24 i 25 del capítol IV, relatiu als plats preparats amb antelació del títol II, sobre els aliments i productes alimentaris, del Reglament pel qual es regulen les activitats alimentàries, del 12 de juliol del 2000, publicat al Butlletí Oficial del Principat d'Andorra núm. 38, any 12, de 19 de juliol del 2000.
