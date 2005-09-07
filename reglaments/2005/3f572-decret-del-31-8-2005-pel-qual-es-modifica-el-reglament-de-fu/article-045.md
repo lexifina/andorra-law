@@ -1,0 +1,2 @@
+# Article 45
+Igualment, davant una denúncia de danys causats a activitats agrícoles, forestals o a la flora en general en els vedats de caça, el Departament de Patrimoni Natural, a demanda escrita del propietari o titular de l'explotació i amb l'acord favorable de la Comissió Tècnica del vedat de caça, pot autoritzar, amb la verificació prèvia, la realització de tirs nocturns al porc senglar per part de caçadors.
