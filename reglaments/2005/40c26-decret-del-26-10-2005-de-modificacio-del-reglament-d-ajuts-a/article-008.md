@@ -1,0 +1,9 @@
+# Article 8
+Devolució dels crèdits a l'emancipació
+1. Els imports atorgats en concepte de crèdits a l'emancipació tenen el caràcter de retornables. A aquest efecte el beneficiari signa un contracte de préstec amb les condicions i modalitats de retorn.
+2. En qualsevol cas el contracte ha d'indicar l'import atorgat, l'objecte i la destinació de l'import, l'obligació de retornar l'import per mensualitats vençudes en un termini màxim de 30 mesos a comptar de la data de la signatura del contracte de préstec, i si es pacta una carència de fins a 12 mesos per a l'inici del retorn. El tipus d'interès aplicat és del 0%.
+3. En el cas que el beneficiari de l'ajut no signi el contracte d'arrendament o per desistiment d'alguna de les parts en el contracte d'arrendament, l'import de l'ajut s'ha de retornar íntegrament en el termini de 15 dies hàbils a comptar de la data de la signatura del contracte de préstec amb l'administració. Passat aquest termini es genera un recàrrec del 10% anual a comptar de la data de percepció de l'ajut.
+4. En el cas d'incompliment de les condicions de retorn pactades es genera un recàrrec del 10% anual sobre l'import total que quedi per retornar. La reiteració de l'incompliment del retorn genera la reclamació dels pagaments per via judicial.
+5. No obstant això, en el cas que el beneficiari del crèdit a l'emancipació informi l'Administració de dificultats econòmiques puntuals que impedeixin el
+compliment del retorn, el Govern pot acordar excepcionalment la renegociació
+de les condicions de retorn, ja sigui per allargar el termini, ja sigui per atorgar una carència i repartir l'import pendent de retorn en les mensualitats restants. Aquesta situació és valorada mitjançant valoració social per part dels treballadors socials d'atenció primària del ministeri competent en matèria d'atenció social.
