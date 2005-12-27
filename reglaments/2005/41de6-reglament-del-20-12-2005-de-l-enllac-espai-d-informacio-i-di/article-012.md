@@ -1,0 +1,7 @@
+# Article 12
+Responsabilitat dels usuaris/es en l'accés a la informació
+1. L'Enllaç proveeix accés a informació en molts formats, incloent materials impresos, audiovisuals i de xarxa digital. La informació que es troba a internet és proveïda per milions de persones i organitzacions del món sencer, i no tota aquesta informació és correcta, actual, legal o acceptable per a tots els individus.
+2. L'Enllaç vetlla pel control d'aquesta informació, a través d'un programari de filtració, amb la finalitat de protegir a usuaris/es menors i garantir la missió d'aquest recurs. Però, per les dimensions i la constant actualització de la informació que circula per la xarxa, l'Enllaç no pot ser responsable de tot el contingut d'Internet. És per aquest motiu que les persones que l'utilitzen són, finalment, responsables per avaluar la validesa i allò que és apropiat en referència a la informació que troben.
+3. En el cas dels menors d'edat, qualsevol restricció a l'accés d'un menor a Internet és responsabilitat dels pares/mares o tutors. L'Enllaç assumeix que els menors que reserven sessions per navegar per Internet tenen el permís dels
+seus pares/mares/tutors i que aquests coneixen els llocs que visiten els seus fills.
+4. L'ús dels terminals per a la transmissió, disseminació i/o duplicació d'informació està regulat per les lleis i totes les persones usuàries de l'Enllaç han d'observar-les. Aquestes prohibeixen l'accés a materials il·legals en els seus terminals.
