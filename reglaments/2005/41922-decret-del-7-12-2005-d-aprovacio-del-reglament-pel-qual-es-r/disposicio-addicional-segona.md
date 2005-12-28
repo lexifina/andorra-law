@@ -1,0 +1,2 @@
+# Disposició addicional segona
+En el cas de presentar-se dificultats per realitzar la medicalització dels serveis de transport sanitari per manca de professionals disponibles al país, en aplicació de l'article 10 i de la disposició transitòria 2 del Decret del MICG, de l'11 de juliol de 1977, pel qual es regula l'exercici de professions lliberals al Principat d'Andorra, el Govern podrà atorgar permisos d'exercici amb caràcter extraordinari a professionals estrangers.
