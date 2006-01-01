@@ -1,0 +1,3 @@
+# Disposició final cinquena
+Bonificacions d'inici de nova activitat en entrar en vigor aquest Reglament
+Les bonificacions per inici d'una nova activitat empresarial o professional regulades a l'apartat 4 de l'article 17 de la Llei 17/2004, del 3 de novembre, de l'impost indirecte sobre la prestació de serveis i a l'apartat 4 de l'article 18 de la Llei 18/2004, del 3 de novembre, de l'impost indirecte sobre la producció interna, s'apliquen per als exercicis 2006 i 2007 a aquelles activitats iniciades els anys 2004 i 2005 en la proporció corresponent d'acord amb el definit en els articles esmentats.
