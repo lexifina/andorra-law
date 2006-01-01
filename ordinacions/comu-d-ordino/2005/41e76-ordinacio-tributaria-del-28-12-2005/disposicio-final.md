@@ -1,0 +1,9 @@
+# Disposició final
+Aquesta Ordinació entra en vigor l'1 de gener del 2006.
+Ordino, 28 de desembre del 2005
+P.o. del Comú
+La Secretària general
+Núria López i Sellés
+Vist i plau
+El cònsol major
+Enric Dolsa Font
