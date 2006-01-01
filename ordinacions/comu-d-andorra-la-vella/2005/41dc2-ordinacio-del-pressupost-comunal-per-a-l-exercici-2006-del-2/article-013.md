@@ -1,0 +1,9 @@
+# Article 13
+Contractacions
+1. La Junta de Govern pot contractar de forma directa despeses fins a un
+màxim de 30.000 euros excepte pels casos previstos en la Llei de Contractació Pública de 9 de novembre del 2000.
+Així mateix pot contractar de forma directa despeses de reconeguda urgència
+fins a un màxim de 60.000 euros amb el corresponent informe justificatiu de la urgència.
+2. La forma de contractació per despeses superiors a 30.000 euros serà el concurs excepte pels supòsits previstos en la Llei de Contractació Pública.
+3. Per despeses superiors a 5000 euros es demanaran, en aquells casos en
+què sigui possible, com a mínim 3 pressupostos amb l'excepció dels supòsits previstos en la Llei de Contractació Pública.
