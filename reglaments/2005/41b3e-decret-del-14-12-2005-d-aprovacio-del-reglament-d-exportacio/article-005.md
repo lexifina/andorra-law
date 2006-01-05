@@ -1,0 +1,7 @@
+# Article 5
+Gestor de residus
+1. Únicament els gestors de residus autoritzats pel Govern poden exportar residus, d'acord amb l'establert a l'article 27.5 de la Llei 25/2004, del 14 de desembre, de residus
+2. Per tal de poder ser autoritzat pel Govern per exportar residus, cal haver obtingut prèviament l'autorització per al transport de residus.
+3. El gestor exportador dels residus ha de lliurar un justificant de recepció, del qual ha de conservar una còpia, a l'últim posseïdor dels residus quan li siguin lliurats.
+4. Els gestors de residus han de portar un registre d'entrades i sortides dels residus, on es detalli, de cada residu, l'origen i la referència del Catàleg nacional de residus i la destinació. En el cas que es tracti de residus perillosos se n'ha d'indicar també la codificació pròpia.
+Al marge de les obligacions derivades de l'article 25 de la Llei 25/2004, del 14 de desembre, de residus, els gestors de residus han de trametre anualment al ministeri responsable de medi ambient un balanç de les sortides que han gestionat, per categoria de residu, i han de precisar el codi de residus, la quantitat total anual gestionada i la destinació, d'acord amb l'establert a l'article 7.6 del Reglament de gestors privats de residus, aprovat per Decret del 6 d'abril del 2005. Dintre d'aquest balanç s'ha d'indicar també si els residus han estat destinats a eliminació o a valorització, la quantitat total dels residus destinats a eliminació i a valorització i el valor estimat del material valoritzat.

@@ -1,0 +1,14 @@
+Decret
+d'aprovació del Reglament d'exportació de residus
+Exposició de motius
+L'article 27 de la Llei 25/2004, del 14 de desembre, de residus, regula l'exportació i la importació de residus al Principat d'Andorra establint a l'apartat segon que "els procediments d'exportació dels residus han de respectar les modalitats específiques complementàries previstes en convenis bilaterals i/o regionals que pugui signar el Govern per a la gestió adequada dels residus", i afegeix que "aquests procediments s'han de desenvolupar per via
+reglamentària". El present Reglament té, doncs, per objecte donar compliment
+a aquest mandat desenvolupant, a aquest efecte, els procediments d'exportació
+de residus des del Principat d'Andorra.
+El Reglament regula les exportacions realitzades a països de la Unió Europea, acomodant a la seva redacció la regulació pertinent continguda al Reglament (CEE) núm. 259/93 del Consell, de l'1 de febrer de 1993, relatiu a la vigilància i el control del trasllat de residus a l'interior, a l'entrada i a la sortida de la Comunitat Europea. Així mateix, el Reglament incorpora les directrius establertes a l'Acord signat amb Espanya, del 27 de gener del 2000 (prorrogat
+el 9 de juliol del 2004 per dos anys, fins al 10 de juliol del 2006) relatiu al trasllat i la gestió dels residus, i és concordant amb les previsions establertes al Conveni de Basilea, del 22 de març de 1989, sobre el control dels moviments transfronterers de les deixalles perilloses i la seva eliminació, que va entrar en vigor a Andorra l'1 de novembre de 1999.
+Al Reglament es preveuen una sèrie de mesures específiques establertes en
+funció de la tipologia de residus que s'hagin d'exportar i tenint en compte les peculiaritats que presenta cada grup. A aquest efecte, els residus s'agrupen seguint el criteri establert al Reglament (CEE) núm. 259/93, que recull tres llistes en funció del tipus de residu: (i) la Llista verda, relativa a residus no perillosos normalment valoritzables, (ii) la Llista taronja, que inclou residus perillosos valoritzables i (iii) la Llista vermella, que inclou residus perillosos de tractament, valorització i eliminació complexa.
+De manera particular, i ateses les seves característiques, es dedica un capítol específic (capítol III) a l'exportació de runes, enderrocs i altres residus de la construcció, complementant d'aquesta manera el previst al Reglament relatiu a les condicions d'exportació fora del Principat d'Andorra de runes, enderrocs i altres residus de la construcció i de l'establiment i el funcionament de centres de triatge, aprovat per Decret del 27 de juny del 2001.
+Ateses les consideracions precedents,
+El Govern, a proposta del ministre de Turisme i Medi Ambient, en la sessió del 14 de desembre del 2005, aprova aquest Decret amb el contingut següent:
