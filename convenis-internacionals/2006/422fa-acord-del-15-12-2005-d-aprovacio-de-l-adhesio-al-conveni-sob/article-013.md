@@ -1,0 +1,3 @@
+# Article 13
+1. Els estats part es concedeixen la cooperació judicial més àmplia possible en tot procediment penal relatiu als delictes esmentats a l'article 7, incloent-hi la comunicació d'elements de prova de què disposin i que siguin necessaris per al procediment penal. En tots els casos, la llei que s'aplica per a l'execució d'una demanda de cooperació és la de l'estat requerit.
+2. Les disposicions de l'apartat 1 no afecten les obligacions que es derivin de qualsevol altre conveni, bilateral o multilateral, que regeixi o hagi de regir, totalment o parcialment, la cooperació judicial en matèria penal.
