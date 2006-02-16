@@ -1,0 +1,6 @@
+# Article 8
+1. Les infraccions han de considerar-se incloses com a infraccions subjectes a extradició en tot tractat d'extradició existent entre estats contractants. Els estats contractants es comprometen a incloure aquestes infraccions com a infraccions subjectes a extradició en tot tractat d'extradició que signin posteriorment entre ells.
+2. Si un estat contractant que subordina l'extradició a l'existència d'un tractat rep una demanda d'extradició d'un altre estat contractant amb el qual no té un tractat d'extradició, pot optar per considerar aquest Conveni com la base
+jurídica per a l'extradició respecte d'aquestes infraccions. L'extradició està subjecta a les altres condicions estipulades pel dret de l'estat requerit.
+3. Els estats contractants que no subordinen l'extradició a l'existència d'un tractat reconeixen les infraccions com a infraccions subjectes a extradició entre ells, amb subjecció a les condicions establertes pel dret de l'estat requerit.
+4. Entre estats contractants, les infraccions es consideren, a l'efecte de l'extradició, com si s'haguessin comès no només en el lloc on s'han perpetrat, sinó també en el territori dels estats part requerits per tal que estableixin la seva competència de conformitat amb l'article 5, apartat 1, lletres b), c) i d).
