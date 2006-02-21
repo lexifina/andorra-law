@@ -1,0 +1,9 @@
+# Article 202
+El recurrent pot desistir del recurs, ja sigui expressament o ja sigui per incompareixença el dia de la vista. En cas d'haver-hi altres recursos, el procediment d'aquests segueix el seu curs. En cas contrari, la resolució objecte de recurs esdevé ferma i s'imposa el pagament de les costes al particular recurrent.
+La vista és pública llevat del cas que el tribunal ordeni que se celebri totalment o parcialment a porta tancada, atesa la naturalesa del delicte.
+El condemnat té dret a comparèixer a la vista, i a aquest efecte se l'ha d'informar del dia i l'hora de la celebració; també té dret que se li faciliti un intèrpret, si escau, i a tenir la darrera paraula. La incompareixença del condemnat, llevat que al·legui causa justificada a criteri del tribunal, no suspèn la celebració de la vista ni la resolució del recurs.
+La vista comença amb la pràctica de les proves admeses i continua amb els informes, en primer lloc, del fiscal o de l'acusació particular o privada o de l'actor civil si han interposat recurs, o de l'advocat del recurrent en cas contrari. En cas d'haver estat interposats diversos recursos, el tribunal concedeix un sol torn d'intervenció a cada part, i s'intervé en l'ordre següent: el Ministeri Fiscal, si és recurrent; les acusacions particulars o privades, si són recurrents, per ordre de data d'interposició dels recursos; els actors civils, si són recurrents, per ordre de data d'interposició dels recursos i, en darrer lloc, els advocats dels condemnats recurrents també per ordre de la data d'interposició dels recursos. Finalment intervenen les parts recorregudes que no hagin formulat recurs.
+El tribunal pot fer aclarir o puntualitzar qualsevol punt o qüestió que consideri d'interès per a la decisió.
+A la fi es concedeix la paraula al condemnat si hi és present.
+Són aplicables les normes dels articles 155 i següents del present Codi pel que
+fa al bon ordre de les sessions.
