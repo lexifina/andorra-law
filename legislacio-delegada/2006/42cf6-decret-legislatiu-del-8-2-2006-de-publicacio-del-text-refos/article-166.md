@@ -1,0 +1,5 @@
+# Article 166
+Si s'ha formulat oposició, l'ordenança queda sense efecte i la causa ha de ser jutjada per un altre batlle, com a Tribunal Unipersonal, que correspongui per
+torn o, en cas de delicte menor, després de practicar la instrucció, pel Tribunal de Batlles. El batlle que hagi acordat l'ordenança no pot formar part del tribunal i inicia la instrucció del sumari estenent diligència per fer constar la pena proposada pel Ministeri Fiscal i la defensa, així com la pena acordada i no acceptada, prenent declaració al processat o a l'inculpat i practicant les diligències que convinguin, sense perjudici que posteriorment, si actua com a batlle de guàrdia, trameti l'expedient al batlle instructor que correspongui.
+En qualsevol cas, les condicions de naturalesa similar a la pena proposada per ordenança que s'imposin per a la llibertat provisional del processat, han de ser aixecades d'ofici pel batlle instructor o el tribunal, com a molt tard arribat el moment en què s'hauria complert la pena proposada per ordenança, si
+s'hagués acceptat, tenint en compte les equivalències de penes fixades al Codi penal.
