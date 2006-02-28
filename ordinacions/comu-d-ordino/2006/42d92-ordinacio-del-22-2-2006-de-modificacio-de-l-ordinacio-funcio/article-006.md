@@ -1,0 +1,29 @@
+# Article 6
+L'article 60, Estructura retributiva queda redactat com segueix:
+Les retribucions dels funcionaris es componen dels conceptes retributius següents:
+a) Base retributiva:
+Retribueix el lloc de treball en funció del grup funcional a què pertany.
+b) Complement de lloc:
+Retribueix el lloc de treball en funció del nivell de classificació. La seva quantia és la diferència resultant entre l'assignada al grup i la del nivell corresponent.
+c) Complement de millora:
+Retribueix el desenvolupament professional en el lloc de treball, en funció de l'acompliment del titular d'una plaça d'aquest lloc de treball, mesurat d'acord amb el sistema de gestió de l'acompliment establert pel Comú. Es pot percebre anyalment mitjançant una quantia variable, el seu import s'ajustarà a les
+bandes percentuals fixades pel nivell corresponent al lloc de treball, i en funció de l'existència i de la dotació pressupostària específicament destinada.
+d) Complement d'antiguitat:
+Consisteix en una quantitat igual per a tots els funcionaris, per cada tres anys de servei prestat el Comú, i fins a un límit de 9 anys.
+e) Complement de responsabilitat addicional (CRA):
+Retribueix les funcions assumides en una plaça d'un lloc de treball de nivell superior pel temps que sigui necessari; per tenir dret a la realització d'aquesta prestació de serveis i també al seu pagament és necessària l'autorització de la Junta de Govern; aquest complement no s'abona quan les funcions
+esmentades es deixen de realitzar.
+f) Complement de banda
+Aquest correspon a la diferència entre el salari real percebut per la persona i el salari de grup més el complement de lloc. Aquest import no pot superar el
+màxim de la banda assignada al nivell corresponent.
+g) Complement específic
+Aquest complement es pot atorgar a determinats llocs de treball que es caracteritzin per circumstàncies específiques de mercat (manca de personal,
+gran demanda d'especialitat concreta...) degudament motivades, i recull l'import de salari que supera el màxim de la banda, sense que aquest es consideri complement d'absorció.
+Les retribucions establertes en els apartats anteriors d'aquest article (llevat el complement de millora, el qual no es consolida en l'estructura retributiva) es perceben en tretze pagues: dotze pagues mensuals, més una paga
+extraordinària al mes de desembre. La tretzena paga es prorratejarà, en el seu cas, en funció del temps de servei en actiu de l'anualitat.
+h) Altres conceptes:
+El reglament de sistemes de compensació ha d'identificar i descriure altres conceptes, no inclosos en els complements anteriors, estructurals i no estructurals del lloc de treball, com a conseqüència de circumstàncies laborals i d'organització del treball.
+Aquests conceptes solament es compensen quan el funcionari ocupa una plaça
+d'un lloc de treball que els tingui assignats, i no es consoliden en l'estructura retributiva.
+Les retribucions corresponents als conceptes estructurals del lloc de treball a què fa referència aquest apartat es perceben en tretze pagues: dotze pagues mensuals, més una paga extraordinària al mes de desembre, i les
+corresponents als conceptes no estructurals del lloc de treball es perceben en dotze pagues.
