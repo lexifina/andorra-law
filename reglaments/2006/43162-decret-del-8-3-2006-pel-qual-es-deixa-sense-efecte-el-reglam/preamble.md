@@ -1,0 +1,6 @@
+Decret
+pel qual es deixa sense efecte el Reglament del sistema de gestió i avaluació de l'acompliment del 29 de desembre del 2004, per al cicle de gestió 2006
+La Llei de la funció pública estableix en el seu article 64, que la gestió de l'acompliment permet analitzar i avaluar l'acompliment dels funcionaris en les seves places dels llocs respectius per tal de garantir la qualitat i l'eficàcia. D'acord amb aquesta mateixa disposició, el sistema ha d'aconseguir una informació objectiva per a una gestió adequada dels recursos humans. Amb la finalitat de donar compliment a l'esmentada llei, el Govern va aprovar mitjançant decret, el Reglament del sistema de gestió i avaluació de l'acompliment el 29 de desembre del 2004.
+Avui, amb l'experiència ha transcendit que convé introduir uns canvis per tal que el sistema d'avaluació implantat s'adeqüi millor a les especificitats i característiques dels empleats de l'Administració general.
+Fins que puguin aprovar-se aquests canvis necessaris, cal deixar sense efecte l'actual Reglament del sistema de gestió i avaluació de l'acompliment del 29 de desembre del 2004.
+A proposta del Ministre d'Economia, el Govern, en la sessió del dia 8 de març del 2006, aprova el present Decret amb el contingut següent:
