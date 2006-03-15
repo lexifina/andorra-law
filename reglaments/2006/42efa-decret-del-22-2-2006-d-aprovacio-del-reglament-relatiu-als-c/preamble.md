@@ -1,0 +1,13 @@
+Decret
+d'aprovació del Reglament relatiu als centres de tractament tèrmic de residus
+Exposició de motius
+Vista la Llei de residus 25/2004, del 14 de desembre, que permet al Govern de dur a terme una gestió ambientalment racional dels residus de manera que garanteixi la preservació de la salut de les persones i la protecció del medi ambient, i proveir el marc jurídic necessari per assolir els objectius del Pla nacional de residus;
+Atès que segons l'article 39 de la mateixa Llei, les directives i els criteris establerts en la Directiva 2000/76/CE del Parlament Europeu i del Consell, del
+4 de desembre del 2000, relativa a la incineració de residus, especialment pel que fa a les condicions de sol·licitud d'instal·lació, d'autorització de posada en funcionament, de valors límits d'emissió a l'atmosfera i de contaminants a les aigües residuals, als residus de la incineració, als controls i requisits de mesurament i, en general, a les condicions d'explotació, són plenament d'aplicació a la gestió dels centres de tractament tèrmic de residus;
+Atès que, d'acord amb l'article 22 de la mateixa Llei, les condicions d'instal·lació i de funcionament dels centres de tractament tèrmic de residus i dels centres de valoració i/o eliminació es desenvolupen per reglament;
+Atesa la voluntat del Govern de definir, abans de la posada en funcionament
+del Centre de Tractament Tèrmic de Residus, les condicions d'instal·lació i de funcionament, així com els requisits dels mesuraments i autocontrols que ha d'efectuar el Centre per poder verificar que no se superen els límits d'emissions a l'atmosfera i els límits de contaminants a les aigües residuals;
+Atès que, d'acord amb l'article 41 de la mateixa Llei, cal definir reglamentàriament valors límit de les emissions a l'atmosfera i de contaminants a les aigües residuals que compleixin com a mínim les directives europees vigents;
+Vistes les disposicions legals esmentades a més a més de les d'aplicació general;
+Consegüentment, a proposta del ministre responsable de medi ambient, el
+Govern, en la sessió del 22 de febrer del 2006, aprova el present Decret amb el contingut següent:

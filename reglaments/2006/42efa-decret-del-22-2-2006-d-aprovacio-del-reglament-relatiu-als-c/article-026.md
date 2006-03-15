@@ -1,0 +1,21 @@
+# Article 26
+Gestió dels residus procedents del procés d'incineració
+1. El gestor del Centre de Tractament Tèrmic s'ha d'assegurar que se
+segueixen totes les disposicions necessàries en la concepció i l'explotació de la instal·lació per tal de permetre una bona gestió dels residus procedents de les seves activitats, segons les millors tècniques disponibles i amb un cost econòmicament acceptable, sobre la base, si escau, dels documents de
+referència. En particular, l'anàlisi dels efectes directes i indirectes, temporals i permanents de la planta sobre el medi ambient i sobre la salut ha de presentar una descripció de les mesures previstes per:
+a) limitar a l'origen la quantitat i la toxicitat dels residus produïts, principalment pel que fa als residus de la incineració,
+b) facilitar el reciclatge i la utilització dels residus, si és possible i judiciós des del punt de vista de la protecció del medi ambient,
+c) si això no és possible, controlar el tractament o el pretractament de residus per extreure'n la part més gran valorable o reduir-ne els riscos potencials;
+2. Els residus s'han d'emmagatzemar separadament abans d'utilitzar-los o d'eliminar-los, en condicions que no presentin riscos de contaminació
+(prevenció dels lixiviats causats per aigües de pluja, de la contaminació de les aigües superficials i subterrànies, de la dispersió pel vent i de les olors) per a les poblacions veïnes i el medi ambient. Sobretot s'han de refredar les escòries. Els emmagatzematges temporals, abans del reciclatge o de l'eliminació dels residus perillosos, s'han de fer en cubetes de retenció estanques i han d'estar protegits de les aigües de pluja.
+3. L'emmagatzematge dels residus perillosos produïts per la planta s'ha de fer en instal·lacions autoritzades per a aquest efecte. Per als altres residus, excepte per als metalls extrets de les escòries, les condicions d'eliminació tenen en compte principalment la fracció soluble i les concentracions de metalls pesants en els lixiviats d'aquests residus, mesurades segons les normes
+vigents. Per a aquests residus, el Govern pot establir valors límit pel que fa a la fracció soluble i a les concentracions de metalls pesants en els lixiviats. L'autorització de posada en funcionament estableix la periodicitat dels controls que s'han de fer. Aquesta periodicitat és almenys trimestral per als residus procedents de la depuració dels fums.
+4. La concentració de carboni orgànic total o la pèrdua al foc de les escòries s'ha de comprovar almenys un cop al mes i s'ha de definir un pla de seguiment d'aquest paràmetre.
+5. El transport dels residus de la incineració entre el lloc de producció i el lloc d'utilització o d'eliminació s'ha de fer de manera que s'impedeixi qualsevol dispersió pel vent de material, principalment en el cas dels residus pulverulents.
+6. El gestor del Centre de Tractament Tèrmic ha de poder justificar l'eliminació de tots els residus i ha de tenir una descripció precisa i una quantificació de tots els residus generats per les seves activitats. Es comprova que es respecten els valors límit establerts eventualment per l'autorització de posada en funcionament.
+7. El gestor del Centre de Tractament Tèrmic ha de portar una comptabilitat precisa de les quantitats de residus d'incineració produïts, i ha de distingir principalment:
+a) les escòries,
+b) els metalls ferrosos extrets de les escòries,
+c) si n'hi ha, els metalls no ferrosos extrets de les escòries,
+d) els residus procedents de la depuració dels fums de la incineració, entre els quals partícules i cendres volàtils barrejades o per separat; cendres sota caldera; residus de filtració procedents de la depuració dels fums; residus líquids aquosos procedents de la depuració dels fums i altres residus líquids aquosos tractats fora de la planta; residus secs procedents de la depuració dels fums; catalitzadors usats procedents per exemple de l'eliminació dels òxids de nitrogen; carbó actiu usat procedent de la depuració dels fums.
+8. Si no hi pot haver un emmagatzematge específic per a alguns dels residus esmentats més amunt, el gestor del Centre de Tractament Tèrmic ho ha d'assenyalar i ha d'indicar en la comptabilitat la naturalesa d'aquests residus. Ha de fer un seguiment de l'evolució dels fluxos produïts d'acord amb les quantitats de residus incinerats.
