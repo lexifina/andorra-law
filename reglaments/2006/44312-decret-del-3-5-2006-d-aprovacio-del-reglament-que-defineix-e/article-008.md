@@ -1,0 +1,3 @@
+# Article 8
+Finançament
+El Comissariat Nacional per a l'Expo 2008 de Saragossa es finançarà mitjançant una aportació procedent del Departament de Turisme del Ministeri de Turisme i Medi Ambient, quantitat que s'haurà de justificar amb un pressupost detallat de les despeses. Aquesta aportació es materialitzarà mitjançant transferències: una a l'inici de les activitats i que serà de l'import assignat en el pressupost del 2006, i les altres segons les necessitats pressupostàries a càrrec del pressupost 2007-2008, un cop justificades les despeses de les transferències anteriors. Abans d'aportar qualsevol modificació en relació al pressupost, s'ha d'informar prèviament la Intervenció General.
