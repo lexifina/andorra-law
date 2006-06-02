@@ -1,0 +1,4 @@
+# Article 6
+Acreditació d'estudis
+Per sol·licitar les prestacions establertes per als orfes majors de divuit anys però menors de vint-i-cinc anys, regulades als articles 31 i 42 del Reglament tècnic del règim andorrà de la seguretat social que van ser modificats per la Llei de mesures urgents i puntuals de reforma del sistema de seguretat social, cal acreditar que la persona sol·licitant de la prestació cursa estudis regits per un pla d'estudis o un currículum aprovat per l'autoritat competent en el país on es realitzen, que donen dret a l'obtenció d'un títol amb validesa acadèmica a Andorra. S'assimilen als efectes d'atorgament d'aquestes prestacions, els ensenyaments de formació professional o formació professional superior i els
+que requereixen l'escolarització en centres educatius especials de nivell preobligatori i postobligatori.

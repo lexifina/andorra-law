@@ -1,0 +1,5 @@
+# Article 7
+Organisme emissor de la certificació d'estudis
+Per accedir a les prestacions establertes en l'article anterior, la persona beneficiària ha d'acreditar que efectivament s'ha matriculat en un centre docent on ha de cursar els estudis. A aquest efecte, ha d'aportar al ministeri competent en matèria d'educació o d'ensenyament superior, en funció dels estudis que efectuï, el document original de la matriculació i, quan sigui el cas, el certificat acadèmic que acrediti que ha superat les proves d'accés. El ministeri concernit en guarda una còpia autenticada i retorna l'original a la persona interessada. El mateix ministeri, després de les verificacions oportunes, emet la certificació corresponent. Aquestes circumstàncies s'acrediten davant del ministeri
+competent a l'inici de cada nou curs acadèmic, perquè lliuri el certificat corresponent, que s'ha d'aportar a la CASS anyalment mentre es cursin estudis
+i es compleixin les condicions establertes en els articles 31 i 42 del Reglament tècnic del règim andorrà de seguretat social.
