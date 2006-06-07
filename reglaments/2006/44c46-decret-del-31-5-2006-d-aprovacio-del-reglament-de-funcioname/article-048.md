@@ -1,0 +1,3 @@
+# Article 48
+1. Poden sol·licitar la participació en el sorteig de llicències especials de caça nocturna del porc senglar tots els caçadors en possessió de la llicència de caça corresponent, i del permís d'arma llarga ratllada (tipus D).
+2. Per participar en el sorteig de llicències especials de caça nocturna del porc senglar s'ha d'efectuar la sol·licitud al Servei de Tràmits de l'edifici administratiu del Govern, o als serveis de tràmits dels comuns. La formalització de la sol·licitud implica que el caçador es compromet a poder ser localitzat i disponible en qualsevol època de l'any per participar en els tirs nocturns proposats.
