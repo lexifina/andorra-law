@@ -1,0 +1,2 @@
+# Article 5
+Els estrangers no residents al Principat hauran de constituir un dipòsit equivalent a l'import de la multa des de la constatació de la infracció pels agents de circulació fins que no s'hagi resolt l'expedient. Si no ho poden fer, se'ls permet que aportin una caució o un aval suficient emès per qualsevol entitat bancària del Principat. En cas contrari, l'agent podrà immobilitzar el vehicle. Després d'aquest dipòsit, els expedients s'instruiran d'acord amb els articles 2, 3 i 4 del present Reglament.
