@@ -1,0 +1,3 @@
+# Article 10
+1. Els estats part vetllen perquè l'ensenyament i la informació relativa a la prohibició de la tortura estiguin presents en la formació del personal civil o militar encarregat de l'aplicació de les lleis, del personal mèdic, dels agents de la funció pública i de totes les altres persones que puguin intervenir en la custòdia, l'interrogatori o el tractament de tot individu arrestat, detingut o empresonat independentment de la forma en què ho sigui.
+2. Els estats part incorporen aquesta prohibició a les normes o a les instruccions promulgades en relació amb les obligacions i les atribucions d'aquestes persones.
