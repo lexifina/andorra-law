@@ -1,0 +1,3 @@
+# Article 15
+1. El Conveni entrarà en vigor el primer dia del mes posterior a l'expiració d'un termini d'un mes després de la data en la qual cinc estats, dels quals almenys quatre siguin estats membres del Consell d'Europa, hagin manifestat el seu consentiment a vincular-s'hi, de conformitat amb les disposicions de l'article 14.
+2. Per a tot estat signatari que manifesti ulteriorment el seu consentiment a vincular-se pel Conveni, aquest entrarà en vigor el primer dia del mes posterior a l'expiració d'un termini d'un mes després de la data de la signatura o del dipòsit de l'instrument de ratificació, d'acceptació o d'aprovació.
