@@ -1,0 +1,3 @@
+# Article 2
+Definicions i normes especials
+En les transmissions de participacions socials o accions d'entitats mercantils, i també en la constitució o la cessió de drets reals sobre aquestes participacions socials o accions, per determinar el percentatge que els béns immobles o drets reals sobre els mateixos béns representa sobre el total de l'actiu, cal atenir-se al que es desprengui dels estats financers de la societat establerts d'acord amb els principis de les normes internacionals de comptabilitat i segons el que manifestin els intervinents en la transmissió, sense perjudici de la comprovació administrativa posterior dels fets.
