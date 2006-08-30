@@ -1,0 +1,5 @@
+## Títol preliminar. Disposicions generals
+# Article 1
+Objecte i finalitat
+1. L'objecte d'aquest Reglament és crear el Registre de Professionals per elaborar els informes establerts en els articles 15, 17 i 27 del Reglament de l'impost indirecte sobre la prestació de serveis empresarials i professionals, de l'impost indirecte sobre la producció interna i de l'impost indirecte sobre les activitats comercials, establir les normes sobre organització i funcionament del mateix Registre, i fixar els criteris i requisits d'inscripció.
+2. El Registre de Professionals per elaborar informes d'auditoria és l'instrument administratiu que té per finalitat enregistrar les persones físiques que sobre la base de la seva formació i el compliment d'uns determinats requisits poden fer els informes d'auditoria establerts en els articles 15, 17 i 27 del Reglament de l'impost indirecte sobre la prestació de serveis empresarials i professionals, de l'impost indirecte sobre la producció interna i de l'impost indirecte sobre les activitats comercials.
