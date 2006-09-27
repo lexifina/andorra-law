@@ -1,0 +1,28 @@
+Ordinació
+del cadastre de la parròquia de La Massana
+Exposició de motius
+Tradicionalment, els comuns han tingut facultats en matèria d'elaboració i de gestió del cadastre parroquial. L'ordinació aprovada pel Consell General en
+data 20 de maig del 1912 ja va encarregar a les parròquies la presentació del cadastre o padró de totes les finques rústiques situades en aquesta, el qual havia d'expressar la classe de terra i el producte líquid de cada classe amb la finalitat de repartir equitativament la contribució territorial.
+Complint aquest mandat, la parròquia de La Massana va elaborar el cadastre
+que actualment existeix, que permet tenir una aproximació de la situació immobiliària de la parròquia durant el primer lustre del segle passat. Això no obstant, aquest cadastre es troba avui dia desfasat, tant per la seva manca d'actualització com perquè es va elaborar sense incorporar-hi documentació gràfica i plànols topogràfics, de manera que la situació i la superfície dels terrenys inscrits únicament són aproximades. A més, aquest cadastre no conté
+les propietats urbanes a partir de l'expansió que ha experimentat aquest sector en els darrers anys com a conseqüència del desenvolupament al Principat del
+règim de propietat horitzontal.
+La Llei qualificada de delimitació de competències dels comuns, de data 4 de novembre del 1993, va establir, d'acord amb la Constitució, que l'elaboració del cadastre de la parròquia és una competència dels comuns. Per la seva part, la Llei de finances comunals, del 27 de juny del 2003, estableix en la seva
+disposició transitòria tercera que en un termini de 10 anys el Govern i els comuns han d'elaborar un cadastre de la propietat immobiliària nacional que ha
+de permetre identificar les propietats immobiliàries del territori nacional i també establir-ne una valoració a partir del valor de mercat mitjançant uns mateixos criteris tècnics.
+La present ordinació té, doncs, per objectiu dotar la parròquia de La Massana d'una normativa cadastral moderna i eficaç, i ho justifiquen tant criteris jurídics i fiscals derivats de les normes estatals mencionades anteriorment com
+necessitats administratives i d'atenció al ciutadà amb l'objectiu de disposar d'un cadastre parroquial que sigui un inventari exhaustiu del patrimoni immobiliari públic i privat de la parròquia que permeti administrar adequadament el territori i planificar l'urbanisme.
+D'altra part, seguint les tendències del context internacional en aquesta matèria, el cadastre establert per aquesta ordinació ha d'oferir una informació completa dels immobles existents a la parròquia de manera que es pugui
+incorporar a un sistema d'informació territorial més ampli, coordinat i informatitzat.
+Partint d'un model basat en el mètode d'enregistrament de títols, la present ordinació estableix l'obligatorietat d'inscripció de tots els béns immobles radicats al territori de la parròquia i de les seves alteracions físiques i jurídiques, introduint els conceptes d'unitat i de referència cadastrals com a elements nuclears a partir dels quals s'estructura el cadastre, complementats
+amb la definició dels titulars cadastrals i dels drets sobre els béns immobles que han de ser objecte d'inscripció.
+El manteniment i la gestió del cadastre es duen a terme per mitjà de declaracions, de sol·licituds i de comunicacions que són els instruments que l'ordinació estableix per obtenir les dades necessàries per actualitzar el cadastre de manera que es correspongui amb la realitat i no quedi desfasat. Els procediments de resolució de divergències, d'inspeccions i de valoracions cadastrals completen la gestió del cadastre: el primer regula la inscripció d'aquells béns immobles respecte als quals hi ha divergències entre els titulars o desacord en els límits; davant aquestes situacions s'ha optat per inscriure els béns immobles segons les indicacions de cada titular fent-hi constar específicament la divergència fins que aquesta no quedi resolta per acord de
+les persones interessades o per resolució judicial o títol equivalent; les inspeccions cadastrals van dirigides a comprovar el correcte compliment de la normativa cadastral i l'adequació de la realitat física i jurídica amb les inscripcions cadastrals, i el procediment de valoració va dirigit a fixar les normes que, juntament amb les d'àmbit estatal, possibiliten avaluar les propietats immobles.
+A més de la informació alfanumèrica constituïda per dades sobre els béns
+immobles i llurs titulars, la cartografia en format digital i en format paper que es preveu que contingui el cadastre té especial importància i s'ha d'utilitzar per a l'explotació del cadastre en la seva vessant gràfica i com a eina del sistema d'informació territorial que es desenvolupi.
+El cadastre està sotmès a la normativa sobre protecció de dades personals.
+Això comporta que la informació que descriu la realitat física dels immobles és pública, però la informació i la difusió de dades protegides, com els noms i els cognoms de les persones físiques o la denominació de les persones jurídiques, està restringida i únicament es pot facilitar a petició expressa de la persona interessada o dels seus hereus o a petició dels òrgans judicials.
+Amb la finalitat d'elaborar el cadastre actualitzat, aquesta ordinació també regula una etapa transitòria durant la qual s'han de portar a terme els treballs de recollida de dades de la situació actual dels immobles existents a la parròquia.
+Per tot allò exposat, el Comú de la parròquia de La Massana, en la sessió ordinària de Consell de Comú celebrada el dia 26 de juliol del 2006, aprova la present
+Ordinació
+del cadastre de la parròquia de La Massana
