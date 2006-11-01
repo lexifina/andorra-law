@@ -1,0 +1,8 @@
+# Article 18
+Desenvolupament del control
+En casos especials en què s'hagi de controlar la població d'una espècie o bé
+d'un individu d'aquesta espècie que hagi esdevingut perjudicial per a altres poblacions animals, l'agricultura, la ramaderia, l'ecosistema, així com per raons de sanitat animal i/o de salut i de seguretat pública, s'ha de procedir de la forma següent:
+1. El control en viu dels animals es fa en tot el territori i durant tot l'any mitjançant els agents del Cos de Banders i altre personal del ministeri amb l'autorització prèvia del ministeri encarregat de l'agricultura i/o del patrimoni natural. S'utilitzen mètodes de captura en viu directa o bé mitjançant trampes selectives que no causin danys innecessaris als animals objecte del control o captura en viu mitjançant mètodes de sedació química per injecció a distància.
+2. El control i sacrifici en cas d'aplicar-se l'apartat 3 de l'article 17 es fa en tot el territori i durant tot l'any mitjançant els agents del Cos de Banders i altre personal del Ministeri amb l'autorització prèvia del departament competent utilitzant el tir selectiu per al sacrifici d'individus
+3. El control i el sacrifici en cas d'aplicar-se l'apartat 4 de l'article 17 es fa en tot el territori i durant tot l'any mitjançant empreses legalment establertes i degudament autoritzades, que tinguin per objecte la realització de tasques de control i eventualment de sacrifici d'espècies animals per motius d'higiene, salut i/o seguretat pública. Els mètodes emprats i les espècies considerades han de
+ser comunicats i autoritzats pel ministeri encarregat del patrimoni natural.
