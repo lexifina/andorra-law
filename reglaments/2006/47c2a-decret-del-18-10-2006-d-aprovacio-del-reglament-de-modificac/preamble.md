@@ -1,0 +1,8 @@
+Decret
+d'aprovació del Reglament de modificació del Reglament d'aplicació de la Llei
+de l'impost de mercaderies indirecte del 26 de juny de 1991
+Exposició de motius
+Atès que l'article 5 de la Llei de l'impost de mercaderies indirecte (IMI), del 26 de juny de 1991, estableix el desenvolupament per la via reglamentària de les condicions i els requisits per a l'obtenció d'exempcions, i en particular determina en els apartats 8 i 9 casos especials d'importació i de reimportació de béns en el territori nacional susceptibles d'exempció;
+Atès que en les modalitats d'aplicació de l'IMI als béns mobles corporals reimportats en el marc dels règims duaners i/o fiscals d'exportació temporal, recollides en el Reglament d'aplicació de la Llei de l'impost de mercaderies indirecte del 26 de juny de 1991, del 27 d'abril del 2006, no inclou el cas de figura de la reimportació de béns exportats definitivament que, per causes alienes a la voluntat de l'exportador, no poden ésser posades al consum en el país de destinació i/o són rebutjades pel destinatari;
+Atès que des de l'entrada en vigor del Reglament d'aplicació de la Llei de l'impost de mercaderies indirecte del 26 de juny de 1991, del 27 d'abril del 2006, s'ha evidenciat la necessitat d'establir unes modalitats d'aplicació que recullin aquests supòsits de fet, amb l'objectiu de facilitar els intercanvis de mercaderies tot garantint la correcció de les operacions comercials;
+A proposta del ministre de Finances, el Govern, en la sessió del 18 d'octubre del 2006, aprova el Reglament de modificació del Reglament d'aplicació de la Llei de l'impost de mercaderies indirecte del 26 de juny de 1991.
