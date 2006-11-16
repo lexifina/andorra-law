@@ -1,0 +1,13 @@
+Decret
+de modificació del reglament de seguretat per a dipòsits i aparells d'utilització d'hidrocarburs en locals d'habitació
+Exposició de motius
+El 22 de juny del 2000 el Consell General va aprovar la Llei de seguretat i qualitat industrial, la qual permet al Govern regular, entre d'altres, totes les activitats relacionades amb la generació, la distribució, l'emmagatzematge i el subministrament de l'energia i dels productes energètics.
+D'altra banda, el Ministeri d'Economia, en el marc de les actuacions previstes per al desenvolupament del Pla estratègic de l'energia d'Andorra, proposa en
+una primera fase modificar el Reglament de seguretat per a dipòsits i aparells d'utilització d'hidrocarburs en locals d'habitació, del 31 de maig de 1978, amb la doble finalitat d'introduir-hi primer, i de forma immediata, mesures que incideixin d'una manera notable en una millor eficiència energètica de les calderes, que permetin reduir el consum energètic i que repercuteixin directament i immediatament en els titulars de les instal·lacions mitjançant un important estalvi econòmic.
+Per tant, es fa necessària una adequació de la regulació existent, de forma que estableixi un conjunt de mesures que condueixin a garantir, a més de la
+seguretat de les persones i dels béns, l'estalvi del consum de combustibles
+amb l'objectiu d'aconseguir una societat mediambiental i energètica més sostenible.
+Aquesta adequació s'instrumenta mitjançant la modificació de l'article 23 del Reglament de seguretat per a dipòsits i aparells d'utilització d'hidrocarburs en locals d'habitació, de l'addició de l'article 24 i l'addició de les disposicions transitòries primera, segona, i tercera.
+Com a segona fase, i seguint l'esperit de la Directiva 2006/32/CE, relativa a l'eficiència de l'ús final de l'energia i els serveis energètics, i en concret l'annex III, que dóna una llista orientativa d'exemples de possibles mesures de la millora de l'eficiència energètica, i la Directiva 2002/91/CEE, relativa a l'eficiència energètica en els edificis, aquest Ministeri impulsarà, entre d'altres, una reglamentació que reguli el rendiment de les instal·lacions tèrmiques per rendibilitzar no solament la caldera, sinó la instal·lació en tota la seva extensió per d'adequar la reglamentació actual a les exigències tècniques, energètiques, mediambientals i econòmiques actuals.
+A proposta del ministre d'Economia, el Govern, en la sessió del 25.d'octubre
+del 2006, aprova el decret de modificació del Reglament de seguretat per a dipòsits i aparells d'utilització d'hidrocarburs en locals d'habitació, del 31 de maig de 1976.
