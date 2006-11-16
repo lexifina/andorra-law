@@ -1,0 +1,3 @@
+# Article 3
+El cicle de gestió i avaluació de l'acompliment del personal administratiu del cos general dels centres escolars, atesa la seva naturalesa, és d'un any, i coincideix amb el cicle escolar. El gestor de l'acompliment del personal administratiu de l'Escola Andorrana és el director del centre on el col·laborador presta els seus serveis. De la puntuació total dels objectius, un 50% correspon als objectius marcats i avaluats pel director del centre i un 50% correspon als objectius marcats i avaluats pel tècnic administratiu del Departament de
+l'Escola Andorrana que vetlla i coordina el treball del personal administratiu del'Escola Andorrana.
