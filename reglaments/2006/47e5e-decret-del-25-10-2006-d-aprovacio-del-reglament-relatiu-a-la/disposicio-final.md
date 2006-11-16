@@ -1,0 +1,2 @@
+# Disposició final
+El ministeri titular d'indústria i transports queda facultat per dictar, en l'àmbit de les seves competències i d'acord amb les disposicions d'aquest Reglament, les normes i disposicions tècniques i administratives que requereixi la seva aplicació, en especial pel que fa als aspectes relatius a l'aptitud, la formació i el reciclatge del personal que s'hi estableixen, determinant l'abast, la durada, els programes, l'organització dels cursos de formació i reciclatge i el lliurament dels corresponents certificats d'aptitud i altres.
