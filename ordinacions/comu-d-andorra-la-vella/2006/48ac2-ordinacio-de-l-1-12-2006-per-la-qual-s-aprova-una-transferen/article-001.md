@@ -1,0 +1,2 @@
+# Article 1
+S'aprova una Transferència de Crèdit de despesa de capital per un import de 162.128,20 euros a la partida pressupostària 50201/602100 (Servei Tècnic/Construcció d'edificis) per poder adjudicar el projecte i la direcció d'obra del concurs pel subministrament i treballs de l'equipament audiovisual, projecte escenogràfic i acústic per al nou Centre de Congressos i Exposicions d'Andorra la Vella.
