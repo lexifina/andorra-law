@@ -1,0 +1,15 @@
+Decret
+d'aprovació del Reglament pel qual es regula la creació i el funcionament de l'Agència de Qualitat de l'Ensenyament Superior d'Andorra
+Exposició de motius
+La Llei d'universitats, del 30 de juliol del 1997, en el seu apartat 1 de l'exposició de motius, es refereix a les universitats com a centres d'ensenyament superior i de recerca científica, imprescindibles en totes les societats avançades actuals. En l'apartat 2 de la mateixa exposició de motius, la Llei indica, com un dels elements essencials del model universitari, la necessitat que els estudiants d'Andorra puguin seguir els estudis coneixent les condicions de convalidació establertes per les autoritats acadèmiques d'Andorra i els requisits d'homologació de títols que hagin fixat les autoritats administratives. En aplicació d'aquests supòsits, el Principat d'Andorra té avui un sistema educatiu propi que va des de l'educació obligatòria i postobligatòria fins a l'ensenyament superior.
+El 24 d'abril del 2002 el Govern va aprovar presentar oficialment la candidatura del Principat d'Andorra a l'anomenat procés de Bolonya, amb l'objectiu de coordinar les polítiques nacionals i propiciar les reformes legislatives necessàries per tal d'establir l'Espai Europeu d'Ensenyament Superior (EEES) abans de l'any 2010, amb prioritats, entre altres, com l'assegurament de la qualitat de l'ensenyament superior i el reconeixement de títols i períodes d'estudis.
+Amb els mateixos objectius, en la sessió de Govern del 28 de maig del 2003 es
+va aprovar la constitució de la Comissió per a la Qualitat del Sistema Universitari d'Andorra. En el document explicatiu de la constitució de la Comissió per a la Qualitat del Sistema Universitari d'Andorra ja es feia menció de la creació d'una futura agència de qualitat, motiu pel qual el Govern, en sessió del 5 de juliol del 2006, va donar el vistiplau a l'informe de creació de l'Agència de qualitat de l'ensenyament superior a Andorra.
+Per respondre adequadament a les necessitats d'adaptació a l'anomenat Espai Europeu d'Ensenyament Superior, es considera oportú crear i regular el funcionament de l'Agència de Qualitat de l'Ensenyament Superior d'Andorra
+per tal de permetre al Govern d'exercir les seves potestats d'inspecció i avaluació respecte a les universitats i els centres d'ensenyament superior d'Andorra, tal com preveu l'article 6 de la Llei d'universitats, aprovada pel Consell General en la sessió del 30 de juliol de 1997. Amb el present
+Reglament es crea i es regula el funcionament de l'Agència de Qualitat de l'Ensenyament Superior d'Andorra, que té com a objectius avaluar, acreditar i certificar la qualitat de l'ensenyament superior a Andorra.
+En virtut de les competències que l'article 6 de la Llei d'Universitats vigent atorga al Govern en matèria d'inspecció i avaluació respecte de les Universitats i els centres d'ensenyament superior d'Andorra;
+A proposta de la ministra d'Habitatge, Joventut, Ensenyament Superior i
+Recerca, el Govern, el 22 de novembre de 2006, aprova el Reglament pel qual
+es regula la creació i el funcionament de l'Agència de Qualitat de
+l'Ensenyament Superior d'Andorra.
