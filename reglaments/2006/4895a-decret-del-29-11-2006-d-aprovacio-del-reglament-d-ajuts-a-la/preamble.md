@@ -1,0 +1,13 @@
+Decret
+d'aprovació del Reglament d'ajuts a la rehabilitació d'habitatges d'Andorra
+Exposició de motius
+El Ministeri d'Habitatge, Joventut, Ensenyament Superior i Recerca, amb l'objectiu de crear i desenvolupar accions concretes en el camp de l'habitatge, posa en funcionament, mitjançant l'aprovació d'aquest Decret, els ajuts a la rehabilitació d'habitatges d'Andorra.
+Aquesta acció vol aconseguir que tots els habitatges d'Andorra tinguin la cèdula d'habitabilitat o el certificat d'habitabilitat en vigència.
+L'obtenció de la cèdula d'habitabilitat o certificat d'habitabilitat ha de permetre acreditar que un habitatge compleix els requisits mínims d'habitabilitat fixats en el Reglament regulador del procediment d'obtenció de la cèdula d'habitabilitat i del certificat d'habitabilitat en habitatge, de l'1 de desembre de 1999, així com en la modificació de l'annex 1 del Reglament esmentat, del 20 d'abril del 2005. La cèdula d'habitabilitat és l'acreditació d'habitabilitat per als habitatges dels edificis que s'han construït a partir de l'any 2000. Aquesta cèdula s'ha de renovar sempre que es modifiquin les condicions d'habitabilitat. El certificat d'habitabilitat s'adreça a tots els habitatges dels edificis construïts abans de l'any 2000 i té una vigència de 10 anys.
+Les empreses subministradores dels serveis d'aigua, gas i electricitat no poden procedir a la contractació i al corresponent subministrament definitiu als habitatges si no disposen de la cèdula d'habitabilitat o del certificat d'habitabilitat, segons correspongui.
+L'arrendador està obligat, en cas d'arrendament de l'habitatge, a lliurar a l'arrendatari una còpia de la cèdula d'habitabilitat o del certificat d'habitabilitat en vigor necessari per a la contractació dels serveis esmentats en l'apartat anterior.
+El present Reglament crea i descriu els ajuts a la rehabilitació dels habitatges, el procediment per sol·licitar-los i les condicions que els regeixen.
+Aquesta acció destinada a la rehabilitació i al manteniment del parc immobiliari existent és una primera fase de la creació i del desenvolupament d'accions i programes posteriors orientats a l'aprofitament del parc immobiliari seguint uns criteris de sostenibilitat, millora de la seguretat i estalvi d'energia.
+Per poder dur a terme aquests ajuts a la rehabilitació es compta amb la col·laboració de l'Associació de Bancs Andorrans (ABA) i amb la participació de totes les entitats bancàries del país.
+A proposta del Ministeri d'Habitatge, Joventut, Ensenyament Superior i
+Recerca, el Govern en la sessió del 29 de novembre del 2006 aprova el Decret següent:
