@@ -1,0 +1,5 @@
+# Article 12
+Excepcions al tràmit de fiscalització
+D'acord amb els articles 81.1 i 85.7 de la Llei de les finances públiques, s'exceptuen del tràmit de fiscalització prèvia, les despeses corrents no superiors a 350 euros, que fan referència a béns i serveis corrents, sense perjudici de fiscalització en fase de liquidació.
+L'autorització d'aquestes despeses es competència dels caps de departament,
+per mitjà de vals de comanda.
