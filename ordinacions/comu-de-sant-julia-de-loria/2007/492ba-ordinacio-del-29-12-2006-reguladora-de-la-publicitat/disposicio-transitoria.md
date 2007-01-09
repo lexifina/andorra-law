@@ -1,0 +1,3 @@
+# Disposició transitòria
+Totes les persones físiques o jurídiques, que a la data d'entrada en vigor de la present Ordinació, tinguin instal·lats rètols indicadors i /o publicitaris a la parròquia de Sant Julià de Lòria, disposen de dos mesos per adaptar-se a les noves disposicions establertes per la present ordinació.
+Transcorregut aquest termini, tots els rètols que no estiguin regularitzats seran declarats fora de norma i s'hauran de retirar en un termini de 7 dies; transcorregut aquest termini sense haver-se retirat el comú iniciarà el procediment administratiu necessari per la seva retirada.
