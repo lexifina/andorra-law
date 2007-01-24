@@ -1,0 +1,15 @@
+# Article 12
+Determinació de la quota de liquidació i tractament dels béns d'inversió en el règim alternatiu de determinació directa
+1. En el règim alternatiu de determinació directa, la quota de liquidació és la que resulta de sumar les quotes tributàries repercutides en el període de liquidació, un cop deduïdes les quotes tributàries suportades en les
+adquisicions de béns i serveis necessaris o afectes al desenvolupament de l'activitat.
+Les quotes tributàries suportades corresponen als imports dels impostos
+estatals indirectes suportats que s'acreditin per raó de l'adquisició de béns i serveis corrents i de l'adquisició de béns d'inversió.
+Tenen la consideració d'impostos estatals indirectes l'impost de mercaderies indirecte, l'impost indirecte sobre la producció interna, els impostos indirectes sobre la prestació de serveis i l'impost indirecte sobre les activitats comercials. Són béns d'inversió els que tinguin una vida útil superior a un any, considerant una vida útil de 15 anys per a béns immobles, 10 anys per a instal·lacions, 3
+anys per a material informàtic i 5 anys per a la resta d'actius materials. La vida útil es computa des del moment de l'entrada en funcionament del bé.
+2. En el cas de l'adquisició de béns i serveis corrents i de l'adquisició de béns d'inversió afectes al desenvolupament d'activitats subjectes als impostos indirectes i d'activitats no subjectes o exemptes, només es podrà deduir la part proporcional de les quotes tributàries suportades per les activitats subjectes i no exemptes, en relació amb el volum total d'operacions.
+3. Les quotes tributàries suportades en les adquisicions de béns d'inversió es calculen, per cada any de vida útil, dividint les quotes dels impostos estatals indirectes suportats en l'adquisició d'aquests béns, pel nombre d'anys de la
+seva vida útil.
+4. En el supòsit de modificació del règim de determinació directa al règim de determinació objectiva de la quota de liquidació, l'obligat tributari no pot deduir, a partir d'aquell moment, les quotes tributàries suportades en l'adquisició de béns d'inversió, atès que els coeficients de les variables previstes per a cada activitat comprenen l'efecte de les quotes tributàries de les adquisicions de
+béns d'inversió.
+5. En el supòsit de modificació del règim de determinació objectiva al règim de determinació directa de la quota de liquidació, l'obligat tributari pot deduir, a partir d'aquell moment, les quotes tributàries suportades dels béns d'inversió adquirits durant el règim de determinació objectiva, durant els anys de vida útil que restin a aquests béns d'inversió. En aquest cas, l'obligat tributari ha de justificar, mitjançant factures, la data d'adquisició i l'import del bé d'inversió i, en el cas de béns d'inversió importats, ha d'aportar addicionalment una còpia de la declaració de l'impost de mercaderies indirecte i de l'impost indirecte sobre les activitats comercials que ha satisfet en el moment de la importació d'aquests béns.
+6. En el cas d'alienació o de baixa d'un bé d'inversió, no es poden deduir les quotes tributàries suportades pendents.
