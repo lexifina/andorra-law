@@ -1,0 +1,16 @@
+# Article 14
+Declaració i liquidació de l'impost indirecte sobre les prestacions de serveis empresarials i professionals en les prestacions de serveis realitzades pels empresaris o professionals no establerts a Andorra
+1. Les prestacions de serveis que hagin estat contractades a un empresari o professional no establert a Andorra i que estiguin subjectes a l'impost indirecte sobre les prestacions de serveis empresarials i professionals, han de ser declarades al ministeri encarregat de les finances.
+2. A l'efecte de l'apartat 1, quan el destinatari del servei sigui un empresari o un professional establert a Andorra, l'obligat tributari és el mateix empresari o professional establert a Andorra, i ha de presentar trimestralment al ministeri encarregat de les finances una declaració-liquidació específica de l'impost indirecte sobre la prestació de serveis empresarials i professionals,
+corresponent al conjunt de les prestacions de serveis contractades durant el trimestre natural a empresaris o professionals no establerts a Andorra,
+mitjançant el model 540 "Declaració-liquidació de l'impost indirecte sobre la prestació de serveis empresarials i professionals pels serveis realitzats per un empresari o professional no establert a Andorra" que es presenta en l'annex XI.
+En aquesta declaració-liquidació s'ha d'adjuntar una còpia de les factures
+rebudes dels prestadors dels serveis no establerts a Andorra.
+La quota de liquidació per a aquestes prestacions de serveis és la que resulta
+de sumar les quotes tributàries suportades en cadascuna de les prestacions de serveis realitzades per empresaris o professionals no establerts a Andorra
+durant el trimestre natural. Aquestes quotes tributàries tenen la consideració de quotes suportades deduïbles en el sistema de determinació directa de la quota
+de liquidació.
+La presentació de la declaració-liquidació de l'impost indirecte sobre la prestació de serveis empresarials i professionals realitzada per un empresari o professional no establert a Andorra, i l'ingrés corresponent, s'han de realitzar durant el mes que segueix cada trimestre natural.
+3. En el supòsit que el destinatari del servei no sigui un empresari o un professional establert a Andorra, l'obligat tributari és el prestador dels serveis no establert a Andorra, i ha de presentar al ministeri encarregat de les finances la declaració-liquidació de l'impost indirecte sobre la prestació de serveis empresarials i professionals corresponent a cadascuna de les prestacions de serveis que realitzi, mitjançant el model 550 "Declaració-liquidació de l'impost indirecte sobre la prestació de serveis empresarials i professionals realitzada per un obligat tributari no establert a Andorra" que es presenta en l'annex XII. En aquesta declaració-liquidació s'ha d'adjuntar una còpia de la factura emesa.
+La quota de liquidació per a aquestes prestacions de serveis és la quota tributària repercutida per l'empresari o professional no establert a Andorra, considerada de forma individual.
+En aquest cas, la presentació de la declaració de l'impost indirecte sobre la prestació de serveis empresarials i professionals, i l'ingrés corresponent, s'han de realitzar durant el mes que segueix la data de la factura corresponent a la dita prestació de serveis.
