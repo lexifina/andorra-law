@@ -1,0 +1,2 @@
+# Article 8
+Tota decisió que comporti la denegació d'homologació d'un model d'aparell de control o un full d'enregistrament o una targeta amb memòria presa en virtut d'aquest annex, es motiva de manera precisa. Es notifica a la part interessada amb notificació de les vies de recurs obertes per la legislació en vigor a les parts contractants i els terminis en els quals aquests recursos poden ser presentats.
