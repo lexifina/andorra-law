@@ -1,0 +1,7 @@
+Decret
+d'aprovació del Reglament de creació i estructuració de l'Àrea Mèdica del Departament de Treball
+Exposició de motius
+La finalitat d'aquest Decret és adaptar-se, d'una banda, a l'evolució constant i a la transformació de la societat andorrana i de les seves necessitats en matèria de protecció i promoció de la salut laboral, tant dels immigrants que arriben al país a treballar com dels empleats que presten els seus serveis a l'Administració general; i de l'altra, consolidar els diferents sistemes de revisions mèdiques de residència i laboral que preveu la normativa
+d'immigració i laboral i els derivats del procés de modernització de l'Administració pública andorrana.
+La importància progressiva d'aquestes temàtiques en la societat andorrana i la demanda creixent de rigor, professionalitat, objectivitat i bones pràctiques mèdiques exigides pels ciutadans, les institucions, els poders públics i els empleats, així com la dispersió notable que existeix pel que fa a les normes, ja que des de l'any 1994 s'han anat succeint iniciatives per regular els serveis de revisions mèdiques, fan necessària la reglamentació d'un àmbit organitzatiu únic que englobi els diferents serveis competents en matèria de revisions mèdiques per raó de treball que s'efectuen al Principat d'Andorra. D'aquesta manera s'optimitzen els recursos tècnics, econòmics i humans de què disposa l'Administració general.
+Per això, a proposta del ministre d'Interior, en la sessió del 31 de gener del 2007, el Govern aprova aquest Decret amb el contingut següent:
