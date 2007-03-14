@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Els obligats tributaris que amb anterioritat a l'entrada en vigor d'aquesta Ordinació hagin obtingut una llicència urbanística de construcció d'edificis de nova planta destinats a ús propi o lloguer i vulguin modificar totalment o parcialment la propietat en venda, han d'abonar al Comú la diferència de les quotes tributàries segons disposa l'article 17.4 d'aquesta Ordinació.
