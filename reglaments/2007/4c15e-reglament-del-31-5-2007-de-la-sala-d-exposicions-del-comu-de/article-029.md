@@ -1,0 +1,2 @@
+# Article 29
+És responsabilitat de l'artista o la institució sol·licitant de la sala d'exposicions fer un bon ús de les instal·lacions, els espais i el material propietat del Comú durant el muntatge i el desmuntatge de l'exposició. En cas de desperfecte, l'artista o la institució ha de fer-se càrrec de l'import íntegre o de l'import de la reparació de la instal·lació, l'espai o el material posat a la seva disposició.
