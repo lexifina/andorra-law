@@ -1,0 +1,7 @@
+# Andorra la Vella, 13 de juny del 2007
+P. o. del Comú
+Secretària general
+Marta Armengol Asenjo
+Vist i plau
+Cònsol major
+Francesc Xavier Mora Baron
