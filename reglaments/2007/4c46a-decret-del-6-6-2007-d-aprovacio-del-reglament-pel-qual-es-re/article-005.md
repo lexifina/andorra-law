@@ -1,0 +1,2 @@
+# Article 5
+Per efectuar el servei de transport sanitari terrestre, tota empresa o entitat privada ha d'obtenir la corresponent autorització administrativa sanitària d'obertura i funcionament i la inscripció al Registre de Centres, Serveis i Establiments Sanitaris i Sociosanitaris, d'acord amb el que preveu el Decret d'autorització administrativa sanitària de centres, serveis i establiments sanitaris i sociosanitaris, del 18 de desembre de 1996, i el seu Reglament d'aplicació.

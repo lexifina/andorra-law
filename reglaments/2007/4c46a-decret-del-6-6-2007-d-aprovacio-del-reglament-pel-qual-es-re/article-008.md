@@ -1,0 +1,5 @@
+## Capítol III. Planificació i organització del transport sanitari
+# Article 8
+1. L'activitat de transport sanitari es du a terme seguint una planificació del servei d'acord amb l'estat del pacient i el tipus de vehicle i servei necessari, tal com preveu aquest Reglament i segons l'autorització administrativa sanitària de l'empresa de transport sanitari.
+2. La planificació i l'organització d'aquest servei segueix el Pla director del transport sanitari a Andorra. Aquest Pla té com a objectiu garantir la qualitat, l'eficàcia i l'eficiència del transport sanitari i preveu els aspectes concrets de l'organització i la regulació dels serveis, l'avaluació dels recursos necessaris tant materials com de personal, el finançament del sistema, els requisits per garantir la qualitat del servei i els registres de l'activitat.
+El Pla director, elaborat pel SAAS i el ministeri responsable de la salut, està a disposició de totes les empreses i altres entitats implicades en el servei. Podrà ser revisat i modificat sempre que les circumstàncies ho requereixin i observant en tot moment les disposicions d'aquest Reglament.
