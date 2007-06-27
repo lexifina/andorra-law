@@ -1,0 +1,6 @@
+# Article 1
+1. Durant el mesos de juliol i agost, resten restringits en els termes de la present Ordinació els treballs d'excavació, desmunt, moviments de terres i anàlegs, que per la seva pròpia naturalesa siguin generadors de sorolls, pols o molèsties en general.
+2. Cas que durant dit període qualsevol interessat pretengui portar a terme actuacions del tipus de les relacionades en el punt anterior i que puguin
+generar molèsties, haurà de notificar-ho al Comú, amb exposició del tipus d'activitat, lloc i horari de realització i mesures proposades per evitar sorolls i molèsties.
+3. Rebuda la notificació, o constatada la realització d'activitats del punt primer del present article, el Comú podrà condicionar l'activitat, amb les restriccions horàries que estimi oportunes, en funció de la zona on es vulguin realitzar dits treballs, i imposar aquelles mesures complementàries que entengui adients per evitar els sorolls i les molèsties en mèrits de l'interès general.
+4. L'activitat podrà, fins i tot, ser suspesa durant el període detallat al punt primer del present article, cas de que s'entengui que el seu desenvolupament afecta greument a la vocació turística de la parròquia, mitjançant resolució motivada i notificació del corresponent manament.
