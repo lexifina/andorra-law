@@ -1,0 +1,2 @@
+# Article 5
+Els recursos humans i materials i els serveis públics i privats que podrien ser necessaris estan requisats de conformitat amb les disposicions de l'apartat 8 de l'article 181 de la Constitució política de la República i dels articles 54 i 55 de la Llei sobre la seguretat nacional, i les mesures de requisició que podrien ser necessàries es duran a terme de conformitat amb el decret d'aplicació de la Llei esmentada.
