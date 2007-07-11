@@ -1,0 +1,8 @@
+Decret
+de modificació del Reglament de funcionament de la comissió interministerial d'habitatge
+Exposició de motius
+El Departament d'Habitatge, fins ara inscrit sota la tutela de la Secretaria d'Estat d'Habitatge del Ministeri d'Habitatge, Ensenyament Superior i Recerca, passa a dependre organitzativament de la Secretaria d'Estat de Benestar, Família i Habitatge, del Ministeri de Salut Benestar, Família i Habitatge.
+El Govern, acomplint a l'article 5 del Decret de creació del Departament d'Habitatge, va aprovar mitjançant decret, el 27 d'octubre de 2004, el Reglament de funcionament de la Comissió Interministerial d'Habitatge,
+formada pels diversos serveis de l'Administració general que tenen implicació en les polítiques d'habitatge. Aquest reglament es va derrogar quedant substituït pel Reglament de funcionament de la Comissió Interministerial d'Habitatge aprovat el 31 d'agost del 2005. Amb la nova estructuració ministerial, es fa necessari rectificar i adaptar el reglament de funcionament de la Comissió a la nova estructura organitzativa.
+L'existència d'aquesta Comissió permet obtenir una visió multidisciplinària i global de la situació de l'habitatge al Principat d'Andorra i ha de permetre la coordinació i l'estructuració de mesures en matèria d'habitatge en els diversos àmbits d'actuació que s'encomanen al Departament d'Habitatge.
+Atesa la necessitat d'adaptar el règim de funcionament intern i les competències atribuïdes a la Comissió, a proposta de la ministra de Salut, Benestar, Família i Habitatge, el Govern, en la sessió del 20 de juny del 2007, aprova el Reglament de funcionament de la Comissió Interministerial d'Habitatge.
