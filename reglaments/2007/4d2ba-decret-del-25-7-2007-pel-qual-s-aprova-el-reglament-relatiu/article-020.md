@@ -1,0 +1,2 @@
+# Article 20
+Les empreses que efectuïn activitats de subministrament, transport i anàlisi d'aigua destinada al consum humà no poden, a efectes d'aquest Reglament, realitzar cap altra activitat que aquelles per a les quals estiguin expressament autoritzades i registrades, i en cas de modificacions, n'han de sol·licitar l'autorització i el registre i procedir així a llur regularització administrativa.

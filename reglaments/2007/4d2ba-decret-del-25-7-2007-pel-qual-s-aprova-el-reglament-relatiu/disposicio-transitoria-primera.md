@@ -1,0 +1,4 @@
+# Disposició transitòria primera
+Per a l'atorgament de les autoritzacions administratives d'aquelles captacions que actualment encara s'exploten sense haver obtingut prèviament aquest requeriment administratiu i des de les quals es capta i se subministra aigua destinada al consum humà, el Govern, conjuntament amb els Comuns i les
+empreses privades que efectuen serveis de captació d'aigua, han de dur a
+terme en el termini d'un any a partir de l'entrada en vigor d'aquest Reglament, un pla que estableixi els terminis d'execució dels requeriments previstos als articles 6 i 7 del capítol tercer, de totes i cadascuna de les captacions explotades en aquestes condicions i així poder fixar els respectius terminis d'execució i condicionament per a obtenir la seva regularització administrativa definitiva segons l'establert a l'article 11 del capítol cinquè.

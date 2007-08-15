@@ -1,0 +1,2 @@
+# Article 29
+Les instal·lacions destinades a la captació, l'emmagatzematge, el tractament, la distribució i el control de l'aigua de la totalitat de la xarxa d'abastament d'aigua destinada al consum humà, han de disposar de locals, serveis, materials i utensilis idonis per a les funcions per a les quals han estat previstos, innocus per a la qualitat de l'aigua, i els seus emplaçaments han d'evitar la contaminació de l'aigua per causes de proximitat o de contacte amb qualsevol focus d'insalubritat i altres elements o substàncies que puguin alterar la qualitat de l'aigua.
