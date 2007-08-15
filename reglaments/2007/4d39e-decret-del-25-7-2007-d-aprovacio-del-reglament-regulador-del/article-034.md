@@ -1,0 +1,2 @@
+# Article 34
+En els recorreguts de transport escolar el Servei de Transport Escolar ha de preveure la capacitat suficient per als usuaris, que han de romandre asseguts durant el temps de trajecte des de les parades inicials fins als centres escolars o viceversa, i tenir compte dels alumnes que, excepcionalment i d'acord amb l'article 188, apartats 4 i 5 del Codi de la circulació, del 10 de juny de 1999, poden anar drets en trajectes urbans. En els trajectes suburbans i, excepcionalment, els alumnes majors de 12 anys, poden anar dempeus.

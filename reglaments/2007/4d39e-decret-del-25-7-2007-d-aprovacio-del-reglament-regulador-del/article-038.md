@@ -1,0 +1,2 @@
+# Article 38
+Excepcionalment es pot modificar o cancel·lar un trajecte de transport escolar per situacions climàtiques o per altres circumstàncies. Aquestes cancel·lacions es poden fer a criteri de l'Agència de Mobilitat i del Servei de Transport Escolar, dels centres escolars i de les empreses de transport afectades. En cas de desacord, la decisió final correspon al ministeri encarregat de l'educació.
