@@ -1,0 +1,11 @@
+## Capítol segon. Comissió de Seguiment de la Caça
+# Article 9
+La Comissió de Seguiment de la Caça està formada pels membres següents:
+El president de la Comissió, càrrec que recau en el ministre responsable de la caça.
+El vicepresident de la Comissió, càrrec que recau en el president de la
+Federació Andorrana de Caça.
+El director del Departament de Patrimoni Natural.
+El cap de l'Àrea de Patrimoni Natural.
+El director del Cos de Banders.
+Dos vocals designats per la Federació de Caça.
+Un representant de les associacions protectores d'animals i de defensa de la natura.
