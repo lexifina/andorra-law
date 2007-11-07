@@ -1,0 +1,12 @@
+# Article 7
+1. Tota captació d'aigua destinada al subministrament per al consum humà,
+sigui d'origen superficial o subterrani, ha d'estar degudament protegida.
+2. A aquest efecte, i en funció de l'àrea d'influència geogràfica que pugui tenir efectes sobre la qualitat de l'aigua captada, es defineixen tres perímetres de protecció:
+a) Perímetre immediat: és el perímetre físic més proper als punts de surgència
+de l'aigua i que, a partir d'un estudi hidrogeològic, té com a funció protegir les captacions i les seves instal·lacions de tota degradació física, així com evitar que es puguin abocar o infiltrar substàncies contaminants a l'aigua captada. Es defineix en base als resultats de la projecció sobre el terreny de la isòcrona de 24 hores en règim d'explotació. Aquest perímetre s'ha de delimitar per mitjà
+d'un tancament físic. En cas de les captacions superficials, aquest perímetre ha de ser suficientment efectiu per a protegir convenientment el punt físic concret on es dugui a terme la captació efectiva de l'aigua. Aquest tancament físic, pot ser estacional en aquells indrets on degut a les condicions geomorfològiques o climatològiques en pugui perillar la seva integritat.
+b) Perímetre pròxim: és el perímetre que s'ha d'establir al voltant del perímetre immediat i que, a partir d'un estudi hidrogeològic, té com a objectiu determinar la zona geogràfica des de la qual es pot veure afectada la qualitat de l'aigua captada per qualsevol contaminació d'origen biòtic. Es defineix en base als resultats de la projecció sobre el terreny de la isòcrona de 50 dies.
+c) Perímetre llunyà: és el perímetre que s'ha d'establir al voltant del perímetre pròxim i que, a partir d'un estudi hidrogeològic, té com a objectiu determinar la zona geogràfica des de la qual es pot veure afectada la qualitat de l'aigua captada per contaminacions permanents o difuses. Aquest perímetre és
+facultatiu i s'ha d'establir únicament quan les activitats que s'hi desenvolupen són susceptibles de poder provocar potencials contaminacions i sempre que l'adopció de mesures concretes sobre aquestes activitats en aquest perímetre, permeti reduir de manera significativa el risc de contaminació. L'estudi hidrogeològic ha de determinar la necessitat o no d'establir aquest perímetre.
+3. Els estudis hidrogeològics que permeten delimitar els perímetres esmentats
+al punt 2 anterior han d'incloure, almenys, els criteris definits en l'annex III d'aquest Reglament.

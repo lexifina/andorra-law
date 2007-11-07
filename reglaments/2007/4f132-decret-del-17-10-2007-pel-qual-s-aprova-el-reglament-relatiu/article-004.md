@@ -1,0 +1,6 @@
+## Capítol segon Característiques de l'aigua destinada al consum humà
+# Article 4
+1. Es considera aigua apta per al consum humà tota aigua que a partir de l'estació de tractament o en el seu defecte, des de l'inici de la xarxa de distribució, no contingui cap dels microorganismes, dels paràsits o de les substàncies definides als apartats A, B i D del capítol primer de l'annex I d'aquest Reglament en quantitats o concentracions superiors als límits que s'hi estableixen.
+2. Tota aigua que no compleixi els requisits establerts en el punt anterior no pot ser subministrada per al consum humà, llevat dels casos previstos en les exempcions que s'enuncien en l'article 5 d'aquest Reglament.
+3. En cas de superar-se els valors dels límits o dels rangs d'un o més dels paràmetres indicats a l'apartat C del capítol primer de l'annex I d'aquest Reglament, l'aigua es considerarà no conforme als criteris de qualitat. En aquests casos, l'empresa subministradora ha d'emprendre les mesures
+necessàries per restablir en el millor termini la qualitat de l'aigua subministrada, havent de notificar i mantenir degudament informat d'aquestes situacions i de la seva evolució al ministeri encarregat de la salut.

@@ -1,0 +1,2 @@
+# Article 40
+Els responsables de les empreses subministradores poden utilitzar la guia per a l'elaboració del pla de seguretat de l'aigua, elaborada pel ministeri encarregat de la salut segons les directrius que emanen de l'Organització Mundial de la Salut, com a instrument que permeti establir el seu sistema de seguretat i aplicar convenientment les normes sanitàries previstes en aquest Reglament.
