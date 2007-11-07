@@ -1,0 +1,5 @@
+# Article 7
+Preu públic del servei d'abocador
+1. El preu públic i la forma de pagament pel servei d'utilització de l'abocador comunal s'estableix a l'Ordinació de preus públics vigent.
+2. L'empresa només podrà dipositar a l'abocador el volum de terres i pedres autoritzat. Si supera aquest volum i vol continuar utilitzant l'abocador, ha de presentar una nova sol·licitud al Comú. Una vegada autoritzat l'abocament complementari, l'empresa haurà d'actualitzar les dades del Registre (relatives a les matrícules dels vehicles i als volums de material a dipositar, principalment) i realitzar el pagament del preu públic escaient, segons preveu el Reglament del registre d'empreses usuàries de l'Abocador de Terres del Corb, fase II.
+Mentre no s'autoritzi la sol·licitud d'abocament complementari, i no es compleixin els requisits derivats de l'autorització seguint el que estableix el Reglament del registre d'empreses usuàries de l'Abocador de Terres del Corb, fase II, l'empresa no podrà continuar abocant.
