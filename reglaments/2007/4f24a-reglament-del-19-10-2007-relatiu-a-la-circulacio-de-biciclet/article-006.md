@@ -1,0 +1,2 @@
+# Article 6
+És convenient que les bicicletes i vehicles anàlegs portin instal·lat un sistema de frens que actuï en ambdues rodes, catadiòptrics laterals en els pedals i en els radis així com un timbre de senyalització acústica. A més, en circulació nocturna, hauran de disposar d'un llum de color blanc a la part davantera i un altre de vermell a la part posterior, visibles de nit, en temps clar, a una distància mínima de 300 m, que no enlluernin ni molestin els altres usuaris de la via pública d'acord amb l'establert al Codi de Circulació.

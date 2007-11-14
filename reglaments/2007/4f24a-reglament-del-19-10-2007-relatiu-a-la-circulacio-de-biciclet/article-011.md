@@ -1,0 +1,2 @@
+# Article 11
+Es consideraran bicicletes abandonades, a efectes de la seva retirada per part del corresponent servei comunal, aquelles que, romanguin més de 15 dies immobilitzades en un mateix lloc de manera ininterrompuda o presentin senyals visibles d'abandó. També es podrà retirar quan la bicicleta es trobi estacionada creant un perill evident a la circulació, dificultant-la greument o impedint-la o en el cas que malmetin el mobiliari urbà impedint i/o dificultant l'accessibilitat i el pas dels vianants.
