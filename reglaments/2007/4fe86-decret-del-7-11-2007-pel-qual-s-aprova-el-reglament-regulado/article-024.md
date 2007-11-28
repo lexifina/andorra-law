@@ -1,0 +1,2 @@
+# Article 24
+En l'elecció dels col·laboradors educatius, així com del personal administratiu i de serveis, les meses electorals corresponents han d'estar compostes pel president i per la persona més antiga en cadascun d'aquests sectors, que actua com a secretari. Són electors tots els membres del personal de cada sector adscrits al centre però els que ho siguin amb caràcter d'eventual no són elegibles.
