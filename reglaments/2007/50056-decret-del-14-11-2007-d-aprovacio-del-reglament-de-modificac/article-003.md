@@ -1,0 +1,2 @@
+# Article 3
+Es modifica l'apartat 1 de l'article 7, que queda redactat com segueix: "L'import del reembossament correspon al resultat de la multiplicació de l'import de les imposicions fiscals a la importació pagades pels productes de base utilitzats durant el període de referència, per l'índex percentual ponderat del valor de les mercaderies reexportades en relació amb el total de les mercaderies venudes, d'acord amb les fórmules descrites a l'annex 4."

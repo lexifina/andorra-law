@@ -1,0 +1,2 @@
+# Article 1
+Es modifica la lletra a) de l'article 2, que queda redactada com segueix: "Sistema de reembossament: règim del perfeccionament actiu fiscal, reembossament, que permet, en el moment de l'exportació dels productes compensadors resultants de la transformació autoritzada, d'obtenir el reembossament de les imposicions fiscals pagades sobre les mercaderies d'importació en el moment en què es van posar sota el règim."
