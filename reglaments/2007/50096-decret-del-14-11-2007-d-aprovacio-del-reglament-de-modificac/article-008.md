@@ -1,0 +1,2 @@
+# Article 8
+Es modifica l'apartat 4 de l'article 37, que queda redactat tal com segueix: "La quantitat de mercaderies d'importació que correspon a la quantitat de productes compensadors i per a la qual es pot sol·licitar el reembossament o la reducció es determina aplicant a la quantitat de mercaderies d'importació que han entrat en la fabricació d'aquest producte, calculada de conformitat amb l'apartat 2, el coeficient determinat en les condicions a què fa referència l'article 35.".
