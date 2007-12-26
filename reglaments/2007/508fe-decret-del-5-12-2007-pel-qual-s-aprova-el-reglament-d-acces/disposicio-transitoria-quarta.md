@@ -1,0 +1,5 @@
+# Disposició transitòria quarta
+1. Els funcionaris del cos especial de Policia que a l'entrada en vigor del present reglament disposin del títol oficial de nivell B de català, queden exempts de realitzar la prova de nivell lingüístic prevista al punt a) de l'apartat 2 de l'article 18, i durant el període de formació i el període de prova, han d'assolir i superar el nivell avançat 2.
+2. De manera excepcional, en la primera convocatòria de places de cada grau
+que es publiqui a partir de l'entrada en vigor del present Reglament d'accés i promoció interna dels membres del Cos de Policia, els funcionaris del cos especial de policia que no tinguin el nivell B i no hagin superat la prova del nivell lingüístic prevista al punt a) de l'apartat 2 de l'article 18, durant el període de formació i el període de prova han d'assolir i superar el nivell avançat 2.
+3. En qualsevol dels dos casos, si transcorregut el període de formació i el període de prova, el candidat no supera el nivell avançat 2 establert, es considera que la persona no ha superat el període de prova.
