@@ -1,0 +1,2 @@
+# Article 1
+S'aprova un Suplement de Crèdit, en relació amb l'avenç de fons acordat en data 22 de novembre del 2007, per un import de 25.990 euros a la partida pressupostària 10101/482900 (Secretaria General/Altres col·laboracions) per poder contractar una campanya promocional per incentivar el comerç a la parròquia d'Andorra la Vella amb la inserció d'una pàgina al diari la Vanguardia el dia 2 de desembre del 2007.
