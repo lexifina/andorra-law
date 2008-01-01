@@ -1,0 +1,7 @@
+# Article 12
+Període impositiu i meritament
+1. La taxa sobre la higiene pública és anyal i es merita el primer dia de l'any natural, o bé en la data d'inscripció al cens del Comú d'Encamp per als obligats tributaris que venen d'altres països, o bé en la data de l'autorització de radicació d'activitats comercials, empresarials o professionals, o bé en la data de tancament d'una d'activitat comercial, empresarial o professional, o bé en la data de la primera inscripció d'un bé immoble.
+2. Quan una activitat comercial, empresarial o professional s'iniciï després de 1 de gener, la taxa es merita a la data d'inici de l'activitat corresponent. En aquest cas, la quota tributària es calcula proporcional al nombre de trimestres naturals que restin per finalitzar l'any, inclòs el d'inici de l'activitat.
+3. En el cas que l'activitat finalitzi abans del 31 de desembre, la quota tributària es calcula proporcionalment al nombre de trimestres naturals durant els quals s'ha dut a terme l'activitat, inclòs el de finalització de l'activitat.
+4. En el cas que l'activitat finalitzi abans del 31 de desembre, i s'hagi satisfet amb anterioritat la taxa d'higiene per l'any en curs, es retornarà la part proporcional de la quota tributària, segons el nombre de trimestres naturals que restin per finalitzar l'any, sense comptar el de finalització de l'activitat, prèvia sol·licitud de l'interessat.
+5. La facturació d'aquesta taxa es farà conjuntament amb l'impost de radicació d'activitats comercials, empresarials i professionals i l'impost del Foc i Lloc.
