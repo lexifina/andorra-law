@@ -1,0 +1,3 @@
+# Article 42
+Meritament i Deute Tributari
+La taxa es merita i és exigible a la data de la sol·licitud d'autorització de radicació.
