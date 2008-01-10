@@ -1,0 +1,12 @@
+# Article 16
+Neteja de la via pública en cas de nevades
+1. En cas de nevada, és obligació del propietari i/o de l'usuari del terreny, del local, del comerç, de l'edifici o finca en general, el manteniment de la vorera neta de neu.
+2. La neu que no pugui ser liquada serà amuntegada damunt la vorera, sense llençar-la al mig de la calçada, i de manera que quedi expedit l'accés a l'embornal de la claveguera. Entre la façana i la neu amuntegada s'haurà de deixar, net i en bones condicions, l'espai suficient per al pas còmode dels vianants.
+3. Retirada de vehicles per la treta de neu. El Comú es reserva el dret de prohibir l'estacionament de vehicles a tota la parròquia a la via pública i aparcaments, per tal de poder realitzar els treballs corresponents de neteja de les vies públiques i aparcaments.
+4. El Comú donarà a conèixer pertinentment aquesta decisió. Si escau, es localitzarà el propietari per poder solucionar el problema. Els propietaris que no treguin els vehicles seran sancionats i el servei de Circulació retirarà els vehicles, i les despeses de grua i pupil·latge seran a càrrec del propietari del vehicle.
+5. Els usuaris de la via pública, que en casos de nevada hi circulin amb
+vehicles a motor, hauran d'observar les obligacions en matèria d'equipaments especials establertes a la normativa sectorial d'aplicació.
+6. El Comú subministrarà producte per al desglaç als particulars de forma gratuïta perquè puguin complir les obligacions relatives en matèria de treta de neus.
+7. El Comú procedirà a la neteja de les voravies, calçades, parcs, places i voreres de competència comunal i d'aquelles voreres que no llindin amb terreny edificat o que no sigui explotat per comerços, empreses i/o indústries. El Comú retirarà també la neu amuntegada per part dels propietaris d'edificis, comerços
+o industrials a les voreres. Aquesta neteja s'iniciarà un cop finalitzada la nevada prioritzant la retirada de neu dels espais públics esmentats abans de procedir a la retirada de la neu acumulada en voreres.
+8. Els propietaris d'edificis o comunitat de propietaris estan obligats a treure la neu i el glaç amuntegats a les teulades, evitant així que caiguin a la via pública i provoquin danys a tercers, també es podrà senyalitzar aquest risc en els casos que la treta de neu sigui complicada. En el cas que, per incompliment de l'establert en aquest apartat, es causessin danys o lesions a tercers, en seran responsables els propietaris d'edificis o comunitat de propietaris corresponent.
