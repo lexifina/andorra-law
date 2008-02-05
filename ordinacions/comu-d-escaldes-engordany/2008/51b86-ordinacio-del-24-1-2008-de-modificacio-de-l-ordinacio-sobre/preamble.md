@@ -1,0 +1,11 @@
+Ordinació
+Vista la Llei qualificada de delimitació de competències dels Comuns, Capítol II,
+secció primera, article 5.1,
+Vista la Llei de finances Comunals, Capítol II, Preus Públics, article núm. 42, aplicació i gestió, apartat 2n,
+Vista l'Ordinació sobre Preus Públics del 28 de desembre del 2006,
+El Comú d'Escaldes-Engordany, en la sessió celebrada el dia 24 de gener del
+2008, ha aprovat la següent,
+Ordinació
+de modificació de l'Ordinació sobre preus públics
+L'Ordinació sobre Preus Públics del 28 de desembre del 2006, queda
+confirmada, modificada i ampliada com segueix:
