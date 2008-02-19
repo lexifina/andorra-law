@@ -1,0 +1,6 @@
+## Capítol 8. Llicència de treballs de protecció dels terrenys afectats pels riscos naturals
+# Article 26
+Treballs de protecció dels terrenys afectats pels riscos naturals
+1. Els terrenys compresos en les àrees de riscos d'allaus i de despreniments o afectades per torrents, delimitades en els documents cartogràfics de riscos naturals elaborats pel Govern, i també els terrenys afectats per les zones de protecció de les aigües estaran subjectes a les servituds i a les limitacions d'edificació i ús del sòl que estableix la normativa sectorial respectiva.
+2. Quan, d'acord amb la normativa sectorial esmentada, la naturalesa i el grau dels riscos naturals existents permetin la realització de treballs de protecció que facin compatible l'ocupació i l'edificació eventual dels terrenys afectats, l'atorgament de les llicències urbanístiques que en cada cas siguin procedents resta condicionada a l'autorització prèvia del treball de protecció així com a la determinació prèvia de les característiques constructives de les edificacions, en els termes que disposi la reglamentació establerta pel Govern. Tant
+l'autorització comunal dels treballs de protecció com la llicència d'edificació requereix l'informe favorable previ del Govern.
