@@ -1,0 +1,33 @@
+# Article 3
+Finançament
+Atesa la Llei 7/2007 Qualificada de modificació de l'article 9 de la Llei Qualificada de transferències als comuns.
+Atesa la Llei 10/2007 Qualificada de modificació de l'article 7 de la Llei Qualificada de transferències als comuns.
+Atesa la Llei 14/2007 de modificació de la Llei 10/2003 de les Finances Comunals.
+El finançament dels crèdits de despesa del pressupost comunal es detalla de la següent manera:
+1. Despesa corrent per un import de 1.105.800 amb el 20% de la Llei de transferències destinades a activitats lúdiques i esportives segons el següent detall:
+Dèficit projecte PL7005PR001 Ludoescola | 67.367,00
+Dèficit projecte PL7010PR001 Escola Bressol la Baldufa | 519.879,00
+Dèficit projecte PL4012PR001 Promoció i activitats esportives a instal·lacions recobertes | 63.777,30
+Dèficit projecte PL4025 PR001/PR002/PR003/PR004 Centre esportiu d’Ordino | 240.697,00
+Dèficit projecte PL7003PR001 Escola d’art | 60.840,00
+Dèficit projecte PL7004PR001 Escola de música | 59.499,00
+Dèficit projecte PL7001PR001 Biblioteca comunal | 66.882,00
+Dèficit projecte PL4012PR001 Promoció i activitats esportives a instal·lacions recobertes | 26.858,70
+2. La resta de despesa corrent de 8.001.014 amb els ingressos corrents
+derivats de l'aplicació dels impostos comunals, taxes, preus públics,
+subvencions corrents, ingressos patrimonials i ingressos per rendiments per
+cessió obligatòria.
+3. La despesa per actius i passius financers d'un total de 4.776.397 euros
+detallada de la següent manera:
+Devolució de préstecs | 2.455.000,00
+Inversions de capital a Secnoa, S.A. | 1.952.397,00
+Inversions de capital a Mancomunitat | 369.000,00
+Es finança de la següent manera:
+Aportació Vial carrera nova STA 2007 | 27.459,00
+Aportació Govern abocador del Corb | 300.000,00
+80% Llei de transferències | 4.423.200,00
+Romanent d’operacions corrents | 25.738,00
+La despesa d'inversió i transferències de capital d'un total de 4.732.409 euros
+es finança:
+Romanent d’operacions corrents | 1.193.773
+Contractació d’endeutament | 3.538.636
