@@ -1,0 +1,2 @@
+# Article 5
+Les disposicions del present Reglament seran d'aplicació dins del terme de la parròquia i obligaran a tots els usuaris dels esmentats espais, considerant-se com a tals els conductors o titulars dels vehicles estacionats, que figurin al Registre de vehicles, els quals en seran responsables solidàriament de l'ús que efectuïn de les zones d'estacionament, així com dels incompliments al present Reglament.
