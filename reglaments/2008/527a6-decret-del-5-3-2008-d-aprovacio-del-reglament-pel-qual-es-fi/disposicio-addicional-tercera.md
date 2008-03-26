@@ -1,0 +1,5 @@
+# Disposició addicional tercera
+S'han d'aplicar les mesures de salvaguarda establertes pel Reglament
+d'aplicació de la Decisió 2/1999 del Comitè Mixt CE-Andorra, pel qual es
+regulen els intercanvis, les importacions i les exportacions d'animals vius i productes d'origen animal destinats al consum humà, del 7 de juny del 2000, relativa als controls veterinaris i zootècnics aplicables en els intercanvis de determinats animals vius i productes, i per la qual s'estableixen els principis relatius a l'organització de controls veterinaris dels animals que s'introdueixen al país i a la Comunitat procedents de països tercers.
+En particular, a instàncies del Principat d'Andorra, d'un estat membre o per iniciativa de la Comissió Europea, quan la situació de la ràbia al país, en un estat membre concret o en un país tercer ho justifica, pot adoptar-se una decisió, de conformitat amb el procediment fixat al subgrup veterinari del Comitè Mixt Andorra-UE, a fi que els animals de les espècies esmentades a les parts A i B de l'annex I que procedeixen d'aquest territori compleixin els requisits fixats a la lletra b) de l'apartat 1 de l'article 8.

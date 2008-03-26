@@ -1,0 +1,2 @@
+# Article 11
+El Govern, mitjançant les autoritats competents en sanitat animal, ha de proporcionar al públic informació clara i fàcilment accessible sobre els requisits sanitaris per als desplaçaments d'animals de companyia sense ànim comercial i les condicions d'introducció o reintroducció d'aquests animals en el territori nacional. També se cerciora que el personal present als llocs fronterers està plenament informat d'aquesta normativa.
