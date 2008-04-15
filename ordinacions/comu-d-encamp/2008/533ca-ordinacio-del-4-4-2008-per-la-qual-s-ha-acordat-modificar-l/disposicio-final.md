@@ -1,0 +1,6 @@
+# Disposició final
+Aquesta Ordinació entrarà en vigor el mateix dia de la seva publicació al Butlletí Oficial del Principat d'Andorra.
+Cosa que es fa pública per a coneixement general.
+Encamp, 4 d'abril del 2008
+Cònsol Major
+Miquel Alís Font
