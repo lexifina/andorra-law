@@ -1,0 +1,4 @@
+# Article 3
+Principis generals
+L'accés a la informació ambiental en l'àmbit dels residus suposa que la divulgació de la informació ha de ser el principi rector que guiï les administracions públiques a l'hora de respondre les sol·licituds d'informació, i negar aquest accés únicament en els casos previstos a la Llei de residus i en aquest Reglament. Les hipòtesis previstes per denegar l'accés a la informació s'han d'interpretar de forma restrictiva, i privilegiar la divulgació de la informació, buscant un balanç just entre l'interès de la persona a obtenir la informació i l'interès que es vol protegir denegant la informació. L'Administració ha d'informar el públic sobre els drets d'accés a la informació ambiental en l'àmbit dels residus d'acord amb el que preveu aquest Reglament,
+i ha d'aplicar els principis de diligència, col·laboració, transparència i eficàcia en el compliment de les obligacions que es deriven d'aquest Reglament.
