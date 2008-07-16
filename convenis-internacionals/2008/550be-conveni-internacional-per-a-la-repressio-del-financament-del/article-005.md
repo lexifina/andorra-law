@@ -1,0 +1,4 @@
+# Article 5
+1. Cada estat part, de conformitat amb els principis del seu dret intern, pren les mesures necessàries per tal que es consideri responsable una persona jurídica situada en el seu territori o constituïda sota la seva legislació, quan una persona responsable de la direcció o el control d’aquesta persona jurídica ha comès, en aquesta qualitat, una infracció enumerada a l’article 2. Aquesta responsabilitat pot ser penal, civil o administrativa.
+2. Aquesta responsabilitat s’exerceix sense perjudici de la responsabilitat penal de les persones físiques que han comès les infraccions.
+3. Cada estat part vetlla en particular perquè les persones jurídiques que es considerin responsables en virtut de l’apartat 1 siguin objecte de sancions penals, civils o administratives eficaces, proporcionals i dissuasives. Aquestes sancions poden ser principalment d’ordre pecuniari.

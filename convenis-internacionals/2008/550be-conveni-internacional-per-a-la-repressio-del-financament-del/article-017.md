@@ -1,0 +1,2 @@
+# Article 17
+A qualsevol persona que es trobi detinguda o contra la qual s’hagi pres qualsevol altra mesura o se li hagi iniciat un procediment en virtut d’aquest Conveni se li ha de garantir un tractament just i, especialment, ha de gaudir de tot els drets i garanties establerts per la legislació de l’estat en el territori del qual es troba i de les disposicions aplicables del dret internacional, incloent-hi les relatives als drets humans.

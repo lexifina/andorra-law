@@ -1,0 +1,6 @@
+# Article 12
+1. Els estats part es concedeixen la cooperació judicial més àmplia possible per a qualsevol investigació o procediment penal o procediment d’extradició relatiu a les infraccions previstes a l’article 2, fins i tot per obtenir elements de prova en el seu poder que siguin necessaris a efectes del procediment.
+2. Els estats part no poden invocar el secret bancari per denegar una demanda de cooperació judicial.
+3. La part requeridora no comunica ni utilitza les informacions o els elements de prova facilitats per la part requerida per a altres investigacions, accions penals o procediments judicials que no siguin aquells a què fa referència la demanda sense el consentiment previ de la part requerida.
+4. Cada estat part pot preveure l’establiment de mecanismes a fi de compartir amb d’altres estats part les informacions o els elements de prova necessaris per establir les responsabilitats penals, civils o administratives, com estableix l’article 5.
+5. Els estats part compleixen amb les obligacions que els incumbeixen en virtut dels apartats 1 i 2, de conformitat amb qualsevol conveni o acord de cooperació judicial o d’intercanvi d’informació que pugui existir entre ells. En absència d’un conveni o d’un acord d’aquest tipus, els estats part s’atorguen aquesta cooperació de conformitat amb la seva legislació interna.
