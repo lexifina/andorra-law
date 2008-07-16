@@ -1,0 +1,2 @@
+# Article 13
+Cap de les infraccions previstes a l’article 2 no pot considerar-se, a efectes de l’extradició o de la cooperació judicial, com una infracció fiscal. En conseqüènciaCap de les infraccions previstes a l’article 2 no pot considerar-se, a efectes de l’extradició o de la cooperació judicial, com una infracció fiscal. En conseqüència, els estats part no poden invocar únicament el caràcter fiscal de la infracció per rebutjar una demanda de cooperació judicial o d’extradició.

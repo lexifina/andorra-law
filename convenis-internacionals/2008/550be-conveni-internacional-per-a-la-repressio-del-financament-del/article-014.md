@@ -1,0 +1,2 @@
+# Article 14
+Per a les necessitats de l’extradició o de la cooperació judicial entre estats part, cap de les infraccions previstes a l’article 2 no es considera com una infracció política, una infracció connexa a una infracció política o una infracció inspirada per mòbils polítics. En conseqüència, una demanda d’extradició o de cooperació judicial fonamentada en una infracció d’aquest tipus no pot rebutjar-se per l’única raó que concerneix una infracció política, una infracció connexa a una infracció política o una infracció inspirada per mòbils polítics.

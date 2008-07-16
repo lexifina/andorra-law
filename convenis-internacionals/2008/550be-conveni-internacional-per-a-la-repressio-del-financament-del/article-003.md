@@ -1,0 +1,2 @@
+# Article 3
+Aquest Conveni no s’aplica quan la infracció es comet a l’interior d’un sol estat, el presumpte autor és un nacional d’aquest estat i es troba en el territori d’aquest estat, i cap altre estat no té cap motiu, en virtut de l’apartat 1 o de l’apartat 2 de l’article 7, d’establir la seva competència, amb el benentès que les disposicions dels articles 12 al 17, segons escaigui, s’apliquen en aquest cas.
