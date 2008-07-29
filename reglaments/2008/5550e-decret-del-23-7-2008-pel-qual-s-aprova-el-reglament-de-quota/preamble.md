@@ -1,0 +1,11 @@
+Decret
+del 23 de juliol del 2008 pel qual s'aprova el Reglament de quota especial d'autoritzacions d'immigració temporal i d'autoritzacions temporals de fronterers per a treballadors nacionals d'Estats membres de la Unió Europea o de l'Espai Econòmic Europeu per a les ocupacions professionals corresponents als grups
+45, 50, 51, 52, 53 i 8 de la Classificació nacional d'ocupacions (CNO)
+Exposició de motius
+El Govern té encomanada la tasca de determinar la política general en matèria d'immigració en funció de les necessitats socials i econòmiques del país, tal i com estableix l'article 6 del text refós de la Llei qualificada d'immigració. I és en funció d'aquestes necessitats socioeconòmiques el Govern confecciona aquest reglament de quota.
+El panorama econòmic que presenta no tant sols el Principat, sinó també de
+forma global Europa és d'un sever alentiment econòmic que exigeix al Govern mantenir una postura atenta i vigilant.
+A part de les premisses que estableix el mencionat article 6, també es té en compte el mandat de l'article 24.3 del mateix text legal que estableix que a partir de l'anàlisi efectuat el Govern, ha de definir la política general en matèria d'immigració, privilegiant l'accés als llocs de treball als andorrans i dels estrangers legalment residents, amb l'objectiu d'afavorir la cohesió social.
+És doncs a partir de tots aquests factors, conjuntament amb les demandes dels sectors productius del país, que s'ha procedit a acordar aquest contingent d'autoritzacions d'immigració, i que en aquest cas són autoritzacions d'immigració temporals i de fronterers temporals, per a fer front a la temporada estiuenca, que seguint en la línia marcada en els reglaments de quota precedents, s'acorda un contingent de quota especialment restringit en relació al nombre. Tot el que s'esmenta sense excloure la possibilitat que es procedeixi a una ampliació d'aquest contingent, mitjançant la oportuna modificació, en cas que es registri un demanda superior al nombre d'autoritzacions que s'acorden mitjançant aquest reglament. L'escenari socioeconòmic exigeix que la política immigratòria s'adapti a la màxim a les demandes reals i efectives dels sectors econòmics.
+A proposta del ministre de Justícia i Interior, i d'acord amb el Govern, en la sessió del 23 de juliol del 2008,
+Decreto
