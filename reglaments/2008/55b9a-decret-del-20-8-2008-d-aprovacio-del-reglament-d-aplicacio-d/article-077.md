@@ -1,0 +1,4 @@
+# Article 77
+1. En el desenvolupament de la partida o les partides de caça acompanyada el caçador solament té dret a tres trets (3) en total.
+2. Quan el caçador ha efectuat un tret i la peça no ha estat abatuda, el caçador i l'agent del Cos de Banders han de verificar conjuntament si l'animal ha estat ferit.
+Si es tenen sospites suficients que l'animal ha estat ferit, o es presencia sang, el caçador no té dret a tirar a cap altre animal, i ha de buscar i abatre aquest exemplar ferit.
