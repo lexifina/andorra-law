@@ -1,0 +1,7 @@
+# Article 10
+Sistema d'avaluació
+Pel cicle corresponent al curs escolar 2008-2009, cada col·laborador adscrit al col·lectiu de personal tècnic d'ensenyament o al col·lectiu de col·laboradors educatius pot optar individualment si vol o no ser avaluat.
+En relació a les aplicacions dels sistema GAdA, el personal que opti per no ser avaluat no percep cap import corresponent a la GADA i en el seu dossier individual del Registre de la Funció Pública obté la qualificació No avaluat en l'etapa 2007-2008. Així mateix, en el dossier del col·laborador a efectes de mèrits, promoció i formació ha de figurar la qualificació No avaluat en l'etapa 2007-2008 i no es té en compte cap puntuació corresponent a l'etapa 2007-
+2008.
+En qualsevol cas, entre el 4 i el 19 de setembre del 2008 el col·laborador ha de comunicar, mitjançant la fitxa de l'annex 1, al seu gestor si vol ser o no ser avaluat. El gestor ha de comunicar abans del 24 de setembre per escrit, a la direcció del departament que correspongui, la llista de totes les persones del departament especificant si volen ser o no ser avaluades. La direcció del departament ha de validar i notificar aquesta llista a la Secretaria d'Estat de Funció Pública abans del dia 26 de setembre del 2008.
+Per a la resta de personal del cos especial d'ensenyament, és a dir el personal amb responsabilitat de gestió administrativa i/o pedagògica, l'avaluació és obligatòria així com per al personal administratiu o tècnic del cos general del Ministeri encarregat de l'educació que segueix el calendari del cicle escolar.
