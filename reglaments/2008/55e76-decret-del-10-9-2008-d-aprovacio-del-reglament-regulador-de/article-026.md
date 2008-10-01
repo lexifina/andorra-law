@@ -1,0 +1,2 @@
+# Article 26
+Revisió, valoració i comunicació de l'import definitiu de la devolució parcial Per derogació de l'article 23, la Duana comprova les dades represes a la sol·licitud de devolució parcial, valora el vehicle i comunica al sol·licitant, mitjançant l'adreça de correu electrònic, que indiqui l'import definitiu de la devolució o, si escau, la denegació de la devolució parcial, i fa efectiva la devolució parcial mitjançant un ingrés en el compte bancari establert en el conveni.
