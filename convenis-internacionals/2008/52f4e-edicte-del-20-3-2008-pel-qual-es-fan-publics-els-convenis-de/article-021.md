@@ -1,0 +1,2 @@
+# Article 21
+El transport dels ferits i malalts civils, dels invàlids i de les parteres efectuats per combois per terra de vehicles o trens hospital o, per mar, per vaixells assignats a aquests transports, han de ser respectats i protegits de la mateixa manera que els hospitals a què fa referència l'article 18, i han d'anar senyalats, amb el consentiment de l'estat, enarborant l'emblema distintiu establert en l'article 38 del Conveni de Ginebra per a la millora de les condicions dels ferits i els malalts de les forces armades en campanya del 12 d'agost de 1949.

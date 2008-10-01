@@ -1,0 +1,2 @@
+# Article 115
+Sempre que un intern sigui part en un procediment de qualsevol tribunal, la potència detentora ha de fer que, si l'interessat ho requereix, s'informi el tribunal del seu arrest i ha de vetllar, dins dels límits legals, perquè es duguin a terme totes les mesures necessàries per impedir que pateixin cap perjudici a causa del seu internament, respecte a la preparació i la tramitació de la seva causa o respecte a l'execució de tota sentència del tribunal.

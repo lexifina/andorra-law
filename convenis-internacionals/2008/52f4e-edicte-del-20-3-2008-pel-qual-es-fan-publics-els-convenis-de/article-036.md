@@ -1,0 +1,3 @@
+# Article 36
+Les sortides autoritzades en els termes de l'article anterior s'han de dur a terme en condicions satisfactòries de seguretat, d'higiene, de salubritat i d'alimentació. Totes les despeses en què s'incorri, a partir de la sortida del territori de la potència detentora, van a càrrec del país de destinació o, en cas que s'allotgin en un país neutral, a càrrec de la potència els nacionals de la quals se'n beneficien. Els detalls pràctics d'aquests desplaçaments es poden establir, si és necessari, mitjançant acords especials entre les potències concernides.
+Tot això no ha de perjudicar els acords especials que s'hagin pogut concloure entre parts en conflicte en relació a l'intercanvi i la repatriació dels nacionals que caiguin en poder de l'enemic.

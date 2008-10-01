@@ -1,0 +1,4 @@
+# Article 109
+En absència d'acords especials entre les parts en conflicte sobre les modalitats relatives a la recepció i distribució d'enviaments d'ajuda col·lectiva, s'ha d'aplicar el reglament relatiu als enviaments col·lectius que s'annexa a aquest Conveni.
+En cap cas, els acords especials establerts més amunt, no poden restringir el dret dels comitès d'interns de prendre possessió d'enviaments d'ajuda
+col·lectius destinats als interns, de procedir a la seva distribució i disposar-ne en interès dels destinataris. Aquests acords tampoc poden restringir el dret dels representants de la potència protectora, del Comitè Internacional de la Creu Roja, o de qualsevol altre organisme que ajudi els interns i que estiguin encarregats de transferir aquests enviaments col·lectius, de supervisar-ne la distribució als seus destinataris.

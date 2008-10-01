@@ -1,0 +1,6 @@
+# Article 107
+S'ha d'autoritzar els interns a enviar i rebre cartes i postals. Si la potència detentora creu necessari limitar el nombre de cartes i postals enviades per
+cada intern, aquest nombre no pot ser inferior a dues cartes i quatre postals al mes; han de ser redactades segons el model annexats a aquest Conveni. Si
+s'han d'efectuar limitacions respecte a la correspondència adreçada als interns, només poden ser ordenades per la potència d'origen, eventualment a petició de
+la potència detentora. Aquestes cartes i postals s'han de transportar dins d'un termini raonable; no es poden demorar o retenir per raons disciplinàries.
+S'ha d'autoritzar els interns que porten molt de temps sense notícies de la seva família o que es troben amb la impossibilitat de rebre notícies dels seus familiars o de donar-los notícies per la via ordinària, com també aquells que es troben a una distància considerable de les seves llars, a enviar telegrames, contra pagament de les taxes telegràfiques en la moneda de què disposin. Així mateix, s'han de beneficiar d'aquesta disposició en cas d'urgència reconeguda. Com a regla general, el correu dels interns ha d'estar escrit en la seva llengua materna. Les parts en conflicte poden autoritzar correspondència en altres idiomes.

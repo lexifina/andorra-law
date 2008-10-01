@@ -1,0 +1,2 @@
+# Article 32
+Les altes parts contractants acorden específicament que cadascuna d'elles té prohibit de prendre qualsevol mesura que pugui causar el patiment físic o l'exterminació de les persones protegides que estan en poder seu. Aquesta prohibició no només s'aplica a l'assassinat, la tortura, els càstigs corporals, les mutilacions i els experiments mèdics o científics que no requereixen el tractament mèdic d'una persona protegida, sinó també a qualsevol altra brutalitat, ja sigui aplicada per agents civils o militars.

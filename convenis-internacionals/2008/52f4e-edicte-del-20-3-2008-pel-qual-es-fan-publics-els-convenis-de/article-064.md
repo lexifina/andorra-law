@@ -1,0 +1,4 @@
+# Article 64
+La legislació penal del territori ocupat continua en vigor, excepte si la potència ocupant la deroga o suspèn en casos en què aquesta legislació constitueixi una amenaça per a la seguretat d'aquesta potència o un obstacle per a l'aplicació d'aquest Conveni. A reserva d'aquesta última consideració i de la necessitat de garantir l'efectiva administració de la justícia, els tribunals del territori ocupat han de continuar en funcionament respecte a totes les infraccions previstes per aquesta legislació.
+No obstant això, la potència ocupant pot sotmetre la població del territori ocupat a les disposicions indispensables per permetre-li complir amb les obligacions
+que resulten del present Conveni, i garantir l'administració regular del territori així com la seguretat de la potència ocupant, dels membres i els béns de les forces o l'administració ocupants, així com dels establiments i les línies de comunicacions que utilitzen.

@@ -1,0 +1,4 @@
+# Article 72
+Tot acusat té dret a fer valer els mitjans de prova necessaris per a la seva defensa i pot, en particular, fer citar testimonis. Té dret a ser assistit per un defensor qualificat de la seva elecció, que ha de poder visitar-lo lliurement i gaudir de les facilitats necessàries per preparar la defensa.
+Si la persona acusada no ha escollit cap defensor, la potència protectora li n'ha de procurar un. Si l'acusat ha de respondre d'una acusació greu i no hi ha potència protectora, la potència ocupant, a reserva del consentiment de la persona acusada, ha de proporcionar-li un defensor.
+Tot acusat ha de ser assistit, llevat que lliurement hi renunciï, per un intèrpret, tant durant la instrucció com durant l'audiència al tribunal. Ha de tenir el dret en qualsevol moment de recusar l'intèrpret i demanar la seva substitució.

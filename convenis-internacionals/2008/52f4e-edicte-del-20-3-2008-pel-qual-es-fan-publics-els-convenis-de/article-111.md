@@ -1,0 +1,8 @@
+# Article 111
+En cas que les operacions militars impedeixin que les potències concernides compleixin amb la seva obligació de garantir el transport dels enviaments establerts en els articles 106, 107, 108 i 113, les potències protectores en qüestió, el Comitè Internacional de la Creu Roja i qualsevol altre organisme degudament aprovat per les parts en conflicte, poden començar a garantir el transport d'aquests enviaments amb els mitjans adequats (vagons, vehicles de motor, vaixells o avió, etc.). Amb aquesta finalitat, les altes parts contractants s'han d'esforçar a proveir-los amb aquests mitjans de transport i permetre'n la circulació, en especial, concedint els salconduits necessaris.
+Aquests mitjans de transport també es poden utilitzar per despatxar:
+a) La correspondència, les llistes i els informes intercanviats entre l'Agència central d'informació a què fa referència l'article 140 i les oficines nacionals esmentades en l'article 136.
+b) La correspondència i els informes relatius als interns que les potències protectores, el Comitè Internacional de la Creu Roja i qualsevol altre organisme que ajudi els interns intercanviïn amb els seus propis delegats o amb les parts en conflicte.
+Aquestes disposicions no limiten de cap manera el dret de qualsevol part en conflicte a organitzar altres mitjans de transport si així ho prefereix i de lliurar salconduits, segons les condicions que puguin ser acordades.
+Les despeses ocasionades per l'ús d'aquests mitjans de transport van a càrrec, proporcionalment a la importància dels enviaments, de les parts en conflicte,
+els nacionals de les quals es beneficien d'aquests serveis.

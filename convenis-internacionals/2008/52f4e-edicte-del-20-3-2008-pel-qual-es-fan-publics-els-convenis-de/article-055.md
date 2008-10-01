@@ -1,0 +1,5 @@
+# Article 55
+En la mesura màxima de les seves possibilitats, la potència ocupant té el deure de garantir el proveïment de queviures i material sanitari a la població; en particular, haurà d'importar els aliments, els subministraments mèdics i qualsevol altre article necessari quan els recursos del territori ocupat siguin insuficients.
+La potència ocupant no pot requisar aliments, articles o material mèdic que es trobi en territori ocupat, excepte perquè siguin utilitzats per les forces d'ocupació i el personal administratiu; i aleshores haurà de tenir en compte les necessitats de la població civil. D'acord amb les disposicions d'altres convenis internacionals, la potència ocupant ha de prendre les mesures necessàries
+perquè es pagui un preu just pels béns requisats.
+Les potències protectores han de poder verificar, en qualsevol moment i sense traves, l'estat de l'aprovisionament d'aliments i medicaments en els territoris ocupats, excepte quan exigències militars imperatives facin necessàries restriccions temporals.
