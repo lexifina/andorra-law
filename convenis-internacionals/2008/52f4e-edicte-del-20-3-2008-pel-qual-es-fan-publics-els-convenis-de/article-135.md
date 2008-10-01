@@ -1,0 +1,6 @@
+# Article 135
+La potència detentora assumeix les despeses de retorn dels interns alliberats
+als llocs on residien quan se'ls va internar, o, si se'ls va capturar durant el seu viatge o en alta mar, el cost d'acabar el viatge o el retorn al seu punt de partida. Si la potència detentora refusa el permís per residir en el seu territori a un intern alliberat que prèviament hi havia tingut el seu domicili regular, ha de pagar les despeses de la seva repatriació. Si, tanmateix, l'intern prefereix retornar al seu país sota la seva responsabilitat o per obeir el Govern al qual deu lleialtat, la potència detentora no està obligada a pagar aquestes despeses més enllà del
+seu territori. La potència detentora no està obligada a pagar les despeses de repatriació d'un intern que va ser internat a petició d'ell mateix.
+Si els interns són traslladats de conformitat amb l'article 45, la potència que els trasllada i la que els acull s'han de posar d'acord sobre la part de les despeses que ha d'assumir cadascuna d'elles.
+Aquestes disposicions no han de perjudicar els acords especials que es puguin concloure entre les parts en conflicte en relació amb l'intercanvi i la repatriació dels seus nacionals en mans enemigues.

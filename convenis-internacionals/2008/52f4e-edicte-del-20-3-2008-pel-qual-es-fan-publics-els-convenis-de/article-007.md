@@ -1,0 +1,3 @@
+# Article 7
+A més dels acords expressament previstos pels articles 11, 14, 15, 17, 36, 108, 109, 132, 133 i 149, les altes parts contractants poden concloure altres acords especials per a tots els assumptes que considerin oportú reglamentar particularment. Cap acord especial no pot perjudicar la situació de les persones protegides, tal com es regula en el Conveni, ni restringir els drets que aquest Conveni els confereix.
+Les persones protegides continuen beneficiant-se d'aquests acords mentre el Conveni els sigui aplicable, llevat que s'incloguin disposicions expresses del contrari en els acords abans esmentats o posteriors, o quan una o altra part en conflicte hagi adoptat mesures més favorables respecte d'elles.

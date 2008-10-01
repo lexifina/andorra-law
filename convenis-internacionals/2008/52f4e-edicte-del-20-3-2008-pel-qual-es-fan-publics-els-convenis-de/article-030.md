@@ -1,0 +1,4 @@
+# Article 30
+Les persones protegides han de tenir totes les facilitats per adreçar-se a les potències protectores, al Comitè Internacional de la Creu Roja, a la Societat Nacional de la Creu Roja (de la Mitja Lluna Roja, del Lleó i el Sol Rojos) del país on es trobin, com també a qualsevol organització que les pugui ajudar. Aquests diversos organismes han de rebre amb aquesta finalitat, per part de
+les autoritats, totes les facilitats dins dels límits que marquin les necessitats militars o de seguretat.
+A part de les visites dels delegats de les potències protectores i del Comitè Internacional de la Creu Roja, previstes per l'article 143, les potències detentores o ocupants han de facilitar, tant com sigui possible, les visites que desitgin fer a les persones protegides els representants d'altres institucions que tinguin per objecte donar ajuda espiritual o material a aquestes persones.

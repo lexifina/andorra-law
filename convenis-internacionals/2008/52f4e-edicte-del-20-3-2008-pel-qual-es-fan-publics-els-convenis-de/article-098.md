@@ -1,0 +1,8 @@
+# Article 98
+Tots els interns han de rebre regularment assignacions per poder comprar
+articles i objectes, com ara tabac, articles de bany, etc. Aquestes assignacions poden tenir la forma de crèdits o de vals de compra.
+A més, els interns poden rebre subsidis de la potència de la qual són nacionals, de les potències protectores, de qualsevol organisme que els pugui prestar
+ajuda o de la seva família, així com les rendes dels seus béns d'acord amb la legislació de la potència detentora. Els imports dels subsidis concedits per la potència d'origen han de ser els mateixos per a totes les categories d'interns (invàlids, malalts, dones embarassades, etc.) i no poden ser assignats per aquesta potència ni distribuïts per la potència detentora sobre la base de discriminacions prohibides per l'article 27 d'aquest Conveni.
+La potència detentora ha de tenir un compte corrent per a cada intern, al qual s'han d'ingressar les assignacions esmentades en el present article, els salaris guanyats per l'intern i els pagaments rebuts, així com les quantitats que se'ls retirin i que puguin estar disponibles de conformitat amb la legislació en vigor en el territori on es trobi l'intern. S'han de concedir a l'intern totes les facilitats compatibles amb la legislació en vigor en el territori interessat per enviar diners a la seva família i a altres persones que depenen econòmicament d'ell. Pot
+treure d'aquest compte les quantitats necessàries per a les seves despeses personals, dins els límits fixats per la potència detentora. En tot moment se'ls han de donar les facilitats raonables per consultar i obtenir extractes del seu compte. Aquest compte s'ha de comunicar a la potència protectora, si ho
+demana, i en cas de trasllat, el compte ha de seguir l'intern.

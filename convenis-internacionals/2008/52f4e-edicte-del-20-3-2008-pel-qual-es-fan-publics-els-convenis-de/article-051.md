@@ -1,0 +1,8 @@
+# Article 51
+La potència ocupant no pot obligar a persones protegides a servir en les seves forces armades o auxiliars. Està prohibida qualsevol pressió o propaganda destinada a aconseguir l'allistament voluntari.
+No pot obligar les persones protegides a treballar llevat que tinguin més de divuit anys i, en aquest cas, només en feines que siguin necessàries tant per a les necessitats de l'exèrcit d'ocupació o els serveis d'interès públic, per alimentació, allotjament, vestuari, transport o per a la salut de la població del país ocupat. Les persones protegides no poden ser obligades a efectuar cap
+feina que les posaria en l'obligació de prendre part en operacions militars. La potència ocupant no pot obligar les persones protegides a utilitzar la força per garantir la seguretat de les instal·lacions on efectuen treballs obligatoris.
+El treball només pot ser dut a terme a l'interior del territori ocupat on es troben les persones els serveis de les quals es requisen. Cadascuna d'aquestes
+persones s'ha de mantenir, en la mesura del possible, en el seu lloc de treball habitual. El treball ha de ser justament remunerat i proporcional a les capacitats físiques i intel·lectuals dels treballadors. La legislació en vigor del país ocupat respecte de les condicions laborals, i les mesures de protecció pel que fa, en particular, a les qüestions com ara salaris, hores de treball, equipament, formació preliminar i indemnització per accident de treball i malalties professionals, s'ha d'aplicar a les persones protegides assignades a les feines esmentades en aquest article.
+En cap cas les demandes de mà d'obra poden desembocar en una mobilització
+de treballadors sota règim militar o paramilitar.

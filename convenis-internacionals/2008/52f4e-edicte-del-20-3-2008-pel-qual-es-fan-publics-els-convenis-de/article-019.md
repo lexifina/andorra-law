@@ -1,0 +1,3 @@
+# Article 19
+La protecció deguda als hospitals civils no ha de cessar llevat que siguin utilitzats per cometre, fora de les funcions humanitàries, actes perjudicials per a l'enemic. Tanmateix, la protecció pot cessar només després d'un avís previ, fixant, en tots els casos apropiats, un termini raonable i després que s'hagi fet cas omís a aquest avís.
+El fet que militars malalts o ferits de les forces armades siguin atesos en aquests hospitals o que hi hagi armes portàtils i munició retirades a aquests militars que encara no han estat lliurades al servei competent, no es consideren actes perjudicials.
