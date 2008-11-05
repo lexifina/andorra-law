@@ -1,0 +1,13 @@
+# Article 6
+L'STA pot acceptar la formalització d'acords transaccionals, tant judicials com extrajudicials, que comportin la liquidació dels deutes produïts com a conseqüència dels impagaments pels conceptes indicats en l'article 1 i concordants, mitjançant pagaments fraccionats, sempre que aquesta proposta comporti la total satisfacció del deute en un termini que no excedeixi de sis mesos. En el marc d'aquests acords transaccionals podrà acordar-se
+l'aixecament parcial de les dites restriccions per mentre no es produeixi l'eixugament total del deute.
+Article 7
+La jurisdicció civil serà la competent per a conèixer les reclamacions judicials de sumes adeutades a l'STA per clients seus corresponents a serveis facturats
+i impagats o a pèrdua, destrucció o danys del material cedit en ús, que són objecte del present Reglament.
+Disposicions transitòries
+Primera
+Les reclamacions de deutes amb l'STA iniciades amb anterioritat a l'entrada en vigor d'aquest Reglament es regiran pel previst en el Reglament d'impagats del Servei de Telecomunicacions d'Andorra d'11 d'octubre de 2000, modificat en
+data 28 de desembre de 2001.
+Segona
+Les reclamacions de deutes amb l'STA no iniciades a l'entrada en vigor
+d'aquest Reglament corresponents a deutes produïts amb anterioritat a la dita entrada en vigor es regiran pel previst en el present Reglament.
