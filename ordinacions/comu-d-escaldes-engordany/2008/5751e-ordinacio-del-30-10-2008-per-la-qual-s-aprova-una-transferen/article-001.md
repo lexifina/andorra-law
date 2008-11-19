@@ -1,0 +1,2 @@
+# Article 1r
+S'aprova una transferència de crèdit per destinar la quantitat de 3.911,73 euros a la partida pressupostària 80101-300-60610 "Equipaments per a processos d'informació", procedent de les partides 80101-201-64060 "Actualitzacions de la pàgina web" (2.050 euros) i 80101-300-64050 "Aplicacions informàtiques" (1.861,73 euros), amb l'objecte de fer front a les despeses derivades de la compra d'una cabina de disc d'emmagatzematge de dades.
