@@ -1,0 +1,13 @@
+## Capítol quart. Delictes relatius a la pornografia i les conductes de provocació sexual
+# Article 155
+Utilització de menors i incapaços per a la pornografia
+1. Qui capti imatges d'un menor d'edat o d'un incapaç amb la intenció de
+produir material pornogràfic ha de ser castigat amb pena de presó fins a un
+any.
+La temptativa és punible.
+2. Qui utilitzi un menor o un incapaç amb finalitats pornogràfiques o exhibicionistes i qui produeixi, vengui, distribueixi, difongui, cedeixi o exhibeixi per qualsevol mitjà material pornogràfic en el qual apareguin imatges de
+menors, reals o amb aparença de realitat, ha de ser castigat amb pena de
+presó d'un a quatre anys.
+La temptativa és punible.
+3. Qui posseeixi material pornogràfic en el qual apareguin imatges de menors, reals o amb aparença de realitat, ha de ser castigat amb pena d'arrest. Si es posseeix amb la finalitat de vendre'l o divulgar-lo, ha de ser castigat amb pena de presó fins a dos anys.
+4. Quan el culpable de qualsevol de les infraccions previstes en aquest article obtingui un profit econòmic, a més de les penes previstes s'ha d'imposar multa fins a 30.000 euros.
