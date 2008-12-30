@@ -1,0 +1,2 @@
+# Disposició transitòria
+Tots els actes o procediments administratius amb abast tributari que s'hagin iniciat abans de l'entrada en vigor d'aquesta Ordinació es regeixen per la normativa anterior.
