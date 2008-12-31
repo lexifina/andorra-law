@@ -1,0 +1,5 @@
+# Article 2
+Obligats al pagament. Responsabilitats
+1. Els obligats al pagament dels preus públics comunals són aquelles persones físiques o jurídiques que els sol·liciten o se'n beneficien de la utilització privativa, o aprofitament especial degudament autoritzat d'un bé de domini públic comunal; o per la prestació de serveis.
+2. El Comú pot suspendre, salvat que existeixin normes determinades que ho prohibeixin, la prestació del servei quan les persones obligades al pagament incompleixin l'obligació d'aportar declaracions o dades sol·licitades pel Comú que siguin necessàries per determinar elements relatius a les tarifes, o bé quan no satisfacin les quotes vençudes, sense perjudici d'exigir el pagaments de preus públics i interessos de demora acreditats.
+3. Les accions i les omissions, tant intencionades com culposes, que ocasionin directament o indirectament, perjudici econòmic a les finances del Comú determinen l'exigència de responsabilitat civil, penal i administrativa, segons els casos.
