@@ -1,0 +1,4 @@
+## Capítol XVI. Taxa sobre el servei de grua de circulació
+# Article 61
+Naturalesa jurídica i fet generador
+La taxa sobre el servei de grua de circulació és un tribut el fet generador el qual és la retirada d'un vehicle de la via pública per part del Servei de Circulació.
