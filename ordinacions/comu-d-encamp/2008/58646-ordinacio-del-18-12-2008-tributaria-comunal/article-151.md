@@ -1,0 +1,4 @@
+# Article 151
+Devolució d'ingressos indeguts
+Els obligats tributaris i llurs hereus o drets havents tenen dret a la devolució de les quantitats ingressades indegudament, augmentades en l'interès legal
+calculat des de la data de l'ingrés indegut, sempre i quan presentin la pertinent sol·licitud de devolució en el termini de tres anys a comptar del dia de l'ingrés.
