@@ -1,0 +1,9 @@
+# Article 9
+Interrupció de la prescripció
+1. Els terminis de prescripció establerts en l'article anterior s'interrompen per:
+a) Qualsevol acció administrativa realitzada amb coneixement formal de
+l'obligat tributari, exigint el pagament o qualsevol actuació d'aquest darrer, reconeixent el deute directament davant de l'Administració o indirectament per
+la interposició de reclamacions o recursos de qualsevol mena.
+b) El termini de prescripció referent a la devolució d'ingressos indeguts s'interromp quan l'Administració reconeix el deute, amb notificació fefaent al creditor, i si aquest li n'exigeix el pagament, també en forma fefaent.
+2. En cas d'interrupció de la prescripció, el que se n'ha de beneficiar no perd el temps transcorregut abans de la interrupció si es reinicia la inactivitat del creditor.
+3. La prescripció s'aplica d'ofici, mitjançant resolució de l'òrgan competent, sense necessitat que l'invoqui o l'excepcioni l'interessat.
