@@ -1,0 +1,13 @@
+# Article 30
+Taxa per tramitació de sol·licituds
+1. Fet generador
+És l'entrada d'una sol·licitud a les oficines comunals.
+2. Base de tributació
+Preu fix per sol·licitud.
+3. Tipus de gravamen
+a) Les sol·licituds relatives a aspectes relacionats al cens de població, al cens electoral, i a la demanda d'expedició de certificats de cadastre: 2,30 euros.
+b) Les sol·licituds relatives a aspectes relacionats a obres, a l'emplaçament de rètols, a la utilització d'espais públics, als guals i reserves d'estacionament, a l'adquisició de contenidors, a comerç, a l'embrancament d'aigua, als abocadors
+i a declaracions d'estat de ruïna: 13 euros.
+c) Queden no subjectes al pagament d'aquesta taxa la resta de sol·licituds.
+4. Pagament
+En el moment de presentació de la sol·licitud es fa efectiva la quota tributària corresponent.

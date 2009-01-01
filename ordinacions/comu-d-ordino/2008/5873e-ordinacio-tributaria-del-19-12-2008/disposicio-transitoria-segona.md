@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+En els supòsits de sol·licituds de modificació d'ús que afectin edificacions que van ser autoritzades per lloguer i vulguin ser destinades a la venda, anteriors a l'entrada en vigor de l'impost sobre la construcció, sempre i quan no hagin transcorregut 10 anys des de l'autorització corresponent, el sol·licitant abonarà en concepte de taxa de llicència urbanística, la diferència entre la taxa abonada en el moment de l'autorització a lloguer i l'import que li correspon segons la present ordinació com a impost sobre la construcció per la venda.
