@@ -1,0 +1,5 @@
+# Article 24
+Revisió i comunicació de l'import definitiu de la devolució parcial de l'impost especial sobre els hidrocarburs per motiu d'utilització de mitjans de transport 1. Les autoritats duaneres comproven les dades que figuren en la sol·licitud de devolució parcial, calculen l'import de la devolució, provisional o definitiva, o si escau, la denegació de la devolució parcial, i fan efectiva la devolució parcial mitjançant un ingrés o un càrrec en un compte bancari.
+2. L'import de la devolució provisional correspon a la suma total dels resultats parcials per vehicle, corresponents als kilòmetres reals declarats trimestralment de cada vehicle, pel seu consum mitjà que consta en el registre de beneficiaris, i pel tipus de devolució que correspon a la categoria del vehicle.
+3. L'import de la devolució definitiva correspon a la suma total dels resultats parcials per vehicle, corresponents als kilòmetres reals declarats anualment de cada vehicle, pel seu consum real durant l'any declarat, i pel tipus de devolució que correspon a la categoria del vehicle, menys la suma dels imports de les
+tres devolucions provisionals trimestrals de l'any corresponent.
