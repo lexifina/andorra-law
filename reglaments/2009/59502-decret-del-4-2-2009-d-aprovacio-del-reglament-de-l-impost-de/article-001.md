@@ -1,0 +1,4 @@
+# Article 1
+Àmbit d'aplicació
+D'acord amb l'article 6, apartat 1 de la Llei de l'impost de mercaderies indirecte, del 26 de juny de 1991, s'entén per importació de béns que es realitzen a l'empara dels règims especials d'importació les importacions de béns mobles corporals destinats a ser posats sota el règim del perfeccionament actiu fiscal, sistema de la suspensió per determinació objectiva. El règim del
+perfeccionament actiu fiscal, sistema de la suspensió per determinació objectiva, permet realitzar al territori duaner del Principat d'Andorra una o més operacions de perfeccionament, a mercaderies dins el territori del Principat d'Andorra, en suspensió de les imposicions fiscals a la importació, si s'exporten fora del territori duaner del Principat d'Andorra amb la forma de productes compensadors.
