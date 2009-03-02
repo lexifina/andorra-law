@@ -1,0 +1,5 @@
+# Article 38
+Extensió del Conveni a altres territoris
+1. Qualsevol estat pot, en el moment de dipositar el seu instrument de ratificació, acceptació, aprovació o adhesió, especificar el o els territoris les relacions internacionals dels quals són competència seva, i on s'aplica aquest Conveni.
+2. Qualsevol estat pot, en qualsevol data posterior i mitjançant una declaració adreçada a la Unesco, estendre l'aplicació d'aquest Conveni a qualsevol altre territori especificat en la seva declaració. El Conveni entrarà en vigor respecte d'aquest territori el primer (1r) dia del mes següent a l'expiració d'un termini d'un mes a partir de la data en què el dipositari hagi rebut la declaració.
+3. Qualsevol declaració formulada en virtut dels dos apartats anteriors pot, respecte del territori a què es refereix, ser retirada mitjançant una notificació adreçada a la Unesco. La retirada esmentada tindrà efecte el primer (1r) dia del mes següent a l'expiració d'un termini d'un (1) mes a partir de la data en què el dipositari hagi rebut la notificació.
