@@ -1,0 +1,5 @@
+# Article 22
+Valors límit d'immissió i llindars d'avís
+1. El Govern ha de vetllar perquè es mantinguin els nivells d'immissió dels contaminants mesurats per la xarxa de vigilància de la qualitat de l'aire per sota dels valors límit fixats en l'annex VIII, els quals han estat fixats prenent com a base el coneixement científic, a fi d'evitar, prevenir o reduir els efectes nocius per a la salut humana i per al medi ambient en el seu conjunt.
+2. Juntament amb els valors límit s'estableixen per a certs contaminants valors llindar d'avís a la població, nivells a partir dels quals una exposició de breu durada suposa un risc per a la salut humana; en cas que aquests valors siguin superats, el ministeri responsable del medi ambient ha de garantir que es prenguin les mesures necessàries per informar la població segons el previst a l'article 31.
+3. Els ultrapassaments dels nivells d'immissió deguts a fonts d'origen natural poden no ser considerats com a superacions dels nivells de qualitat de l'aire.
