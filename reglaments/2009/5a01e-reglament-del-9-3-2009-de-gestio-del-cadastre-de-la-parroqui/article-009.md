@@ -1,0 +1,4 @@
+# Article 9
+Inscripció de noves edificacions
+1. En cas d'inscripció d'una nova edificació, a manca de declaració d'obra nova o d'escriptura de divisió de finca, s'ha d'adjuntar a la declaració la llicència d'ús o de primera utilització lliurada pel Comú.
+2. En cas que el titular de la llicència d'ús o de primera utilització no coincideixi amb el titular cadastral de la parcel·la o el terreny sobre el qual s'ha construït l'edificació, la titularitat de l'edificació s'inscriu a nom de la persona que és titular de la llicència d'ús o de primera utilització.
