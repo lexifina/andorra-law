@@ -1,0 +1,11 @@
+# Article 6
+Inscripcions i Admissions
+El número de places dins dels diferents grups és limitat.
+Per inscriure els infants se segueixen els criteris de selecció següents:
+1. Residents a la Parròquia.
+2. En cas de places vacants, el Comú d’Escaldes-Engordany es reserva el dret a poder donar dites places a infants de famílies no residents en la Parròquia, així com en casos socials de supòsit de necessitat degudament justificada. Un cop la demanda efectuada és acceptada per la Direcció de l’Escola Bressol, els pares, tutor o representant legal han de formalitzar un dossier de l’infant amb els documents següents:
+1. Una fitxa d’inscripció.
+2. Un certificat mèdic lliurat per un pediatre, on consti que l’infant pot freqüentar una col·lectivitat i que té les vacunes obligatòries.
+3. El carnet de vacunes al dia.
+4. Full de protecció de dades i d’autorització d’imatge, d’acord amb la Llei 15/2003, del 18 de desembre, qualificada de protecció de dades personals i autorització dels pares, tutor o representant legal de poder actuar la direcció de l’Escola bressol, en cas d’urgència, activant el Servei d’Urgències Mèdiques (<P8M>SUM<P255D>). L’admissió de l’infant és definitiva quan el dossier està complert i degudament signat, podent conèixer els pares, tutor o representant legal les instal·lacions de l’Escola bressol amb el personal de la mateixa.
+Per evitar duplicitat en les diferents escoles bressol del Principat, i poder donar accés a d’altres infants que en el seu moment s’haguessin quedat fora de la llista d’espera, els pares, tutor o representant legal han d’avisar a la Direcció de l’Escola bressol cas que l’infant hagi estat acceptat en un altre lloc. Igualment, els pares, tutor o representant legal han d’utilitzar la plaça destinada al seu infant en el moment que aquesta li sigui lliurada; la no utilització de la plaça comporta la seva pèrdua accedint-hi a la mateixa el següent infant. Els pares, tutor o representant legal es comprometen a respectar el període de vacances establert per les escoles bressol; segons les necessitats del servei, el Comú d’Escaldes-Engordany es mostrarà sensible a les necessitats laborals de les famílies que durant aquest període no puguin fer-se càrrec dels infants.
