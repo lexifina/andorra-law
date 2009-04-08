@@ -1,0 +1,4 @@
+# Article 8
+Recollida del vidre
+1. S’inclou dins el vidre els residus d’envasos d’un sol ús, utilitzats per les ampolles d’aigües minerals, vins, licors, cerveses, refrescos, conserves, menjars preparats i altres envasos. Aquests s’hauran de dipositar dins els contenidors específics de color verd que es troben distribuïts per la Parròquia. En cap cas s’hi poden dipositar, els vidres de finestres, miralls, fluorescents, vidre pla o armat, bombetes, ceràmica o els taps que hauran de ser deixats a la deixalleria.
+2. Els bars, restaurants i establiments del ram hoteler, han de recollir de forma selectiva el vidre i disposar a tal efecte d’un contenidor que caldrà sol·licitar al Comú. Aquests contenidors s’han de dipositar a la via pública el dia i hora de recollida establerta pel Comú i han de ser retirats immediatament de la via pública després que s’hagi efectuat la recollida.

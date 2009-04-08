@@ -1,0 +1,4 @@
+# Article 10
+Recollida dels envasos
+1. S’inclou tota mena d’envasos i altres productes fabricats amb materials plàstics, en les seves diferents composicions: Polietilè de baixa densitat (<P8M>PEBD<P255D>), polietilè d’alta densitat (<P8M>PEAD<P255D>), polipropilè (<P8M>PP<P255D>), poliestirè (<P8M>PS<P255D>), policlorir de vinil (PVC) polietilè tereftalat (<P8M>PET<P255D>) poliuretà (<P8M>PU<P255D>), i qualsevol altre; els envasos s’han de dipositar en els contenidors específics de color groc distribuïts per la Parròquia.
+2. Els bars, restaurants i establiments del ram hoteler han de recollir de forma selectiva els envasos i disposar a tal efecte d’un contenidor que caldrà sol·licitar al Comú. Aquests contenidors s’han de dipositar a la via pública el dia i hora de recollida establerta pel Comú i han de ser retirats immediatament de la mateixa després que s’hagi efectuat la recollida.
