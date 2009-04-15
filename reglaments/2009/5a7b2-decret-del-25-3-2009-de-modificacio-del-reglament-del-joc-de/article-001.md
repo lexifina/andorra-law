@@ -1,0 +1,12 @@
+## Capítol primer. Les empreses i les sales de joc del bingo
+# Article 1
+Procediment de presentació, tramitació, resolució i notificació de les autoritzacions
+1. La sol·licitud d'autorització de les activitats d'una sala de joc del bingo, juntament amb la documentació prescrita legalment, s'ha de presentar al
+Govern.
+La sol·licitud ha d'anar signada pel representant legal de la societat, d'acord amb l'article 4 de la Llei del joc del bingo, i s'hi ha d'adjuntar una certificació dels acords de la societat relatius a la decisió de sol·licitar l'autorització administrativa, i també la delegació de facultats a favor de la persona signatària de la sol·licitud, a més dels altres documents necessaris.
+2. Si la sol·licitud d'autorització és incompleta o defectuosa, s'insta la societat sol·licitant, per mitjà del seu representant legal, que en un termini màxim de deu dies repari els defectes observats.
+3. Amb caràcter preceptiu, el Govern sol·licita, ultra els requisits necessaris per a l'obertura d'un local de concurrència pública, els informes oportuns sobre l'homologació i la idoneïtat del material i de les instal·lacions que s'han d'emprar en el joc del bingo, en especial sobre les boles, les màquines d'extracció de les boles i el programa informàtic, i si escau, telemàtic i les seves interconnexions, que s'han d'utilitzar en la pràctica del joc.
+4. Les empreses autoritzades poden substituir, amb l'autorització prèvia corresponent, la màquina extractora de boles per un programa informàtic degudament certificat per un laboratori reconegut a aquest efecte pel Govern. L'ús del programa substitutiu de la màquina extractora està sotmès a les condicions que imposi el Govern.
+5. El Govern, després d'obtenir els informes pertinents, procedeix a la inspecció física de la sala de joc del bingo i a la verificació de les informacions que estimi oportunes. El Govern ha de resoldre, en un termini màxim de dos mesos, sobre l'atorgament o la denegació de l'autorització sol·licitada.
+6. La resolució s'ha de notificar a la societat sol·licitant per mitjà del seu representant legal, i si és positiva, ha d'especificar la capacitat màxima de la sala de joc. La seva vigència està subjecta en tot moment al compliment de la normativa vigent.
+7. El Govern no tramita els expedients de transferència, reforma o baixa d'establiments, ni el canvi de domicili, si les persones interessades no han justificat abans el pagament de tots els deutes acreditats per la taxa del joc del bingo.
