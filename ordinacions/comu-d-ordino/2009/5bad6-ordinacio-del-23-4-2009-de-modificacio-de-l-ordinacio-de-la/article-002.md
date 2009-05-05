@@ -1,0 +1,3 @@
+# Article 2
+Es modifica l’article 16, Grup A, que queda redactat com segueix:
+El Grup A integra els llocs de treball de director i de cap de departament que tenen com a funcions principals les de dirigir, planificar i organitzar el treball dels departaments, definint, o contribuint en la determinació de les directrius generals i en el desenvolupament dels grans objectius de l’organització, i que és el suport tècnic del Comú. Aquests llocs formen part del cos general. També s’integren en aquest grup aquells llocs de treball, tot i no ser llocs de director i de cap de departament, realitzen activitats d’especial nivell tècnic i/o comandament.
