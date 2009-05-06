@@ -1,0 +1,7 @@
+## Capítol quart. Activitats en el sòl
+## Secció primera. Llicència de moviments de terra
+# Article 96
+Llicència de moviments de terra
+1. Els moviments de terres en general, les excavacions, els desmunts, les esplanacions, els terraplenaments, els abocadors o d'altres que comportin una alteració de les cotes naturals del terreny, exceptuant-ne els autoritzats en el marc de les llicències urbanístiques d'edificació o de reparcel·lació, estan subjectes a llicència de moviments de terra.
+2. Si els moviments de terra estan motivats per la construcció d'un edifici de nova planta, la modificació, l'ampliació, la rehabilitació o la reforma d'un edifici existent, la sol·licitud de la llicència de moviment de terres s'entén implícita en la sol·licitud d'edificació, i la concessió d'aquesta llicència implica l'autorització dels moviments de terra necessaris per a la construcció de l'edifici autoritzat, sempre que es complementi el Reglament per a la realització de treballs o activitats que modifiquin l'estat actual del terreny en el projecte d'edificació.
+3. Si els moviments de terra estan motivats per obres d'urbanització, la sol·licitud de la llicència de moviment de terres s'entén implícita en la sol·licitud d'urbanització, i la concessió d'aquesta llicència implica l'autorització dels moviments de terra necessaris per a l'execució dels treballs d'urbanització autoritzats, sempre que es complementi el Reglament per a la realització de treballs o activitats que modifiquin l'estat actual del terreny en el projecte d'urbanització.

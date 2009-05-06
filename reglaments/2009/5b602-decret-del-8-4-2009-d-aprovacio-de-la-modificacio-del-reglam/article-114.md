@@ -1,0 +1,8 @@
+# Article 114
+Finalització de les obres
+1. Es consideren finalitzades les obres quan s'han executat tots els treballs previstos en el projecte, d'acord amb el projecte aprovat i les condicions imposades en la llicència urbanística, i s'han executat tots els treballs de restitució dels sistemes urbanístics i dels entorns naturals i edificats afectats pel desenvolupament dels treballs.
+2. Es pot considerar la finalització parcial o per fases de les obres, quan aquesta part o fase de les obres estigui prèviament definida en el projecte i respecti les exigències imposades per la totalitat i se'n garanteixi l'ús sense interferències de la resta dels treballs.
+3. Amb la finalització de les obres, el constructor les lliura al titular de la llicència, que en fa la recepció; i la direcció facultativa de l'obra emet el certificat final d'obra, i lliura els plànols amb les modificacions del projecte efectuades durant les obres respecte al projecte autoritzat i que no impliquen variació respecte als paràmetres reguladors del sistema d'ordenació de l'edificació, si escau, perquè siguin legalitzats.
+4. En les llicències urbanístiques d'edificació, el titular de la llicència urbanística ha de sol·licitar la llicència d'ús de l'edificació per poder realitzar qualsevol activitat en l'edificació a partir de la finalització de les obres.
+5. Sense perjudici de les responsabilitats contractuals i urbanístiques corresponents, a partir de l'emissió del certificat final de l'obra, el constructor ha de respondre durant deu (10) anys dels danys materials causats per vicis ocults
+o defectes en l'execució de les obres o en la qualitat dels materials emprats.
