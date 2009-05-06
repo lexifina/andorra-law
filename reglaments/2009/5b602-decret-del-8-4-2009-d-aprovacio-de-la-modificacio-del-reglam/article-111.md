@@ -1,0 +1,5 @@
+# Article 111
+Modificacions del projecte en el transcurs de les obres
+1. Les obres i els treballs autoritzats s'han d'executar d'acord amb el projecte aprovat i les condicions imposades en la llicència urbanística.
+2. Si durant l'execució de les obres o dels treballs autoritzats és necessari introduir alguna variació en qualsevol llicència urbanística aprovada que afecti paràmetres reguladors del sistema d'ordenació de l'edificació, excepte canvis d'ús, o que afecti les condicions fixades als informes preceptius emesos per ministeris del Govern, és obligatori revisar el projecte aprovat i sol·licitar una llicència de modificació.
+3. Si durant l'execució de les obres o dels treballs autoritzats és necessari introduir alguna variació en qualsevol llicència urbanística aprovada que no afecti paràmetres reguladors del sistema d'ordenació de l'edificació, excepte canvis d'ús, i que no afecti les condicions fixades als informes preceptius emesos per ministeris del Govern, i si així ho certifica la direcció facultativa sota la seva responsabilitat, el titular de la llicència urbanística pot continuar les obres.

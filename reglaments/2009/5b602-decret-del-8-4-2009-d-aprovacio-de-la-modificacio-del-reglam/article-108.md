@@ -1,0 +1,7 @@
+## Capítol setè. Revisió i control de les obres
+# Article 108
+Iniciació dels treballs
+1. Els titulars de qualsevol tipus de llicència urbanística han de comunicar al comú l'inici dels treballs i, si escau, al ministeri responsable del medi ambient i al ministeri responsable del patrimoni cultural. La comunicació s'ha d'efectuar mitjançant document, signat pels titulars de la llicència urbanística, de la forma que determini el comú, acompanyat de document de valorització o disposició
+dels residus en abocador controlat i d'una còpia del projecte de seguretat i salut.
+2. Per evitar molèsties i perills per als vianants i per a la circulació rodada, en la zona afectada per la realització de les obres que limiti amb la via pública s'hi ha d'instal·lar una tanca protectora que no permeti l'accés a persones alienes a l'obra, i s'ha de garantir la continuïtat del pas de vianants, tot adoptant les mesures de protecció adequades respecte de la circulació rodada i dels treballs de les obres.
+3. Abans de la iniciació de les obres la direcció facultativa, en presència del propietari i el constructor, ha d'efectuar el replantejament del projecte sobre el terreny per verificar la realitat geomètrica de les obres i la viabilitat del propi projecte. S'emet la corresponent acta de replanteig, signada per la direcció facultativa, el propietari i el constructor, en la que consta que és viable construir l'obra projectada sobre el terreny.
