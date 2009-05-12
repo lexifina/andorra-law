@@ -1,0 +1,5 @@
+# Article 13
+Atorgament dels pisos
+Els pisos s’atorgaran d’acord amb el que s’estableixi en la resolució definitiva. En el supòsit que hi hagi més demanda que oferta de pisos es procedeix al seu atorgament mitjançant sorteig davant notari.
+Per als sol·licitants que no se’ls atorgui cap pis per manca de disponibilitat i que s’hagi resolt favorablement la seva sol·licitud, es crea una llista d’espera. En desocupar-se un dels pisos per part del o dels usuaris, s’atorguen per estricte ordre d’inscripció a la llista d’espera. Una volta atorgats els pisos, es procedeix a la signatura del contracte en el termini màxim de trenta dies.
+A comptar de la signatura del contracte, els beneficiaris disposen de trenta dies per traslladar-se al pis. En el supòsit que no ho facin, s’entén que renuncien al mateix i es procedirà a l’atorgament del pis, d’acord amb la llista d’espera esmentada precedentment. En cas de renúncia, si el beneficiari desitja sol·licitar de nou un pis, ha d’iniciar novament tot el procediment establert en aquest Reglament.
