@@ -1,0 +1,2 @@
+# Article 5
+El director gerent és l’òrgan unipersonal de govern del CSS, exerceix la representació legal de l’organisme i també les funcions de direcció, gestió i inspecció interna de les activitats desenvolupades pel CSS El Cedre. El director gerent pot delegar les seves funcions per escrit, especificant la persona o el càrrec que delega, la matèria delegada i el període que hagi de durar la delegació.

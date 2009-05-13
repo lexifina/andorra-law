@@ -1,0 +1,5 @@
+## Capítol primer. Tutela i direcció
+# Article 1
+El Centre Sociosanitari El Cedre(CSS) està adscrit al Servei Andorrà d’Atenció Sanitària (SAAS).
+El CSS El Cedre s’emmarca dins la Xarxa Integral d’Atenció a la gent gran del país en l’àmbit sociosanitari.
+La seva finalitat és disposar dels recursos humans i materials necessaris per atendre les necessitats sociosanitàries que ha de prestar el centre amb un enfocament ètic i de qualitat vers l’atenció de les persones, els familiars i els professionals. Es tracta, fonamentalment, d’atendre les persones grans dependents que requereixen atenció sociosanitària assistida, tant residencial com de centre de dia, i eventualment prestar atenció sociosanitària medicalitzada residencial. També atén persones que, independentment de la seva edat, pateixen malalties cròniques discapacitants, malalties evolutives invalidants, deteriorament cognitiu, malalties en fase terminal o persones que tenen problemes de rehabilitació funcional o requereixen cures o tractaments de manera continuada.
