@@ -1,0 +1,11 @@
+# Article 7
+Es consideren elements metodològics bàsics:
+1. El treball interdisciplinari. Aquest concepte d’interdisciplinarietat implica la participació dels professionals que col·laboren en les etapes o fases del procés d’atenció directa al resident i a la seva família, i que treballen de manera coordinada i consensuada per aconseguir uns objectius comuns. La direcció del centre assumeix el compromís de reservar els temps i els espais necessaris per dur a terme aquesta metodologia assistencial.
+2. El Pla individual d’atenció integral (PIAI). Per a cadascun dels usuaris/residents, i amb la participació del resident, la família i els professionals, aquest Pla constitueix l’element bàsic de totes les intervencions, els objectius i les activitats assistencials.
+El PIAI és dinàmic i, per tant, les revisions periòdiques han de facilitar l’adequació a les necessitats de la persona durant tot el procés d’atenció.
+3. Els instruments de valoració i diagnòstic. Serveixen per ajudar a valorar o diagnosticar les necessitats o l’estat de salut/benestar de les persones.
+4. Els programes assistencials. Com a mètode d’organització del temps dels residents/usuaris, i a la vegada com a cartera de serveis del centre, tant des del punt de vista assistencial, amb programes terapèutics, com de manera voluntària en activitats que afavoreixin la relació social i les activitats lúdiques i culturals per intentar donar resposta a les inquietuds dels residents.
+5. Els protocols i els procediments. Són elements bàsics per garantir una atenció homogènia i estandarditzada a les persones.
+L’estructura dels mateixos protocols i procediments es basa en uns continguts mínims prèviament definits per l’equip de professionals implicats i aprovats per la direcció del centre, que en garanteixen l’eficiència amb un compromís de revisió i avaluació.
+6. La documentació. Està formada per registres en format digital i en paper, i constitueix la base documental de totes les accions i intervencions que es fan en l’atenció directa a la persona, com també en les activitats indirectes.
+7. La revisió contínua. Per garantir l’actualització permanent de les activitats efectuades i la millora continuada de la qualitat.
