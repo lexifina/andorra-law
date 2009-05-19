@@ -1,0 +1,21 @@
+Edicte
+Atès que el Pacte internacional relatiu als drets civils i polítics, fet a Nova York el 16 de desembre del 1966, és vigent al Principat d’Andorra des del 22 de desembre del 2006;
+Atès que la lletra d de l’article 16 de la Llei qualificada reguladora de l’activitat de l’Estat en matèria de tractats, del 19 de desembre del 1996, disposa que es publicaran al Butlletí Oficial del Principat d’Andorra totes les modificacions que puguin influir en els tractats publicats;
+Vista la notificació del 24 de setembre del 2007 del secretari general de les Nacions Unides que, actuant en qualitat de dipositari, ha informat que el 13 de setembre del 2007 Perú va fer una notificació en virtut de l’apartat 3 de l’article 4 del Pacte esmentat;
+Es fa pública la notificació de Perú en virtut de l’apartat 3 de l’article 4 del Pacte internacional relatiu als drets civils i polítics.
+Traducció (original en castellà)
+La Missió Permanent de Perú a l’Organització de les Nacions Unides presenta els seus compliments al secretari general de l’Organització i, de conformitat amb les disposicions de l’article 4 del Pacte internacional relatiu als drets civils i polítics, té l’honor d’informar que, d’acord amb el Decret suprem 077-2007-PCM, publicat el 30 d’agost del 2007, el text del qual s’adjunta, l’estat d’urgència ha estat prorrogat per un període de seixanta dies, a comptar del 30 d’agost del 2007, a les províncies de Marañón, Huacaybamba, Leoncio Prado i Humalíes del departament de Huánuco, així com a la província de Tocache de departament de San Martín i a la província de Padre Abad del departament d’Ucayali.
+Durant l’estat d’urgència, els drets a la inviolabilitat de domicili, a la llibertat de circulació, a la llibertat de reunió i a la llibertat i a la seguretat de les persones, previstos als apartats 9, 11, 12 i 24 f de l’article 2 de la Constitució política de Perú i als articles 17, 12, 21 i 9 del Pacte internacional relatiu als drets civils i polítics estan suspesos.
+Decret suprem pel qual es prorroga l’estat d’urgència a les províncies de Marañón, Huacaybamba, Leoncio Prado i Humalíes del departmanet de Huánuco, així com a la província de Tocache del departament de San Martín i a la província de Padre Abad del departament d’Ucayali
+Decret suprem 077-2007-PCM
+El president de la República,
+Considerant
+QUE d’acord amb el Decret suprem 088-2006-PCM del 21 de desembre del 2006 s’ha declarat l’estat d’urgència per un període de seixanta (60) dies a les províncies de Marañón, Huacaybamba, Leoncio Prado i Humalíes del departmanet de Huánuco, així com a la província de Tocache del departament de San Martín i a la província de Padre Abad del departament d’Ucayali;
+QUE s’ha declarat aquest estat d’urgència a causa de les maniobres contràries a l’ordre intern que comprometen el desenvolupament normal de les activitats de la població de les províncies esmentades dels departaments de Huánuco, San Martín i Ucayali, el restabliment de l’ordre intern i la defensa dels drets dels ciutadans, essent necessaris;
+QUE, d’acord amb els decrets suprems 006-2006-PCM, 019-2006-PCM, 030-2006-PCM, 052-2006-PCM, 069-2006-PCM, 088-2006-PCM, 011-2007-PCM i 039-2007-PCM, l’estat d’urgència s’ha prorrogat cada cop per un període de seixanta (60) dies;
+QUE, d’acord amb el Decret suprem [illegible], s’ha tornat a declarar l’estat d’urgència per un període de seixanta (60) dies a les províncies de Marañón, Huacaybamba, Leoncio Prado i Humalíes del departmanet de Huánuco, així com a la província de Tocache del departament de San Martín i a la província de Padre Abad del departament d’Ucayali;
+QUE, el període de l’estat d’urgència s’exhaureix i que les condicions que n’han motivat la declaració persisteixen en les províncies esmentades;
+QUE l’apartat 1 de l’article 137 de la Constitució política preveu que la prorrogació de l’estat d’urgència exigeix un nou decret;
+QUE l’apartat 1 de l’article 27 de la Constitució americana relativa als drets humans preveu que en cas de perill públic que amenaci la segureta d’un Estat part, aquest podrà prendre mesures que suspenguin l’exercici de determinats drets de les persones;
+Amb l’acord del Consell de Ministres i amb el benentès que s’informarà el Congrés de la República;
+Decreta
