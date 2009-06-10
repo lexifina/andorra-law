@@ -1,0 +1,13 @@
+# Article 27
+Comunicacions internes
+El Departament d’Urbanisme obté informació de les dades comunicades al Comú en virtut dels actes següents:
+a) Les llicències urbanístiques concedides per:
+i) Obres de nova planta d’edificacions i instal·lacions de tota mena.
+ii) Obres d’ampliació d’edificis.
+iii) Obres de modificació o de reforma que afecten l’estructura dels edificis.
+iv) Parcel·lacions, segregacions, divisions de finques i treballs d’urbanització.
+v) Enderroc d’edificis.
+vi) Obres, instal·lacions i equipaments que afecten el subsòl.
+vii) Construcció de preses, basses i ponts i obres de correcció de torrents públics i cursos d’aigua.
+viii) Modificacions de llicències concedides.
+b) La concessió de la llicència d’ús o de primera utilització d’un edifici.
