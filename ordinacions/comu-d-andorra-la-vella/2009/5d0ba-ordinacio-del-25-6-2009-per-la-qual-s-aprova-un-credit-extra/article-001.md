@@ -1,0 +1,2 @@
+# Article 1r
+S’aprova un crèdit extraordinari a les partides pressupostàries de nova creació 70601/130600 (Social/Sou base personal eventual Reglament d’ajuts) i 70601/160600 (Social/Quotes seguretat social personal eventual Reglament d’ajuts) per un import de 527.522,12 € i 68.577,88 € respectivament, per poder fer front al finançament de les despeses del personal regulat pel Reglament d’ajuts per a les persones sense ocupació.
