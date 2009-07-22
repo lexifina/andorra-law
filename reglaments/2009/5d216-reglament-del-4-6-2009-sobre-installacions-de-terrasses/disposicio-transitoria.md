@@ -1,0 +1,4 @@
+# Disposició transitòria
+Tots els titulars de les llicències de terrasses vigents, que objectivament incompleixin les disposicions d’aquest reglament i, aquells titulars de terrasses instal·lades sense les autoritzacions comunals, disposen d’un termini de 3 mesos per adaptar-se a aquest reglament.
+Transcorregut aquest termini, el Comú d’Encamp els requerirà a retirar la instal·lació i deixar l’espai públic ocupat lliure i plena disposició del Comú en el termini màxim de 48 hores, comptadores des de la data de la notificació del requeriment, anant les despeses de desmantellament a càrrec del titular de la llicència de terrassa no conforme al present reglament o sense la preceptiva autorització comunal i, sense que hi hagi lloc a cap altra indemnització sobre qualsevol altre concepte.
+Transcorregut el termini màxim de 48 hores sense cap actuació del requerit, el Comú d’Encamp iniciarà el procediment escaient per a la seva retirada.
