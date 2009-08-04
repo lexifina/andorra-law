@@ -1,0 +1,5 @@
+# Article 1
+Motius que impossibiliten la ubicació de places d’aparcament addicionals obligatòries dins del mateix solar
+En sol urbà consolidat i especialment en casc antic, la configuració dels edificis ja existents i la mida molt reduïda de les parcel·les de terreny poden implicar que l’ampliació o el canvi d’ús d’un edifici no permetin satisfer a l’exigència de places d’aparcament addicionals segons les disposicions de l’article 30.1. del Reglament de Construcció.
+En la mateixa zona de sòl urbà consolidat, i per les mateixes raons, la construcció d’un edifici de nova planta pot igualment implicar la impossibilitat de satisfer a l’exigència de places d’aparcament segons les disposicions i característiques fixades a l’article 29.2. del Reglament de Construcció.
+En ambdós casos, la llicència tan sols pot ser autoritzada si se satisfà l’exigència de places d’aparcaments, mitjançant el recurs a una de les solucions alternatives desenvolupades en aquesta Ordinació o a una combinació entre les mateixes.
