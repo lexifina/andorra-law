@@ -1,0 +1,2 @@
+# Article 62
+En el cas que la infracció fos imputada a una persona jurídica, també en podran ésser considerades subsidiàriament com a responsables les persones físiques que n’integren els òrgans rectors o de direcció si, per acció o omissió en exercici de llurs funcions, en resultés una infracció prevista en aquesta Llei. En cap cas no es podrà exigir l’esmentada responsabilitat a les persones físiques que haguessin dissentit dels acords o no hi haguessin participat.
