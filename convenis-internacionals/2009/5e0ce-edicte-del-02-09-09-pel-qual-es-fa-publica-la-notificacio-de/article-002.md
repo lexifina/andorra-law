@@ -1,0 +1,3 @@
+# Article 2
+Motius
+La declaració de l’estat d’urgència està motivada per fets greus –des d’amenaces fins a actes d’assetjament i de coerció– comesos, des de fa alguns dies, a la municipalitat de Huehuetenango del departament de Huehuetenango, contra les seves autoritats legítimament elegides, i pel setge i l’ocupació d’edificis públics i d’altres béns, que posen en perill la vida i la integritat física de les persones i que pertorben l’ordre necessari per al bon funcionament de les activitats de l’administració, de la indústria i del comerç. Per evitar que la situació s’agreugi, s’ha estimat necessari adoptar d’urgència totes les mesures útils per garantir la seguretat i protegir la vida dels habitants de la municipalitat esmentada.
