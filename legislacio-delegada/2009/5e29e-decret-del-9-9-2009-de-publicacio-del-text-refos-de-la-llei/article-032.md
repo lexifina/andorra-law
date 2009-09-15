@@ -1,0 +1,3 @@
+# Article 32
+Les comissions rogatòries que es refereixen als comptes bancaris i a la intercepció dels mitjans personals de comunicació com telèfon, teleescriptors i altres mitjans anàlegs són executades pel batlle o el Tribunal competent, després d’oir el Ministeri Fiscal i amb la verificació prèvia de la conformitat de la demanda amb la llei andorrana, sense perjudici de preservar el secret bancari.
+Les demandes han de contenir els elements suficients per permetre apreciar la legalitat del control sol·licitat d’acord amb la llei andorrana, i s’hi ha d’adjuntar la decisió de l’autoritat judicial de l’estat demandant que ordeni les mesures esmentades en l’article anterior.
