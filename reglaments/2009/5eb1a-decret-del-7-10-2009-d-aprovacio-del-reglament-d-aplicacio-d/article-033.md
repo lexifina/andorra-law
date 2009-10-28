@@ -1,0 +1,3 @@
+# Article 33
+1. Les colles que han obtingut adjudicacions no poden participar en el sorteig de batudes organitzades mentre totes i cadascuna de les colles legalment inscrites per parròquia, d’acord amb l’article 31, no hagin obtingut per sorteig el dret a participar en una batuda organitzada.
+2. En cas que la colla adjudicatària de la batuda consideri que l’efectiu de caçadors presents no és suficient per garantir l’efectivitat de la batuda, aquesta colla pot sol·licitar la participació d’altres caçadors titulars de la llicència de caça de la temporada en curs.
