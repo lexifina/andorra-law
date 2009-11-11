@@ -1,0 +1,2 @@
+# Disposició addicional
+Es faculta la direcció general de la CASS a preparar i aprovar els impresos oficials de sol·licitud de prestacions familiars, de conformitat amb allò que estableix el present Reglament. La direcció general de la CASS vetllarà perquè aquests impresos agilitin la gestió de les prestacions, i podrà aportar-hi periòdicament les modificacions que consideri adequades per assolir aquesta finalitat.
