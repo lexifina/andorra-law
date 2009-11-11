@@ -1,0 +1,5 @@
+# Article 8
+Ruptura de la convivència
+1. En cas de ruptura de la convivència familiar després d’haver-se sol·licitat la prestació familiar, aquesta s’atorga a la persona que es fa càrrec dels fills, que podrà mantenir-la encara que ella mateixa no sigui assegurada directa, ni la persona sol·licitant.
+2. Si hi ha una resolució judicial o un conveni de separació, es considera que es fa càrrec dels fills aquell dels consorts que en té atribuïda la guarda i custòdia. En cas que la resolució judicial o el conveni estableixin la custòdia compartida, ambdós progenitors han de designar de mutu acord qui d’entre els dos ha de rebre la prestació. En defecte d’acord, la prestació es paga per meitat a cada progenitor.
+3. Si la ruptura de la convivència s’ha produït després del fet que dóna dret a la prestació familiar però abans de sol·licitar-la, i la persona que es fa càrrec dels fills no és assegurada directa, per excepció a allò que estableix l’article precedent pot sol·licitar la prestació, justificant aquesta circumstància.
