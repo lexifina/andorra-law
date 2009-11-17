@@ -1,0 +1,2 @@
+# Article 1r
+S’aprova un Suplement de Crèdit per un import de 66.100 € a la partida pressupostària 90301/608000 (Centre de Congressos i Exposicions/Aparells tècnics) per fer front a les despeses corresponents corresponents al pagament del contracte de subministrament i treballs de l’equipament audiovisual, projecte escenotècnic i acústic per al nou Centre de Congressos i Exposicions d’Andorra la Vella.
