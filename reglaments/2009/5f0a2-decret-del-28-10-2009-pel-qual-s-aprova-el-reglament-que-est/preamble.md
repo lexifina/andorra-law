@@ -1,0 +1,8 @@
+Decret pel qual s’aprova el Reglament que estableix la llista de malalties professionals i el procediment per reconèixer-les
+Exposició de motius
+La Llei 17/2008, del 3 d’octubre, de la seguretat social introdueix el concepte de malaltia professional, crea la Comissió Nacional de Malalties Professionals (CNMP), n’estableix la composició i en determina les funcions, entre les quals s’inclou la de proposar la llista de malalties professionals i l’actualització. Els membres de la Comissió Nacional de Malalties Professionals van ser nomenats per decret el 26 de novembre del 2008.
+A escala internacional hi ha diverses recomanacions per establir i classificar les malalties professionals; la llista europea és la més emprada als països del nostre entorn i la que la CNMP ha considerat més útil com a referència per establir la llista de malalties professionals al nostre país.
+La llista classifica les malalties professionals en sis grups: malalties provocades per agents químics, malalties de la pell causades per substàncies o altres agents, malalties provocades per la inhalació de substàncies o altres agents, malalties infeccioses o parasitàries, malalties provocades per agents físics.
+Aquesta llista s’actualitza periòdicament sempre que es demostri científicament que una malaltia determinada pot tenir l‘origen en l’activitat professional.
+Les persones que pateixen una malaltia professional tenen dret a rebre prestacions específiques que els atorga la Llei de la seguretat social, per tant, convé regular el procediment per notificar i reconèixer una malaltia professional.
+A proposta de la CNMP i de la ministra de Salut, Benestar i Treball, el Govern, en la sessió del 28 d’octubre del 2009, aprova aquest Decret:
