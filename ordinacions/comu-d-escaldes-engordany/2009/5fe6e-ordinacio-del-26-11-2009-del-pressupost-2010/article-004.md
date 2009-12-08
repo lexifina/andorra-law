@@ -1,0 +1,5 @@
+# Article Quart
+Transferències de crèdit
+1.1 Als efectes previstos als articles 71.4, 72.3 i 74, de la Llei de les finances comunals, no es consideren crèdits extraordinaris ni suplements de crèdit, les transferències de crèdit de despeses corrents a partides també de despesa corrent dotades insuficientment en el pressupost, però previstes a nivell de concepte en l’estructura pressupostària.
+1.2 Per a l’habilitació de crèdits mitjançant la creació dels nous conceptes pressupostaris, en el cas que durant l’execució del pressupost no hagin estat recollits expressament amb aquesta finalitat, s’han d’efectuar les transferències de crèdit necessàries per compensar la nova habilitació per un import igual a la dotació dels nous conceptes. Aquestes transferències de crèdit, poden ser autoritzades per la Junta de Govern.
+4.3Els Cònsols faculten a la Junta de Govern per autoritzar transferències entre crèdits dins d’un mateix departament per a les despeses corrents, amb les limitacions establertes a l’article 74 de la Llei de les finances Comunals.
