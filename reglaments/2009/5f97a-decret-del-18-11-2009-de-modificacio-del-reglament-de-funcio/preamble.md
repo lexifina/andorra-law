@@ -1,0 +1,7 @@
+Decret de modificació del Reglament de funcionament de la Comissió Interministerial d’Habitatge
+Exposició de motius
+Des de la creació del Departament d’Habitatge, el Govern va voler plasmar la necessitat d’una visió multidisciplinària i global en les polítiques d’habitatge. Aquesta voluntat es materialitza en la creació de la Comissió Interministerial d’Habitatge, com a òrgan de suport del Departament.
+El 27 d’octubre del 2004 es va aprovar el primer Reglament de funcionament d’aquesta Comissió, que s’ha anat modificant per adaptar-lo a les noves estructures organitzatives. La nova organització del ministeri del qual depèn el Departament d’Habitatge i els departaments que participen en la Comissió fan necessari adaptar novament aquest Reglament.
+La nova redacció emprada ha de permetre evitar que canvis d’estructuració futurs obliguin a modificar el text si no se n’ha de modificar el contingut.
+Amb aquest nou Reglament s’adapta la composició de la comissió i s’hi incorporen nous departaments que, tot i que no es mencionen al Reglament anterior, ja hi participen. També es modifica la periodicitat de les reunions, que passa a ser trimestral.
+Atesa la necessitat d’adaptar la composició i el règim de funcionament de la Comissió, a proposta de la ministra de Salut, Benestar i Treball, en la sessió del 18 de novembre del 2009, s’aprova el Reglament de funcionament de la Comissió Interministerial d’Habitatge.
