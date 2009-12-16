@@ -1,0 +1,5 @@
+# Article 3
+Delimitació de la cobertura
+La CASS reembossa les despeses derivades de l’allotjament de la persona assegurada en les tres modalitats: allotjament del malalt per dormir, allotjament del malalt i àpats i el desplaçament del malalt per tractament, segons les tarifes de responsabilitat, quan el desplaçament compleix els requisits que estableix aquest reglament sempre que:
+a) La persona assegurada no pugui anar i tornar el mateix dia i hagi de dormir fora del territori andorrà per dur a terme el tractament o l’exploració imprescindibles per a la seva assistència sanitària. En aquesta situació, la CASS abona l’anada, la tornada, els àpats i l’allotjament dins del límit de les tarifes de responsabilitat.
+b) Desplaçament del malalt per tractament. La persona assegurada es desplaça fora del territori andorrà per seguir tractaments de llarga durada que no pot rebre al territori andorrà i que l’obliguen a ser fora d’Andorra diversos dies. La CASS abona una tarifa forfait per dia de tractament i l’anada del primer dia i la tornada del darrer dia.
