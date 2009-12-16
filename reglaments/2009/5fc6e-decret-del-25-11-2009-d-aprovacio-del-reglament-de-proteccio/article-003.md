@@ -1,0 +1,6 @@
+# Article 3
+Obligacions en cas de reserva prèvia
+1. Qualsevol reserva prèvia de l’arrendament d’un apartament moblat per a vacances ha de ser pactada entre l’EEAM i l’usuari, per escrit, mitjançant el corresponent document de confirmació de reserva que l’EEAM ha de lliurar a l’usuari.
+2. El document de confirmació de reserva ha d’especificar les referències precises de l’apartament moblat per a vacances objecte del futur arrendament, les dates d’inici i de venciment de l’arrendament projectat, la seva durada, els horaris d’entrada i de sortida, el nombre de persones que ocuparan l’apartament, el preu total convingut i la indicació dels pagaments eventuals fets a la bestreta en concepte d’acompte, els impostos i les taxes eventualment deguts i, finalment, les despeses accessòries eventuals de l’arrendament i els serveis complementaris que contracti l’usuari.
+3. Aquest document de confirmació de reserva ha d’incloure igualment les condicions generals de l’arrendament i les condicions de cancel·lació o d’anul·lació.
+4. Si aquesta reserva es fa per sistema telemàtic, ha de constar que l’usuari ha llegit i acceptat les condicions generals d’arrendament i de cancel·lació o d’anul·lació precisades per l’EEAM.

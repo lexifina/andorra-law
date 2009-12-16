@@ -1,0 +1,7 @@
+# Article 1
+Obligació d’informació de les EEAM respecte dels consumidors
+1. A cada publicitat o documentació informativa que es refereixi a un apartament moblat per a vacances, l’EEAM s’hi ha d’identificar indicant clarament el nom, el número d’inscripció al Registre d’EEAM i d’apartaments moblats per a vacances, l’adreça de l’oficina d’atenció al públic, les dades de contacte i els horaris d’atenció al públic.
+2. L’EEAM també ha d’incloure en la publicitat o la documentació informativa que es refereix a un apartament moblat per a vacances que explota, la categoria en què està classificat l’apartament, el segell especial eventual i la localització exacta de l’edifici on està situat l’apartament, la situació dins l’edifici, la distribució interior, una descripció del mobiliari, un llistat dels electrodomèstics i altres objectes de què pot disposar l’usuari, i un dels serveis complementaris oferts.
+3. Així mateix, aquesta publicitat o documentació informativa ha d’identificar clarament si l’apartament moblat per a vacances descrit és un apartament o un estudi.
+4. També ha de precisar si l’apartament moblat per a vacances és accessible per a les persones amb mobilitat reduïda.
+5. En tots els casos, la informació que consta a les publicitats i qualsevol altra documentació informativa ha de ser expressada amb claredat i ha de tenir per finalitat informar clarament i lleialment el consumidor.
