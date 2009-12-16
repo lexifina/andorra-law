@@ -1,0 +1,3 @@
+# Article 30
+Disposicions particulars referents als apartaments moblats per a vacances explotats per una EEAM anteriorment a l’entrada en vigor de la Llei
+D’acord amb la disposició transitòria quarta de la Llei, les unitats immobiliàries que, d’acord amb la Llei, són considerades apartaments moblats per a vacances explotats sota aquesta modalitat abans de l’entrada en vigor de la Llei i que s’han declarat al ministeri encarregat del turisme abans del 31 de desembre del 2005, queden automàticament registrades. El Registre emet una resolució i indica per cada unitat immobiliària el número atorgat de registre, en la mateixa categoria i amb el segell especial, si en disposa.
