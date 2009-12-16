@@ -1,0 +1,5 @@
+# Article 17
+Notificació de la resolució
+1. Les resolucions recaigudes en expedients sancionadors s’han de notificar a totes les persones interessades en l’expedient sancionador per mitjà d’algun dels procediments regulats a l’article 253 de la Llei de la seguretat social.
+2. Pel que fa a la pràctica de les notificacions, s’entén com a personal degudament facultat tant el personal al servei de la Caixa Andorrana de Seguretat Social, com el personal d’empreses contractades per la Caixa Andorrana de Seguretat Social per a la prestació d’aquest servei.
+3. La notificació ha d’informar les persones interessades sobre els recursos administratius i jurisdiccionals que es poden formular contra la resolució així com del termini per interposar-los i, en cas que s’imposin sancions pecuniàries, ha d’informar sobre l’import que s’ha de pagar i el termini voluntari per efectuar el pagament, així com dels recàrrecs i els interessos que es puguin meritar per la manca de pagament dins del període voluntari.

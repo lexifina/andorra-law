@@ -1,0 +1,5 @@
+Decret pel qual s’aprova el Reglament del procediment administratiu de la seguretat social
+Exposició de motius
+L’entrada en vigor de la Llei 17/2008, del 3 d’octubre, de la seguretat social, comporta l’adopció de diversos procediments, ja siguin procediments administratius sancionadors com altres expedients que s’hagin d’instruir per resoldre divergències que es puguin plantejar entre els assegurats i la Caixa Andorrana de Seguretat Social en l’atorgament de les prestacions previstes per la Llei. També es regula la via contra les decisions dictades per la Caixa Andorrana de Seguretat Social.
+L’aplicació dels procediments esmentats requereix un desenvolupament reglamentari que reguli els aspectes relacionats amb l’inici dels expedients, la instrucció i la resolució, així com els recursos contra les decisions i les resolucions de la Caixa Andorrana de Seguretat Social en relació amb els procediments administratius.
+A proposta de la ministra de Salut, Benestar i Treball, el Govern, en la sessió del 25 de novembre del 2009, aprova aquest Decret:
