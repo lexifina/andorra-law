@@ -1,0 +1,4 @@
+# Article 12
+Inici del procediment sancionador
+1. L’acord relatiu a l’inici d’un expedient sancionador correspon a la direcció general, a proposta de l’Àrea de Control Administratiu de la Caixa Andorrana de Seguretat Social, en virtut de les actes practicades per aquests serveis en el desenvolupament de les seves funcions de control, o de la denúncia interposada per una persona interessada o per un representant d’una organització sindical o empresarial.
+2. Abans de l’acord d’inici del procediment, l’Àrea de Control Administratiu de la Caixa Andorrana de Seguretat Social pot obrir un període d’informació previ per conèixer les circumstàncies concretes dels fets i per identificar els presumptes infractors i els responsables; un cop finalitzi aquest període, ha de proposar l’obertura de l’expedient o l’arxiu de les actuacions.
