@@ -1,0 +1,3 @@
+# Article 14
+1. La instal·lació s’il·luminarà preferentment amb bombetes de baixa intensitat, procurant que la il·luminació no produeixi cap impacte a la via pública ni edificis veïns minimitzant la contaminació lumínica a l’entorn.
+2. Els establiments han de procurar col·locar elements vegetals i/o altres ornamentacions florals d’acord amb l’enjardinament de la parròquia (espècies arbustives perennes i/o jardineres amb flor de temporada). L’Ordinació de Preus Públics podrà preveure reduccions o bonificacions als establiments que incorporin elements vegetals a les terrasses d’acord amb els criteris que estableixi el departament corresponent.
