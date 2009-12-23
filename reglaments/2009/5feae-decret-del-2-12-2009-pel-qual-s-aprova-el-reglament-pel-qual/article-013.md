@@ -1,0 +1,13 @@
+## Capítol V. Sistema d’alerta ràpida (RASFF)
+# Article 13
+Funcionament del sistema d’alerta ràpida
+1. El sistema d’alerta ràpida, RASFF, està destinat a notificar els riscos directes o indirectes per a la salut humana que es deriven d’aliments o pinsos en què participen els estats membres, és a dir, els països europeus que disposen d’acords en aquest àmbit i en els quals la Comissió europea, en endavant “la Comissió”, n’és responsable de la gestió.
+2. Quan el Govern disposi d’informació relativa a l’existència d’un risc greu, directe o indirecte, per a la salut humana derivat d’un aliment o d’un pinso, ho ha de notificar immediatament a la Comissió a través del sistema d’alerta ràpida. La Comissió ha de comunicar immediatament aquesta informació als membres de la xarxa.
+3. El Govern ha de notificar immediatament a la Comissió a través del sistema d’alerta ràpida:
+a) les mesures que adopti per restringir la comercialització d’aliments o pinsos, la retirada del mercat o la recuperació si ja han estat subministrats als consumidors, amb la finalitat de protegir la salut humana contra un risc que exigeix una acció ràpida;
+b) les recomanacions als professionals o els acords que s’hi han establert per, voluntàriament o obligatòriament, prevenir, restringir o sotmetre a condicions especials la comercialització o l’eventual ús d’un aliment o un pinso, o bé imposar condicions especials, amb motiu d’un risc greu per a la salut de les persones que exigeixi una actuació ràpida;
+c) els rebutjos de lots, contenidors o carregaments d’aliments o pinsos que obeeixin a un risc directe o indirecte per a la salut humana efectuats per una autoritat competent en algun punt fronterer de la Unió Europea.
+La notificació ha d’anar acompanyada d’una explicació detallada de les raons de l’acció presa i ha d’anar seguida ràpidament d’informació suplementària, en particular, quan les mesures en què es basi la notificació es modifiquin o es retirin.
+La Comissió ha de transmetre immediatament als membres de la xarxa la notificació i la informació complementaria que hagi rebut conforme als paràgrafs primer i segon.
+4. Quan s’envia a un país tercer un aliment o un pinso que hagi estat objecte d’una notificació en el sistema d’alerta ràpida, la Comissió ha de proporcionar a aquest país la informació corresponent.
+5. Andorra ha d’informar immediatament la Comissió de les accions empreses o les mesures adoptades en rebre les notificacions i la informació complementària transmeses a través del sistema d’alerta ràpida. La Comissió ha de comunicar immediatament aquesta informació als membres de la xarxa.

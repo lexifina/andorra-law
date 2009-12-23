@@ -1,0 +1,6 @@
+# Article 11
+Responsabilitats
+1. Els operadors d’empresa alimentària o de pinsos han de vetllar perquè, en totes les etapes de la producció, de la transformació i de la distribució a les empreses que estan sota el seu control, els aliments o els pinsos compleixin els requisits de la legislació alimentària aplicables a les seves activitats, i han de comprovar que es respectin aquests requisits.
+2. Les autoritats competents han de vetllar pel compliment de la legislació alimentària; i han de controlar i verificar que els operadors d’empresa alimentària i d’empresa de pinsos compleixin els requisits de la legislació alimentària en totes les etapes de la producció, de la transformació i de la distribució.
+Amb aquest objectiu, s’ha de mantenir un sistema de controls oficials i altres activitats oportunes, incloent-hi activitats de comunicació pública sobre la seguretat i els riscos dels aliments i dels pinsos, la vigilància de la seguretat dels aliments i dels pinsos, i altres activitats de control que comprenguin totes les etapes de la producció, de la transformació i de la distribució.
+Les autoritats competents han de vetllar perquè les normes relatives a les mesures i sancions aplicables a les infraccions de la legislació relativa als aliments i de la legislació dels pinsos siguin efectives, proporcionades i dissuasòries. 3.
