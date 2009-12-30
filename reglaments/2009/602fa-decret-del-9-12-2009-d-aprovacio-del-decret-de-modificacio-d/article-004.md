@@ -1,0 +1,2 @@
+# Article 4
+De la base indicada en el precedent article, se’n resta, com a factor regulador, un import equivalent al total de deute públic subscrit, préstecs i crèdits atorgats en qualsevol forma, i passius contingents, que les entitats bancàries hagin atorgat al Govern, Comuns, o altres empreses amb participació pública. La xifra resultant constitueix la base neta per a l’aplicació del coeficient.
