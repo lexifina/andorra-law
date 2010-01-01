@@ -1,0 +1,8 @@
+## Capítol XIV. Ocupació de terreny de domini públic comunal mitjançant el vol de línies aèries elèctriques de 110 KV o més.
+# Article 26
+Vol de línies aèries elèctriques de 110 KV o més
+1. Constitueix el fet generador l’ocupació de terreny de domini públic comunal mitjançant el vol de línies aèries elèctriques de 110 KV o més.
+2. L’ocupació ha d’estar degudament autoritzada pel Comú d’Encamp, prèvia demanda de l’interessat mitjançant la presentació d’una sol·licitud al servei de tràmits del Comú d’Encamp.
+3. L’import d’aquest preu públic queda fixat en 1,20 € per metre lineal i per any.
+4. Aquest preu públic, merita el dia de la resolució favorable i el pagament del seu import es realitza en el moment de recollir l’autorització.
+5. En el cas que l’ocupació es realitzi sense haver sol·licitat la corresponent autorització, s’exigirà el pagament d’aquest preu públic, i es fixarà la seva meritació en el dia en què els serveis del Comú d’Encamp hagin advertit la seva existència.
