@@ -1,0 +1,10 @@
+## Títol II. Preus públics per a la utilització privativa o aprofitament especial degudament autoritzat del subsòl, sòl o vol d’un bé de domini públic.
+# Annex 1
+Ocupació del referit domini públic mitjançant rètols i/o vitrines (Articles 4 i 5)
+Concepte | Import / percentatge
+Rètols frontals | 18,84 euros/m² per any
+Rètols amb volada 3m | 28,07 euros/m² per any
+Rètols amb volada 6m | 37,49 euros/m² per any
+Rètols indicadors d’hotels, restaurants, càmpings residències, pensions per cada rètol i per any | 286,57 euros per rètol i per any
+Instal·lació rètols indicadors | 980,00 euros
+Vitrines i tendals | 18,84 euros per unitat o fracció lineal d’un metre.
