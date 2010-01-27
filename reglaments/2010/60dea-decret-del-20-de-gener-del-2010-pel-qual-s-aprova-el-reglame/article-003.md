@@ -1,0 +1,10 @@
+# Article 3
+Base de càlcul de les persones assalariades
+1. La base de càlcul de les prestacions econòmiques per a les persones assalariades que tinguin dret a la branca general, de conformitat amb l’article 117 de la Llei de la seguretat social, es calcula prenent en compte el seu salari global mensual mitjà dels darrers dotze mesos treballats al Principat d’Andorra i precedents a la data del fet causant.
+A l’efecte d’aquest article, els períodes d’atur de treball indemnitzats per la Caixa Andorrana de Seguretat Social s’assimilen a períodes treballats al Principat d’Andorra.
+2. Si la persona assalariada ha treballat menys de dotze mesos abans del fet causant, la base de càlcul és el seu salari global mensual mitjà pel període efectivament treballat.
+3. Si la persona assalariada no justifica cap cotització durant els dotze mesos anteriors, la base de càlcul és el salari global mitjà cotitzat a la Caixa Andorra de Seguretat Social pel conjunt de les persones assalariades de l’any immediatament anterior al fet causant.
+4. Les situacions d’atur de treball que es produeixin durant el període de referència es prenen en consideració per l’import corresponent a la base de càlcul tinguda en compte per indemnitzar l’atur de treball, sense perjudici del que preveu el paràgraf segon del següent epígraf 6.
+5. En cas que fos necessari determinar-la, la base de càlcul diària s’obté de dividir per trenta la base de càlcul mensual.
+6. Qualsevol tipus de complement, prima, gratificació o una altra remuneració que la persona assalariada hagi percebut durant el període de referència i que formi part del salari global i correspongui a altres períodes diferents del de referència, no s’integra en la base de càlcul de la prestació.
+Inversament, la cotització de qualsevol remuneració salarial relativa al període de referència però liquidada posteriorment s’integra en la base de càlcul de la prestació econòmica corresponent i dóna lloc a la seva revisió, a comptar de la data de la cotització.
