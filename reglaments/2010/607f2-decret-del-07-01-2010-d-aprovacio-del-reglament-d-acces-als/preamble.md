@@ -1,0 +1,6 @@
+Decret d’aprovació del Reglament d’accés als serveis de telecomunicacions sobre fibra òptica
+Exposició de motius
+El Govern, en la seva sessió de data 18 de juny de 2008, va aprovar el Reglament d’infraestructures de telecomunicacions del Principat d’Andorra.
+En el marc del procés d’evolució amb les noves tecnologies, per raó de l’incessant creixement de les xarxes de telecomunicacions nacionals i la seva importància per al desenvolupament del país, l’exposició de motius de l’esmentat Reglament d’infraestructures de telecomunicacions del Principat d’Andorra, ja preveia que aquell cos normatiu, a curt termini, havia de permetre consolidar els treballs per portar el cablejat de fibra òptica a totes les llars i empreses del país.
+Precisament, a mesura que ha anat avançant aquest procés d’implantació de la fibra òptica al país, s’ha constatat la necessitat de regular per via reglamentària determinats aspectes, amb la finalitat d’assolir un major grau de detall del marc normatiu en aquesta matèria en interès de la col·lectivitat.
+Per tot això, a proposta del ministre d’Ordenament Territorial, Medi Ambient i Agricultura, President del Consell d’Administració del Servei de Telecomunicacions d’Andorra (STA), el Govern en la sessió del 7 de gener del 2010, aprova el Reglament d’accés als serveis de telecomunicacions sobre fibra òptica.
