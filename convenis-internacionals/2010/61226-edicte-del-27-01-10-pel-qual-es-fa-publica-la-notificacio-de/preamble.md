@@ -1,0 +1,20 @@
+Edicte
+Atès que el Pacte internacional relatiu als drets civils i polítics, fet a Nova York el 16 de desembre del 1966, és vigent al Principat d’Andorra des del 22 de desembre del 2006;
+Atès que la lletra d de l’article 16 de la Llei qualificada reguladora de l’activitat de l’Estat en matèria de tractats, del 19 de desembre del 1996, disposa que s’han de publicar al Butlletí Oficial del Principat d’Andorra totes les modificacions que puguin influir en els tractats publicats;
+Vista la notificació de l’1 d’octubre del 2009 del secretari general de les Nacions Unides, el qual, actuant en qualitat de dipositari, ha informat que el 16 de setembre del 2009 el Perú va comunicar una notificació en virtut de l’apartat 3 de l’article 4 del Pacte esmentat;
+Es fa pública la notificació del Perú en virtut de l’apartat 3 de l’article 4 del Pacte internacional relatiu als drets civils i polítics.
+Traducció (original en castellà)
+7-1-SG/42
+La Missió Permanent del Perú a les Nacions Unides presenta els seus compliments a la Secretaria de l’Organització de les Nacions Unides i, de conformitat amb les disposicions de l’article 4 del Pacte internacional relatiu als drets civils i polítics, té l’honor d’informar que, en virtut del Decret suprem núm. 060-2009-PCM, publicat el 10 de setembre del 2009, el text del qual s’adjunta a l’annex, s’ha declarat l’estat d’urgència per un període de seixanta dies, a comptar de l’11 de setembre del 2009, al districte de Cholón (província de Marañón), al districte de Monzón (província de Huamalíes) i a la província de Leoncio Prado, les quals són circumscripcions que pertanyen al departament de Huánuco, i també a la província de Tocache (departament de San Martín) i a la província de Padre Abad (departament d’Ucayali).
+Durant l’estat d’urgència, els drets a la inviolabilitat del domicili, a la llibertat de circulació, a la llibertat de reunió i a la llibertat i a la seguretat de les persones, esmentats respectivament als apartats 9, 11, 12 i 24.f de l’article 2 de la Constitució política del Perú i als articles 17, 12, 21 i 9 del Pacte internacional relatiu als drets civils i polítics, estan suspesos.
+Decret suprem núm. 060-2009-PCM
+El president de la República,
+CONSIDERANT:
+QUE en virtut de l’article 44 de la Constitució, l’Estat té el deure fonamental de garantir el ple exercici dels drets humans, de protegir la població dels atemptats contra la seva seguretat i d’afavorir un benestar general fonamentat en la justícia i el desenvolupament complet i equilibrat de la nació;
+QUE incumbeix al Govern constitucional garantir el dret dels ciutadans a l’ordre i a la tranquil·litat pública, el bon funcionament dels serveis essencials i l’abastament en aliments i medicaments;
+QUE l’apartat 1 de l’article 137 de la Constitució disposa que en cas d’atemptat a la pau o a l’ordre públic, o d’esdeveniments greus que pertorbin la vida de la nació, el president de la República pot decretar l’estat d’urgència;
+QUE en virtut de l’apartat 1 de l’article 27 de la Convenció americana relativa als drets humans, un estat part pot suspendre l’exercici de certs drets humans quan un perill públic o qualsevol altra circumstància n’amenaci la seguretat;
+QUE actes que torbin l’ordre públic i pertorbin les activitats de la població al districte de Cholón (província de Marañón), al districte de Monzón (província de Huamalíes) i a la província de Leoncio Prado, les quals són circumscripcions que pertanyen al departament de Huánuco, i també a la província de Tocache (departament de San Martín) i a la província de Padre Abad (departament d’Ucayali), requereixen l’adopció de les mesures previstes per la Constitució per restablir l’ordre públic i protegir els drets dels ciutadans;
+De conformitat amb els apartats 4 i 14 de l’article 118 i l’apartat 1 de l’article 137 de la Constitució política del Perú, i amb la Llei núm. 29158 sobre el poder executiu;
+Amb l’aprovació del Consell de Ministres i reservant-se el dret d’informar-ne el Congrés de la República,
+Decreta
