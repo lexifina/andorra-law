@@ -1,0 +1,3 @@
+# Article 1
+Instauració de l’estat d’urgència
+Es decreta l’estat d’urgència en els districtes d’Echarate i Kimbiri de la província de La Convención (Cuzco); en el districte de Sepahua de la província d’Atalaya (Ucayali); en el districte de Napo de la província de Maynas (Loreto); en els districtes d’Andoas, Pastaza, Morona i Manseriche de la província del Datem del Marañón (Loreto), i en el districte d’Imaza de la província de Bagua (Amazones), per un període de seixanta (60) dies, amb la finalitat que s’executin les mesures immediates destinades a reduir i eliminar els riscos descrits en el preàmbul d’aquest decret.
