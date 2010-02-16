@@ -1,0 +1,5 @@
+# Article 16
+Baixa de l’ús i conseqüències
+L’abonat pot demanar la baixa de l’ús d’embrancament mitjançant una comunicació escrita presentada al Comú. El decret queda resolt el dia de la presa de l’acord per part de la Junta de Govern, un cop comprovat que s’han satisfet totes les càrregues pendents del dret i totes els treballs d’anul·lació i/o eliminació de l’embrancament.
+La resolució del decret comporta la cessació del servei i la pèrdua de tots els drets de l’ús de l’embrancament. Es tanca l’aixeta de seccionament, es desmunten el comptador i les peces annexes i es tapona l’extrem de la canonada per tal de facilitar la seva posada en servei en el futur.
+En cas que l’embrancament estigui en males condicions de conservació o pugui ocasionar problemes a la xarxa (sigui amb fuites o altres), el Comú demanarà la retirada de l’aixeta de pas i l’anul·lació de l’embrancament des del seu origen amb la canonada de distribució. Els treballs d’obra civil i moviments de terra de retirada d’aquests elements van a càrrec de l’abonat, que els ha de realitzar amb els seus propis mitjans, mentre que tots els treballs de lampisteria van a càrrec del Comú.

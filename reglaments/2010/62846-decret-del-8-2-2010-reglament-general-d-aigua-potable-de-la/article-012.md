@@ -1,0 +1,5 @@
+# Article 12
+Titular de l’ús d’embrancament i durada
+L’ús de l’embrancament s’atorga als titulars dels immobles a servir. No obstant això, el Comú es reserva la possibilitat de subscriure usos d’embrancaments amb llogaters, comercials o industrials que acreditin aquesta qualitat d’arrendataris per un termini no inferior a l’establert per la legislació vigent. En aquests casos, el Comú demanarà una fiança no inferior al dipòsit de dos trimestres d’ús de l’embrancament incloent un consum d’aigua estimat pel Comú.
+L’ús d’un embrancament permanent comença a partir del dia en què es posa en servei l’embrancament i queda automàticament renovat d’un any per l’altre si l’abonat o els seus drethavents no han donat a conèixer la renúncia per escrit al Comú.
+L’ús d’un embrancament temporal es concedeix a títol precari i revocable per respondre a necessitats especials (treballs, fires, exposicions, etc.), pel termini de temps demanat pel sol·licitant i cessa automàticament en el moment en què finalitzi aquest termini.

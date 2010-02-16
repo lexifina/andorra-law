@@ -1,0 +1,5 @@
+# Article 19
+Accions legals
+El Comú, malgrat la suspensió del subministrament i la rescissió del contracte, podrà entaular totes les accions civils i criminals que consideri oportunes en defensa dels seus interessos i drets, i, en especial, l’acció penal per frau. Els fets que puguin constituir matèria penal, tals com ruptura de precintes, manipulació dels elements de mesura, destrossa en instal·lacions, envaïment de la propietat pública, contaminació de les aigües i d’altres tipificats al Codi Penal, es posaran en coneixement de la Batllia.
+Així mateix, i en el cas en què la suspensió del subministrament efectuada pel Comú resultés improcedent, l’abonat podrà exigir la deguda indemnització sense perjudici de poder entaular les accions civils i criminals que consideri oportunes en salvaguarda dels seus interessos.
+L’abonat serà responsable dels danys i perjudicis que pel subministrament contractat pugui inferir a tercers, ja sigui per desperfectes o anomalies en la instal·lació interior particular o per manipulacions en les connexions del servei i en la xarxa general que li siguin imputables.

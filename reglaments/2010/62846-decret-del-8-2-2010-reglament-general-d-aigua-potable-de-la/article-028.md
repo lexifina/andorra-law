@@ -1,0 +1,8 @@
+# Article 28
+Ubicació dels comptadors
+Els comptadors de tots els usos, a l’excepció dels de contraincendi, s’han d’instal·lar preferiblement a dins de l’edifici, en el lloc que determini el Servei d’aigües del Comú, i que és el més a prop possible de l’aixeta de seccionament de l’embrancament de l’immoble o finca, en un indret fàcilment accessible.
+Els comptadors de contraincendi s’instal·laran preferiblement en una arqueta a la vorera. En el cas que això sigui tècnicament inviable, s’instal·laran segons els criteris establerts per a la resta de comptadors.
+En el cas d’escomeses existents que estiguin situades dins de la propietat privada, el Servei d’aigües del Comú només té l’obligació de mantenir l’escomesa fins al límit de la propietat, a més a més del comptador i els seus elements. El tram d’escomesa comprés entre el límit de propietat i el comptador l’ha de mantenir l’abonat a les seves costes.
+L’abonat ha de reubicar el comptador complint amb els criteris dels paràgrafs primer i segon del present article, complint el termini que s’estipuli mitjançant la publicació corresponent al BOPA.
+El comptador s’instal·larà dins d’un armari ubicat de forma que tingui accés directe per efectuar les lectures i reparacions sense dificultat, amb les mides suficients per incloure els elements constitutius d’un embrancament i les condicions de protecció contra les gelades, excessos de temperatura, cops i altres actes que puguin malmetre la instal·lació. No podrà ser de materials metàl·lics ni altres materials que puguin interferir amb els aparells de telelectura.
+L’abonat és responsable de qualsevol dany que sofreixi el comptador a causa de negligència.

@@ -1,0 +1,3 @@
+# Article 29
+Maniobres prohibides
+Està totalment prohibit, a excepció dels empleats del Servei d’aigües del Comú, desempalmar un comptador, modificar l’emplaçament i desmuntar o trencar els ploms dels segells. Tota infracció, a més de l’import de la sanció prevista en aquest Reglament, es considera fraudulenta i dóna lloc al pagament, per part de l’abonat, d’un import per consum d’aigua, valorat per l’Administració, amb un mínim de quatre trimestres de quota de manteniment i consum, sense perjudici que el Comú pugui perseguir judicialment l’infractor. Els comptadors que hagin estat malmesos, es reemplaçaran a càrrec de l’abonat.

@@ -1,0 +1,7 @@
+# Article 15
+Modificació del decret
+1. Venda d’immobles: En cas que l’abonat alienés l’immoble o el fons de comerç subministrat durant la durada del decret d’ús de l’aigua potable, haurà de donar-ne coneixement al Comú. El dret de subministrament serà rescindit sota demanda i se n’establirà un altre a nom del nou propietari, si així ho sol·licita.
+Mentre el dret de subministrament no estigui rescindit, l’antic propietari és l’únic responsable de l’execució de les condicions del subministrament i, en particular, està obligat a pagar totes les càrregues derivades del dret d’embrancament, sigui pel seu successor, sense perjudici que el Comú pugui recórrer contra el nou propietari, en cas que aquest darrer utilitzi l’embrancament abans d’haver subscrit un embrancament personal.
+Les mateixes regles s’aplicaran en cas de cessació de funcions d’un representant.
+2. Canvi d’activitat: Qualsevol canvi d’activitat de l’abonat comporta, a banda de la sol·licitud de modificació d’activitat corresponent a presentar al Comú, el pagament de les tarifes vigents, igual que el primer embrancament, a més de les despeses corresponents, si escau.
+3. Defunció de l’abonat: Si finés el titular d’un embrancament, llurs hereus o drethavents serien responsables solidàriament i indivisiblement, davant del Comú, de tots els imports deguts en virtut de l’embrancament. A més, el Comú ha d’ésser avisat de les modificacions a fer-se a l’embrancament esmentat per posar-lo a nom del nou titular.
