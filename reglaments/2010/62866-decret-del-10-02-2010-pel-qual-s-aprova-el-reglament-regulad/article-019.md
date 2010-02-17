@@ -1,0 +1,6 @@
+# Article 19
+Base de cotització en els supòsits de percepció de salari inferior al mínim oficial. Obligacions formals
+1. La base de cotització per a una persona assalariada amb un salari global inferior al salari mínim mensual oficial, sempre que no quedi inclosa en l’àmbit d’aplicació del règim especial previst a l’article 224 de la Llei de la Seguretat Social, està composta pel salari que efectivament està percebent més el complement fins a arribar al salari mínim oficial mensual.
+2. La persona assalariada que es trobi en aquest supòsit està obligada a presentar el document de cotització i fer el pagament de la cotització corresponent al complement del salari.
+3. La persona assalariada que per raó diferent de la cotització del seu salari té dret a les prestacions de la branca general, no està subjecta a l’obligació de complementar la cotització malgrat que el seu salari sigui inferior al salari mínim mensual oficial.
+4. Si la persona assalariada treballa per a diversos empresaris, es tenen en compte tots els salaris cotitzats a la Caixa Andorrana de Seguretat Social per considerar si la suma dels salaris és inferior al salari mínim mensual oficial, i si escau fer el complement corresponent.
