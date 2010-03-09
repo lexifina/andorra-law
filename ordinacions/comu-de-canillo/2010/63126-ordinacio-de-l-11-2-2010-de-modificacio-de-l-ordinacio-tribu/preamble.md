@@ -1,0 +1,5 @@
+Ordinació
+Vista l’Ordinació Tributària de data 18 de desembre del 2009, BOPA núm. 92-Any 21, de 30 de desembre del 2009,
+El Comú de Canillo, en la sessió ordinària de Consell de Comú de data 11 de febrer del 2010, ha aprovat la següent:
+Ordinació
+de modificació de l’Ordinació Tributària
