@@ -1,0 +1,6 @@
+# Article 14
+Per desenvolupar les funcions de nivell superior referides és necessari:
+a) Tenir una formació mínima de 60 crèdits europeus, d’acord amb el contingut i la distribució horària del programa formatiu que especifiquin les Universitats, amb l’aprovació prèvia del ministeri responsable d’ensenyament superior. Per accedir-hi s’ha d’estar en possessió, com a mínim, d’una titulació oficial universitària de 1r o 2n cicle.
+Es poden reconèixer les formacions estrangeres que acreditin que la persona interessada està qualificada per exercir la mateixa especialitat professional al país expenedor del títol, sempre que no hi hagi diferències substancials en relació amb les activitats i les competències de la professió, i amb el compliment previ dels requisits establerts a la legislació vigent.
+b) S’han de crear els criteris i els protocols necessaris per al reconeixement i la validació de l’experiència professional dels professionals que ja estiguin exercint aquestes funcions de nivell superior i no puguin acreditar aquesta formació mínima o acreditin una altra formació. El procés de reconeixement i validació ha de tenir en compte la formació acadèmica i l’experiència professional que es pugui acreditar.
+c) Estar en possessió de l’autorització per a l’exercici de la professió liberal en l’àmbit corresponent.
