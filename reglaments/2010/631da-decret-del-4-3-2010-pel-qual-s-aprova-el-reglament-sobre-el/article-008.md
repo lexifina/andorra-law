@@ -1,0 +1,4 @@
+# Article 8
+Inici d’activitats
+Transcorregut el termini de cinc (5) dies hàbils des de l’acceptació de la sol·licitud corresponent, sense que els òrgans competents de l’Administració considerin que algun dels actes dels interessats no reuneix els requisits necessaris, el sol·licitant pot iniciar l’activitat sol·licitada, sense perjudici dels controls posteriors o peticions de documentació que poden efectuar aquests òrgans competents, així com sense perjudici de les sancions previstes en cas d’incompliment.
+Si una sol·licitud no compleix un dels extrems relacionats en l’article 6, el Comú, dins el termini dels cinc (5) dies hàbils, emplaça el sol·licitant i li notifica que la sol·licitud es tramita pel procediment ordinari posposant-se la decisió de l’autorització. Si l’Administració refusa o negligeix de respondre en el termini de dos mesos d’ençà la data d’entrada de la sol·licitud al Comú, el seu silenci produeix l’efecte de rebuig o de refús.
