@@ -1,0 +1,2 @@
+# Article 46
+En el cas que el concurs autoritzat permeti la conservació dels peixos capturats, el nombre d’exemplars capturats durant el desenvolupament del concurs no es comptabilitzaran en el nombre d’exemplars de peixos que es poden conservar sense retornar a l’aigua, i/o transportar per persona i dia, fixat d’acord amb l’article 35 del present reglament. En aquest sentit, l’entitat organitzadora del concurs ha d’expedir un document nominatiu on ha de figurar el nombre de captures realitzades durant el concurs.
