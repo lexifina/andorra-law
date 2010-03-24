@@ -1,0 +1,3 @@
+# Article 7
+Declaració inexacta o falsa
+En cas que una vegada presentada la declaració de responsabilitat se’n comprovi la inexactitud o la falsedat, l’Administració, mitjançant el procediment escaient, promourà l’anul·lació de l’autorització lliurada, amb els impediments consegüents que genera aquest fet per a l’exercici de l’activitat sol·licitada i sense perjudici de les altres sancions i/o accions que legalment es puguin promoure. Si la inexactitud o falsedat es detecta abans del lliurament de l’autorització, la sol·licitud quedarà sense efecte, comportant també els impediments més amunt esmentats.
