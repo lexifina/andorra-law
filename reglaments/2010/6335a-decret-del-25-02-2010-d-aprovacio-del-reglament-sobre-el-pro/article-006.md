@@ -1,0 +1,5 @@
+# Article 6
+Inici d’activitats
+Transcorregut el termini de 5 dies hàbils, comptats a partir del dia següent a l’entrada de la sol·licitud corresponent, sense que els òrgans competents de l’Administració, ja sigui comunal o general, considerin que algun dels actes dels interessats no reuneix els requisits necessaris, el sol·licitant pot iniciar l’activitat sense perjudici dels controls posteriors o de la petició de documentació que poden efectuar aquests òrgans competents, i també sense perjudici de les sancions previstes en cas d’incompliment.
+L’Administració general lliurarà posteriorment la resolució corresponent i el certificat d’inscripció al Registre de Comerç i Indústria.
+Si la sol·licitud no compleix qualsevol dels requisits legalment exigibles, no es podrà tramitar pel procediment simplificat. En aquest supòsit, dins el termini de 5 dies hàbils es notificarà al sol·licitant que la seva sol·licitud seguirà el procediment ordinari i que no pot iniciar l’activitat fins que obtingui l’autorització expressa de l’Administració.

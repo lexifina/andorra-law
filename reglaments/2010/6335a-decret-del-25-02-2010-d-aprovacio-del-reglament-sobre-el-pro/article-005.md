@@ -1,0 +1,5 @@
+# Article 5
+Declaració responsable
+Per acollir-se al procediment simplificat, cal que el sol·licitant o qui el representi legalment signi la sol·licitud corresponent i que declari, sota la seva responsabilitat, que el sol·licitant i l’establiment on pretén desenvolupar l’activitat disposen dels informes i dels certificats que acrediten que compleix les condicions i els requisits tècnics que estableix la normativa vigent i que es compromet a mantenir-ne el compliment durant tota la vigència de l’autorització administrativa.
+A més de la declaració esmentada més amunt, l’Administració podrà demanar a la persona sol·licitant tota altra documentació i informació que en cada cas legalment escaigui, amb referència a l’activitat o a l’aptitud del sol·licitant per exercir l’activitat comercial sol·licitada. En tots els casos, el sol·licitant ha de complir els requisits individualment exigibles per a cada activitat.
+El fet de presentar la declaració responsable faculta els òrgans competents de l’Administració a fer en qualsevol moment les comprovacions necessàries per verificar la conformitat de la declaració responsable.
