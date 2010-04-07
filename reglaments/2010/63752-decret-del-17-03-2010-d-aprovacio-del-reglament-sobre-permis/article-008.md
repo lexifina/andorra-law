@@ -1,0 +1,4 @@
+# Article 8
+Permís administratiu per raó de defunció d’un familiar
+1. El funcionari de Policia té el dret d’obtenir un permís administratiu de tres dies naturals a comptar de l’endemà del dia en què deixa el lloc de treball per raó de la defunció del seu cònjuge, de la persona amb qui conviu, del/de la progenitor/a d’un fill seu, d’un familiar fins al segon grau de consanguinitat, dels cònjuges d’aquests familiars consanguinis fins al primer grau, dels pares polítics i dels cunyats; o bé dos dies naturals per raó de defunció d’un familiar fins a quart grau de consanguinitat, dels cònjuges d’aquests familiars consanguinis fins al tercer grau.
+2. Si l’enterrament és a l’estranger i a una distància de més de 250 km, el permís administratiu és de quatre dies naturals comptats des de l’endemà del moment en què la persona interessada deixa la feina per raó de la defunció.

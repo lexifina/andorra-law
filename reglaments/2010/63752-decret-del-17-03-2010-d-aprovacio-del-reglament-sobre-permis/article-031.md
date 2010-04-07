@@ -1,0 +1,4 @@
+# Article 31
+Modificació de la distribució de les vacances i dels dies compensatoris
+1. Les vacances es poden partir en un màxim de 4 torns i només es poden modificar per causes de força major. No obstant això, si el funcionari que vol canviar el seu torn de vacances, troba un company que accepta bescanviar-l’hi, cal l’acord previ del seu superior, el qual ha de valorar que aquest canvi no causi un perjudici a un altre funcionari que al moment de triar les vacances, hauria desitjat aquest mateix període. Aquest canvi del torn de vacances es pot fer sempre que no superi els percentatges establerts per circular. Tots aquests canvis els ha d’autoritzar el director de la Policia.
+2. Els dies compensatoris són movibles en funció del desig legítim del funcionari de Policia i de les necessitats del servei, amb l’autorització prèvia del seu cap d’àrea.
