@@ -1,0 +1,6 @@
+Decret d’aprovació de la modificació del Reglament de sistemes de compensació
+Exposició de motius
+El Reglament de sistemes de compensació desenvolupa l’article 63 de la Llei de la funció pública, referent a l’estructura retributiva dels funcionaris i, en especial, l’apartat g), que fa referència als “altres conceptes”, estructurals i no estructurals del lloc de treball, com a conseqüència de circumstàncies laborals i d’organització. El Reglament unifica els criteris i els procediments de compensació de les circumstàncies laborals i dels conceptes no salarials del personal de l’Administració general.
+L’article 11 d’aquest Reglament, que regula el treball en dies festius, distingeix com a dies festius de caràcter especial Nadal, Cap d’Any, la Constitució i Meritxell. Atès que la voluntat del Govern, a partir del Decret del 18 de novembre del 2009 que fixa el calendari laboral per a l’any 2010, és afegir el dia 1 de maig (Festa del Treball) als quatre dies mencionats anteriorment com a dies festius de caràcter especial, s’afegeix a l’article 11 aquest dia com a festiu de caràcter especial.
+D’acord amb aquestes consideracions, a proposta de cap de Govern, el Govern, en la sessió del 17 de març del 2010
+Decreta
