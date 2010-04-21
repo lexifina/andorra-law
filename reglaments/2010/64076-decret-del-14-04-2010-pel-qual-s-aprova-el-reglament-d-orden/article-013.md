@@ -1,0 +1,5 @@
+# Article 13.
+Accés als ensenyaments de bàtxelor d’especialització
+1. Per accedir als ensenyaments estatals de bàtxelor d’especialització serà necessari estar en possessió d’un títol de bàtxelor andorrà o un títol del mateix nivell oficial de qualsevol altre estat de l’Espai Europeu d’Ensenyament Superior de la mateixa disciplina.
+2. També podran accedir al bàtxelor d’especialització aquelles persones que ostentin un títol de diplomatura o llicenciatura de la mateixa disciplina conforme a ordenacions anteriors.
+3. Els estudiants que estiguin en possessió d’un títol d’ensenyament superior de la mateixa disciplina expedit per un estat aliè a l’Espai Europeu d’Ensenyament Superior i vulguin cursar a Andorra estudis de bàtxelor d’especialització, hi podran accedir amb un reconeixement acadèmic previ a un nivell andorrà o de l’Espai Europeu d’Ensenyament Superior que habiliti per a aquest accés, de conformitat amb el procediment previst en la normativa vigent referent al reconeixement acadèmic.
