@@ -1,0 +1,8 @@
+# Article 14.
+Disseny dels títols de bàtxelor i bàtxelor d’especialització
+1. El títol de bàtxelor s’atorga per la superació de 180 crèdits europeus i el títol de bàtxelor d’especialització s’atorga per la superació d’un mínim de 60 crèdits europeus; ambdós en la forma prevista als plans d’estudis corresponents que contindran tota la formació teòrica i pràctica que l’estudiant haurà d’adquirir.
+2. En el supòsit que els títols habilitin per a l’exercici d’una activitat professional regulada d’acord amb la normativa vigent, les directrius per a l’establiment dels títols corresponents s’adequaran a les normes reguladores de la professió i definiran les competències necessàries per exercir-la.
+3. Els plans d’estudis conduents a l’obtenció dels títols de bàtxelor i bàtxelor d’especialització seran elaborats i proposats per les universitats d’acord amb les directrius recollides en aquest article i d’acord amb els decrets d’establiment dels títols corresponents.
+4. Si els plans d’estudis ho preveuen, els estudiants podran obtenir reconeixement acadèmic en crèdits europeus per la participació en activitats universitàries culturals, esportives, de representació estudiantil, solidàries i de cooperació fins a un màxim del 10% dels crèdits totals del pla d’estudis cursat.
+5. Es garantiran, com a mínim, les competències bàsiques establertes al Marc andorrà de titulacions d’ensenyament superior i les descrites al decret d’establiment del títol.
+6. Per al disseny dels títols de bàtxelor d’especialització, s’ha de garantir l’adquisició de les competències bàsiques de l’especialització tenint en compte les disposicions del bàtxelor.
