@@ -1,0 +1,11 @@
+Edicte
+Per acord del Consell de Comú de data 31 de març de 2010, el Comú de La Massana aprova la modificació del Reglament de funcionament del Comitè Consultiu del Parc Natural Comunal de les Valls del Comapedrosa.
+Modificació del Reglament de funcionament del Comitè Consultiu del Parc Natural Comunal de les Valls del Comapedrosa
+Exposició de motius
+L’Ordinació del Parc Natural Comunal de les Valls del Comapedrosa, publicada per Decret de 27 de juliol del 2006, defineix que els òrgans encarregats de la gestió d’aquest espai protegit són els següents: òrgan rector, òrgan gestor i Comitè Consultiu. La citada Ordinació n’especifica la composició i les funcions, entre altres aspectes bàsics. En el cas del Comitè Consultiu, però, l’article 7 posa de manifest la necessitat de disposar d’un Reglament de funcionament, el qual s’aprovà el 7 de març de 2007.
+El Comitè Consultiu del Parc Natural Comunal de les Valls de Comapedrosa és, segons l’article 2 del Reglament de funcionament, l’encarregat d’assessorar l’òrgan rector quan aquest ho requereixi per qualsevol qüestió que es sotmeti al seu criteri, en particular per a l’aprovació del Pla Rector, instrument destinat a l’ordenació i la planificació de l’ús i la gestió del Parc. Per acomplir aquest objectiu, és imprescindible que el Comitè Consultiu compti amb representants de les institucions i col·lectius que disposin d’un major coneixement de l’espai i, amb aquesta finalitat, es presenta la següent modificació del seu Reglament de funcionament.
+Aquesta modificació, després de ser informada pel propi Comitè Consultiu, ha estat elevada a l’Òrgan Rector del Parc Natural Comunal de les Valls del Comapedrosa per a la seva aprovació. Finalment, aquesta modificació, ha estat aprovada pel Comú de la Massana.
+Modificació
+del Reglament de funcionament del Comitè Consultiu del Parc Natural Comunal de les Valls del Comapedrosa
+La present modificació afecta a la composició del Comitè Consultiu, atès que es proposa la inclusió d’un nou membre.
+Es modifica, doncs, l’article 2 (Composició) del Reglament de funcionament del Comitè Consultiu del Parc Natural Comunal de les Valls del Comapedrosa de 7 de març de 2007, que queda redactat de la manera següent:
