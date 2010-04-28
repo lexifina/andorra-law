@@ -1,0 +1,7 @@
+Decret
+Exposició de motius
+La Constitució del Principat d’Andorra proclama en el Títol II, capítol I, article 6, punt 2, que: Els poders públics han de crear les condicions per tal que la Igualtat i la llibertat dels individus siguin reals i efectives. Amb aquest objectiu es crea la Comissió Nacional per a la Igualtat com a òrgan nacional encarregat de vetllar pel compliment d’aquest principi constitucional.
+La creació de la Comissió Nacional per a la Igualtat ha de permetre obtenir una visió multidisciplinar i global de la situació de la igualtat al Principat. Alhora té per missió la coordinació i la proposició de mesures en matèria d’igualtat i de no discriminació.
+La Comissió Nacional per a la Igualtat s’estructura com un grup de treball adscrit a Presidència que té per missió identificar i proposar les mesures correctores escaients per eliminar tot tipus de discriminació de la persona per raó de sexe, religió, ideologia, orientació sexual, edat o qualsevol altra circumstància personal o social. També li correspon promoure la igualtat de tracte i d’oportunitats real i efectiva tenint en compte els col·lectius més vulnerables.
+Atesa la necessitat d’establir la composició, el règim de funcionament intern i les competències atribuïdes a la Comissió Nacional per a la Igualtat, a proposta del cap de Govern, el consell de ministres, en la sessió del 21 d’abril del 2010, aprova la creació de la Comissió Nacional per a la Igualtat i el seu reglament de funcionament.
+Reglament de Funcionament
