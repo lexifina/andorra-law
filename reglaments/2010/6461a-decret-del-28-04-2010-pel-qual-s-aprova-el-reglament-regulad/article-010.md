@@ -1,0 +1,7 @@
+# Article 10
+Controls de la Caixa Andorrana de Seguretat Social
+1. La Caixa Andorrana de Seguretat Social fa controls a les persones assegurades en qualsevol moment durant la percepció de la prestació econòmica de la incapacitat temporal, amb l’objectiu de comprovar que es mantenen els fets i la situació que justifiquen la permanència en la situació d’incapacitat temporal.
+2. Una vegada fet el control i rebuda l’opinió del metge o odontòleg de la persona assegurada, la Caixa Andorrana de Seguretat Social pot estendre l’alta mèdica si entén que la persona assegurada està capacitada per reincorporar-se a la seva activitat laboral.
+3. La Caixa Andorrana de Seguretat Social, per tal de rebre l’opinió del metge o odontòleg, requereix, amb la convocatòria al control, que la persona assegurada aporti un informe d’aquell, i també tota altra informació mèdica relativa a la patologia. En cas necessari l’Àrea de control sanitari de la Caixa Andorrana de Seguretat Social pot demanar informació complementària directament al metge o dontòleg tractant.
+4. Si s’acorda l’alta mèdica a conseqüència del control, la Caixa Andorrana de Seguretat Social està obligada a comunicar-ho a l’empresari, a la persona interessada i al metge o odontòleg de l’assegurat o, en el seu defecte, al prestador de serveis de salut que va emetre el certificat mèdic vigent.
+5. La incompareixença injustificada als controls previstos en aquest article determinen en qualsevol cas l’alta administrativa.
