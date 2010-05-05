@@ -1,0 +1,3 @@
+# Disposició addicional segona
+Es faculta la Direcció de la Caixa Andorrana de Seguretat Social perquè prepari i aprovi els formularis i els models oficials previstos, de conformitat amb el que estableix aquest Reglament. La Direcció de la Caixa Andorrana de Seguretat Social ha de vetllar perquè aquests impresos agilitin la gestió de les prestacions, i pot aportar-hi periòdicament les modificacions que consideri adequades per assolir aquesta finalitat.
+Els formularis i els models previstos d’acord amb aquest Reglament estan a disposició de les persones interessades a les oficines de la Caixa Andorrana de Seguretat Social i al seu portal a Internet.
