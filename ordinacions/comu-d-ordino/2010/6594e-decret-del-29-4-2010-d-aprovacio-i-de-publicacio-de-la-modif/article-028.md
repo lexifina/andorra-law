@@ -1,0 +1,5 @@
+# Article 28
+Comitè Tècnic de Selecció
+Per a organitzar les proves i avaluar-ne els resultats per escollir els candidats idonis per a ocupar les places vacants o de nova creació, s’ha de constituir un Comitè Tècnic de Selecció.
+El Comitè Tècnic de Selecció ha d’estar integrat, com a mínim, per un membre del departament encarregat de recursos humans que actua com a secretari del Comitè Tècnic, un membre del departament corresponent, designat pel director, i que ocupi una plaça d’un lloc de treball de nivell de classificació superior al de la plaça vacant o de nova creació a cobrir (sempre que el nombre de places del departament ho permeti), per garantir l’avaluació tècnica dels requeriments exigits d’aquesta naturalesa, i el/la Secretari/ària General que actua com a President del Comitè Tècnic. Poden designar-se membres titulars i suplents.
+Quan els coneixements o les competències exigibles per a l’ocupació adequada de la plaça ho aconsellin, o l’aplicació adequada de tècniques de selecció ho facin necessari, el Comitè Tècnic de Selecció pot incorporar experts externs al Comú.
