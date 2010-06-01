@@ -1,0 +1,7 @@
+# Article 4
+Respecte al medi, als béns i als drets
+1. - Qualsevol mena de trànsit i d’usuari de la xarxa de camins ha de respectar el medi, els béns i els drets dels titulars dels terrenys, els excursionistes o senderistes i la resta d’usuaris. D’altra banda no ha de causar perill, perjudicis ni molèsties innecessàries a les persones, a la ramaderia i als ecosistemes naturals.
+2.- Per evitar que el bestiar que pugui estar peixent s’escapi i pugui causar danys a tercers, qualsevol usuari que circuli per camins de muntanya, ha de tancar els portells o altres elements similars després d’haver-los traspassat.
+3.- Queda prohibit per part dels propietaris dels terrenys o dels masovers que tanquin la propietat en la part que limita amb qualsevol tipus de camí amb fil ferro espinós o amb qualsevol altre material de rebuig com poden ser portes, persianes, somiers, pneumàtics, etc.
+4.- Queda prohibit tancar els camins públics amb finalitats ramaderes o altres, sense permís explícit del Comú. En cas de disposar del permís corresponent, la tanca utilitzada haurà de ser visible i fàcilment superable tant per als usuaris com per als vehicles motoritzats que estiguin autoritzats a circular-hi. Els materials utilitzats per fer les tanques hauran de ser respectuosos amb el medi ambient.
+Els materials que s’utilitzin per a les tanques amb autorització temporal s’hauran de retirar de l’indret a la fi del termini concedit, ja que no es poden emmagatzemar in situ.
