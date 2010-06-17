@@ -1,0 +1,18 @@
+# Article 5
+Exchange of Information Upon Request
+1. The competent authority of the requested Party shall provide upon request information for the purposes referred to in Article 1. Such information shall be exchanged without regard to whether the conduct being investigated would constitute a crime under the laws of the requested Party if such conduct occurred in the requested Party.
+2. If the information in the possession of the competent authority of the requested Party is not sufficient to enable it to comply with the request for information, that Party shall use all relevant information gathering measures to provide the applicant Party with the information requested, notwithstanding that the requested Party may not need such information for its own tax purposes.
+3. If specifically requested by the competent authority of an applicant Party, the competent authority of the requested Party shall provide information under this Article, to the extent allowable under its domestic laws, in the form of depositions of witnesses and authenticated copies of original records.
+4. Each Contracting Party shall ensure that its competent authorities for the purposes specified in Article 1 of the Agreement, have the authority to obtain and provide upon request:
+a) information held by banks, other financial institutions, and any person acting in an agency or fiduciary capacity including nominees and trustees;
+b) information regarding the ownership of companies, partnerships, trusts, foundations, “Anstalten” and other persons, including, within the constraints of Article 2, ownership information on all such persons in an ownership chain and the position in an ownership chain; in the case of trusts, information on settlors, trustees and beneficiaries; and in the case of foundations, information on founders, members of the foundation council and beneficiaries. Further, this Agreement does not create an obligation on the Contracting Parties to obtain or provide ownership information with respect to publicly traded companies or public collective investment funds or schemes unless such information can be obtained without giving rise to disproportionate difficulties.
+5. The competent authority of the applicant Party shall provide the following information to the competent authority of the requested Party when making a request for information under the Agreement to demonstrate the foreseeable relevance of the information to the request:
+a) the identity of the person under examination or investigation;
+b) a statement of the information sought including its nature and the form in which the applicant Party wishes to receive the information from the requested Party;
+c) the tax purpose for which the information is sought;
+d) grounds for believing that the information requested is held in the requested Party or is in the possession or control of a person within the jurisdiction of the requested Party;
+e) to the extent known, the name and address of any person believed to be in possession of the requested information;
+f) a statement that the applicant Party has pursued all means available in its own territory to obtain the information, except those that would give rise to disproportionate difficulties.
+6. The competent authority of the requested Party shall forward the requested information as promptly as possible to the applicant Party.
+7. It is understood that the exchange of information provided in this Agreement does not include measures which constitute “fishing expeditions”.
+8. It is understood that for the interpretation of this Agreement the principles established in the OECD Commentaries shall be considered as well.
