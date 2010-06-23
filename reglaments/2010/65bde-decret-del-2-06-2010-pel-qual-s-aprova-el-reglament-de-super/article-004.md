@@ -1,0 +1,6 @@
+# Article 4
+Procediment sancionador
+1. En rebre la comunicació o la denúncia respecte a una suposada infracció, la CNAC ha d’obrir el procediment pertinent i designar un instructor de l’expedient.
+2. L’instructor ha de practicar les proves pertinents per esclarir els fets i formular el plec de càrrecs i descàrrecs en el qual figuri l’exposició dels fets imputats, la referència dels preceptes legals infringits i la proposta de sanció que cal imposar. L’instructor ha de traslladar el plec de càrrecs i descàrrecs al prestador de serveis de certificació afectat, que té un termini de deu dies per fer les al·legacions pertinents en un plec de descàrrec i proposar les proves que consideri convenients per a la defensa dels seus interessos.
+3. Un cop s’hagi contestat el plec de càrrecs i descàrrecs o hagi transcorregut el termini per fer-ho, l’instructor ha d’elaborar un informe i sotmetre’l a l’òrgan que va ordenar l’obertura de l’expedient perquè el resolgui.
+4. Mentre l’instructor no emet l’informe, la CNAC pot establir les mesures cautelars previstes a la Llei de signatura electrònica. En aquest cas, la CNAC ha de publicar a la seva pàgina web que el prestador de serveis de certificació es troba sota mesures cautelars.
