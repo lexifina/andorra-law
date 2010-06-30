@@ -1,0 +1,4 @@
+REGLAMENT DE PERSONAL DEL COMÚ DE LA MASSANA
+El Capítol V de l’Ordinació de la funció pública del Comú de La Massana estableix la normativa bàsica en relació als drets i obligacions dels funcionaris, sense però regular de forma concreta les condicions de treball i els beneficis que són d’aplicació als treballadors de la funció pública del Comú, inclòs igualment en el supòsit d’agents de l’administració.
+El present Reglament té per objecte desenvolupar i regular de forma detallada aquesta normativa adaptant els principis i les regles establertes en l’Ordinació a les condicions efectives de treballs que es desenvolupen dins dels diferents departaments en què es composa la institució comunal.
+En aquests mèrits, el Comú de la Massana en la sessió celebrada en data 22 de juny de 2010 ha acordat adoptar el Reglament de Personal del Comú de La Massana següent:
