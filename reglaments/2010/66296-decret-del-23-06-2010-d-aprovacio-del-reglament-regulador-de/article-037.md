@@ -1,0 +1,6 @@
+# Article 37
+Obligacions del beneficiari
+1. Els beneficiaris tenen les obligacions generals establertes a l’article 9 d’aquest Reglament, excepte la corresponent al pla d’atenció individual o familiar, prevista a l’apartat a) que se suplirà pel compromís d’inserció activa, les contingudes en l’apartat f), i les excloses de manera expressa pel present capítol.
+2. Complir les obligacions establertes al compromís d’inserció activa, especialment no rebutjar més d’una oferta de treball adequada ni cap oferta de formació, en els termes establerts a l’article 35.2.f i g) del present capítol.
+3. Complir les obligacions legalment establertes pels usuaris del Servei d’Ocupació.
+4. Posar en coneixement del Servei d’Ocupació la manca de disponibilitat per a la recerca activa d’ocupació i l’assistència a la formació. En els supòsits que aquesta manca de disponibilitat derivi d’una eventualitat mèdica, s’ha de justificar mitjançant la presentació del corresponent certificat mèdic lliurat per un metge autoritzat a exercir a Andorra que expressament acrediti la impossibilitat del beneficiari per a la recerca d’ocupació i l’assistència a la formació per a cada cas en que es requereixi la seva presència.

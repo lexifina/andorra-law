@@ -1,0 +1,3 @@
+# Article 15
+Abonament de les prestacions
+Les prestacions econòmiques s’abonen directament al beneficiari, ja sigui mitjançant transferència, lliurament de tiquets o altres modalitats vinculades al pagament de les despeses adreçades a cobrir les necessitats bàsiques o a accedir a serveis d’atenció social. Tanmateix, el ministeri competent en matèria d’atenció social pot resoldre ingressar les quantitats que corresponguin directament al proveïdor del servei, al subministrador de materials o a una tercera persona que es faci càrrec de la seva atenció, com a tutor, curador o defensor judicial, d’acord amb el que estableix la Llei 15/2004, de 3 de novembre, d’incapacitació i organismes tutelars.
