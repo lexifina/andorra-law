@@ -1,0 +1,3 @@
+# Article 6
+Es modifica l’apartat 1 de l’article 27 del Reglament d’ajuts a l’estudi, que queda redactat de la manera següent:
+1. El Govern estableix anualment l’import del crèdit per al pagament de la matrícula d’acord amb la proposta que li formula el ministeri competent en matèria educativa. Aquesta proposta s’efectua a partir dels imports reals de les matrícules dels centres d’ensenyament superior de titularitat pública d’Andorra i de l’estranger. Aquest import queda supeditat a l’acreditació per part de l’estudiant de l’import real de la matrícula, que ha d’efectuar mitjançant la presentació d’una certificació del centre acadèmic al ministeri competent en matèria educativa.
