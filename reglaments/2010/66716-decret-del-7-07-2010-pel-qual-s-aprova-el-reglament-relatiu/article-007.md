@@ -1,0 +1,4 @@
+# Article 7
+Deure d’oposició
+1. És un deure de tot agent de Duana oposar-se a les violacions de la llei, tal i com preveu l’article 7, apartat 6, de la Llei 5/2004, del 14 d’abril, del Codi de Duana. S’hi ha d’oposar en especial si n’és testimoni, i en cas que aquestes violacions comportin un perjudici greu, immediat o irreparable, ha d’actuar tot seguit amb la decisió necessària i sense demora per impedir-les de la millor manera possible. En aquests casos s’ha de regir pels principis de congruència, oportunitat i proporcionalitat en la utilització dels mitjans que tingui a l’abast.
+2. Si no ha de témer cap perjudici greu i immediat o irreparable, s’ha d’esforçar per evitar les conseqüències d’aquestes violacions o per evitar que es tornin a repetir, i ha d’avisar al comandament de torn. Si aquesta mesura no té resultat, n’ha d’informar una autoritat superior.
