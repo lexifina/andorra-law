@@ -1,0 +1,7 @@
+# Article 57
+Salutació
+1. Els membres del Cos de Duana tenen el deure de saludar els símbols de les institucions oficials, els seus superiors jeràrquics, els iguals, els subordinats i les autoritats que coneguin o hagin de conèixer per raó del seu càrrec. També han de saludar els ciutadans que se’ls adrecin, o als quals s’adrecin i als membres dels altres cossos de seguretat uniformats, com a senyal de cortesia.
+2. La salutació s’ha d’efectuar i mantenir durant la representació de l’himne nacional, sempre que sigui dins el context d’un acte oficial.
+3. La forma de salutació l’ha d’iniciar el funcionari de rang inferior del Cos davant del de rang superior, les autoritats i els ciutadans. S’efectua dempeus, amb la mà dreta estesa, el palmell de la mà en direcció al terra, amb els dits units i rectes de forma natural fins a tocar amb el dit del mig el botó lateral dret de la gorra, o algun altre lloc similar en cas de dur una altra peça reglamentària. Tot seguit cal abaixar la mà. En cas de no portar el cap cobert, la salutació també s’efectua dempeus, amb la fórmula de cortesia habitual, el tractament de senyor/senyora i el càrrec que tingui la persona, si escau.
+4. Els membres del cos poden correspondre o excepcionalment oferir una salutació amb una encaixada de mans, quan la situació ho requereixi.
+5. Queden exclosos de les disposicions d’aquest article els agents que prestin el servei sense anar uniformats quan les circumstàncies del servei ho requereixin.
