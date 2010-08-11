@@ -1,0 +1,10 @@
+# Article únic
+S’aprova la modificació del Decret d’aprovació del Reglament regulador de les targetes i dels tacògrafs digitals, del 8 d’abril del 2009, que entrarà en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament que modifica el Reglament regulador de les targetes i dels tacògrafs digitals
+Article 1
+Es modifica la disposició final primera del Reglament regulador de les targetes i dels tacògrafs digitals, que queda redactat com segueix:
+“Disposició final primera
+És obligatori instal·lar el tacògraf digital a tots els vehicles de nova matriculació a partir de l’1 de setembre del 2010.
+Excepcionalment, tots els vehicles que es matriculin a partir de l’1 de setembre del 2010 que hagin estat encomanats anteriorment a l’aprovació d’aquest Decret podran disposar del tacògraf analògic sempre que s’acrediti aquesta circumstància.
+Cal tenir la targeta digital en el moment en què es disposa d’un vehicle amb tacògraf digital.”
+Cosa que es fa pública per a coneixement general.
