@@ -1,0 +1,6 @@
+# Article 2
+Es modifica l’article 14 del Reglament, que queda redactat com segueix:
+“Per desenvolupar les funcions de nivell superior esmentades, és necessari:
+a) Tenir una formació mínima de 60 crèdits europeus, d’acord amb el contingut i la distribució horària del programa formatiu que especifiquin les universitats, amb l’aprovació prèvia del ministeri responsable de l’ensenyament superior. Per accedir-hi s’ha de tenir, com a mínim, una titulació oficial universitària de 1r o de 2n cicle.
+Es poden reconèixer les formacions estrangeres que acreditin que la persona interessada està qualificada per exercir la mateixa especialitat professional al país expenedor del títol, sempre que no hi hagi diferències substancials en relació amb les activitats i les competències de la professió, ni amb el compliment previ dels requisits establerts a la legislació vigent.
+b) S’han de crear els criteris i els protocols necessaris per al reconeixement i la validació de l’experiència professional dels professionals que ja estiguin exercint aquestes funcions de nivell superior i no puguin acreditar aquesta formació mínima o acreditin una altra formació. El procés de reconeixement i de validació ha de tenir en compte tant la formació acadèmica com l’experiència professional que es puguin acreditar.”
