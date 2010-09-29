@@ -1,0 +1,2 @@
+# Disposició transitòria quarta
+Totes les empreses, persones o entitats que des d’abans de l’entrada en vigor d’aquest Reglament disposin de substàncies regulades prohibides o productes o aparells que contenen substàncies regulades prohibides o en depenen, han de posar-los en mans d’una empresa autoritzada en el termini màxim de sis mesos a partir de l’entrada en vigor d’aquest Reglament. Un cop l’empresa autoritzada els disposi ha de posar-los en mans d’un gestor de residus autoritzat en el termini màxim de sis mesos.
