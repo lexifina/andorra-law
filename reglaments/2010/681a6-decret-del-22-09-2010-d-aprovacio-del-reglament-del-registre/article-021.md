@@ -1,0 +1,8 @@
+# Article 21
+Procediment d’inscripció
+1. Per sol·licitar la inscripció d’un fet inscriptible es presenta al Registre la documentació que correspongui, acompanyada d’un escrit en què es fa constar
+la persona que la presenta, l’acreditació de la representació, el domicili a efectes de notificacions, la documentació que s’adjunta a l’escrit i la sol·licitud que es fa al responsable del Registre.
+2. El responsable del Registre practica la inscripció en un termini de tres mesos des de la recepció de la sol·licitud d’inscripció i de la documentació que l’ha d’acompanyar i comunica aquesta circumstància a la persona que n’ha sol·licitat la inscripció.
+3. En cas que la documentació aportada presenti algun defecte que impedeixi practicar la inscripció sol·licitada, el responsable del Registre, dins del termini d’inscripció, ho comunica a la persona que ha presentat la documentació perquè es puguin corregir els defectes advertits en el termini de deu dies hàbils.
+4. Transcorregut el termini esmentat a l’apartat anterior sense que s’hagin corregit els defectes advertits, el responsable del Registre resol declarar caducat l’expedient i s’arxiva. Aquesta circumstància es comunica a la persona interessada o als representants del col·legi o de l’associació professional, als quals es retorna la documentació original presentada. Contra aquesta resolució es pot interposar un recurs davant del Govern en el termini de tretze dies hàbils des de l’endemà de la data de la notificació.
+5. Un cop rebuda la documentació per la qual es corregeixen els defectes advertits, el responsable del Registre practica la inscripció corresponent.
