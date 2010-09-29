@@ -1,0 +1,3 @@
+# Disposició transitòria segona
+D’acord amb la disposició transitòria primera de la Llei d’exercici de professions liberals, col·legis i associacions professionals, es reconeixen com a col·legis professionals els que s’han creat per llei o per decret del Consell General amb rang de llei, abans de l’entrada en vigor de la Llei.
+Els col·legis creats amb anterioritat a la Llei 6/2008 han d’adaptar els seus Estatuts i la seva denominació a la normativa vigent. Després d’obtenir l’informe favorable del Govern, han d’instar la inscripció corresponent davant el Registre de Professionals Liberals, Col·legis i Associacions Professionals seguint el procediment establert per a la inscripció de la constitució de nous col·legis professionals.
