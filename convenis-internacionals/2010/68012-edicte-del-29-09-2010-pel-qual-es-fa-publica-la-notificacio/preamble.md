@@ -1,0 +1,24 @@
+Edicte
+Atès que el Pacte internacional relatiu als drets civils i polítics, fet a Nova York el 16 de desembre de 1966, és vigent al Principat d’Andorra des del 22 de desembre del 2006;
+Atès que la lletra d de l’article 16 de la Llei qualificada reguladora de l’activitat de l’Estat en matèria de tractats, del 19 de desembre de 1996, disposa que s’han de publicar al Butlletí Oficial del Principat d’Andorra totes les modificacions que puguin influir en els tractats publicats;
+Vista la notificació del 8 de juny del 2010 del secretari general de les Nacions Unides, que actua en qualitat de dipositari i ha informat que el 21 de maig del 2010 el Perú va comunicar una notificació en virtut de l’apartat 3 de l’article 4 del Pacte esmentat;
+Es fa pública la notificació del Perú en virtut de l’apartat 3 de l’article 4 del Pacte internacional relatiu als drets civils i polítics.
+Traducció (original en castellà)
+7-1-SG/37
+La Missió Permanent del Perú a les Nacions Unides saluda molt atentament la Secretaria de l’Organització i, de conformitat amb les disposicions de l’article 4 del Pacte internacional relatiu als drets civils i polítics, té l’honor d’informar-la que, en virtut del Decret suprem núm. 057-2010-PCM, publicat el 18 de maig del 2010, el text del qual s’adjunta a aquesta nota, s’ha declarat l’estat d’urgència per un període de seixanta (60) dies, a comptar del 19 de maig del 2010, a la província de Callao.
+Durant l’estat d’urgència, els drets a la inviolabilitat del domicili, a la llibertat de circulació, a la llibertat de reunió i a la llibertat i a la seguretat de les persones, esmentats respectivament als apartats 9, 11, 12 i a la lletra f de l’apartat 24 de l’article 2 de la Constitució política del Perú i als articles 17, 12, 21 i 9 del Pacte internacional relatiu als drets civils i polítics, estan suspesos.
+Decret suprem núm. 057-2010-PCM
+El president de la República,
+CONSIDERANT:
+Que en virtut de l’article 44 de la Constitució política del Perú, l’Estat té el deure fonamental de garantir l’exercici efectiu dels drets humans, de protegir la població contra les amenaces a la seva seguretat i promoure el benestar general fonamentat en la justícia i el desenvolupament íntegre i equilibrat de la nació;
+Que incumbeix al Govern garantir el manteniment de l’ordre i la tranquil·litat pública, el bon funcionament dels serveis essencials i l’abastiment d’aliments i de medicaments;
+Que l’apartat 1 de l’article 137 de la Constitució política del Perú concedeix al president de la República el dret de decretar l’estat d’urgència en cas de pertorbació de la pau o de l’ordre interior o en circumstàncies greus que pertorben la vida de la nació;
+Que, d’acord amb l’apartat 1 de l’article 27 de la Convenció americana relativa als drets humans, tot estat part pot suspendre l’exercici d’alguns drets humans en cas de perill públic o en altres situacions d’urgència que amenacen la seva seguretat;
+Que en virtut de la trentena disposició transitòria i final de la Llei núm. 27943 relativa al sistema portuari nacional, modificada per l’apartat 2 del Decret legislatiu núm. 1022, els serveis públics essencials són la gestió, el funcionament, l’equipament i el manteniment de les infraestructures portuàries de l’Estat d’ús públic i la prestació, en aquestes infraestructures, dels serveis portuaris que garanteix l’Estat;
+Que, en virtut de la mateixa disposició, el poder executiu, a través dels seus òrgans i en coordinació amb l’autoritat portuària nacional o regional competent, segons convingui, en els casos excepcionals d’interrupció dels serveis portuaris declarats essencials, pren les mesures necessàries per assegurar la prestació permanent, contínua i competitiva d’aquests serveis en tota seguretat;
+Que l’aturada del treball dels obrers del port de Callao des de set (7) dies pertorba greument les activitats i els serveis portuaris al port de Callao, fet que, a més de tenir repercussions econòmiques sobre el comerç nacional i internacional, ha posat la ciutat de Lima en una situació de penúria imminent i ha fet necessari prendre mesures previstes en la Constitució per mantenir o restablir les activitats i els serveis portuaris a les dàrsenes del port de Callao, a les vies d’accés terrestres a aquestes instal·lacions i als docs i els magatzems situats fora del port –com a algunes parts de la cadena logística comercial–, i per garantir la defensa dels drets dels ciutadans;
+Que la Direcció de Treball i Promoció de l’Ocupació de Callao, en la seva circular núm. 088-2010-MTPE/2/12.720, ha declarat il·legal la vaga indefinida decidida per prop d’un miler d’obrers del port de Callao;
+De conformitat amb les disposicions dels apartats 4 i 14 de l’article 118 i de l’apartat 1 de l’article 137 de la Constitució política del Perú, i de la Llei 29158 (Llei orgànica sobre el Poder executiu);
+Amb l’acord del Consell de Ministres;
+Amb el benentès que se n’informarà el Congrés de la República;
+DECRETA:
