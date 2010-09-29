@@ -1,0 +1,3 @@
+# Disposició transitòria segona
+Totes les persones físiques que des d’abans de l’entrada en vigor d’aquest Reglament estiguin desenvolupant activitats de manipulació de substàncies regulades i dels dispositius associats i que disposin de la qualificació i l’experiència necessària han d’obtenir la certificació corresponent en el termini màxim de tres anys a partir de l’entrada en vigor d’aquest Reglament.
+Des de la data d’autorització de l’empresa i fins que es certifiqui, les empreses seran considerades com a persones habilitades per dur a terme les tasques i les obligacions definides en aquest Reglament. Si en aquest termini no han obtingut la certificació, hauran de cessar la manipulació de substàncies regulades i dels dispositius associats.

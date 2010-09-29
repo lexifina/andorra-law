@@ -1,0 +1,2 @@
+# Disposició transitòria tercera
+Totes les empreses, persones o entitats que des d’abans de l’entrada en vigor d’aquest Reglament desenvolupen activitats que manipulen substàncies regulades com ara les empreses de reparació, de desballestament de vehicles, de climatització o de refrigeració, s’han d’equipar a fi de recuperar aquestes substàncies regulades en el termini màxim de tres mesos a partir de l’entrada en vigor d’aquest Reglament. Si en aquest termini no disposen de l’equipament necessari, hauran de cessar la manipulació de substàncies regulades.

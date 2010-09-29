@@ -1,0 +1,15 @@
+## Capítol tercer. Règim especial de regulació dels titulars, de les empreses autoritzades i del personal certificat que disposen o manipulen substàncies regulades i els dispositius associats
+# Article 8
+Manipulació de substàncies regulades i dels dispositius associats
+1. Només poden manipular les substàncies regulades i els dispositius associats, el personal certificat degudament qualificat d’empreses autoritzades.
+2. El transport, l’emmagatzematge, la posada al mercat i l’ús de substàncies regulades que no es trobin en un producte s’han de fer en un recipient específic i reutilitzable, degudament etiquetat amb la indicació de la substància corresponent, i que garanteixi les condicions de seguretat i d’estanqueïtat necessàries. Aquesta etiqueta ha d’indicar, a més, el tipus de substància, la quantitat que en conté, el símbol de perill i la indicació de si afecta la capa d’ozó o si contribueix al canvi climàtic segons les característiques de les substàncies.
+3. Els productes comercialitzats han d’indicar de forma visible i indeleble la indicació de la naturalesa i la quantitat de fluid frigorigen que contenen. En els casos de productes de circuit hermètic, carregats prèviament, que només requereixen la connexió elèctrica, aquesta inscripció és la del fabricant. Per a la resta de productes, és el personal certificat de l’empresa autoritzada qui ha de dur a terme la instal·lació del producte, qui ho ha d’indicar. Aquesta etiqueta ha d’indicar, a més, si afecta la capa d’ozó o si contribueix al canvi climàtic segons les característiques de les substàncies.
+4. Les manipulacions de les substàncies regulades i dels dispositius associats s’han de dur a terme fent ús de tots els mitjans tècnics viables, sempre que no requereixi un cost desproporcionat, evitant les fuites d’aquestes substàncies a l’atmosfera i eliminant les fuites detectades tant aviat com es pugui.
+5. Amb l’objectiu d’evitar les fugues de substàncies regulades, s’efectuen les comprovacions obligatòries que inclouen un control de fuites en els casos i la periodicitat següents:
+a) A la posada en servei, en cas de reparacions o en cas que es detectin una sèrie de fuites o fuites successives.
+b) Just després de la reparació d’una fuita i en el termini màxim d’un mes a partir d’aquesta reparació, per verificar que la intervenció ha estat del tot eficaç.
+c) Per les aplicacions que contenen més de 3 kg de substàncies regulades o més d’1 kg d’hexafluorur de sofre, cada 12 mesos.
+d) Per les aplicacions que contenen més de 30 kg de substàncies regulades o més de 10 kg d’hexafluorur de sofre, cada 6 mesos.
+e) Per les aplicacions que contenen més de 300 kg de substàncies regulades o més de 100 kg d’hexafluorur de sofre, cada 3 mesos.
+Aquests controls no s’apliquen en aparells segellats hermèticament etiquetats d’aquesta manera, que continguin menys de 6 kg de substàncies regulades o menys de 2 kg d’hexafluorur de sofre.
+6. Les instal·lacions que contenen més de 300 kg de gas o més de 100 kg d’hexafluorur de sofre han de disposar d’un sistema fix de detecció de fuites. El bon funcionament d’aquest sistema s’ha de controlar cada 3 mesos.
