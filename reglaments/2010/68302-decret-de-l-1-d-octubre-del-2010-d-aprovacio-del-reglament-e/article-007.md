@@ -1,0 +1,5 @@
+# Article 7
+Projecte energètic de les instal·lacions
+1. En els supòsits previstos en els apartats c) i d) de l’article 2, un tècnic competent i autoritzat ha d’elaborar un projecte energètic dels sistemes i de les instal·lacions per a la captació, l’aprofitament i l’ús de l’energia en què s’acompleixin les disposicions generals d’aquest Reglament i els annexos, segons correspongui, de forma que aquest projecte quedarà automàticament registrat en el moment en què es presenti al ministeri competent en energia, sense la necessitat que s’hagi de revisar prèviament i sense que això pressuposi que el projecte compleix amb les exigències reglamentàries.
+2. El projecte energètic no s’ha d’incloure en les instal·lacions que per la seva potència o per altres característiques no estigui indicat a l’annex corresponent.
+3. El disseny del projecte energètic de les instal·lacions per a la producció de calor, de fred, d’aigua calenta sanitària, de vapor d’aigua o d’electricitat no reglamentades als annexos d’aquest Reglament pot tenir en compte les reglamentacions dels països veïns en matèria d’instal·lacions tèrmiques en edificis.
