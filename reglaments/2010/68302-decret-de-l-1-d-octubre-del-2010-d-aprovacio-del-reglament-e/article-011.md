@@ -1,0 +1,5 @@
+# Article 11
+Materials, certificacions i assaigs
+1. Resta prohibida la fabricació, la importació, l’exportació, la instal·lació, la venda o la cessió de qualsevol tipus de material sotmès a aquest Reglament si no es disposa, quan s’exigeixi, de l’homologació o la certificació corresponent. Aquests materials s’acrediten mitjançant la declaració de conformitat CE i el marcatge CE en el producte quan correspongui normativament.
+2. El ministeri competent en energia pot exigir en qualsevol moment la presentació dels certificats justificatius corresponents de conformitat amb les normes d’obligat compliment, o, si no n’hi ha, l’assaig corresponent per part d’un laboratori acreditat a càrrec de la persona propietària del producte o el material del qual es vulgui fer l’assaig.
+3. Així mateix, quan el ministeri competent en energia tingui dubtes raonables que el producte o el material no reuneix les condicions reglamentàries o no es correspon amb el certificat de conformitat, pot ordenar que es facin els assaigs corresponents per comprovar-ne la idoneïtat, a càrrec de la persona propietària del producte.
