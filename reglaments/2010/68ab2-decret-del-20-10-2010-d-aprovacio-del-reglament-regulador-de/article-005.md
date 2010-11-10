@@ -1,0 +1,4 @@
+# Article 5
+Servei Mèdic d’Immigració
+1. És competència específica del Servei Mèdic d’Immigració efectuar les revisions mèdiques a la persona estrangera que desitja residir i/o treballar al Principat d’Andorra.
+2. El Servei Mèdic d’Immigració és el responsable del fitxer de revisions mèdiques dels immigrants, d’acord amb la Llei 15/2003, del 18 de desembre, qualificada de protecció de dades personals i del Decret del 17 de desembre del 2008, que regula el fitxer de dades personals de les revisions mèdiques dels immigrants del Ministeri de Justícia i Interior. Aquest fitxer conté les dades personals de les persones estrangeres que desitgen residir i/o treballar al Principat d’Andorra, a les quals s’efectua la revisió mèdica corresponent. Es poden exercir els drets d’accés, d’informació i de rectificació d’aquestes dades.
