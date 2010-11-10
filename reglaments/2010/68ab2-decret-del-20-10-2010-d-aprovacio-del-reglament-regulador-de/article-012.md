@@ -1,0 +1,5 @@
+## Títol IV. Procediment relatiu al recurs administratiu
+# Article 12
+Comissió Mèdica d’Immigració
+En el marc de les actuacions del recurs administratiu previ a la via jurisdiccional, la Comissió Mèdica d’Immigració informa el Govern dels recursos interposats contra la denegació de la sol·licitud d’obtenció d’autorització d’immigració, per haver estat declarada “no apta” per residir i/o treballar per malaltia o incapacitat laboral.
+La Comissió Mèdica d’Immigració està formada, d’una banda, per dos metges nomenats pel Ministeri d’Interior, per un metge suplent en cas d’absència d’un d’aquests dos metges, per un metge titular representant de la Caixa Andorrana de la Seguretat Social, per un metge suplent en cas de la seva absència i, finalment, per un metge adscrit al Servei Mèdic d’Immigració. La funció del metge adscrit al Servei Mèdic d’Immigració és, d’una banda, convocar els membres per revisar els expedients mèdics de les persones interessades i aixecar-ne les actes corresponents i, de l’altra, informar la Comissió sobre els expedients administratius recorreguts.

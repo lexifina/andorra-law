@@ -1,0 +1,13 @@
+Decret d’aprovació del Reglament regulador de les revisions mèdiques
+Exposició de motius
+Amb la voluntat d’oferir un servei més personalitzat, àgil i transparent, que garanteixi els drets i llibertats de les persones, així com el dret al treball, a la salut i a l’habitatge d’una forma digna i, alhora, garantint l’estat de salut de la població en general, d’acord a les recomanacions de l’Organització Mundial de la Salut, esdevé necessari modificar l’actual reglamentació en matèria de revisions mèdiques per a les persones estrangeres que sol·licitin un permís de residència o un permís de residència i treball.
+Atesa l’entrada en vigor de la Llei Qualificada d’immigració, ja vigent, resulta urgent i necessari modificar el Reglament regulador de les revisions mèdiques del 21 de gener de 1998 i el Reglament modificatiu del Reglament regulador de les revisions mèdiques del 3 de novembre de 1999, a fi que s’adeqüin a la legislació esmentada i continuar garantint la consecució de l´interès general i la satisfacció de les necessitats del Principat d´Andorra;
+Vist el Decret legislatiu del 25 de juny del 2008, de publicació del text refós de la Llei qualificada d’immigració, de 14 de maig del 2002, amb les modificacions successives;
+Vist el Reglament regulador de les revisions mèdiques del 21 de gener de 1998;
+Vist el Reglament modificatiu del Reglament regulador de les revisions mèdiques del 3 de novembre de 1999;
+A l’ensems, i als efectes de restringir els casos en què es considera una persona no apta per residir o treballar per malaltia o incapacitat laboral, es preveu expressament, entre altres supòsits, que aquesta haurà de ser declarada per al tipus de treball que es pretén desenvolupar al Principat d’Andorra.
+Finalment, la disposició transitòria dóna la oportuna cobertura legal per als casos en què les sol·licituds d’autorització d’immigració ja han estat presentades i tramitades davant del Servei d’Immigració amb anterioritat a la data d’entrada en vigor d’aquest Reglament. En aquest context, i atesa la voluntat de proporcionar als interessats un tracte igualitari respecte dels que sol·liciten una autorització d’immigració amb l’entrada en vigor del Reglament, i més tenint en compte que aquesta nova regulació és ara més favorable als seus interessos, s’estableix expressament l’aplicació d’aquest Reglament als supòsits de fet anteriorment descrits.
+A proposta del ministre d’Interior, el Govern, en la sessió del 20 d’octubre del 2010,
+Decreta:
+S’aprova el Reglament regulador de les revisions mèdiques que entra en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament regulador de les revisions mèdiques
