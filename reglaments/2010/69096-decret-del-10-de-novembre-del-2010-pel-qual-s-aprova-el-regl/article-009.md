@@ -1,0 +1,7 @@
+# Article 9.
+Actuacions de tutorització
+La tutoria individualitzada per part del beneficiari consistirà en l’assignació al treballador d’un tutor per a tota la durada del programa, que li avaluarà l’adquisició correcta de competències professionals i li facilitarà la inserció laboral com a conseqüència de les actuacions realitzades, i li oferirà en tot moment una atenció personalitzada de suport i orientació perquè identifiqui i desenvolupi els seus recursos i competències. Aquestes accions hauran d’incloure mecanismes de diagnosi, informació, assessorament i motivació.
+El tutor és responsable del disseny i de l’execució del pla individualitzat que estableixi l’itinerari formatiu del treballador, i també de facilitar-li l’experiència professional en funció del perfil. El tutor ha de tenir una experiència mínima de 5 anys en l’activitat professional que realitzi el treballador, i disposar d’habilitats comunicatives.
+El tutor no pot exercir les seves funcions, de manera simultània, a més de tres treballadors.
+Aquestes obligacions s’han de desenvolupar a l’itinerari formatiu individualitzat validat pel Departament de Formació Professional adscrit al ministeri encarregat de l’educació, i el beneficiari les haurà d’acceptar i obligar-se a complir en el moment de la contractació.
+El Departament de Formació Professional adscrit al ministeri encarregat de l’educació ha de validar l’itinerari formatiu confeccionat per l’empresa i haurà d’avaluar trimestralment la formació pràctica i teòrica que el treballador hagi rebut.
