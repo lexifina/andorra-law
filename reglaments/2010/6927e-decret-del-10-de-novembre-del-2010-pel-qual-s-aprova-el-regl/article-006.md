@@ -1,0 +1,4 @@
+# Article 6.
+Contingut del Programa
+Aquest Programa pretén fomentar la contractació de persones en situació de desocupació, i de manera específica en el sector de la construcció i annexos, col·lectius amb més dificultats per a la inserció en el món laboral, mitjançant un incentiu econòmic en forma de subvenció, de què es beneficiaran les empreses contractants. Aquest programa no té un component formatiu i s’adreça a les persones que han desenvolupat majoritàriament la seva activitat professional en aquest sector i presenten un perfil de reconversió complicada cap a un altre sector econòmic.
+El programa s’estructura en dos fases successives. En la primera s’estableix un contracte de durada determinada de sis mesos. En la segona fase es fomenta, mitjançant subvenció, la contractació indefinida del treballador.
