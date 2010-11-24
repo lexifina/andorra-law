@@ -1,0 +1,12 @@
+# Article 55
+Obligacions en cas de fuita o vessament dels productes
+1. El titular de la instal·lació està obligat a notificar al Departament de Prevenció i Extinció d’Incendis i Salvament, tan aviat com en tingui coneixement, qualsevol fuita, vessament o incident, que, previsiblement, pugui comportar un risc per a la seguretat de les persones o els béns o danys per al medi ambient.
+2. El Departament de Prevenció i Extinció d’Incendis i Salvament ha d’activar les mesures de seguretat que en cada cas siguin adients.
+3. Quan la fuita, el vessament o l’incident hagi estat provocat per l’actuació professional d’una o més persones o empreses incloses en el capítol desè o per part de l’empresa subministradora, estan obligades a notificar-ho immediatament al titular de la instal·lació o al seu representant legal i al departament encarregat de la prevenció i l’extinció d’incendis i salvament.
+4. Les despeses originades per les actuacions d’emergència destinades a limitar o extingir el risc o els danys són a càrrec, amb caràcter solidari, del titular de la instal·lació i de l’entitat asseguradora, sense perjudici que puguin repetir les despeses esmentades sobre el responsable final, mitjançant l’exercici de les accions que en dret els puguin correspondre.
+5. En el supòsit previst al punt 4 d’aquest article, les despeses originades per les actuacions d’emergència destinades a limitar o extingir el risc o els danys són a càrrec, amb caràcter solidari, de qui hagi provocat la fuita, el vessament o l’incident de l’empresa o les empreses on l’autor o els autors presten el seu servei i de les entitats asseguradores amb què tinguin contractada l’assegurança obligatòria, sense perjudici que puguin repetir les despeses esmentades sobre el responsable final, mitjançant l’exercici de les accions corresponents.
+Article 56
+Infraccions i sancions
+Com a norma general, les infraccions a aquest Reglament i les sancions a què poden donar lloc es regulen segons el que disposa el títol V de la Llei de seguretat i qualitat industrial.
+Les infraccions en matèria del lliurament dels productes subministrats, la quantitat, la qualitat i la naturalesa, i les sancions que es poden imposar es regulen pel que disposa el capítol sisè de la Llei per la qual es regulen els drets del consumidor i la seva protecció, complementàriament pel que disposa el títol V de la Llei de seguretat i qualitat industrial.
+Disposicions transitòries

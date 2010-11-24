@@ -1,0 +1,23 @@
+## Capítol desè. Projecte, execució, inscripció, revisions, proves i inspeccions periòdiques
+# Article 41
+Projecte i execució de les instal·lacions
+1. Les instal·lacions previstes en aquest Reglament s’han d’executar d’acord amb un projecte previ elaborat per un tècnic autoritzat i competent en els casos següents:
+a) Les instal·lacions destinades a emmagatzemar productes de la classe B de capacitat igual o superior a 100 litres.
+b) Les instal·lacions destinades a emmagatzemar productes de la classe C i D de capacitat superior a 2.000 litres.
+c) Les instal·lacions incloses a l’article 27.1.c) d’aquest Reglament, sigui quina sigui la capacitat que tinguin.
+Les instal·lacions no incloses als apartats anteriors no necessiten cap projecte tècnic, sense perjudici de l’obligació de complir les disposicions reglamentàries que els puguin ser d’aplicació, així com efectuar la declaració. Quan és necessària la presentació del projecte no es pot procedir a fer la instal·lació si no es disposa de l’autorització corresponent.
+En qualsevol cas, en la redacció del projecte s’han de tenir en compte les mesures necessàries per aconseguir una protecció adequada del sòl i de les agües subterrànies.
+El projecte ha de preveure, com a mínim, la documentació següent:
+a) Memòria descriptiva i càlculs
+b) Plànols
+c) Mesuraments
+d) Plec de condicions
+e) Pla d’execució de les obres
+2. Les obres d’execució de les instal·lacions previstes en aquest Reglament s’han d’efectuar per empreses autoritzades degudament per a la realització d’aquesta activitat, i que ha de constar així al Registre de Comerç i Indústria.
+Ensems, aquestes empreses han de tenir personal competent i posseïdor del carnet d’instal·lador per efectuar aquestes instal·lacions, lliurat pel departament competent del Govern.
+Excepcionalment, i a demanda raonada dels titulars de les empreses subministradores i de les estacions de servei, el ministeri competent pot autoritzar l’execució d’instal·lacions especialitzades per dur a terme instal·lacions de càrrega, d’emmagatzematge, de descàrrega, de transvasament i de subministrament en centres logístics d’hidrocarburs o en estacions de servei, per part d’empreses foranes del sector petroquímic, sense perjudici que aquestes empreses compleixin les disposicions legals que els siguin d’aplicació.
+3. Les empreses o els establiments que no disposen de l’autorització anteriorment esmentada i que per la seva magnitud o les seves característiques disposen d’un servei de manteniment propi, constituït per empleats de l’empresa, poden dur a terme les modificacions de les instal·lacions, a condició que presentin el projecte quan sigui necessari, i sempre que el personal del servei de manteniment tingui el carnet d’instal·lador. Quan, pel tipus d’instal·lació, sigui preceptiva la redacció d’un projecte, l’execució de les obres s’ha d’efectuar sota la direcció facultativa d’un tècnic autoritzat i competent.
+4. Resta totalment prohibit dur a terme qualsevol instal·lació nova o l’ampliació, la reforma, el manteniment o la conservació de les instal·lacions existents previstes en aquest Reglament, a compte de tercers, per empreses que no disposen de l’autorització del Govern per efectuar aquests treballs com a activitat comercial.
+5. La instal·lació s’ha d’efectuar seguint les indicacions d’aquest Reglament, del projecte autoritzat, i de les directrius del director d’obra, i s’han d’observar en tot cas les regles habituals de l’art. Només pot efectuar modificacions del projecte el tècnic autoritzat i competent responsable de la direcció de l’obra, que ho ha de reflectir al llibre d’obra, que ha d’estar a disposició de les autoritats i els òrgans administratius o jurisdiccionals competents.
+6. El certificat o els certificats finals d’obra, segons correspongui, han d’anar acompanyats, si escau, d’un annex on han de constar les modificacions esmentades. En tot cas, el tècnic-director d’obra n’és el responsable. Si durant l’execució d’una instal·lació es canvia d’empresa instal·ladora o de tècnic-director d’obra, l’últim a intervenir ha de signar i lliurar els certificats corresponents i es fa responsable del conjunt de la instal·lació. Queda, per tant, facultat per efectuar les rectificacions que estimi convenients en les condicions previstes en aquest Reglament. Quan el projecte no és necessari, l’empresa instal·ladora assumeix les funcions i les responsabilitats que corresponen al director d’obra.
+7. Les empreses i els establiments que disposen de personal autoritzat, que fan les seves pròpies instal·lacions, assumeixen les responsabilitats corresponents als titulars i a les empreses instal·ladores autoritzades.

@@ -1,0 +1,7 @@
+# Article 34
+Protecció ambiental del sòl en instal·lacions soterrades
+Les instal·lacions que subministren a vehicles que no són propietat del titular de la instal·lació o en els quals es produeix un canvi de depositari del producte disposaran de xarxes d’evacuació que permetin, si escau, el tractament de les aigües contaminades per hidrocarburs, sigui per vessaments accidentals o per neteja del ferm. Aquestes instal·lacions han de complir el que es disposa a la normativa vigent en matèria de protecció de les aigües i de tractament de les aigües residuals, així com les prescripcions tècniques que les desenvolupen.
+L’entrada dels líquids a la xarxa de drenatge s’ha d’efectuar mitjançant tubs amb sifó, per evitar la sortida de gasos.
+Les conduccions en què es pugui generar contaminació per hidrocarburs s’han de construir de manera que s’impedeixi la sortida o l’acumulació de gasos i han de ser inalterables, resistents i impermeables als hidrocarburs. Les xarxes de canonades seran estanques.
+Les connexions d’ompliment dels dipòsits d’emmagatzematge d’hidrocarburs s’han d’instal·lar dintre d’armaris estancs, a fi de contenir els petits vessaments que es puguin produir, que hauran de disposar d’un sistema de recollida.
+Tots els dipòsits han de disposar d’un dispositiu de seguretat que interrompi automàticament l’ompliment quan s’aconsegueixi el nivell màxim d’ompliment. Aquest dispositiu ha de complir la norma EN13616 en la versió en vigor en la data de la posada en servei de la instal·lació.
