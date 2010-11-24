@@ -1,0 +1,5 @@
+## Capítol onzè. Obligacions, responsabilitats, infraccions i sancions
+# Article 54
+Obligacions de les empreses subministradores
+1. Si l’empresa subministradora constata l’existència de defectes que puguin posar en perill la seguretat de les persones o dels béns o afectar el medi ambient han de posar-ho en coneixement del titular de la instal·lació, i poden emprar el mitjà vàlid en dret que considerin més adient, sempre que quedi constància de l’avís. Quan el defecte observat sigui d’una magnitud que faci preveure que pot suposar un perill immediat, l’empresa subministradora resta obligada a posar-ho en coneixement de forma immediata al departament competent als efectes escaients.
+2. L’empresa subministradora resta obligada a col·laborar amb el departament competent en matèria de seguretat industrial quan aquest departament requereixi els serveis per a la identificació d’una instal·lació i per facilitar la relació de les quantitats de producte que se li han subministrat en un determinat període de temps, d’acord amb el procediment d’actuació que s’estableixi.

@@ -1,0 +1,11 @@
+# Article 6
+Canonades i accessoris
+Les canonades per conduir hidrocarburs poden ser d’acer, de carboni, de coure, de plàstic o d’un altre material adequat al producte de què es tracti, sempre que es compleixin les normes EN 14125, UNE19011, UNE 19040, UNE 19041, UNE 19045 i UNE 19046 que els sigui d’aplicació en cada cas. Tanmateix, es poden aplicar normes equivalents d’acord amb la disposició addicional de la Llei de seguretat i de qualitat industrial.
+Es poden utilitzar canonades de materials sobre els quals no hi hagi cap normativa aplicable sempre que disposin d’un certificat lliurat per un laboratori oficial acreditat andorrà o d’un país de la Unió Europea, en què es certifiqui els compliment dels requisits següents:
+a) Resistència química interna i externa als productes petrolífers
+b) Permeabilitat nul·la als vapors dels productes petrolífers
+c) Resistència mecànica adequada a la pressió de prova
+Per a la canonada de coure, el gruix mínim de la paret serà d’1 mm. Les unions dels tubs entre ells i amb els accessoris es fa tenint en compte els materials en contacte i de manera que el sistema utilitzat n’asseguri la resistència i l’estanquitat, sense que es pugui veure afectada pels diversos líquids o vapors que previsiblement han de conduir. No s’accepten les unions roscades o amb brides llevat en les unions amb equips o que no es puguin inspeccionar visualment de manera permanent.
+Les conduccions han de tenir el nombre mínim d’unions en el seu recorregut, i han de ser, sempre que es pugui, fixes. Les unions desmuntables han de ser accessibles permanentment.
+En les canonades d’acer, els canvis de direcció s’han de dur a terme preferentment mitjançant el corbat en fred del tub, d’acord amb les normes UNE 37505 o UNE 19051, segons sigui o no sigui galvanitzat, o segons altres normes equivalents. Si el radi de curvatura és inferior al mínim establert en les normes, s’han d’utilitzar colzes d’acer per soldar o bé colzes i corbes de foneria mal·leable del tipus definit a la norma EN 10242.
+Quan els tubs s’empalmin a les connexions de la boca, l’accés de la boca d’home ha de quedar alliberat. El diàmetre de les canonades i dels seus accessoris s’ha de calcular en funció del cabal, de la longitud de la canonada i de la viscositat del líquid a la temperatura mínima a què el líquid pugui estar.

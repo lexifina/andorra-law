@@ -1,0 +1,2 @@
+# Disposició transitòria quarta.
+Les empreses instal·ladores reparadores i els organismes de control autoritzats per a la realització d’instal·lacions de calefacció o instal·lacions de fluids per a estacions de servei que vulguin exercir les activitats incloses en aquest Reglament han de justificar que disposen dels recursos i els mitjans previstos al capítol desè d’aquest Reglament en un termini de 3 mesos a comptar de la data d’entrada en vigor d’aquest Reglament, llevat del que es disposa en la disposició transitòria cinquena.

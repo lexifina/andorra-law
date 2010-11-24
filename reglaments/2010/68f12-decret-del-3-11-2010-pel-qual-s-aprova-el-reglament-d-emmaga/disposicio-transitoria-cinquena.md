@@ -1,0 +1,2 @@
+# Disposició transitòria cinquena.
+Les empreses instal·ladores reparadores autoritzades a la data d’entrada en vigor d’aquest Reglament per a la realització d’instal·lacions de calefacció o instal·lacions de fluids per a estacions de servei han de disposar de personal amb el carnet d’instal·lador d’instal·lacions petrolíferes previst a l’article 50.1 en un termini de 2 anys a comptar de la data d’entrada en vigor d’aquest Reglament.

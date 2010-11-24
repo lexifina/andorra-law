@@ -1,0 +1,5 @@
+# Article 28
+Instal·lacions de superfície interiors
+1. Les circulacions a l’interior de les instal·lacions de subministrament es dissenyaran de manera que s’assegurin que les maniobres d’aproximació, posicionament i sortida dels vehicles cisterna s’efectuen sense maniobres especials i amb una màxima atenció a la maniobra d’escapament en cas d’emergència.
+2. La capacitat total d’emmagatzematge dintre d’edificacions es limita a 50 m3. Els emmagatzematges de capacitat superior a 2.000 litres han d’estar situats en un recinte dedicat exclusivament a aquest fi. Les portes i les finestres s’han d’obrir cap a l’exterior, i l’accés ha d’estar restringit i senyalitzat degudament. Aquest recinte pot ser simplement una cubeta si està situat en una nau o en un edifici destinat exclusivament a activitats industrials. El recinte, si existeix, ha de disposar d’una ventilació natural o forçada a un lloc segur.
+3. A la cara exterior de la porta d’accés s’hi col·locarà un avís amb lletres fàcilment visibles amb el text següent: “Atenció. Dipòsit de combustible. Prohibit fumar, encendre foc, fer flames o produir guspires”.

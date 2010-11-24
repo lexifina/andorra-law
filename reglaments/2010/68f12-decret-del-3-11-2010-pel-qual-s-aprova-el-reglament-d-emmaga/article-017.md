@@ -1,0 +1,9 @@
+# Article 17
+Canonades i accessoris
+Les canonades d’aquest tipus d’instal·lacions compliran el que indica el capítol segon d’aquest Reglament, llevat de les especificacions que es determinen en aquest article.
+Les unions dels diversos trams de canonades de coure s’efectuaran mitjançant una soldadura forta, una temperatura de fusió superior a 800 ºC, i a testa. Les unions roscades es limiten a les connexions entre la canonada i els accessoris o entre els accessoris. Totes les unions roscades han de ser accessibles de manera permanent. Les derivacions dels diversos ramals de coure es faran mitjançant T soldada.
+També es permet, en instal·lacions vistes i en les reparacions i les adaptacions de canonades enterrades que han tingut subministrament, la unió per comprensió mitjançant un bicon o una junta tòrica, sempre que sigui apta per al producte que ha de transportar.
+Les unions dels diversos trams de la canonada d’acer es faran amb soldadura a testa, amb oxiacetilè o elèctrica.
+Les claus han de ser estanques, interiorment i exteriorment, i han de resistir una prova hidràulica igual a tres vegades la pressió màxima de treball, amb un mínim de 600 kPa (6 kg/cm2). Quan a la xarxa es puguin presentar pressions iguals o superior, les claus han de portar gravades la pressió màxima a què poden ser sotmeses.
+A més de les claus de pas de tall ràpid anteriorment citades, cal disposar, davant i després dels filtres, de comptadors, purgadors i de qualsevol altre accessori que s’instal·li per poder facilitar-ne la manipulació, sense que això afecti tota la xarxa. Es col·locaran filtres davant de cada comptador, que es poden substituir a criteri del projectista per altres que estiguin situats estratègicament a la canonada de subministrament.
+Per a canonades d’acer forjat o fos s’admeten accessoris roscats, fins a un diàmetre de 100 mm. Per a diàmetres superiors, les unions cal fer-les mitjançant brides.
