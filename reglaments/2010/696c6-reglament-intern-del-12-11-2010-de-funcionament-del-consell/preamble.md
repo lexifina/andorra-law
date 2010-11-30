@@ -1,0 +1,5 @@
+Reglament
+Exposició de motius
+La Llei 9/2007, del 17 de maig, del cens, en compliment del mandat contingut a l’article 4 de la Llei qualificada de delimitació de competències dels comuns de data 4 de novembre de 1993, configura el cens nacional de població del Principat d’Andorra com un sistema integrat de tots els censos parroquials, de forma que el cens continua sent una responsabilitat parroquial i segueix sent gestionat pels comuns corresponents, però al mateix temps aquesta gestió es fa segons unes normes generals comunes.
+Per a canalitzar la coordinació en aquesta matèria entre l’Administració General i les administracions comunals, la Llei 9/2007, del 17 de maig, del cens, crea el Consell del Cens que, de conformitat amb el que disposa l’article 22 d’aquest text legal, ha aprovat el seu reglament intern de funcionament.
+Mitjançant aquest reglament es regulen la durada del Consell del Cens, la seva composició, les seves competències, la seva organització interna, el règim econòmic pel que s’ha de regir i el procediment d’emissió d’informes que s’ha de seguir.
