@@ -1,0 +1,8 @@
+# Article 1
+Termini per a notificació
+Les comunicacions que rebi l’Institut Nacional Andorrà de Finances (INAF) d’autoritats supervisores d’altres països en virtut de l’establert en la lletra b) de l’apartat 5 de l’article 45 de la Llei 14/2010, de règim jurídic de les entitats bancàries i de règim administratiu bàsic de les entitats operatives del sistema financer, perquè atorgui el seu consentiment per utilitzar les dades nominatives o desagregades obtingudes en el curs d’una supervisió per a altres finalitats que les derivades de la mateixa, han de ser notificades a l’entitat objecte de la supervisió i a la persona o persones interessades en el termini màxim de 13 dies hàbils comptats a partir del següent de la recepció de la comunicació. La notificació comporta l’accés a les actuacions i atorga un altre termini de 13 dies hàbils per al·legar allò que estimin convenient i aportar els documents i justificacions que considerin necessaris.
+Article 2
+Comunitat de recurrents
+1. La comunitat de recurrents a què es refereix la lletra c) de l’apartat 5 de l’article 45 de la Llei 14/2010, es té per formal i degudament constituïda des de la data en la qual la corresponent entitat emeti el certificat que s’esmenta en l’esmentada lletra c) de l’apartat 5è.
+2. Només poden figurar en la comunitat els titulars d’operacions actives i passives afectades per la supervisió que així ho manifestin per escrit a l’entitat amb anterioritat a l’expedició del certificat al qual es refereix l’apartat anterior, dins el termini dels 13 dies hàbils establert a l’Article 1.
+3. La comunitat es regeix pel disposat en les normes de dret privat i processal que resultin aplicables.
