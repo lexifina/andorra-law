@@ -1,0 +1,6 @@
+# Article 5
+Execució del projecte tècnic
+1. Els treballs d’execució de les infraestructures de telecomunicacions s’han de realitzar de conformitat amb el o els projectes tècnics corresponents i seguint les indicacions i requeriments del representant de l’STA.
+2. Tant els equips inclosos en cada projecte tècnic de la instal·lació, com els materials emprats en la seva execució, hauran de ser conformes amb el present reglament, amb els seus annexos i amb la resta de normes que els siguin d’aplicació.
+3. Finalitzats els treballs, el representant de l’STA els inspeccionarà en presència de l’interessat o del representant de l’empresa constructora, aixecant-ne acta de l’estat dels mateixos i de la seva adequació o no al o als projectes tècnics, que també signarà l’interessat o el representant de l’empresa constructora, segons model adjuntat com annex V. Si els treballs s’executen conforme la legalitat vigent i d’acord amb el o els projectes tècnics, l’STA lliurarà el certificat de conformitat que s’incorpora com annex VI.
+4. Per a la realització de treballs de modificació d’una instal·lació ja operativa, és igualment preceptiva l’obtenció del o dels corresponents projectes tècnics i seguir el procediment d’execució establert en el present article.

@@ -1,0 +1,7 @@
+# Article 4
+Projectes tècnics
+1. Amb l’objecte de garantir que les infraestructures de telecomunicacions compleixin les normes tècniques previstes, les persones físiques o jurídiques privades que les vulguin instal·lar o modificar, hauran de disposar del corresponent o corresponents projectes tècnics, aprovats per l’STA. Així, en funció dels treballs a executar, serà preceptiva la realització un o varis projectes tècnics, que se subjectaran la norma que en cada cas sigui d’aplicació.
+2. Per obtenir cada projecte, els interessats hauran de complimentar el formulari, adjunt com annex IV, que l’STA posa a la seva disposició tant a internet com a qualsevol de les seves agències comercials.
+3. En cada projecte que es lliuri a l’interessat, identificat amb un número de referència, es detallaran tots els elements que composen la instal·lació, la seva ubicació i dimensions, indicant-se així mateix els serveis tècnics de l’STA que controlaran l’execució dels treballs.
+4. Dos exemplars de cada projecte tècnic es lliuraran a l’interessat, i un altre exemplar restarà a l’STA als efectes d’inspecció de la instal·lació.
+5. Qualsevol modificació d’un projecte inicial que l’interessat desitgi efectuar, s’haurà de comunicar a l’STA a fi d’estudiar la seva viabilitat. Si les modificacions sol·licitades representen costos per a l’STA, els mateixos, previ pressupost, han de ser assumits per la persona interessada.
