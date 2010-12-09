@@ -1,0 +1,5 @@
+# Article 17.-
+L’estacionament de vehicles amb targeta especial d’aparcament per a persones amb mobilitat reduïda queda sotmès a les normes següents:
+1. Els residents a la Parròquia de La Massana, titulars d’una targeta especial d’aparcament expedida pel Ministeri o organisme competent en aquesta matèria podran estacionar el seu vehicle en els aparcaments que els són reservats. L’aparcament s’establirà en un lloc proper al domicili de l’usuari o al seu lloc de treball i es trobarà degudament individualitzat.
+2. Tanmateix, qualsevol titular de la targeta especial d’aparcament pot estacionar el seu vehicle en aquelles zones d’aparcament reservades per a vehicles conduïts per persones amb mobilitat reduïda.
+3. Finalment, qualsevol titular de la targeta especial d’aparcament pot estacionar el seu vehicle, sense cap limitació de temps i sense disposar del comprovant, en les zones d’aparcament lliure o d’aparcament amb horari limitat. La tarja ha d’exhibir-se en la part frontal del parabrisa.

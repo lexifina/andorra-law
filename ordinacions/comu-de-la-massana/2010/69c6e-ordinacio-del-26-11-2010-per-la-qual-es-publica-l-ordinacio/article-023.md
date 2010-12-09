@@ -1,0 +1,4 @@
+# Article 23.-
+Quan el sol·licitant sigui una persona, física o jurídica, altra que el propietari o comunitat de propietaris del local o immoble, serà necessària l’autorització d’aquests.
+El termini de vigència de la llicència serà d’un any. Aquest termini quedarà automàticament renovat per un nou termini d’un any, i així successivament, si el beneficiari no sol·licita l’anul·lació de la llicència amb una antelació no inferior a quinze dies respecte a la data de finalització d’aquesta.
+En qualsevol moment, el Comú pot revocar la llicència per raons d’interès públic i amb resolució motivada. En aquest cas, el titular ha de suprimir el gual, retornant-lo al Comú, i reposar la vorera al seu estat original. Aquesta revocació genera dret a obtenir el retorn d’aquella part de l’import abonat que resti fins a la finalització de període de vigència.
