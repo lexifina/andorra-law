@@ -1,0 +1,6 @@
+## TÍTOL VI.- Infraccions i sancions.
+## CAPÍTOL 1.- Disposicions generals.
+# Article 33.-
+1. Sense perjudici del que disposa el Codi de la Circulació, la competència per sancionar les infraccions a les disposicions en matèria de circulació per la via pública a la Parròquia de La Massana correspon a la Junta de Govern del Comú.
+2. Els tipus d’infraccions i sancions són les que estableixen el Codi de la Circulació i les que concreta la present Ordinació.
+3. A més a més de la imposició de la sanció corresponent, la Junta de Govern pot adoptar les mesures escaients per a la restauració de la realitat física alterada i de l’ordre jurídic infringit, amb l’execució subsidiària a càrrec de la persona sancionada i l’exacció de les taxes o preus públics meritats.
