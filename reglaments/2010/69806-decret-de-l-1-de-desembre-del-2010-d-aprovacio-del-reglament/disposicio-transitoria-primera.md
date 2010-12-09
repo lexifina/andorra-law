@@ -1,0 +1,2 @@
+# Disposició transitòria primera
+Donat que els treballadors encarregats d’efectuar la coordinació de les diverses activitats que es desenvolupin a l’obra, així com els tècnics competents encarregats de redactar els projectes de seguretat i salut, formarien part de l’organització preventiva de l’empresa, i d’acord amb l’entrada en vigor dels articles 13 i 14 de la Llei 34/2008, de 18 de desembre, de la seguretat i la salut en el treball, les empreses disposen d’un termini de temps fins a l’abril del 2013 per tal que puguin formar-los amb el nivell exigit en aquest Reglament.

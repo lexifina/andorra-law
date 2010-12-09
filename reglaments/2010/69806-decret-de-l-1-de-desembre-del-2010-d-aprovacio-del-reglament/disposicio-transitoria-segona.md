@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+D’acord amb l’article 28 de la Llei 34/2008, de 18 de desembre, de la seguretat i la salut en el treball, les empreses disposen fins a l’abril del 2011 per formar als vigilants de seguretat i salut, treballadors que han de tenir una formació suficient i adequada en matèria de seguretat i salut, d’acord amb les funcions i responsabilitats que li determina aquest Reglament.

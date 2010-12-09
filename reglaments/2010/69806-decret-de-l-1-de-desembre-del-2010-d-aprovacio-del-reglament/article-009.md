@@ -1,0 +1,15 @@
+# Article 9
+El vigilant de seguretat i salut
+1. Sense prejudici de les responsabilitats que, en matèria de seguretat i salut, corresponen al promotor, a la direcció facultativa, al contractista i al subcontractista, d’acord amb els articles precedents, el contractista ha de nomenar un vigilant de seguretat i salut.
+2. En cas que el promotor contracti directament diverses empreses, cadascuna haurà de nomenar un vigilant de seguretat. La coordinació d’aquests vigilants és responsabilitat del promotor, si està facultat per fer-ho, o del tècnic competent a qui delegui aquesta funció.
+3. El vigilant de seguretat i salut ha de tenir experiència contrastada en el sector de la construcció, i disposar, com a mínim, del nivell bàsic de formació regulat per la legislació vigent de seguretat i salut en el treball.
+4. El vigilant de seguretat i salut ha de treballar permanentment en l’obra en qüestió. En cas d’obres menors haurà de ser-hi almenys durant les activitats o processos perillosos o amb riscos especials.
+5. El vigilant de seguretat i salut ha de vetllar per l’estricte compliment del projecte de seguretat i salut per part de tots els treballadors, de totes les mesures de seguretat necessàries, així com de l’execució de totes les indicacions que pugui rebre del promotor, de la direcció facultativa, dels tècnics de seguretat de la seva empresa o del serveis de prevenció i dels serveis tècnics del Govern.
+6. En les obres on, per la seva natura, no sigui necessària la intervenció d’una direcció facultativa, el vigilant de seguretat i salut ha d’ordenar que es prenguin les mesures de prevenció i protecció adequades en cada cas i vetllar pel seu compliment per part de tots els treballadors.
+7. Les funcions del vigilant de seguretat i salut són les següents:
+a) Examinar les condicions relatives a l’ordre, la neteja, l’ambient, les instal·lacions, les màquines, les eines i els processos laborals, i fer que s’adoptin les mesures correctores que escaiguin.
+b) Comunicar als responsables de la seva empresa l’existència dels riscos que puguin afectar la seguretat i la salut dels treballadors amb l’objectiu que es posin en pràctica les mesures de prevenció o protecció oportunes.
+c) Vetllar perquè totes les mesures de seguretat i salut col·lectives es respectin escrupolosament i perquè els treballadors facin ús de tots els elements de protecció individual que l’empresa posa a la seva disposició.
+d) Vetllar per tal que a l’obra només hi accedeixin persones autoritzades.
+e) Supervisar de forma expressa i personal els riscos que es puguin veure agreujats o modificats, en el desenvolupament del procés o l’activitat, per la concurrència d’operacions que facin necessari el control dels mètodes de treball.
+Es controlaran especialment les activitats següents: riscos especialment greus de caiguda d’altura, risc de sepultada o enfonsada, activitats en què s’utilitzin màquines sense la declaració CE de conformitat perquè es van comercialitzar abans de les exigències de la declaració esmentada amb caràcter obligatori i treball en espais confinats.

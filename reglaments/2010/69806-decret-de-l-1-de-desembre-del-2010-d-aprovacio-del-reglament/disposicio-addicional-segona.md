@@ -1,0 +1,2 @@
+# Disposició addicional segona
+Els programes de formació del nivell bàsic i mitjà a que es fa referència en el Reglament, queden regulats al Decret pel qual s’aprova el Reglament regulador del contingut dels programes de formació per desenvolupar activitats preventives en matèria de seguretat i salut en el treball (BOPA núm. 10 del 24-2-2010) i al Decret del 21 de juliol del 2010 de modificació del Reglament regulador del contingut dels programes de formació per desenvolupar activitats preventives en matèria de seguretat i salut de treball (BOPA núm. 42 del 28-7-2010),
