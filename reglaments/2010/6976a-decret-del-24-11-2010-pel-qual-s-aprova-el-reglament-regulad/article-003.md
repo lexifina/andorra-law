@@ -1,0 +1,5 @@
+# Article 3
+Examen de la sol·licitud de reserva de matrícula
+1. L’encarregat del Registre de Vehicles examina la documentació i atorga la reserva de matrícula sol·licitada i en l’ordre de preferència que figura en la sol·licitud, sempre que el número sol·licitat no estigui reservat i la diferència entre el número sol·licitat i l’ordinari del dia de la presentació de la sol·licitud no sigui superior a 1.500 unitats. S’entén per número ordinari aquell amb el qual s’identifica la matrícula del vehicle i que correspon al primer número disponible atenent únicament a l’ordre seqüencial i cronològic del registre.
+2. Si, examinada la documentació, es constaten possibles mancances o defectes en la sol·licitud aportada, el registrador atorga 10 dies hàbils per resoldre-les i reserva, si és possible, la matrícula sol·licitada. Transcorregut aquest termini, sense que s’hagin corregit les mancances o els defectes, es denega la sol·licitud i el número reservat queda provisionalment disponible per als possibles interessats.
+2. L’atorgament de la reserva d’un dels números sol·licitats suposa l’exclusió dels altres dos.
