@@ -1,0 +1,8 @@
+# Article 15
+Cicle de gestió i avaluació de l’acompliment dels tècnics d’ensenyament: psicopedagogs i tècnics pedagògics i especialitzats.
+1. Abans del 20 de desembre del curs escolar 2010-2011, el gestor de l’acompliment convoca el col·laborador a l’entrevista d’establiment d’objectius per informar-lo dels objectius a assolir en el nou curs escolar i emplenar i signar el full de fixació d’objectius. Una vegada omplert i signat el full de fixació d’objectius, el gestor de l’acompliment el lliura al superior immediat.
+Posteriorment, el superior immediat valida de conformitat, si escau, el full de fixació d’objectius i el lliura al director del departament, que el valida, si escau, i el tramet a la Secretaria d’Estat de Funció Pública.
+2. Des del mes de maig fins al juliol del curs escolar 2010-2011 el gestor de l’acompliment efectua l’avaluació dels objectius i de les competències, i manté l’entrevista de retorn amb el col·laborador, i emplenen i signen la documentació del curs escolar 2010-2011.
+Per efectuar l’avaluació d’objectius i de competències del psicopedagog que intervé en un centre educatiu o en una àrea, el gestor té en consideració la documentació escrita que facilita el director del centre o el cap d’àrea on intervingui el psicopedagog.
+Per efectuar l’avaluació d’objectius i de competències del tècnic pedagògic de biblioteca s’aplicarà el mateix sistema i calendari que per a la resta de tècnics d’ensenyament del centre escolar.
+3. Posteriorment, el gestor de l’acompliment tramet la documentació al director de departament concernit, que la valida de conformitat, si escau, i la tramet a la Secretaria d’Estat de Funció Pública.
