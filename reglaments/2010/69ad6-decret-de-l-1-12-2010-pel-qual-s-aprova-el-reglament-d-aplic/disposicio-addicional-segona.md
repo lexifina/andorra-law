@@ -1,0 +1,2 @@
+# Disposició addicional segona
+Als directors de departament i als comandaments del cos especial d’ensenyament se’ls ha de fixar algun objectiu qualitatiu de millora professional relacionat amb els estils de comandament, amb desenvolupament organitzatiu o amb objectius transversals entre els departaments del ministeri encarregat de l’educació en projectes i programes comuns que augmentin el treball sinèrgic i la col·laboració interdepartamental, amb una ponderació del 15%.
