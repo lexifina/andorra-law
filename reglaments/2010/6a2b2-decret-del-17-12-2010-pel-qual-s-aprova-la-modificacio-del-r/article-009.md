@@ -1,0 +1,5 @@
+# Article 9
+Assistència a actes
+1. L’assistència a actes és la circumstància per la qual el personal ha d’assistir, fora de la seva jornada laboral ordinària, prèvia demanda al Departament de Gestió i Desenvolupament de Persones i amb autorització de la Junta de Govern, a actes relacionats estrictament amb les funcions del lloc de treball que ocupa.
+2. Les hores d’assistència a actes, tant dins com fora del Principat, es planificaran prioritàriament i amb antelació suficient mitjançant una reestructuració ocasional del temps de treball, sense superar en temps la jornada ordinària; de no ser això possible, es compensen i computen d’acord amb els articles 7 i 8, depenent del supòsit concret. Dins del còmput de les hores, es comptarà com a màxim una jornada laboral ordinària completa i per dia, així com la totalitat del temps emprat en els desplaçaments.
+3. S’entén per actes qualsevol activitat organitzada pel Comú o altra entitat en la què sigui convenient la participació del treballador.
