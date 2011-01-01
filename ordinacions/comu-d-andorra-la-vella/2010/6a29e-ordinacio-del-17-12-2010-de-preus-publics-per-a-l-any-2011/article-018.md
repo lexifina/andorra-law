@@ -1,0 +1,25 @@
+## Capítol II. Activitats per a infants i adults
+# Article 18
+Actitivats
+1. Els imports corresponents a aquest preu públic es determinen en funció del tipus d’activitat i es distribueix pels diferents centres o activitats que el generen: Servei a la Infància (Casal d’Infants el Llamp i Ludoteca de Santa Coloma), Servei a la Gent Gran (Projectes Gent Gran Activa i Casal Calones), i Servei d’Atenció a Domicili, Institut de Música, Escola d’Art, Aula de Teatre i Dansa, Departament d’Esports (Centre Esportiu dels Serradells, Estadi Comunal i Sala Polivalent) i l’Enllaç, espai d’informació i dinamització de joves.
+2. Els preus aplicables figuren a l’annex 10.
+3. El pagament de l’import per la prestació dels diferents serveis s’efectua com segueix:
+a) Servei a la Infància (Casal d’infants el Llamp i Ludoteca de Santa Coloma)
+Per al curs escolar del Casal d’infants el Llamp i la Lucoteca de Santa Coloma, es realitza a l’inici de cada mes segons opció escollida per la família (integrament o mensualment).
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi en el full d’inscripció.
+El pagament de les diferents quotes resultants per a les vacances escolars (Carnaval, Setmana Santa, Tots Sants i Nadal) s’abonen en efectiu o targeta en el moment de la inscripció.
+Per a les activitats d’estiu del Casal d’infants el Llamp i de la Ludoteca de Santa Coloma, es realitza a l’inici de cada mes.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi en el full d’inscripció.
+b) Servei a la Gent Gran (Projectes Gent Gran Activa i Casal Calones)
+Per a les activitats i els tallers de Projectes Gent Gran Activa, es realitza a l’inici de cada trimestre.
+El servei de menjador del Casal Calones i el Servei d’Àpats a domicili es paga per mes vençut a l’inici de cada mes.
+Per als pisos amb serveis per a gent gran autònoma de l’Edifici Calones, el pagament del lloguer per l’arrendatari s’efectua per mesos anticipats.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi en el full d’inscripció.
+c) Servei d’Atenció a Domicili
+Es realitza a l’inici de cada mes, per mes vençut, en els casos que el servei sigui mensual; i al moment del termini de la prestació del servei, en els altres supòsits.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi en el full d’inscripció.
+d) La matrícula de l’Institut de Música, de l’Aula de Teatre i Dansa i de l’Escola d’Art es realitza a l’inici del curs i per la prestació del servei en mensualitats.
+El pagament de l’import de les mensualitats es realitza per mensualitats anticipades, directament a les oficines del Comú d’Andorra la Vella o per càrrec domiciliat al compte que el beneficiari designi en una entitat bancària legalment autoritzada a Andorra.
+Cursos monogràfics: El pagament es realitza a l’inici de cada curs monogràfic, directament a les oficines del Comú d’Andorra la Vella o per càrrec domiciliat al compte que el beneficiari designi en una entitat bancària legalment autoritzada a Andorra.
+El pagament del material de l’Escola d’Art s’afegeix a la mensualitat del mes següent d’haver estat utilitzat i s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi en el full d’inscripció.
+e) Departament d’Esports: El pagament es realitzarà d’acord amb el que s’estableixi per a cada cas.
