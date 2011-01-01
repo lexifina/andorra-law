@@ -1,0 +1,4 @@
+# Article 64
+Període impositiu i meritament
+1. Aquest impost és anyal i es merita el primer dia de l’any natural.
+2. En cas que l’activitat s’iniciï després de l’1 de gener, l’impost es merita a la data d’inici de l’activitat. En aquest cas la quota tributària es calcula proporcionalment al nombre de trimestres naturals que restin per finalitzar l’any, inclòs el de l’inici de l’activitat.
