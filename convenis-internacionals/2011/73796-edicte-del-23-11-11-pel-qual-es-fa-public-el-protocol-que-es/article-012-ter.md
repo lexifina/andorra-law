@@ -1,0 +1,4 @@
+# Article 12 ter
+Adopció del cabal comunitari
+1. El Principat d’Andorra adopta les mesures duaneres de seguretat aplicades per la Unió. Per “mesures duaneres de seguretat” s’entén les disposicions relatives a la declaració de les mercaderies prèviament a la seva introducció en el territori duaner o a la seva sortida d’aquest territori duaner, als operadors econòmics autoritzats com també als controls duaners de seguretat i a la gestió dels riscos en matèria de seguretat, aplicables en virtut de la legislació duanera pertinent en vigor en tot moment en la Unió. La llista detallada de les disposicions concernides és determinada pel comitè mixt previst a l’article 17.
+2. No obstant la seva exclusió de la unió duanera entre el Principat d’Andorra i la Unió en virtut de l’article 2, les mesures duaneres de seguretat s’apliquen també als productes agrícoles dels capítols 1 al 24 del sistema harmonitzat.
