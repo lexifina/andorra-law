@@ -1,0 +1,1009 @@
+# Disposició final única
+Aquesta Ordinació entrarà en vigor el mateix dia de la seva publicació en el Butlletí Oficial del Principat d’Andorra.
+Casa Comuna de Sant Julià de Lòria el dia 23 de desembre del 2010
+P.O. del Comú
+La Secretaria General
+Marina Besolí Pubill
+Vist i Plau
+El Cònsol Major
+Josep Pintat Forné
+Comú de Sant Julià de Lòria
+Pressupost exercici 2011
+Concepte | Pressupost 2010 | Pressupost 2011 | Variació 11/10 | Pluriannual 2012 | Pluriannual 2013
+Impostos directes | 2.204.263 | 2.293.501 | 4,0% | |
+Impostos indirectes | 275.375 | 350.000 | 27,1% | |
+Taxes i altres ingressos | 4.871.313 | 4.319.166 | -11,3% | |
+Transferències corrents | 1.273.784 | 1.296.939 | 1,8% | |
+Ingressos patrimonials | 66.049 | 65.180 | -1,3% | |
+Transferències de capital | 4.184.412 | 4.275.754 | 2,2% | |
+Actius financers | | | | |
+Passius financers | | | | |
+Total ingressos | 12.875.196 | 12.600.540 | -2,1% | |
+Despeses de personal | 5.249.570 | 5.249.570 | 0,0% | |
+Consum de bens corrents i serveis | 3.525.889 | 3.436.680 | -2,5% | |
+Despeses financeres | 316.135 | 315.432 | -0,2% | |
+Transferències corrents | 508.166 | 404.962 | -20,3% | |
+Inversions reals | 2.360.282 | 2.291.903 | -2,9% | 498.000 | 608.000
+Transferències de capital | - | | | |
+Actius financers | 365.000 | | -100,0% | |
+Passius financers | 550.154 | 543.467 | -1,2% | |
+Total despeses | 12.875.196 | 12.242.014 | -4,9% | |
+Superàvit o dèficit | - | 358.526 | | 498.000 | 608.000
+Societat Públiques | |
+Despeses | |
+CAMPRABASSA, S.A.U. | 6.446.697 | 7.107.740
+SASECTUR, S.A.U. | 654.626 | 715.233
+ESCOLA BRESSOL, S.A.U. | 552.250 | 576.277
+Ingressos | |
+CAMPRABASSA, S.A.U. | 14.312.436 | 7.881.135
+SASECTUR, S.A.U. | 654.626 | 715.233
+ESCOLA BRESSOL, S.A.U. | 552.250 | 576.277
+Despeses Societats | 7.653.573 | 8.399.251
+Ingressos Societats | 15.519.312 | 9.172.646
+Resultat Societats | 7.865.739 | 773.395
+MEMÒRIA JUSITIFICATIVA
+El projecte de pressupost per a l’exercici econòmic del 2011, al igual que l’exercici anterior, està basat d’una banda en el que disposa la Llei de Finances Comunals de data 27 de juny del 2003, i en les modificacions introduïdes per la Llei 14/2007 de 20 de setembre. Per altra banda, també s’ha tingut en compte el que estableix la Llei qualificada de transferències als Comuns de 4 de novembre del 1993 i les seves posteriors modificacions, així com la resta de normes que integren l’ordement jurídic andorrà i que son de general aplicació.
+Com a criteri general s’ha de dir en primer lloc que el pressupost per a l’exercici econòmic del 2011 es caracteritza per ser un pressupost de contenció degut a la situació econòmica actual, i per a la confecció del mateix s’ha tingut en compte que els crèdits, tal i com s’indica en la ordinació reguladora del mateix, són l’expressió xifrada del compromís màxim que pot adquirir el Comú per a cada despesa pressupostada.
+S’ha confeccionat un pressupost amb superàvit pressupostari. Els crèdits pressupostaris es presenten distribuïts en una classificació econòmica dins les corresponents unitats orgàniques i una classificació funcional distribuïda per grups fins arribar a nivell de projecte. Pels ingressos es presenta la classificació econòmica d’acord amb els articles 66 i 67 de la Llei de les finances comunals del 27 de juny del 2003.
+PREVISIÓ D’INGRESSOS:
+Per la confecció dels ingressos, s’ha tingut en compte la seva evolució basada en l’execució pressupostària de l’exercici anterior i en l’actual conjuntura econòmica, amb un decrement d’un 2,1%. El volum total dels ingressos previstos per a l’exercici 2011 ascendeix a un total de 12.600.540 euros.
+La quota de Transferències corresponent a l’exercici econòmic del 2011 s’ha elaborat a partir de la previsió del pressupost de l’estat, que estableix un total estimat per a totes les administracions comunals de 40.864.476,51 euros. La quantitat pressupostada que correspon a aquest Comú puja 5.344.693 que es distribueix entre transferències corrents i transferències de capital.
+PREVISIÓ DE DESPESES CORRENTS:
+Respecte el pressupost de l’exercici anterior, les despeses corrents s’han reduït en un 2 per cent. El capítol de despeses de personal és mante en el mateix nivell de l’exercici anterior, el que en termes absoluts vol dir que la corporació destina 5.249.570 euros al igual que l’exercici passat.
+En quant el capítol de consum de béns corrents ha disminuït en un 2,5% respecte l’any anterior, el que representa un estalvi de 89.209 euros. Aquesta disminució ha afectat a tots els departaments del Comú amb l’objectiu de millorar la racionalització de la despesa en béns corrents i serveis.
+Les despeses financeres han experimentat una reducció d’un 0,2% com a conseqüència de l’evolució dels tipus d’interès.
+Per últim el capítol de transferències corrents s’ha rebaixat en un 20,3% respecte el pressupost de l’exercici anterior.
+PREVISIÓ DESPESES D’INVERSIÓ:
+Les despeses d’inversió pugen un total de 2.291.9003 euros el que representa una reducció respecte l’exercici anterior d’un 2,9%. La despesa d’inversió majoritàriament es concentra en l’ampliació del Cementiri de la Carretera de Fontaneda, en el cadastre, i en la construcció d’un parc infantil a Aixirivall. Per du a terme el cadastre s’han pressupostat plurianuals per l’exercici 2012 per un import de 498.000 euros, per a l’exercici 2013 per un import de 608.000 euros.
+ACTIUS FINANCERS I PASSIUS FINANCERS
+Dins els passius financers hi trobem 543.467 euros destinats al retorn del deute a llarg termini que el Comú té contractat amb les diferents entitats financeres del país.
+Casa Comuna de Sant Julià de Lòria el dia 23 de desembre del 2010
+Josep Pintat Forné
+El Cònsol Major
+PRESSUPOST EXERCICI 2011
+CLASSIFICACIÓ FUNCIONAL
+Funció | Funcional | Econòmic | Partida | Crèdit inicial
+00 | 0001 | 90000 | AMORTITZACIÓ DEUTE PÚBLIC | 543.467,00
+| | | Total Funció 00 | 543.467,00
+11 | 1111 | 10000 | DESPESES DE GRATIFICACIÓ | 339.277,12
+| | 10010 | PERSONAL DE RELACIÓ ESPECIAL | 72.663,81
+| | 10010 | PERSONAL DE RELACIÓ ESPECIAL | 111.535,88
+| | 16000 | QUOTES SEGURETAT SOCIAL DESPESES DE GRATIFICACIÓ | 49.195,18
+| | 16005 | QUOTES SEGURETAT SOCIAL RELACIÓ ESPECIAL | 16.172,70
+| | 16005 | QUOTES SEGURETAT SOCIAL RELACIÓ ESPECIAL | 10.536,25
+11 | 1112 | 46201 | CORPORACIONS | 25.000,00
+11 | 1113 | 22610 | ATENCIONS PROTOCOL·LÀRIES I DE REPRESENTACIÓ | 8.048,05
+| | 22610 | ATENCIONS PROTOCOL·LÀRIES I DE REPRESENTACIÓ | 11.811,00
+| | 22610 | ATENCIONS PROTOCOL·LÀRIES I DE REPRESENTACIÓ | 8.077,00
+| | | Total funció 11 | 652.316,99
+12 | 1211 | 11010 | SOU BASE PERSONAL FUNCIONARI | 235.602,53
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 94.409,83
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 744.431,68
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 145.174,95
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 111.880,67
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 76.117,60
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 513.796,94
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 106.818,41
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 170.024,57
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 101.762,64
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 51.351,77
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 51.667.40
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 111.368,70
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 138.685,65
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 66.337,86
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 340.235,85
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 45.884,82
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 144.989,69
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 231.664,88
+| | 11010 | SOU BASE PERSONAL FUNCIONARI | 178.976,58
+| | 11040 | COMPLEMENT SALARI PERSONAL FUNCIONARI | 78.844,19
+| | 13000 | SOU BASE AGENTS ADMINISTRACIÓ CARACTER EVENTUAL | 35.402,05
+| | 13000 | SOU BASE AGENTS ADMINISTRACIÓ CARACTER EVENTUAL | 58.058,00
+| | 13000 | SOU BASE AGENTS ADMINISTRACIÓ CARACTER EVENTUAL | 29.688,75
+| | 13000 | SOU BASE AGENTS ADMINISTRACIÓ CARACTER EVENTUAL | 16.031,93
+| | 13000 | SOU BASE AGENTS ADMINISTRACIÓ CARACTER EVENTUAL | 162.969,57
+| | 13010 | COMPLEMENT AGENTS ADMINISTRACIÓ EVENTUAL | 782,57
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 34.162,37
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 16.148,46
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 21.050,37
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 7.446,01
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 25.951,60
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 16.222,70
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 107.942,59
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 11.037,05
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 15.488,67
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 14.755,58
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 33.591,41
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 13.689,43
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 6.653,30
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 74.500,56
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 49.334,20
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 21.023,51
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 9.618,99
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 20.109,42
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 7.491,77
+| | 16010 | QUOTES SEGURETAT SOCIAL PERSONAL FUNCIONARI | 24.653,56
+| | 16050 | QUOTES SEGURETAT SOCIAL AGENTS ADMÓ. EVENTUAL | 8.418,41
+| | 16050 | QUOTES SEGURETAT SOCIAL AGENTS ADMÓ. EVENTUAL | 23.630,59
+| | 16050 | QUOTES SEGURETAT SOCIAL AGENTS ADMÓ. EVENTUAL | 5.133,30
+| | 16050 | QUOTES SEGURETAT SOCIAL AGENTS ADMÓ. EVENTUAL | 4.304,87
+| | 16050 | QUOTES SEGURETAT SOCIAL AGENTS ADMÓ. EVENTUAL | 2.324,63
+| | 16080 | QUOTES SEGURETAT SOCIAL COMPLEMENT SALARI FUNCIONA | 11.432,41
+| | 16085 | QUOTES SEGURETAT SOCIAL COMPLEMENT SALARI EVENTUAL | 113,46
+| | 16300 | FORMACIÓ I PERFECCIONAMENT DEL PERSONAL | 15.000,00
+| | 16310 | ALTRES PRESTACIONS AL PERSONAL, BENEFICIS SOCIALS | 6.000,00
+| | 23001 | REEMBORSAMENT DE DIETES I DESPLAÇAMENTS | 300,00
+| | 23001 | REEMBORSAMENT DE DIETES I DESPLAÇAMENTS | 3.800,00
+| | 23001 | REEMBORSAMENT DE DIETES I DESPLACAMENTS | 1.600,00
+| | 23001 | REEMBORSAMENT DE DIETES I DESPLAÇAMENTS | 948,00
+| | 23001 | REEMBORSAMENT DE DIETES I DESPLAÇAMENTS | 1.000,00
+| | 23030 | REEEMBORSAMENT DE DIETES D’ALTRE PERSONAL | 750,00
+12 | 1212 | 21000 | REPARACIÓ I CONSERVACIÓ TERRENYS I BENS NATURALS | 39.336,00
+| | 21000 | REPARACIÓ I CONSERVACIÓ TERRENYS I BENS NUTURALS | 59.079,00
+| | 21000 | REPARACIÓ I CONSERVACIÓ TERRENYS I BENS NUTURALS | 7.500,00
+| | 21200 | REPARACIÓ I CONSERVACIÓ EDIFICIS I ALTRES CONSTRUC | 1.200,00
+| | 21200 | REPARACIÓ I CONSERVACIÓ EDIFICIS I ALTRES CONSTRUC | 6.000,00
+| | 21200 | REPARACIÓ I CONSERVACIÓ EDIFICIS I ALTRES CONSTRUC | 40.138,00
+| | 21200 | REPARACIÓ I CONSERVACIÓ EDIFICIS I ALTRES CONSTRUC | 2.500,00
+| | 21200 | REPARACIÓ I CONSERVACIÓ EDIFICIS I ALTRES CONSTRUC | 1.569,00
+| | 21200 | REPARACIÓ I CONSERVACIÓ EDIFICIS I ALTRES CONSTRUC | 1.150,00
+| | 21240 | REPARACIÓ I CONSERVACIÓ EDIFICIS I ALTRES CONSTRUC | 20.917,00
+| | 21240 | REPARACIÓ I CONSERVACIÓ EDIFICIS I ALTRES CONSTRUC | 19.244,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 12.175,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 21.798,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 738,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 82.269,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 684,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 48.000,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 279,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 1.474,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 8.479,00
+| | 21300 | REPAR. I CONSERV.,MAQUINÀRIA, INSTAL. I EQUIPAMENT | 912,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 7.000,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 680,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 945,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 1.000,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 300,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 333,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 1.004,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 2.531,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 3.200,00
+| | 21400 | REPARACIÓ I CONSERVACIÓ MATERIAL DE TRANSPORT | 22.000,00
+| | 21600 | REPARACIÓ I CONSERVACIÓ D’EQUIPAMENTS INFORMÀTICS | 4.300,00
+| | 21900 | REPARACIÓ I CONSERVACIÓ D’ALTRE IMMOBILITZAT | 1.416,00
+| | 21900 | REPARACIÓ I CONSERVACIÓ D’ALTRE IMMOBILITZAT | 2.375,00
+| | 21900 | REPARACIÓ I CONSERVACIÓ D’ALTRE IMMOBILITZAT | 475,00
+| | 21900 | REPARACIÓ I CONSERVACIÓ D’ALTRE IMMOBILITZAT | 13.300,00
+| | 22000 | MATERIAL D’OFICINA ORDINARI | 39.150,00
+| | 22001 | IMPRESSOS I DOCUMENTS | 9.900,00
+| | 22020 | PREMSA I REVISTES | 5.830,00
+| | 22040 | CONSUMIBLES INFORMÀTICA | 945,00
+| | 22100 | ENERGIA ELÈCTRICA | 231.681,00
+| | 22120 | CARBURANTS PER A LOCOMOCIÓ | 55.959,00
+| | 22130 | CARBURANT PER A LA CALEFACCIÓ | 59.145,00
+| | 22140 | VESTUARI | 1.000,00
+| | 22140 | VESTUARI | 1.000,00
+| | 22140 | VESTUARI | 9.000,00
+| | 22140 | VESTUARI | 2.028,00
+| | 22140 | VESTUARI | 1.000,00
+| | 22140 | VESTUARI | 900,00
+| | 22140 | VESTUARI | 600,00
+| | 22140 | VESTUARI | 4.200,00
+| | 22140 | VESTUARI | 465,00
+| | 22140 | VESTUARI | 1.330,00
+| | 22160 | PRODUCTES FARMACÈUTICS I SANITARIS | 600,00
+| | 22170 | PRIMERES MATÈRIES FUNCIONAMENT I SERVEIS | 15.000,00
+| | 22170 | PRIMERES MATÈRIES FUNCIONAMENT I SERVEIS | 16.200,00
+| | 22180 | PRODUCTES DE NETEJA | 1.150,00
+| | 22180 | PRODUCTES DE NETEJA | 8.122,00
+| | 22190 | ALTRES SUBMINISTRAMENTS | 3.500,00
+| | 22190 | ALTRES SUBMINISTRAMENTS | 3.500,00
+| | 22190 | ALTRES SUBMINISTRAMENTS | 5.686,00
+| | 22190 | ALTRES SUBMINISTRAMENTS | 10.247,00
+| | 22190 | ALTRES SUBMINISTRAMENTS | 4.045,00
+| | 22190 | ALTRES SUBMINISTRAMENTS | 4.765,00
+| | 22190 | ALTRES SUBMINISTRAMENTS | 1.425,00
+12 | 1213 | 20200 | LLOGUER D’EDIFICIS I ALTRES CONSTRUCCIONS | 1.097,00
+| | 22200 | SERVEIS TELEFÒNICS | 65.396,00
+| | 22210 | SERVEIS POSTALS I TELEGRÀFICS | 3.600,00
+| | 22400 | PRIMES D’ASSEGURANCES | 84.201,00
+| | 22501 | TRIBUTS ESTATALS | 7.200,00
+| | 22660 | REUNIONS, CONFERENCIES I CURSETS | 2.600,00
+| | 22670 | PUBLICITAT I PROPAGANDA | 44.566,00
+| | 22670 | PUBLICITAT I PROPAGANDA | 5.600,00
+| | 22671 | PUBLICITAT I PROPAGANDA CULTURA | 22.826,00
+| | 22672 | PUBLICITAT I PROPAGANDA FESTA MAJOR | 4.385,00
+| | 22673 | PUBLICITAT I PROPAGANDA TRAPA | 10.025,00
+| | 22674 | PUBLICITAT I PROPAGANDA SOCIALS | 9.940,00
+| | 22675 | PUBLICITAT I PROPAGANDA TURISME | 9.110,00
+| | 22676 | PUBLICITAT I PROPAGANDA APLEC CANÒLICH | 5.613,00
+| | 22690 | ALTRES DESPESES | 7.365,00
+| | 22700 | TREBALL REALITZAT PER EMPRESES DE NETEJA I SANEJAM | 156.168,00
+| | 22760 | TREB. REALITZ.PER EMPR. ESTUDIS I TREBALLS TÈCNICS | 16.297,00
+| | 22760 | TREB. REALITZ.PER EMPR. ESTUDIS I TREBALLS TÈCNICS | 29.396,00
+| | 22790 | ALTRES TREBALLS | 30.666,00
+| | 60500 | MOBILIARI | 550,00
+| | 60500 | MOBILIARI | 1.300,00
+| | 60610 | EQUIPAMENTS PER A PROCESSOS D’INFORMACIÓ | 17.000,00
+| | 60890 | ALTRE IMMOBILITZAT MATERIAL | 11.040,00
+| | | Total funció 12 | 6.139.201,30
+21 | 2111 | 20000 | LLOGUER DE TERRENYS I BENS NATURALS | 115.170,00
+21 | 2112 | 20000 | LLOGUER DE TERRENYS I BENS NUTURALS | 45.755,00
+| | 22700 | TREBALL REALITZAT PER EMPRESES DE NETEJA I SANEJAM | 4.296,00
+| | 22750 | RECOLLIDA ESCOMBRARIES | 379.357,00
+| | 22751 | RECOLLIDA VIDRE | 58.028,00
+| | 22752 | RECOLLIDA SELECTIVA ENVASOS I CARTRÓ | 55.061,00
+| | 22753 | RECOLLIDA SELECTIVA PAPER CARTRÓ | 90.277,00
+| | 22754 | RECOLLIDA DEIXALLERIA I RESIDUS INDUSTRIALS | 15.000,00
+| | 22760 | TREB. REALITZ.PER EMPR. ESTUDIS I TREBALLS TÈCNICS | 33.220,00
+| | 22790 | ALTRES TREBALLS | 41.819,00
+| | 47290 | ALTRES EMPRESES | 3.048,00
+| | 60320 | INSTAL·LACIONS ELÈCTRIQUES | 12.000,00
+| | 60340 | ALTRES INSTAL·LACIONS | 108.431,00
+| | 60790 | ALTRES ACTUACIONS | 25.000,00
+| | 60820 | SENYALITZACIÓ | 2.500,00
+| | 61310 | REPOSICIÓ I MILLORA MATERIAL I EQUIPAMENTS | 900,00
+| | | Total funció 21 | 989.862,00
+31 | 3111 | 20200 | LLOGUER D’EDIFICIS I ALTRES CONSTRUCCIONS | 61.097,00
+| | 20900 | LLOGUER ALTRE IMMOBILITZAT MATERIAL | 300,00
+| | 22320 | COL·LECTIU PERSONES | 112.796,00
+| | 22611 | TAULA ENTITATS | 1.839,00
+| | 22684 | PROMOCIÓ SOCIAL | 26.112,00
+| | 22684 | PROMOCIÓ SOCIAL | 11.520,00
+| | 22790 | ALTRES TREBALLS | 1.407,00
+| | 48240 | INST. SENSE FINALITAT DE LUCRE, ASOC. COL.LAB. | 112.778,00
+| | 48241 | FONS DE COHESIÓ SOCIAL | 35.000,00
+31 | 3112 | 22684 | PROMOCIÓ SOCIAL | 17.705,00
+| | 22790 | ALTRES TREBALLS | 6.740,00
+| | | Total funció 31 | 387.294,00
+41 | 4111 | 22610 | ATENCIONS PROTOCOL·LÀRIES I DE REPRESENTACIÓ | 2.225,00
+| | 22610 | ATENCIONS PROTOCOL·LÀRIES I DE REPRESENTACIÓ | 1.425,00
+| | 22610 | ATENCIONS PROTOCOL·LÀRIES I DE REPRESENTACIÓ | 200,00
+| | 22680 | PROMOCIÓ CULTURAL | 23.325,00
+| | 22680 | PROMOCIÓ CULTURAL | 164.749,00
+| | 22730 | TREBALLS REALITZATS PER EMP. DE PROCESSAMENT DADES | 1.860,00
+| | 22730 | TREBALLS REALITZATS PER EMP. DE PROCESSAMENT DADES | 475,00
+| | 22731 | TREBALLS REALITZATS PER LA FESTA MAJOR | 168.340,00
+| | 22790 | ALTRES TREBALLS | 59.600,00
+| | 44000 | ENS PÚBLICS | 4.600,00
+| | 48240 | INST. SENSE FINALITAT DE LUCRE, ASOC. COL.LAB. | 94.848,00
+| | 60850 | INSTRUMENTS MUSICALS | 13.500,00
+| | | Total funció 41 | 535.147,00
+42 | 4211 | 22790 | ALTRES TREBALLS | 14.649,00
+| | 48240 | INST. SENSE FINALITAT DE LUCRE, ASOC. COL.LAB. | 83.859,00
+| | | Total funció 42 | 98.508,00
+51 | 5111 | 22760 | TREB. REALITZ.PER EMPR. ESTUDIS I TREBALLS TÈCNICS | 122.595,00
+| | 60260 | CONSTRUCCIONS D’ALTRES EDIFICIS | 758.318,00
+| | 60910 | ESTUDIS I PROJECTES D’INVERSIÓ | 6.000,00
+| | 60910 | ESTUDIS I PROJECTES D’INVERSIÓ | 130.000,00
+| | 61200 | CONSERVACIÓ I MILLORA D’EDIFICIS | 310.364,00
+| | 61701 | VIES PUBL.CAMINS, CRT. SECUNDARIES I ALTRES ESPAIS | 885.000,00
+| | | Total funció 51 | 2.212.277,00
+61 | 6111 | 31000 | INTERESSOS PRÈSTECS | 239.599,00
+| | 32000 | INTERESSOS DE LINEES DE CRÈDIT | 60.833,00
+| | 34910 | COMISSIONS SERVEIS BANCARIES | 15.000,00
+| | | Total funció 61 | 315.432,00
+62 | 6211 | 22701 | TREBALLS REALITZATS PER ALTRES EMPRESES | 126.040,00
+| | 22702 | FIRA MEDIEVAL | 53.000,00
+| | 22703 | FIRA DEL ROSER | 6.930,00
+| | 22704 | FIRA DE SANTA LLÚCIA | 8.575,00
+| | 22705 | FIRA VEHICLE OCASIÓ | 8.000,00
+| | 22706 | FIRA OUTLET | 25.757,00
+| | 22707 | FANTASIA PARK | 10.000,00
+| | 22708 | FESTA PATRONA CIRCULACIÓ | 3.575,00
+| | | Total funció 62 | 241.877,00
+71 | 7111 | 22760 | TREB. REALITZ.PER EMPR. ESTUDIS I TREBALLS TÈCNICS | 57.678,00
+| | 22760 | TREB. REALITZ.PER EMPR. ESTUDIS I TREBALLS TÈCNICS | 13.125,00
+| | 41100 | TRANSFERÈNCIES A ENTITATS PÚBLIQUES | 22.277,00
+| | 48240 | INST. SENSE FINALITAT DE LUCRE, ASOC. COL.LAB. | 23.552,00
+| | 61310 | REPOSICIÓ I MILLORA DE MATERIAL I EQUIPAMENTS | 7.000,00
+| | 61800 | BÉNS MOBLES D’INTERÈS HISTÒRIC, ARTÍSTIC O CULTURA | 3.000,00
+| | | Total funció 71 | 126.632,00
+| | | Total pressupost 2011 | 12.242.014,29
+DESPESES ORGÀNIC
+Concepte econòmic | Crèdit inicial | Concepte | Article | Capítol
+1 DESPESES PERSONAL | | | | 583.844,99
+10 DESPESES DE GRATIFICACIÓ | | | 411.940,93 |
+100 DESPESES DE GRATIFICACIÓ | | 411.940,93 | |
+10000 Despeses de gratificació | 339.277,12 | | |
+10010 Personal de relació especial | 72.663,81 | | |
+11 PERSONAL FUNCIONARI | | | 78.844,19 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 78.844,19 | |
+11040 Complement salari funcionari | 78.844,19 | | |
+13 PERSONAL EVENTUAL | | | 782,57 |
+130 REMUNERACIONS BÀSIQUES I ALTRES REM.PERS.EVENTUAL | | 782,57 | |
+13010 Remuner. bàsiques i altres agents adm. car. eventuals | 782,57 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 92.277,30 |
+160 QUOTES SEGURETAT SOCIAL | | 71.277,30 | |
+16000 Quotes seguretat social despeses de gratificació | 49.195,18 | | |
+16005 Quotes seguretat social personal relació especial | 10.536,25 | | |
+16080 Quotes seguretat social complement salari funciona | 11.432,41 | | |
+16085 Quotes seguretat social comp ag. adminis.eventual | 113,46 | | |
+163 DESPESES SOCIALS DEL PERSONAL | | 21.000,00 | |
+16300 Formació i perfeccionament del personal | 15.000,00 | | |
+16310 Altres prestacions al personal, beneficis socials | 6.000,00 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 101.595,00
+20 LLOGUERS | | | 1.097,00 |
+202 EDIFICIS I ALTRES CONSTRUCCIONS | | 1.097,00 | |
+20200 Lloguer d’edificis i altres construccions | 1.097,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 100.498,00 |
+224 ASSEGURANCES | | 84.201,00 | |
+22400 Primes d’assegurances | 84.201,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 16.297,00 | |
+22760 Treballs realitzats per empreses. Estudis i Treball | 16.297,00 | | |
+3 DESPESES FINANCERES | | | | 315.432,00
+31 DE PRÈSTECS | | | 239.599,00 |
+310 INTERESSOS DE PRÈSTECS | | 239.599,00 | |
+31000 Interessos préstecs | 239.599,00 | | |
+32 LINEES DE CRÈDIT | | | 60.833,00 |
+320 LINEES DE CRÈDIT | | 60.833,00 | |
+32000 Interessos de línees de crèdit | 60.833,00 | | |
+34 DE DIPÒSITS, FIANCES I ALTRES | | | 15.000,00 |
+349 ALTRES DESPESES FINANCERES | | 15.000,00 | |
+34910 Comissions serveis bancaris | 15.000,00 | | |
+9 PASIUS FINANCERS | | | | 543.467,00
+90 AMORTITZACIÓ DEUTE PÚBLIC | | | 543.467,00 |
+900 AMORTITZACIÓ DEUTE PÚBLIC | | 543.467,00 | |
+90000 Amortització de deute públic | 543.467,00 | | |
+Total orgànic 100 | | | | 1.544.338,99
+1 DESPESES PERSONAL | | | | 392.964,87
+10 DESPESES DE GRATIFICACIÓ | | | 111.535,88 |
+100 DESPESES DE GRATIFICACIÓ | | 111.535,88 | |
+10010 Personal de relació especial | 111.535,88 | | |
+11 PERSONAL FUNCIONARI | | | 231.664,88 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 231.664,88 | |
+11010 Sou base personal funcionari | 231664,88 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 49.764,11 |
+160 QUOTES SEGURETAT SOCIAL | | 49.764,11 | |
+16005 Quotes seguretat social personal relació especial | 16.172,70 | | |
+16010 Quotes seguretat social personal funcionari | 33.591,41 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 64.773,05
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 3.066,00 |
+212 D’EDIFICIS I ALTRES CONSTRUCCIONS | | 1.150,00 | |
+21200 Reparació i conservació. Edificis i altres construccions | 1.150,00 | | |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 912,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 912,00 | | |
+214 MATERIAL DE TRANSPORT | | 1.004,00 | |
+21400 Reparació i conservació. Material de transport | 1.004,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 60.957,05 |
+221 SUBMINISTRAMENTS | | 2.028,00 | |
+22140 Vestuari | 2.028,00 | | |
+226 ALTRES SERVEIS | | 29.533,05 | |
+22610 Atencions protocol·làries i de representació | 8.048,05 | | |
+22660 Reunions, conferències i cursets | 2.600,00 | | |
+22684 Promoció social | 11.520,00 | | |
+22690 Altres despeses | 7.365,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 29.396,00 | |
+22760 Treballs realitzats per empreses. Estudis i Treball | 29.396,00 | | |
+23 INDEMNITZACIONS PER RAÓ DEL SERVEI | | | 750,00 |
+230 REEMBORSAMENT DE DIETES | | 750,00 | |
+23030 Reemborsament de dietes d’altre personal | 750,00 | | |
+4 TRANSFERÈNCIES CORRENTS | | | | 25.000,00
+46 A CORPORACIONS | | | 25.000,00 |
+462 A CORPORACIONS | | 25.000,00 | |
+46201 A Corporacions locals | 25.000,00 | | |
+6 INVERSIONS REALS | | | | 1.300,00
+60 INVERSIONS NOVES | | | 1.300,00 |
+605 MOBILIARI I ESTRIS | | 1.300,00 | |
+60500 Mobiliari | 1.300,00 | | |
+Total orgànic 110 | | | | 484.037,92
+1 DESPESES PERSONAL | | | | 166.225,32
+11 PERSONAL FUNCIONARI | | | 145.174,95 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 145.174,95 | |
+11010 Sou base personal funcionari | 145.174,95 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 21.050,37 |
+160 QUOTES SEGURETAT SOCIAL | | 21.050,37 | |
+16010 Quotes seguretat social personal funcionari | 21.050,37 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 7.938,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 738,00 |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 738,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 738,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 7.200,00 |
+225 TRIBUTS | | 7.200,00 | |
+22501 Tributs estatals | 7.200,00 | | |
+Total orgànic 120 | | | | 174.163,32
+1 DESPESES PERSONAL | | | | 58.797,78
+11 PERSONAL FUNCIONARI | | | 51.351,77 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 51.351,77 | |
+11010 Sou base personal funcionari | 51.351,77 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 7.446,01 |
+160 QUOTES SEGURETAT SOCIAL | | 7.446,01 | |
+16010 Quotes seguretat social personal funcionari | 7.446,01 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 643.628,00
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 643.628,00 |
+220 MATERIAL ADMINISTRATIU | | 54.880,00 | |
+22000 Material d’oficina ordinari | 39.150,00 | | |
+22001 Impressió de documents | 9.900,00 | | |
+22020 Premsa i revistes | 5.830,00 | | |
+221 SUBMINISTRAMENTS | | 355.507,00 | |
+22100 Energia elèctrica | 231.681,00 | | |
+22120 Carburants per la locomoció | 55.959,00 | | |
+22130 Carburants per la calefacció | 59.145,00 | | |
+22160 Productes farmacèutics i sanitaris | 600,00 | | |
+22180 Productes de neteja | 8.122,00 | | |
+222 COMUNICACIONS | | 68.996,00 | |
+22200 Serveis telefònics | 65.396,00 | | |
+22210 Serveis postals i telegràfics | 3.600,00 | | |
+226 ALTRES SERVEIS | | 8.077,00 | |
+22610 Atencions protocol·làries i de representació | 8.077,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 156.168,00 | |
+22700 Treball realitzat per empreses de neteja i sanejament | 156.168,00 | | |
+6 INVERSIONS REALS | | | | 11.590,00
+60 INVERSIONS NOVES | | | 11.590,00 |
+605 MOBILIARI I ESTRIS | | 550,00 | |
+60500 Mobiliari | 550,00 | | |
+608 ALTRE IMMOBILITZAT MATERIAL | | 11.040,00 | |
+60890 Altre immobilitzat material | 11.040,00 | | |
+Total orgànic 130 | | | | 714.015,78
+1 DESPESES PERSONAL | | | | 128.103,37
+11 PERSONAL FUNCIONARI | | | 111.880,67 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 111.880,67 | |
+11010 Sou base personal funcionari | 111.880,67 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 16.222,70 |
+160 QUOTES SEGURETAT SOCIAL | | 16.222,70 | |
+16010 Quotes seguretat social personal funcionari | 16.222,70 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 684,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 684,00 |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 684,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 684,00 | | |
+Total orgànic 140 | | | | 128.787,37
+1 DESPESES PERSONAL | | | | 87.154,65
+11 PERSONAL FUNCIONARI | | | 76.117,60 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 76.117,60 | |
+11010 Sou base personal funcionari | 76.117,60 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 11.037,05 |
+160 QUOTES SEGURETAT SOCIAL | | 11.037,05 | |
+16010 Quotes seguretat social personal funcionari | 11.037,05 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 34.966,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 4.300,00 |
+216 EQUIPS INFORMÀTICS | | 4.300,00 | |
+21600 Reparació i conservació d’equipaments informàtics | 4.300,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 30.666,00 |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 30.666,00 | |
+22790 Altres treballs | 30.666,00 | | |
+6 INVERSIONS REALS | | | | 17.000,00
+60 INVERSIONS NOVES | | | 17.000,00 |
+606 EQUIPS PER PROCESSOS D’INFORMACIÓ | | 17.000,00 | |
+60610 Equipaments per a processos d’informació | 17.000,00 | | |
+Total orgànic 150 | | | | 139.120,65
+1 DESPESES PERSONAL | | | | 116.518,22
+11 PERSONAL FUNCIONARI | | | 101.762,64 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 101.762,64 | |
+11010 Sou base personal funcionari | 101.762,64 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 14.755,58 |
+160 QUOTES SEGURETAT SOCIAL | | 14.755,58 | |
+16010 Quotes seguretat social personal funcionari | 14.755,58 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 173.539,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 49.999,00 |
+210 TERRENYS I BENS NATURALS | | 7.500,00 | |
+21000 Reparació i conservació de terrenys i bens naturals | 7.500,00 | | |
+212 D’EDIFICIS I ALTRES CONSTRUCCIONS | | 40.138,00 | |
+21200 Reparació i conservació. Edificis i altres construccions | 40.138,00 | | |
+214 MATERIAL DE TRANSPORT | | 945,00 | |
+21400 Reparació i conservació. Material de transport | 945,00 | | |
+219 ALTRE IMMOBILITZAT MATERIAL | | 1.416,00 | |
+21900 Reparació i conservació d’altre immobilitzat | 1.416,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 123.540,00 |
+220 MATERIAL ADMINISTRATIU | | 945,00 | |
+22040 Consumibles informàtica | 945,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 122.595,00 | |
+22760 Treballs realitzats per empreses. Estudis i Treball | 122.595,00 | | |
+6 INVERSIONS REALS | | | | 2.083.682,00
+60 INVERSIONS NOVES | | | 888.318,00 |
+602 EDIFICIS I ALTRES CONSTRUCCIONS | | 758.318,00 | |
+60260 Construcció d’altres edificis | 758.318,00 | | |
+609 ESTUDIS I PROJECTES D’INVERSIÓ | | 130.000,00 | |
+60910 Estudis i projectes d’inversió | 130.000,00 | | |
+61 INVERSIONS DE REPOSICIÓ | | | 1.195.364,00 |
+612 EDIFICIS I ALTRES CONSTRUCCIONS | | 310.364,00 | |
+61200 Conservació i millora d’edificis | 310.364,00 | | |
+617 BÉNS DESTINATS A L’ÚS GENERAL | | 885.000,00 | |
+61701 Vies publi. camins i car.secundaries i altres espais | 885.000,00 | | |
+Total orgànic 200 | | | | 2.373.739,22
+1 DESPESES PERSONAL | | | | 852.374,27
+11 PERSONAL FUNCIONARI | | | 744.431,68 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 744.431,68 | |
+11010 Sou base personal funcionari | 744.431,68 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 107.942,59 |
+160 QUOTES SEGURETAT SOCIAL | | 107.942,59 | |
+16010 Quotes seguretat social personal funcionari | 107.942,59 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 39.398,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 28.798,00 |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 21.798,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 21.798,00 | | |
+214 MATERIAL DE TRANSPORT | | 7.000,00 | |
+21400 Reparació i conservació. Material de transport | 7.000,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 9.000,00 |
+221 SUBMINISTRAMENTS | | 9.000,00 | |
+22140 Vestuari | 9.000,00 | | |
+23 INDEMNITZACIONS PER RAÓ DEL SERVEI | | | 1.600,00 |
+230 REEMBORSAMENT DE DIETES | | 1.600,00 | |
+23001 Reemborsament de dietes i desplaçaments | 1.600,00 | | |
+Total orgànic 300 | | | | 891.772,27
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 154.506,00
+20 LLOGUERS | | | 115.170,00 |
+200 TERRENYS I BENS NATURALS | | 115.170,00 | |
+20000 Lloguer de terrenys i bens naturals | 115.170,00 | | |
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 39.336,00 |
+210 TERRENYS I BENS NATURAL | | 39.336,00 | |
+21000 Reparació i conservació de terrenys i bens natural | 39.336,00 | | |
+Total orgànic 310 | | | | 154.506,00
+1 DESPESES PERSONAL | | | | 269.764,90
+11 PERSONAL FUNCIONARI | | | 235.602,53 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 235.602,53 | |
+11010 Sou base personal funcionari | 235.602,53 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 34.162,37 |
+160 QUOTES SEGURETAT SOCIAL | | 34.162,37 | |
+16010 Quotes seguretat social personal funcionari | 34.162,37 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 26.417,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 21.917,00 |
+212 D’EDIFICIS I ALTRES CONSTRUCCIONS | | 20.917,00 | |
+21240 Reparació i conservació edificis i altres construccions | 20.917,00 | | |
+214 MATERIAL DE TRANSPORT | | 1.000,00 | |
+21400 Reparació i conservació. Material de transport | 1.000,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 4.500,00 |
+221 SUBMINISTRAMENTS | | 4.500,00 | |
+22140 Vestuari | 1.000,00 | | |
+22190 Altres subministraments | 3.500,00 | | |
+Total orgànic 320 | | | | 296.181,90
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 23.744,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 19.244,00 |
+212 D’EDIFICIS I ALTRES CONSTRUCCIONS | | 19.244,00 | |
+21240 Reparació i conservació edificis i altres construccions | 19.244,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 4.500,00 |
+221 SUBMINISTRAMENTS | | 4.500,00 | |
+22140 Vestuari | 1.000,00 | | |
+22190 Altres subministraments | 3.500,00 | | |
+Total orgànic 330 | | | | 23.744,00 | 2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 582.723,00
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 582.723,00 |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 582.723,00 | |
+22750 Recollida escombraries | 379.357,00 | | |
+22751 Recollida vidre | 58.028,00 | | |
+22752 Recollida selectiva envasos i cartró | 55.061,00 | | |
+22753 Recollida selectiva paper i cartró | 90.277,00 | | |
+4 TRANSFERÈNCIES CORRENTS | | | | 3.048,00
+47 ALTRES EMPRESES PRIVADES | | | 3.048,00 |
+472 ALTRES EMPRESES PRIVADES | | 3.048,00 | |
+47290 Altres empreses | 3.048,00 | | |
+Total orgànic 400 | | | | 585.771,00
+1 DESPESES PERSONAL | | | | 158.795,07
+11 PERSONAL FUNCIONARI | | | 138.685,65 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 138.685,65 | |
+11010 Sou base personal funcionari | 138.685,65 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 20.109,42 |
+160 QUOTES SEGURETAT SOCIAL | | 20.109,42 | |
+16010 Quotes seguretat social personal funcionari | 20.109,42 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 51.366,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 2.531,00 |
+214 MATERIAL DE TRANSPORT | | 2.531,00 | |
+21400 Reparació i conservació. Material de transport | 2.531,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 48.835,00 |
+221 SUBMINISTRAMENTS | | 7.016,00 | |
+22140 Vestuari | 1.330,00 | | |
+22190 Altres subministraments | 5.686,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 41.819,00 | |
+22790 Altres treballs | 41.819,00 | | |
+6 INVERSIONS REALS | | | | 900,00
+61 INVERSIONS DE REPOSICIÓ | | | 900,00 |
+613 MAQUINÀRIA, INSTAL.LACIONS I EQUIPAMENTS | | 900,00 | |
+613 Reposició i millora material i equipaments | 900,00 | | |
+Total orgànic 410 | | | | 211.061,07
+1 DESPESES PERSONAL | | | | 127.517,16
+11 PERSONAL FUNCIONARI | | | 111.368,70 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 111.368,70 | |
+11010 Sou base personal funcionari | 111.368,70 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 16.148,46 |
+160 QUOTES SEGURETAT SOCIAL | | 16.148,46 | |
+16010 Quotes seguretat social personal funcionari | 16.148,46 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 140.689,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 91.469,00 |
+212 D’EDIFICIS I ALTRES CONSTRUCCIONS | | 6.000,00 | |
+21200 Reparació i conservació. Edificis i altres construccions | 6.000,00 | | |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 82.269,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 82.269,00 | | |
+214 MATERIAL DE TRANSPORT | | 3.200,00 | |
+21400 Reparació i conservació. Material de transport | 3.200,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 49.220,00 |
+221 SUBMINISTRAMENTS | | 16.000,00 | |
+22140 Vestuari | 1.000,00 | | |
+22170 Primeres matèries, funcionament i serveis | 15.000,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 33.220,00 | |
+22760 Treballs realitzats per empreses. Estudis i Treball | 33.220,00 | | |
+6 INVERSIONS REALS | | | | 31.000,00
+60 INVERSIONS NOVES | | | 31.000,00 |
+607 BÉNS DESTINATS A L’ÚS GENERAL | | 25.000,00 | |
+60790 Altres actuacions | 25.000,00 | | |
+609 ESTUDIS I PROJECTES D’INVERSIÓ | | 6.000,00 | |
+60910 Estudis i projectes d’inversió | 6.000,00 | | |
+Total orgànic 420 | | | | 299.206,16
+1 DESPESES PERSONAL | | | | 628.832,85
+11 PERSONAL FUNCIONARI | | | 513.796,94 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 513.796,94 | |
+11010 Sou base personal funcionari | 513.796,94 | | |
+13 PERSONAL EVENTUAL | | | 35.402,05 |
+130 REMUNERACIONS BÀSIQUES I ALTRES REM.PERS.EVENTUAL | | 35.402,05 | |
+13000 Remuneracions bàsiques i altres agents administracions | 35.402,05 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 79.633,86 |
+160 QUOTES SEGURETAT SOCIAL | | 79.633,86 | |
+16010 Quotes seguretat social personal funcionari | 74.500,56 | | |
+16050 Quotes seguretat social agent admó.caracter eventual | 5.133,30 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 203.180,00
+20 LLOGUERS | | | 45.755,00 |
+200 TERRENYS I BENS NATURALS | | 45.755,00 | |
+20000 Lloguer de terrenys i bens naturals | 45.755,00 | | |
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 131.579,00 |
+210 TERRENYS I BENS NATURAL | | 59.079,00 | |
+21000 Reparació i conservació de terrenys i bens natural | 59.079,00 | | |
+212 D’EDIFICIS I ALTRES CONSTRUCCIONS | | 2.500,00 | |
+21200 Reparació i conservació. Edificis i altres construccions | 2.500,00 | | |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 48.000,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 48.000,00 | | |
+214 MATERIAL DE TRANSPORT | | 22.000,00 | |
+21400 Reparació i conservació. Material de transport | 22.000,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 25.846,00 |
+221 SUBMINISTRAMENTS | | 21.550,00 | |
+22140 Vestuari | 4.200,00 | | |
+22170 Primeres matèries, funcionament i serveis | 16.200,00 | | |
+22180 Productes de neteja | 1.150,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 4.296,00 | |
+22700 Treball realitzat per empreses de neteja i sanejament | 4.296,00 | | |
+6 INVERSIONS REALS | | | | 122.931,00
+60 INVERSIONS NOVES | | | 122.931,00 |
+603 MAQUINÀRIA, INSTAL·LACIONS I EQUIPAMENT | | 120.431,00 | |
+60320 Instal.lacions elèctriques | 12.000,00 | | |
+60340 Altres instal·lacions | 108.431,00 | | |
+608 ALTRE IMMOBILITZAT MATERIAL | | 2.500,00 | |
+60820 Senyalització | 2.500,00 | | |
+Total orgànic 430 | | | | 954.943,85
+1 DESPESES PERSONAL | | | | 75.956,85
+11 PERSONAL FUNCIONARI | | | 66.337,86 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 66.337,86 | |
+11010 Sou base personal funcionari | 66.337,86 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 9.618,99 |
+160 QUOTES SEGURETAT SOCIAL | | 9.618,99 | |
+16010 Quotes seguretat social personal funcionari | 9.618,99 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 15.900,00
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 15.900,00 |
+221 SUBMINISTRAMENTS | | 900,00 | |
+22140 Vestuari | 900,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 15.000,00 | |
+22754 Recollida deixalleria i residus industrials | 15.000,00 | | |
+Total orgànic 440 | | | | 91.856,85
+1 DESPESES PERSONAL | | | | 389.570,05
+11 PERSONAL FUNCIONARI | | | 340.235,85 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 340.235,85 | |
+11010 Sou base personal funcionari | 340.235,85 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 49.334,20 |
+160 QUOTES SEGURETAT SOCIAL | | 49.334,20 | |
+16010 Quotes seguretat social personal funcionari | 49.334,20 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 366.929,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 26.155,00 |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 12.175,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 12.175,00 | | |
+214 MATERIAL DE TRANSPORT | | 680,00 | |
+21400 Reparació i conservació. Material de transport | 680,00 | | |
+219 ALTRE IMMOBILITZAT MATERIAL | | 13.300,00 | |
+21900 Reparació i conservació d’altre immobilitzat | 13.300,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 336.974,00 |
+221 SUBMINISTRAMENTS | | 600,00 | |
+22140 Vestuari | 600,00 | | |
+226 ALTRES SERVEIS | | 166.174,00 | |
+22610 Atencions protocol·làries i de representació | 1.425,00 | | |
+22680 Promoció cultural | 164.749,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 170.200,00 | |
+22730 Treballs realitzats per empreses de processaments | 1.860,00 | | |
+22731 Treballs realitzats per la Festa Major | 168.340,00 | | |
+23 INDEMNITZACIONS PER RAÓ DEL SERVEI | | | 3.800,00 |
+230 REEMBORSAMENT DE DIETES | | 3.800,00 | |
+23001 Reemborsament de dietes i desplaçaments | 3.800,00 | | |
+4 TRANSFERÈNCIES CORRENTS | | | | 99.448,00
+44 A EMPRESES PÚBLIQUES I ALTRES ENS PÚBLICS | | | 4.600,00 |
+440 A EMPRESES PÚBLIQUES I ALTRES ENS PÚBLICS | | 4.600,00 | |
+44000 Ens públics | 4.600,00 | | |
+48 A FAMILIES I INSTITUCIONS SENSE FINS DE LUCRE | | | 94.848,00 |
+482 A FAMILIES I INSTITUCIONS SENSE FINS DE LUCRE | | 94.848,00 | |
+48240 Institucions sense finalitat de lucre, assoc. Col. | 94.848,00 | | |
+6 INVERSIONS REALS | | | | 13.500,00
+60 INVERSIONS NOVES | | | 13.500,00 |
+608 ALTRE IMMOBILITZAT MATERIAL | | 13.500,00 | |
+60850 Instruments musicals | 13.500,00 | | |
+Total orgànic 600 | | | | 869.447,05
+1 DESPESES PERSONAL | | | | 245.759,33
+11 PERSONAL FUNCIONARI | | | 51.667,40 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 51.667,40 | |
+11010 Sou base personal funcionari | 51.667,40 | | |
+13 PERSONAL EVENTUAL | | | 162.969,57 |
+130 REMUNERACIONS BÀSIQUES I ALTRES REM.PERS.EVENTUAL | | 162.969,57 | |
+13000 Remuneracions bàsiques i altres agents administració | 162.969,57 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 31.122,36 |
+160 QUOTES SEGURETAT SOCIAL | | 31.122,36 | |
+16010 Quotes seguretat social personal funcionari | 7.491,77 | | |
+16050 Quotes seguretat social agent admó.caracter eventual | 23.630,59 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 88.000,00
+20 LLOGUERS | | | 300,00 |
+209 ALTRE IMMOBILITZAT MATERIAL | | 300,00 | |
+20900 Lloguer altre immobilitzat material | 300,00 | | |
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 2.375,00 |
+219 ALTRE IMMOBILITZAT MATERIAL | | 2.375,00 | |
+21900 Reparació i conservació d’altre immobilitzat | 2.375,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 85.025,00 |
+221 SUBMINISTRAMENTS | | 1.425,00 | |
+22190 Altres subministraments | 1.425,00 | | |
+226 ALTRES SERVEIS | | 23.525,00 | |
+22610 Atencions protocol·làries i de representació | 200,00 | | |
+22680 Promoció cultural | 23.325,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 60.075,00 | |
+22730 Treballs realitzats per empreses de processaments | 475,00 | | |
+22790 Altres treballs | 59.600,00 | | |
+23 INDEMNITZACIONS PER RAÓ DEL SERVEI | | | 300,00 |
+230 REEMBORSAMENT DE DIETES | | 300,00 | |
+23001 Reemborsament de dietes i desplaçaments | 300,00 | | |
+Total orgànic 610 | | | | 333.759,33
+1 DESPESES PERSONAL | | | | 119.014,53
+11 PERSONAL FUNCIONARI | | | 45.884,82 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 45.884,82 | |
+11010 Sou base personal funcionari | 45.884,82 | | |
+13 PERSONAL EVENTUAL | | | 58.058,00 |
+130 REMUNERACIONS BÀSIQUES I ALTRES REM.PERS.EVENTUAL | | 58.058,00 | |
+13000 Remuneracions bàsiques i altres agents administració | 58.058,00 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 15.071,71 |
+160 QUOTES SEGURETAT SOCIAL | | 15.071,71 | |
+16010 Quotes seguretat social personal funcionari | 6.653,30 | | |
+16050 Quotes seguretat social agent admó.caracter eventual | 8.418,41 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 6.745,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 475,00 |
+219 ALTRE IMMOBILITZAT MATERIAL | | 475,00 | |
+21900 Reparació i conservació d’altre immobilitzat | 475,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 6.270,00 |
+221 SUBMINISTRAMENTS | | 4.045,00 | |
+22190 Altres subministraments | 4.045,00 | | |
+226 ALTRES SERVEIS | | 2.225,00 | |
+22610 Atencions protocol·làries i de representació | 2.225,00 | | |
+Total orgànic 620 | | | | 125.759,53
+1 DESPESES PERSONAL | | | | 184.369,76
+11 PERSONAL FUNCIONARI | | | 144.989,69 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 144.989,69 | |
+11010 Sou base personal funcionari | 144.989,69 | | |
+13 PERSONAL EVENTUAL | | | 16.031,93 |
+130 REMUNERACIONS BÀSIQUES I ALTRES REM.PERS.EVENTUAL | | 16.031,93 | |
+13000 Remuneracions bàsiques i altres agents administració | 16.031,93 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 23.348,14 |
+160 QUOTES SEGURETAT SOCIAL | | 23.348,14 | |
+16010 Quotes seguretat social personal funcionari | 21.023,51 | | |
+16050 Quotes seguretat social agent admó.caracter eventual | 2.324,63 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 204.830,00
+20 LLOGUERS | | | 61.097,00 |
+202 EDIFICIS I ALTRES CONSTRUCCIONS | | 61.097,00 | |
+20200 Lloguer d’edificis i altres construccions | 61.097,00 | | |
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 579,00 |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 279,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 279,00 | | |
+214 MATERIAL DE TRANSPORT | | 300,00 | |
+21400 Reparació i conservació. Material de transport | 300,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 142.154,00 |
+223 TRANSPORT | | 112.796,00 | |
+22320 Col·lectiu persones | 112.796,00 | | |
+226 ALTRES SERVEIS | | 27.951,00 | |
+22611 Taula entitats | 1.839,00 | | |
+22684 Promoció social | 26.112,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 1.407,00 | |
+22790 Altres treballs | 1.407,00 | | |
+23 INDEMNITZACIONS PER RAÓ DEL SERVEI | | | 1.000,00 |
+230 REEMBORSAMENT DE DIETES | | 1.000,00 | |
+23001 Reemborsament de dietes i desplaçaments | 1.000,00 | | |
+4 TRANSFERÈNCIES CORRENTS | | | | 147.778,00
+48 A FAMILIES I INSTITUCIONS SENSE FINS DE LUCRE | | | 147.778,00 |
+482 A FAMILIES I INSTITUCIONS SENSE FINS DE LUCRE | | 147.778,00 | |
+48240 Institucions sense finalitat de lucre, assoc. Col. | 112.778,00 | | |
+48241 Fons de cohesió social | 35.000,00 | | |
+Total orgànic 700 | | | | 536.977,76
+1 DESPESES PERSONAL | | | | 108.099,26
+11 PERSONAL FUNCIONARI | | | 94.409,83 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 94.409,83 | |
+11010 Sou base personal funcionari | 94.409,83 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 13.689,43 |
+160 QUOTES SEGURETAT SOCIAL | | 13.689,43 | |
+16010 Quotes seguretat social personal funcionari | 13.689,43 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 25.645,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 1.200,00 |
+212 D’EDIFICIS I ALTRES CONSTRUCCIONS | | 1.200,00 | |
+21200 Reparació i conservació. Edificis i altres construcció | 1.200,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 24.445,00 |
+226 ALTRES SERVEIS | | 17.705,00 | | | 22684 Promoció social | 17.705,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 6.740,00 | |
+22790 Altres treballs | 6.740,00 | | |
+Total orgànic 710 | | | | 133.744,26
+1 DESPESES PERSONAL | | | | 194.678,13
+11 PERSONAL FUNCIONARI | | | 170.024,57 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 170.024,57 | |
+11010 Sou base personal funcionari | 170.024,57 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 24.653,56 |
+160 QUOTES SEGURETAT SOCIAL | | 24.653,56 | |
+16010 Quotes seguretat social personal funcionari | 24.653,56 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 33.840,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 8.479,00 |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 8.479,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 8.479,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 25.361,00 |
+221 SUBMINISTRAMENTS | | 10.712,00 | |
+22140 Vestuari | 465,00 | | |
+22190 Altres subministraments | 10.247,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 14.649,00 | |
+22790 Altres treballs | 14.649,00 | | |
+4 TRANSFERÈNCIES CORRENTS | | | | 83.859,00
+48 A FAMILIES I INSTITUCIONS SENSE FINS DE LUCRE | | | 83.859,00 |
+482 A FAMILIES I INSTITUCIONS SENSE FINS DE LUCRE | | 83.859,00 | |
+48240 Institucions sense finalitat de lucre, assoc. Col. | 83.859,00 | | |
+Total orgànic 800 | | | | 312.377,13
+1 DESPESES PERSONAL | | | | 156.300,70
+11 PERSONAL FUNCIONARI | | | 106.818,41 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 106.818,41 | |
+11010 Sou base personal funcionari | 106.818,41 | | |
+13 PERSONAL EVENTUAL | | | 29.688,75 |
+130 REMUNERACIONS BÀSIQUES I ALTRES REM.PERS.EVENTUAL | | 29.688,75 | |
+13000 Remuneracions bàsiques i altres agents administració | 29.688,75 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 19.793,54 |
+160 QUOTES SEGURETAT SOCIAL | | 19.793,54 | |
+16010 Quotes seguretat social personal funcionari | 15.488,67 | | |
+16050 Quotes seguretat social agent admó.caràcter eventual | 4.304,87 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 39.625,00
+21 REPARACIONS,MANTENIMENT I CONSERVACIÓ | | | 3.376,00 |
+212 D’EDIFICIS I ALTRES CONSTRUCCIONS | | 1.569,00 | |
+21200 Reparació i conservació. Edificis i altres construcció | 1.569,00 | | |
+213 MAQUINARIA, INSTAL·LACIONS I EQUIPAMENTS | | 1.474,00 | |
+21300 Reparació i conservació maquinària, instal·lacions | 1.474,00 | | |
+214 MATERIAL DE TRANSPORT | | 333,00 | |
+21400 Reparació i conservació. Material de transport | 333,00 | | |
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 35.301,00 |
+221 SUBMINISTRAMENTS | | 4.765,00 | |
+22190 Altres subministraments | 4.765,00 | | |
+226 ALTRES SERVEIS | | 17.411,00 | |
+22610 Atencions protocol·làries i de representació | 11.811,00 | | |
+22670 Publicitat i propaganda comunicació | 5.600,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 13.125,00 | |
+22760 Treballs realitzats per empreses. Estudis i Treball | 13.125,00 | | |
+23 INDEMNITZACIONS PER RAÓ DEL SERVEI | | | 948,00 |
+230 REEMBORSAMENT DE DIETES | | 948,00 | |
+23001 Reemborsament de dietes i desplaçaments | 948,00 | | |
+4 TRANSFERÈNCIES CORRENTS | | | | 45.829,00
+41 A ORGANISMES ADMINISTRATIUS PARAPÚBLICS | | | 22.277,00 |
+411 A ORGANISMES ADMINISTRATIUS I PARAPÚBLICS | | 22.277,00 | |
+41100 Transferències a entitats públiques | 22.277,00 | | |
+48 A FAMILIES I INSTITUCIONS SENSE FINS DE LUCRE | | | 23.552,00 |
+482 A FAMILIES I INSTITUCIONS SENSE FINS DE LUCRE | | 23.552,00 | |
+48240 Institucions sense finalitat de lucre, assoc. Col. | 23.552,00 | | |
+6 INVERSIONS REALS | | | | 10.000,00
+61 INVERSIONS DE REPOSICIÓ | | | 10.000,00 |
+613 MAQUINÀRIA, INSTAL·LACIONS I EQUIPAMENTS | | 7.000,00 | |
+61310 Reposició i millora material i equipaments | 7.000,00 | | |
+618 BENS MOBLES D’INTERÈS HISTÒRIC, ARTÍSTIC O CULTURA | | 3.000,00 | |
+61800 Béns mobles d’interès històric, artístic o cultura | 3.000,00 | | |
+Total orgànic 900 | | | | 251.754,70
+1 DESPESES PERSONAL | | | | 204.928,18
+11 PERSONAL FUNCIONARI | | | 178.976,58 |
+110 REMUNERACIONS PERSONAL FUNCIONARI | | 178.976,58 | |
+11010 Sou base personal funcionari | 178.976,58 | | |
+16 QUOTES,PREST.,DESPESES SOCIALS CARREC EMPLEADOR | | | 25.951,60 |
+160 QUOTES SEGURETAT SOCIAL | | 25.951,60 | |
+16010 Quotes seguretat social personal funcionari | 25.951,60 | | |
+2 CONSUMS DE BENS CORRENTS I SERVEIS | | | | 406.020,00
+22 MATERIAL,SUBMINISTRAMENTS I ALTRES | | | 406.020,00 |
+226 ALTRES SERVEIS | | 106.465,00 | |
+22670 Publicitat i propaganda comunicació | 44.566,00 | | |
+22671 Publicitat i propaganda cultura | 22.826,00 | | |
+22672 Publicitat i propaganda festa major | 4.385,00 | | |
+22673 Publicitat i propaganda trapa | 10.025,00 | | |
+22674 Publicitat i propaganda socials | 9.940,00 | | |
+22675 Publicitat i propaganda turisme | 9.110,00 | | |
+22676 Publicitat i propaganda aplec Canòlich | 5.613,00 | | |
+227 TREBALLS REALITZATS PER ALTRES EMPRESES | | 299.555,00 | |
+22701 Treballs realitzats per altres empreses | 126.040,00 | | |
+22702 Fira Medieval | 53.000,00 | | |
+22703 Fira del Roser | 6.930,00 | | |
+22704 Fira de Santa Llúcia | 8.575,00 | | |
+22705 Fira Vehicle ocasió | 8.000,00 | | |
+22706 Fira Outlet | 25.757,00 | | |
+22707 Fantasia Park | 10.000,00 | | |
+22708 Festa Patrona Circulació | 3.575,00 | | |
+22760 Treballs realitzats per empreses. Estudis i Treball | 57.678,00 | | |
+Total orgànic 910 | | | | 610.948,18
+Total pressupost exercici 2011 | | | | 12.242.014,29
+INGRESSOS
+Concepte econòmic | Previsió inicial | Concepte | Article | Capítol
+1 IMPOSTOS DIRECTES | | | | 2.293.501,00
+10 SOBRE LA RESIDÈNCIA | | | 270.505,00 |
+100 SOBRE LA RESIDÈNCIA | | 270.505,00 | |
+10000 Foc i Lloc. Facturació | 270.505,00 | | |
+11 SOBRE EL CAPITAL | | | 850.000,00 |
+112 SOBRE BÉNS IMMOBLES | | 405.000,00 | |
+11201 Propietat Urbanitzable | 405.000,00 | | |
+115 SOBRE ELS RENDIMENTS ARRENDATARIS | | 445.000,00 | |
+11500 Impost sobre la renda dels rendiments arrendataris | 445.000,00 | | |
+12 IMPOST SOBRE CONSTRUCCIÓ | | | 56.681,00 |
+120 CONSTRUCCIÓ | | 56.681,00 | |
+12000 Impost sobre la construcció | 56.681,00 | | |
+13 IMPOSTOS DIRECTES SOBRE ACTIVITATS ECONOMIQUES | | | 1.116.315,00 |
+130 RADICACIÓ D’ACTIVITATS COMERCIALS, EMPRESARIALS I | | 1.116.315,00 | |
+13000 Radicació d’activitats comercials, empresarials | 1.116.315,00 | | |
+2 IMPOSTOS INDIRECTES | | | | 350.000,00
+20 SOBRE TRANSMISSIONS PATRIMONIALS | | | 350.000,00 |
+200 SOBRE TRANSMISSIONS PATRIMONIALS | | 350.000,00 | |
+20004 Impost sobre les transmissions patrimonials | 350.000,00 | | |
+3 TAXES I ALTRES INGRESSOS | | | | 4.319.166,12
+31 TAXES | | | 1.432.000,12 |
+310 SERVEIS GENERALS | | 1.432.000,12 | |
+31010 Taxa d’higiene pública | 419.000,12 | | |
+31020 Servei de Grúa | 25.000,00 | | |
+31040 Taxa sobre l’enllumenat públic | 20.000,00 | | |
+31045 Taxa autorització d’embrancament a la xarxa | 180.000,00 | | |
+31046 Taxa atorgament llicències urbanístiques | 480.000,00 | | |
+31047 Taxa sobre el canvi d’us | 300.000,00 | | |
+31050 Delimitacions | 5.000,00 | | |
+31051 Registre de sol.licituds | 3.000,00 | | |
+34 PREUS PUBLICS PER PRESTACIO DE SERVEIS | | | 1.740.458,00 |
+340 PREUS PÚBLICS PER PRESTACIÓ DE SERVEIS | | 1.740.458,00 | |
+34010 Subministrament aigua potable | 811.328,00 | | |
+34012 Venda de nínxols | 7.000,00 | | |
+34013 Prestació de serveis | 3.006,00 | | |
+34013 Prestació de serveis | 1.266,00 | | |
+34019 Centre Cultural i de Congressos Lauredià | 255.095,00 | | |
+34020 Fires | 6.000,00 | | |
+34021 Turisme | 13.051,00 | | |
+34022 Aparcaments | 144.444,00 | | |
+34023 Aparcament Plaça de la Germandat | 317.253,00 | | |
+34024 Aparcament Camp de Perot | 169.844,00 | | |
+34025 Aparcament edifici el Molí | 7.171,00 | | |
+34090 Ingressos diversos | 5.000,00 | | |
+35 PREUS PUBL. UTILITZAC.PRIVATIVA,APROV.DOM.PUB.LOC | | | 180.599,00 |
+350 SERVEIS DE CARACTER GENERAL | | 31.914,00 | |
+35083 Certificats | 9.000,00 | | |
+35089 Subhastes | 800,00 | | |
+35090 Concursos | 500,00 | | |
+35091 Servei atenció domiciliària | 7.478,00 | | |
+35092 Transport públic parroquial | 3.600,00 | | |
+35093 Activitats per a joves | 500,00 | | |
+35094 Tributs | 36,00 | | |
+35095 Retorn baixes C.A.S.S. | 10.000,00 | | |
+352 QUE BENIFICIEN O AFECTEN LA PROPIETAT IMMOBILIÀRIA | | 148.685,00 | |
+35200 Guals i Parades | 50.000,00 | | |
+35210 Controladors d’aparcaments | 75.000,00 | | |
+35220 Rètols | 23.685,00 | | |
+37 ESPAI PUBLIC COMUNAL | | | 10.000,00 |
+371 OCUPACIO ESPAI PUBLIC COMUNAL | | 10.000,00 | |
+37110 Contenidors, tanques d’obra, bastides i terrasses | 10.000,00 | | |
+39 ALTRES INGRESSOS | | | 956.109,00 |
+390 ALTRES | | 70.210,00 | |
+39002 Cànon CampRabassa, s.a.u. | 70.210,00 | | |
+391 SANCIONS | | 55.060,00 | |
+39100 Circulació | 50.000,00 | | |
+39120 Sancions mascotes | 60,00 | | |
+39190 Altres | 5.000,00 | | |
+392 RECÀRRECS D’APREMI | | 7.500,00 | |
+39200 Recàrrecs | 7.500,00 | | |
+399 ALTRES INGRESSOS DIVERSOS | | 823.339,00 | |
+39910 Recuperació responsabilitat civil tercers | 20.000,00 | | |
+39940 Cessió 10% terrenys P.O.U.P. | 803.339,00 | | |
+4 TRANSFERENCIES CORRENTS | | | | 1.296.939,00
+42 DE L´ESTAT | | | 1.296.939,00 |
+420 MOLT IL.LUSTRE GOVERN D’ANDORRA | | 1.296.939,00 | |
+42000 Llei qualificada de transferències (20,00%) | 1.068.939,00 | | |
+42010 Tinença vehicles | 228.000,00 | | |
+5 INGRESSOS PATRIMONIALS | | | | 65.180,00
+50 INTERESOS DE TITOLS VALORS | | | 940,00 |
+506 EMESOS PER ENTITATS LOCALS | | 940,00 | |
+50600 Interessos accions S.E.M.T.E.E. | 940,00 | | |
+52 INTERESOS DE DIPOSITS | | | 1.000,00 |
+520 COMPTES BANCARIS | | 1.000,00 | |
+52000 Interessos financers comptes bancaris | 1.000,00 | | |
+53 DIVIDENDS I PARTICIPACIONS EN BENEFICIS | | | 8.240,00 |
+534 D’EMPRESES PÚBLIQUES | | 8.240,00 | |
+53410 Mutua elèctrica | 7.740,00 | | |
+53420 CATSA | 500,00 | | |
+54 RENDES DE BENS IMMOBLES | | | 55.000,00 |
+543 ADJUDICACIÓ I SUBHASTA DE LOCALS DE NEGOCI | | 55.000,00 | |
+54390 Altres | 55.000,00 | | |
+7 TRANSFERENCIES DE CAPITAL | | | | 4.275.754,00
+72 DE L´ESTAT | | | 4.275.754,00 |
+720 MOLT IL.LUSTRE GOVERN D’ANDORRA | | 4.275754,00 | |
+72000 Llei Qualificada Transferències (80,00%) | 4.275.754,00 | | |
+Total pressupost exercici 2011 | | | | 12.600.540,12
