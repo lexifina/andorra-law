@@ -1,0 +1,6 @@
+Decret d’aprovació de la modificació del Reglament del sistema de gestió i avaluació de l’acompliment per a l’etapa de gestió 2009-2010
+Exposició de motius
+La disposició addicional tercera del reglament del sistema de gestió i avaluació de l’acompliment per a l’etapa de gestió 2009-2010, de data 21 d’abril del 2010, estableix l’obligatorietat per a directors i comandaments que, durant l’etapa 2007-2008, no se’ls hagi fixat algun objectiu qualitatiu de millora professional relacionat amb estils de comandament, amb desenvolupament organitzatiu i amb objectius transversals entre departaments, que se’ls ha d’establir per a l’etapa 2009-2010.
+La metodologia per identificar i obtenir els resultats d’aquests objectius es fonamenta en uns models estàndards que s’han de tractar en empreses externes a l’Administració general, ja que aquesta no disposa dels programes informàtics ni la formació específica dels mateixos.
+El fet de no tenir una partida pressupostària per a aquest concepte, i que al moment de fer el tancament de l’exercici pressupostari del 2010 la Secretaria d’Estat de Funció Pública no disposa dels crèdits suficients per assumir aquest cost, no es pot aplicar l’esmentada disposició.
+Consegüentment, a proposta del cap de Govern, el Govern, en la sessió del 28 de desembre del 2010, aprova aquest Decret amb el contingut següent:
