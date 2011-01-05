@@ -1,0 +1,6 @@
+## Secció tercera. Informes i memòria científica, dipòsit de materials i difusió dels resultats
+# Article 14
+Informe final, informe de desmuntatge i informes extraordinaris
+1. Informe final: la direcció de la intervenció ha de presentar un informe final amb una avaluació preliminar en què ha de detallar les tasques fetes, els trets característics més rellevants i la informació gràfica bàsica. El termini per presentar-lo és de 2 mesos a comptar de la finalització de la intervenció.
+2. Informe de desmuntatge: abans del desmuntatge o la supressió de qualsevol estructura que aparegui en el curs de la intervenció, la direcció ha de presentar una sol·licitud acompanyada d’un informe de desmuntatge en què s’explicitin els motius i la necessitat de la sol·licitud. L’informe ha d’incloure documentació i descripció exhaustiva de les restes que es vulguin desmuntar. L’AGAAP ha de resoldre la sol·licitud en el termini màxim de 10 dies hàbils després de rebre’l, i n’ha de comunicar el resultat al/s sol·licitant/s i a la direcció de la intervenció per un mitjà fefaent.
+3. Informes extraordinaris: de manera excepcional i durant el transcurs de la intervenció, l’AGAAP pot demanar els informes que cregui convenients, els termes dels quals s’han de detallar en el moment de la demanda, per resoldre o conèixer aspectes concrets del jaciment o de l’evolució de la intervenció.

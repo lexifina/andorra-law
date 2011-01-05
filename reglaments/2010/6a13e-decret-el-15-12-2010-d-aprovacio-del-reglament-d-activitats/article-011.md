@@ -1,0 +1,7 @@
+# Article 11
+Pròrroga de l’autorització d’intervenció, renúncia i substitució de la direcció d’una intervenció
+1. Si es preveu que la finalització d’una intervenció es pot perllongar més enllà de la data fixada inicialment a l’autorització d’intervenció, la direcció ha de trametre una sol·licitud de pròrroga a l’AGAAP justificant-ne els motius en el termini de 5 dies hàbils abans de la data de finalització proposada inicialment. En el termini de 2 dies hàbils des de la recepció de la sol·licitud, l’AGAAP ha de resoldre la sol·licitud i n’ha de notificar la resolució a la direcció de la intervenció per un mitjà fefaent.
+2. La sol·licitud de renúncia a la direcció d’una intervenció s’ha d’adreçar per escrit a l’AGAAP argumentant-ne els motius.
+a) El termini per presentar la renúncia és de 10 dies hàbils previs a l’inici de la intervenció. Excepcionalment, per motius de causa major, es pot presentar la renúncia un cop exhaurit aquest termini o quan hagi començat la intervenció.
+b) En cas que es proposi una substitució per part del/s sol·licitant/s, s’ha de presentar una nova sol·licitud amb les dades del nou tècnic per dur a terme la direcció de la intervenció, que s’ha de resoldre pel procediment que es descriu a l’article 10 d’aquest Reglament.
+c) Si la intervenció està en curs, la direcció que causa la baixa ha de donar tota la documentació original obtinguda a la nova direcció, així com una còpia a l’AGAAP, l’últim dia del seu exercici.
