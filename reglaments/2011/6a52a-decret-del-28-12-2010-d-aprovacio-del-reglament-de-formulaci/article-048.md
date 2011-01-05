@@ -1,0 +1,7 @@
+## Capítol sisè. Comptes anuals consolidats
+# Article 48
+Documents que integren els comptes anuals
+1. Els comptes anuals consolidats comprenen el balanç consolidat, el compte de pèrdues i guanys consolidat, l’estat de canvis en el patrimoni net consolidat, l’estat de flux d’efectiu consolidat i la memòria consolidada. Aquests documents formen una unitat.
+2. Els comptes anuals consolidats s’han de redactar amb claredat, d’acord amb el que preveu La Llei de la comptabilitat dels empresaris i el Pla General de Comptabilitat amb la finalitat que la informació inclosa en els comptes anuals sigui rellevant i fiable i per mostrar la imatge fidel del patrimoni, de la situació financera i dels resultats del grup.
+3. Quan l’aplicació de les disposicions vigents en matèria de comptabilitat no sigui suficient per donar la imatge fidel, s’han d’aportar en la memòria consolidada les informacions complementàries necessàries per assolir aquest resultat.
+4. En casos excepcionals, si l’aplicació d’una disposició legal vigent en matèria de comptabilitat és incompatible amb la imatge fidel que han de proporcionar els comptes anuals consolidats, aquesta disposició no és aplicable. En aquests casos, en la memòria consolidada s’ha d’assenyalar aquesta falta d’aplicació de la corresponent disposició en matèria de comptabilitat i explicar la seva influència sobre el patrimoni, la situació financera i els resultats del grup.

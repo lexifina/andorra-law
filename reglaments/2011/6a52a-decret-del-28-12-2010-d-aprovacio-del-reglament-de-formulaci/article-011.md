@@ -1,0 +1,4 @@
+# Article 11
+Homogeneïtzació valorativa
+1. Els elements de l’actiu i del passiu, els ingressos i despeses, i altres partides dels comptes anuals de les societats del grup, han de ser valorats seguint mètodes uniformes i d’acord amb els principis i normes de valoració establerts en la Llei 30/2007 de la comptabilitat dels empresaris i el Pla General de Comptabilitat i la resta de legislació que sigui específicament aplicable.
+2. Si algun element de l’actiu o del passiu o algun ingrés o despesa, o una altra partida dels comptes anuals ha estat valorat segons criteris no uniformes respecte els aplicats en la consolidació, tal element ha de ser valorat de nou i als efectes de la consolidació, d’acord amb aquests criteris, realitzant els ajustaments necessaris, llevat que el resultat de la nova valoració ofereixi un interès poc rellevant als efectes d’assolir la imatge fidel del grup.
