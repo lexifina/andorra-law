@@ -1,0 +1,4 @@
+# Article 22
+Obtenció del carnet
+1. Per obtenir el carnet de conductor de giny mòbil d’eruga, l’interessat ha de presentar una sol·licitud davant l’òrgan competent en matèria de seguretat industrial, acompanyada del certificat de qualificació individual previst en l’article 20 d’aquest Reglament, un certificat mèdic especial, dos fotografies recents de tipus carnet amb fons blanc (35 x 40 mm), i la documentació que n’acrediti la inclusió en una empresa autoritzada per desenvolupar l’activitat prevista en aquest Reglament.
+2. El certificat mèdic especial, que ha de preveure un examen psicotècnic en les condicions establertes en l’article 129 de la Llei del Codi de la circulació, l’ha d’efectuar l’organisme oficial determinat per Govern per a aquesta finalitat, previst en l’article 130 de la Llei esmentada i d’acord amb els criteris previstos per al Grup II en l’article 131 de la mateixa Llei.
