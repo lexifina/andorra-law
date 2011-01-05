@@ -1,0 +1,2 @@
+# Disposició transitòria primera
+Les persones que estiguin en possessió de l’acreditació de conductors de màquines trepitjaneu, reconeguda pel ministeri competent en matèria de seguretat de les pistes d’esquí, disposen d’un termini de tres mesos a comptar de la data d’entrada en vigor d’aquest Reglament per obtenir un certificat de qualificació com a conductor de ginys mòbils de caràcter provisional mitjançant la convalidació de la dita acreditació.
