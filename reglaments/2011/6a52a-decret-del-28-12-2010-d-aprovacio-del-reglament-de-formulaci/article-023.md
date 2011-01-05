@@ -1,0 +1,7 @@
+# Article 23
+Modificació de la participació sense pèrdua del control
+Un cop s’ha obtingut el control, les operacions posteriors que donen lloc a la modificació de la participació de la societat matriu en la societat filial, sense que, en cas de reducció, suposen una pèrdua de control, es consideraran en els comptes consolidats com una operació amb títols de patrimoni propi. En conseqüència, en l’eliminació inversió-patrimoni net i en el càlcul dels socis externs, s’aplicaran les següents regles:
+a) No es modificarà l’import del fons de comerç de consolidació o diferència negativa reconeguda, ni el d’altres actius o passius del balanç consolidat.
+b) En els supòsits de reducció de la participació sense pèrdua de control, el benefici o la pèrdua reconeguda en els comptes anuals individuals, ha d’eliminar als efectes de la consolidació, circumstància que motivarà un ajustament en les reserves de la societat que redueix la seva participació.
+c) La participació dels socis externs en el patrimoni net de la societat filial es mostrarà, en el balanç consolidat, en funció del percentatge de participació que tercers aliens al grup tinguin en el capital de l’esmentada societat, un cop realitzada l’operació, incloent en conseqüència el percentatge de participació en el fons de comerç comptabilitzat en els comptes consolidats associat a la modificació que s’ha produït.
+d) Si s’escau, l’ajust necessari per complir el que disposen les regles anteriors motivarà una variació en les reserves de la societat que redueix o augmenta la seva participació.
