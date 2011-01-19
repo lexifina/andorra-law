@@ -1,0 +1,2 @@
+# Disposició transitòria segona. Sol·licituds presentades abans de l’entrada en vigor de la Llei de la Seguretat Social
+Amb caràcter general, els expedients en tràmit a l’entrada en vigor de la Llei de la Seguretat Social es regulen d’acord amb la legislació vigent en el moment de presentar la sol·licitud, llevat que el sol·licitant de la pensió d’invalidesa consideri que la nova Llei li és més favorable i n’hagi sol·licitat l’aplicació en un termini no superior a sis mesos des de l’entrada en vigor de la Llei.
