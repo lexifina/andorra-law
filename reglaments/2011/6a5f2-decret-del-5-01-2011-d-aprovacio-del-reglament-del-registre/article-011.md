@@ -1,0 +1,10 @@
+# Article 11
+Dret d’oposició
+a) El funcionari té dret a oposar-se que les seves dades siguin objecte de tractament per part d’un responsable de tractament, quan aquest responsable no hagi obtingut les dades directament de la mateixa persona interessada.
+b) En aquest cas, quan un destinatari de dades de caràcter personal sigui objecte d’una comunicació de dades, dins del període màxim de quinze dies hàbils a comptar del moment en què les rebi, ha d’informar les persones interessades de les quals hagi rebut les dades de les circumstàncies següents:
+- Identitat del nou responsable del tractament.
+- Identitat de la persona física o jurídica de la qual el responsable ha rebut les dades.
+- Finalitat del tractament de les dades obtingudes.
+- Destinataris o tipus de destinataris de les dades.
+- Drets d’accés, rectificació i supressió de les seves dades i com pot exercir-los.
+c) En el termini màxim d’un mes des del moment en què les persones interessades hagin estat informades de les circumstàncies anteriors poden exercir el seu dret d’oposició, sol·licitant al nou responsable del tractament la supressió de les seves dades. Transcorregut aquest termini sense haver-se exercit el seu dret d’oposició, es considera que els interessats consenten al tractament per part del nou responsable.
