@@ -1,0 +1,6 @@
+# Article 16
+Concurrència d’accident laboral o de malaltia professional amb accident no laboral o malaltia comuna
+1. És compatible la percepció dels dos tipus de pensions d’invalidesa, per accident laboral o malaltia professional i per accident no laboral o malaltia comuna, sempre que no estiguin destinades a reparar el mateix perjudici.
+S’entén per perjudici l’estat de l’organisme, que inclou les funcions, l’estructura corporal i l’activitat, així com la reducció de la capacitat de guany produïda, que s’han tingut en compte per establir el grau d’invalidesa.
+Consegüentment, per valorar el deteriorament de l’organisme arran de la invalidesa derivada d’accident no laboral o de malaltia comuna, es consideren solament les patologies derivades d’aquest origen. No es tenen en compte les derivades de l’accident laboral o de malaltia professional, llevat que n’agreugin la transcendència invalidant, cas en el qual es pot incrementar de manera percentual i fins a un màxim del 10% el valor de les patologies agreujades derivades de l’accident no laboral o de la malaltia comuna.
+2. Quan es perceben dos o més pensions d’invalidesa, la suma de la quantia de les pensions esmentades no pot superar el 100% de la base de càlcul de la pensió més elevada.

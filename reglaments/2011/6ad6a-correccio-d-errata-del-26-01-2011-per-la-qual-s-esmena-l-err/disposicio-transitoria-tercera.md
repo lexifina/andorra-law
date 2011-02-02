@@ -1,0 +1,2 @@
+# Disposició transitòria tercera. Acumulació de pensions noves amb les de l’anterior normativa de la Seguretat Social
+Quan una persona tingui reconeguda una pensió d’invalidesa d’acord amb la normativa anterior i s’hagi de valorar una nova situació de deterioració prematura de l’organisme o d’un dany a la integritat corporal que s’hagi produït durant la vigència de la Llei de la Seguretat Social, s’aplica la nova normativa a tot el conjunt prestacional d’invalidesa
