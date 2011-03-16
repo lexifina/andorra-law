@@ -1,0 +1,5 @@
+# Article 8
+Matrícula per als administratius i tècnics d’ambaixades
+1. El fons de les plaques és de color blau (Fons Pantone 299). Els caràcters estampats en relleu són pintats de color blanc. Al costat esquerre superior de la matrícula hi figura l’escut nacional del Principat d’Andorra. Al costat esquerre inferior, amb lletres de color blanc, hi figura el distintiu nacional AND. A la part inferior de la placa de matrícula, amb lletres de color blanc, hi figura la llegenda PRINCIPAT D’ANDORRA.
+2. A les plaques de matrícula s’inscriu 3 grups de caràcters: el primer grup el forma la lletra A; el segon grup el formen dos caràcters numèrics que van des del 00 fins al 99; i el tercer grup, una lletra que identifica l’Estat al qual pertany l’ambaixada en què es presta el servei i que assigna el ministeri competent en matèria d’afers exteriors.
+3. La placa de matrícula és de 340 x120 mm. La tolerància de les mides és de +- 0,5 mm. Les mides dels números i les llegendes per cada tipus s’indiquen en l’annex núm.1, figura 6.

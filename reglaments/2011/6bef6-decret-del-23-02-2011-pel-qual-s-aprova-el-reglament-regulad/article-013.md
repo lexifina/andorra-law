@@ -1,0 +1,4 @@
+# Article 13
+Matrícula per a vehicles en proves
+1. El fons de les plaques és de color verd (Fons Pantone 342). El bordó és de color vermell (Fons Pantone 485). Els caràcters estampats en relleu són pintats de color vermell (Pantone 485). Al costat esquerre superior de la matrícula hi figura l’escut nacional del Principat d’Andorra. Al costat dret, sobre el fons verd, hi figuren, amb color vermell (Pantone 485), el mes i l’any en què caduca la validesa de la placa de matrícula; el primer s’expressa amb caràcters romans i el segon, amb caràcters aràbics. A la part inferior de la placa de matrícula, amb lletres de color vermell (Pantone 485), hi figura la llegenda PROVA. A les plaques de matrícula s’inscriu un grup de caràcters numèrics que van des del 000 fins al 999.
+2. La placa de matrícula és de 300 x 190 mm. La tolerància de les mides és de +- 0,5 mm. Les mides dels números i les llegendes s’indiquen en l’annex núm.1, figura 11.
