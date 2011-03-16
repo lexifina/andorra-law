@@ -1,0 +1,4 @@
+# Article 16
+Matrícula per a ginys mecànics
+1. El fons de les plaques és retroreflector, de color blanc, amb una franja horitzontal situada a la part inferior de 25 mm de color vermell (Pantone 485). El bordó i els caràcters del número de matrícula estampats en relleu són pintats de color vermell (Pantone 485). Al costat esquerre superior de la matrícula hi figura l’escut nacional del Principat d’Andorra. A la part superior de la placa de matrícula, amb lletres de color vermell (Pantone 485), hi figura la llegenda GINY MECÀNIC. A la part inferior de la placa de matrícula sobre la franja horitzontal de color vermell, hi figura la llegenda NO APTE VIA PÚBLICA, amb color blanc. A les plaques de matrícula s’inscriu un grup de 4 caràcters que va des del 0000 fins al 9999.
+2. La placa de matrícula és de 225 x 115 mm. La tolerància de les mides és de +- 0,5 mm. Les mides dels números i les llegendes s’indiquen en l’annex núm. 1, figura 14.

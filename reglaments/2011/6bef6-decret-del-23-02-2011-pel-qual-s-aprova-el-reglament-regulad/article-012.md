@@ -1,0 +1,4 @@
+# Article 12
+Matrícula per a vehicle antic o de museu que ha superat la ITV (Tipus II)
+1. El fons de les plaques és retroreflector, de color blanc, i el Govern pot ordenar l’aplicació d’imatges sempre que no alterin la llegibilitat dels caràcters estampats. Els caràcters estampats en relleu són pintats de color negre mat. El bordó també és de color negre mat. Al costat esquerre superior de la matrícula hi figura l’escut nacional del Principat d’Andorra. A la part inferior de la placa de matrícula, amb lletres de color blau, hi figura la llegenda PRINCIPAT D’ANDORRA. A les plaques de matrícula s’inscriu un grup de 5 caràcters que va des del 58001 final al 99999.
+2. La placa de matrícula és de 330 x 140 mm. La tolerància de les mides és de +- 0,5 mm. Les mides dels números i les llegendes per cada tipus s’indiquen en l’annex núm.1, figura 10.
