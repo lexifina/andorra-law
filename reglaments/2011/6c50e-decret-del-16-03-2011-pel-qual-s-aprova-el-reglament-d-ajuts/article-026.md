@@ -1,0 +1,6 @@
+# Article 26
+Tramitació, resolució dels ajuts i recursos
+1. El departament encarregat de l’habitatge comprovarà que la sol·licitud compleixi els requisits establerts als articles 5, 14 i 15 d’aquest Reglament i remetrà l’expedient a la Comissió Tècnica de Rehabilitació perquè elabori un informe per valorar les actuacions de rehabilitació presentades i proposar els ajuts i els imports que correspongui atorgar.
+2. Vistos els informes del Departament d’Habitatge i de la Comissió Tècnica de Rehabilitació i a proposta del ministre responsable de l’habitatge, el Govern aprovarà o denegarà l’atorgament de l’ajut en el termini màxim de dos mesos comptats a partir de la data de presentació de la sol·licitud o a partir de la data d’esmena dels defectes o de l’aportació dels documents requerits per completar la sol·licitud.
+3. Si la resolució és favorable, indicarà la quantia que cal atorgar. La resolució denegatòria es notificarà a la persona sol·licitant.
+4. Contra la resolució dictada, que no exhaureix la via administrativa, es pot interposar un recurs de reposició davant del mateix Govern en el termini de 13 dies hàbils des de l’endemà de la notificació de l’acte que es recorre, d’acord amb el que disposa l’article 124 del Codi de l’Administració, del 29 de març de 1989.
