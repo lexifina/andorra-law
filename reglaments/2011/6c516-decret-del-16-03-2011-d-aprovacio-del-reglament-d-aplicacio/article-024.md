@@ -1,0 +1,3 @@
+# Article 24
+Rendes exemptes o rendes que ja han tributat
+Quan en el termini previst a l’article 22, apartat 1 només s’hagin satisfet rendes del tipus exemptes o rendes que ja han tributat, l’obligat a retenir està obligat a facilitar-ne informació mitjançant una declaració negativa. Els retenidors i els obligats a ingressar a compte han de presentar una declaració negativa quan s’hagin satisfet rendes assenyalades a l’apartat 3 de l’article 35 de la Llei 94/2010, del 29 de desembre, de l’impost sobre la renda dels no-residents fiscals. El procediment, els terminis i els formularis que s’utilitzen per a la declaració negativa són els previstos a l’article 22, apartat 1.

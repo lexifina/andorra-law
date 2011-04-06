@@ -1,0 +1,5 @@
+# Article 21
+Base per al càlcul de l’obligació de retenció i d’ingrés a compte
+1. Amb caràcter general, la base per al càlcul de l’obligació de retenir o ingressar a compte es determina d’acord amb el que disposa l’apartat 1 de l’article 35 de la Llei 94/2010, del 29 de desembre, de l’impost sobre la renda dels no-residents fiscals.
+2. Quan la retenció s’ha de practicar sobre els premis derivats de la participació en jocs, concursos, rifes o combinacions aleatòries, estiguin o no vinculats a l’oferta, la promoció o la venda de determinats béns, productes o serveis constitueix la base per al càlcul de la mateixa l’import del premi.
+3. En el cas de transmissions o reemborsaments d’accions o participacions representatives del capital o patrimoni d’institucions d’inversió col·lectiva, la base de retenció és la diferència entre el valor de transmissió o de reemborsament i el valor d’adquisició de les accions o les participacions. D’acord amb això, es considera que els valors tramesos o reemborsats per l’obligat tributari són els que ha adquirit en primer lloc.

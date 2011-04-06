@@ -1,0 +1,3 @@
+# Disposició transitòria Pagaments a compte durant el primer any d’aplicació de l’impost de les rendes obtingudes per obligats tributaris no-residents fiscals mitjançant establiment permanent
+Duran el primer any d’aplicació de l’impost només s’exigeix el pagament a compte del mes de desembre. Aquest es calcula aplicant el tipus de gravamen del 10% sobre la base del 75% del resultat net comptable de l’any anterior al del període impositiu, determinat segons les normes que preveu la Llei 30/2007, del 20 de desembre, de la comptabilitat dels empresaris.
+Cosa que es fa pública per a coneixement general.

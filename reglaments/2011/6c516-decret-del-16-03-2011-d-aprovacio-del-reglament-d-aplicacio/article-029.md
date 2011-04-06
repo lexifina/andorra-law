@@ -1,0 +1,5 @@
+# Article 29
+Regularització i devolució dels ingressos indeguts
+1. Quan un obligat tributari ha suportat una retenció o un pagament a compte, o ha practicat un ingrés superior a la quota de l’impost sobre la renda dels no-residents fiscals, pot sol·licitar al ministeri encarregat de les finances la devolució de l’excés sobre la quota tributària esmentada. La sol·licitud s’ha de formalitzar mitjançant la presentació de la declaració, segons el model que aprovi el Govern, o mitjançant la sol·licitud de modificació que s’estableix segons el model que aprovi el Govern.
+2. El ministeri encarregat de les finances comprova les dades trameses i comunica per escrit a la persona sol·licitant l’import definitiu de la devolució o, si escau, la denegació de la devolució, en el termini de tres mesos a comptar de la presentació de la sol·licitud. Quan el ministeri encarregat de les finances hagi de retornar un import prèviament abonat, fa efectiu l’excés sobre la quota de tributació que resulti exigible.
+3. Tota decisió ha d’estar motivada i en tot cas amb expressió dels recursos procedents contra ells.
