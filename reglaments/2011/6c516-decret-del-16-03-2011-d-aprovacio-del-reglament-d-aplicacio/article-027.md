@@ -1,0 +1,6 @@
+# Article 27
+Factura o certificació acreditativa
+1. L’obligat tributari ha d’emetre una factura, un rebut o un document equivalent corresponent a la renda rebuda i ha de precisar l’import de la retenció que s’aplica.
+2. Quan la factura, el rebut o el document equivalent corresponent a la renda rebuda no precisa l’import de la retenció que s’aplica, o quan l’obligat tributari ho requereixi, el retenidor o l’obligat a ingressar a compte ha d’expedir a favor de l’obligat tributari una certificació acreditativa de les retencions practicades, o dels ingressos a compte efectuats que indiqui també les dades referents a l’obligat tributari que s’han d’incloure a la relació a què fa referència l’article 22. La certificació acreditativa seguirà el model que aprovi el Govern.
+Les entitats domiciliades, residents o representades a Andorra que paguin per compte d’altre rendes subjectes a retenció o ingrés a compte o que són dipositàries o gestionen el cobrament de les rendes de valors estan subjectes a les obligacions establertes en el paràgraf anterior.
+3. Els pagadors han de comunicar als obligats tributaris la retenció o l’ingrés a compte practicats durant els primers 30 dies naturals dels mesos d’abril, juliol, octubre i gener respecte de les retencions o ingressos a compte del trimestre anterior.

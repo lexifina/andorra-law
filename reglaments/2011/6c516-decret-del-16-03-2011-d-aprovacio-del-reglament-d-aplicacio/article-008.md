@@ -1,0 +1,3 @@
+# Article 8
+Comissions de mediació, despeses accessòries i connexes
+D’acord amb el que estableix l’article 14, apartat 4 de la Llei 94/2010, del 29 de desembre, de l’impost sobre la renda dels no-residents fiscals es consideren com a comissions de mediació, despeses accessòries i connexes, les despeses de mediació, les despeses de ports i transports, assegurances i qualsevol altre import de naturalesa similar satisfet per raó de la compravenda internacional de mercaderies, sempre i quan el seu valor de mercat no superi un 10% de l’import total de la contraprestació, sense perjudici de la possible comprovació administrativa que es realitzi sobre la valoració de l’operació.
