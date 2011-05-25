@@ -1,0 +1,2 @@
+# Article 2n
+Aquest suplement de crèdit es finançarà mitjançant una transferència de crèdit per un import de 36.000 € de la partida 50301/604000 (Higiene Pública/Vehicles) i 5.000 € a càrrec de l’ingrés extraordinari provinent de l’aplicació del pacte cinquè del contracte signat amb BancSabadell d’Andorra relatiu al patrocini “Campus esportiu de Setmana Santa” i “Col·locació d’un parc infantil a la plaça del Poble”.
