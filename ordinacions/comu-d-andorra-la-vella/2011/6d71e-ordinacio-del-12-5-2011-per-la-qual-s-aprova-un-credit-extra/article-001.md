@@ -1,0 +1,2 @@
+# Article 1r
+S’aprova un crèdit extraordinari per un import de 41.156,60 € a la partida pressupostària de nova creació 50503/607610 (Aparcaments horitzontals amb barrera/Aparcaments horitzontals amb barrera) i per un import de 73.000 € a la partida pressupostària de nova creació 50503/603000 (Aparcaments horitzontals amb barrera/Instal·lacions tècniques) per fer front als treballs d’adequació de la parcel·la de l’Alsinar com a aparcament horitzontal amb barrera.
