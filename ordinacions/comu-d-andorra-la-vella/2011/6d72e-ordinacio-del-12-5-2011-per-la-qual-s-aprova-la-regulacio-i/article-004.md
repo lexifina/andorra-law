@@ -1,0 +1,7 @@
+## TÍTOL II USOS PROVISIONALS I TEMPORALS ADMESOS, PROHIBITS I COMPLEMENTARIS
+# Article 4
+Usos provisionals i temporals admesos, prohibits i complementaris
+1. S’estableixen els usos admesos i els usos prohibits dins d’aquest àmbit. Es limiten els usos complementaris perquè no s’excedeixin del seu paper respecte a l’ús principal. Els usos prohibits són aquells no permesos per la legislació urbanística d’aplicació, per la normativa del POUP d’Andorra la Vella i per aquesta ordinació.
+2. El Comú, com a òrgan competent en l’atorgament d’autorització d’obres i usos provisionals, es reserva la potestat de no autoritzar usos provisionals admesos en aquesta ordinació per criteris d’oportunitat urbanística.
+3. Correspon al Comú i als ministeris competents dins de l’àmbit de les seves competències, la inspecció i la vigilància de les activitats i dels treballs autoritzats. Són responsables de les infraccions urbanístiques les persones establertes a l’article 157 de la Llei d’ordenació del territori i urbanisme.
+4. Els criteris urbanístics que obeeixen a la prohibició i admissió de determinats usos dins l’àmbit procedeixen de l’avaluació i control dels aspectes procedents de les activitats, sobretot aquelles destinades a usos industrials, activitats o serveis que poden comportar un caràcter contaminant pel medi urbà no edificat, i que siguin susceptibles de produir efectes nocius en el medi, la seguretat o la salut de les persones.

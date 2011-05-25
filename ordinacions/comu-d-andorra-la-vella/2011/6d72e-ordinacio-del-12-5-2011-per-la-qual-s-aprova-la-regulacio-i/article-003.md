@@ -1,0 +1,4 @@
+# Article 3
+Vinculació del contingut de les autoritzacions
+1. L’acceptació d’una llicència d’obres i usos provisionals i/o temporals comporta la plena assumpció del seu contingut de les disposicions establertes en aquesta ordinació i les prescripcions tècniques establertes en la legislació d’aplicació, d’acord amb les disposicions legals i reglamentàries en matèria urbanística, sense que, en cap cas, es pugui justificar la vulneració de cap d’elles per la insuficiència del seu contingut en la llicència.
+2. Totes les autoritzacions temporals i/o provisionals existents o futures s’hauran d’integrar a l’entorn paisatgístic on estan situades. És requisit necessari com a documentació a presentar conjuntament amb la sol·licitud, l’estudi d’adaptació a l’entorn o integració paisatgística del l’obra o ús provisional que es pretengui autoritzar.

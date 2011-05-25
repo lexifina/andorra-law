@@ -1,0 +1,6 @@
+## TÍTOL IV DE L’ATORGAMENT DE NOVES AUTORITZACIONS I DE LES SEVES PRÒRROGUES
+# Article 8
+Notificació al titular del Bé d’Interès Cultural (BIC)
+1. En l’expedient d’atorgament de noves autoritzacions i/o de noves pròrrogues, el Comú informarà per escrit el titular del BIC, un cop obtinguts els informes preceptius i vinculants del Govern, amb l’objectiu que presenti les observacions que consideri convenients, en un termini de 10 (deu) dies naturals.
+2. El Comú notificarà al titular del BIC, en els termes de l’article 47 del Codi de l’Administració, de l’atorgament de noves autoritzacions d’obres i usos provisionals i/o temporals i de les seves pròrrogues, en qualitat de part interessada en base al Decret del Govern del 18 de febrer del 2009 que declara els “Entorns de protecció de la zona arqueològica de la Margineda”. Exhaurida la via administrativa, l’interessat podrà presentar recurs en els termes de l’article 124 i ss del Codi de l’Administració.
+3. La interposició de qualsevol recurs no implica la suspensió de l’acte impugnat, però l’autoritat a qui competeixi la seva resolució podrà acordar-la d’ofici o a instància de part, sempre i quan l’execució de l’acte recorregut pogués causar perjudicis d’impossible o de difícil reparació, o que l’acte s’impugni per causes de nul·litat de ple dret.
