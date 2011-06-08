@@ -1,0 +1,3 @@
+# Article únic
+S’aprova la modificació del Reglament de la Llei de cooperació penal internacional i de lluita contra el blanqueig de diners o valors producte de la delinqüència internacional i contra el finançament del terrorisme, aprovat pel Decret del 13 de maig del 2009, que entrarà en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Modificació del Reglament de la Llei de cooperació penal internacional i de lluita contra el blanqueig de diners o valors producte de la delinqüència internacional i contra el finançament del terrorisme, aprovat pel Decret del 13 de maig del 2009.
