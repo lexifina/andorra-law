@@ -1,0 +1,6 @@
+# Article 35
+Arranjament de controvèrsies
+1. Els estats part s’esforcen per solucionar les controvèrsies relatives a la interpretació o a l’aplicació d’aquest Conveni per la via de la negociació.
+2. Qualsevol controvèrsia entre dos o més estats part relativa a la interpretació o a l’aplicació d’aquest Conveni que no es pugui resoldre per la via de la negociació en un termini raonable se sotmet, a demanda d’un d’aquests estats part, a arbitratge. Si, en un termini de sis mesos a comptar de la data de la demanda de l’arbitratge, els estats part no es posen d’acord sobre l’organització de l’arbitratge, qualsevol d’aquests estats pot sotmetre la controvèrsia a la Cort Internacional de Justícia adreçant una demanda de conformitat amb l’Estatut de la Cort.
+3. Cada Estat part pot declarar, en el moment de la signatura, de la ratificació, de l’acceptació o de l’aprovació d’aquest Conveni, o en el moment d’adherir-s’hi, que no es considera vinculat per l’apartat 2 d’aquest article. Els altres estats part no estan vinculats per l’apartat 2 d’aquest article envers qualsevol estat part que hagi emès una reserva d’aquest tipus.
+4. Qualsevol estat part que hagi emès una reserva en virtut de l’apartat 3 d’aquest article pot retirar-la en qualsevol moment adreçant una notificació al secretari general de l’Organització de les Nacions Unides.
