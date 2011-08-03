@@ -1,0 +1,5 @@
+Decret
+En data 16 de gener del 2008 es va aprovar el Decret d’aprovació del Reglament regulador del principi de mobilitat i altres aspectes relacionats amb les funcions diplomàtiques dels agents diplomàtics del ministeri competent en matèria d’afers exteriors, que regula la mobilitat dels agents diplomàtics al Ministeri d’Afers Exteriors el qual va ser modificat en data del 2 de juliol del 2008.
+Avui, però, amb l’experiència, s’ha posat de manifest la necessitat d’introduir els canvis adients per tal que el principi de mobilitat s’adeqüi millor a les especificitats i característiques del ministeri competent en matèria d’afers exteriors.
+Fins que puguin aprovar-se aquests canvis, cal deixar sense efecte l’actual Reglament regulador del principi de mobilitat i altres aspectes relacionats amb les funcions diplomàtiques dels agents diplomàtics del ministeri competent en matèria d’afers exteriors, que regula la mobilitat dels agents diplomàtics al Ministeri d’Afers Exteriors modificat en data del 2 de juliol del 2008.
+A proposta del ministre d’Afers Exteriors, el Govern, en la sessió del dia 20 de juliol del 2011, aprova aquest Decret amb el contingut següent:
