@@ -1,0 +1,4 @@
+# Article únic
+S’aprova la modificació del Reglament energètic en l’edificació, amb l’addició de la disposició transitòria cinquena, que entrarà en vigor l’endemà que es publiqui al Butlletí Oficial del Principat d’Andorra:
+“Disposició transitòria cinquena
+Les persones que, en el moment de la entrada en vigor d’aquest Reglament, acreditin desenvolupar una activitat professional en una empresa d’instal·lacions de climatització del país autoritzada, estan exemptes de complir els requisits establerts a l’apartat 2, de l’article 15, per obtenir el carnet d’instal·lador energètic, sempre i quan la seva activitat professional es limiti, als efectes d’aquest Reglament, exclusivament a la instal·lació i manteniment de sistemes de producció tèrmica amb hidrocarburs líquids. En aquest cas però, el carnet d’instal·lador energètic permet únicament la instal·lació i el manteniment de sistemes de producció tèrmica amb hidrocarburs líquids”.
