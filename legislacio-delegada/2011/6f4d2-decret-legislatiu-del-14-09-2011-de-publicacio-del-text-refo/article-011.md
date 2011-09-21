@@ -1,0 +1,4 @@
+# Article 11
+Òrgans competents
+1. Els òrgans competents per incoar i resoldre els expedients sancionadors són el ministre titular dels serveis encarregats del comerç pel que fa a les infraccions dels requisits relatius als horaris comercials i a la publicitat d’aquests horaris, i el ministre titular dels serveis encarregats del treball pel que fa a les infraccions del dret al descans setmanal en diumenge dels empleats del comerç.
+2. La instrucció dels expedients correspon als tècnics designats pel ministeri encarregat del comerç pel que fa a les infraccions dels requisits relatius als horaris comercials i a la publicitat d’aquests horaris, i als tècnics designats pel ministeri encarregat del treball pel que fa a les infraccions del dret al descans setmanal en diumenge dels empleats del comerç.
