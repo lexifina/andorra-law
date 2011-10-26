@@ -1,0 +1,3 @@
+# Article 80
+Expropiació de terrenys afectats pel Programa
+Quan, per a l’execució del Programa de rehabilitació d’edificis, de reforma interior, de protecció o de sanejament, sigui necessària l’ocupació de terrenys privats que no siguin de cessió obligatòria i gratuïta, l’expropiació, tal com disposa l’article 125 de la Llei general d’ordenació del territori i urbanisme. En aquests supòsits, juntament amb la iniciació del procediment d’aprovació del Programa, s’ha d’iniciar, simultàniament, l’expedient d’expropiació, que s’ha de tramitar de conformitat amb el que disposa la Llei d’expropiació forçosa.

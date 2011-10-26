@@ -1,0 +1,5 @@
+# Article 47
+Criteris de delimitació de les unitats d’actuació
+1. Els plans d’ordenació i urbanisme parroquial han de delimitar les unitats d’actuació de forma que permetin el compliment conjunt dels deures i drets de cessió, compensació, equidistribució i urbanització de la totalitat de la seva superfície.
+2. En la divisió del sòl urbà en unitats d’actuació els plans d’ordenació i urbanisme parroquial han de tenir en compte obligatòriament la trama urbana ja consolidada o aprovada i els nuclis de població, els barris i les urbanitzacions existents.
+3. La divisió del sòl urbanitzable i del sòl urbà no consolidat en unitats d’actuació que efectuïn els plans d’ordenació i urbanisme parroquial ha de tenir en compte les previsions sobre zonificació i delimitació de sectors i ha de procurar, per facilitar l’execució del planejament, que les unitats d’actuació estiguin integrades per un únic tipus de zona i siguin constitutives d’un únic sector, de tal manera que hi hagi coincidència entre l’àmbit territorial de la zona, el sector i la unitat d’actuació.
