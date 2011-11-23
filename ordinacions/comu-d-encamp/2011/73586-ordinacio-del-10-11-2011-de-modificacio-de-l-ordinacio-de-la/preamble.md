@@ -1,0 +1,5 @@
+Ordinació
+Exposició de motius
+Vist l’article primer de la Llei qualificada de delimitació de competències aprovada pel Consell General el 4 de novembre del 1993, que atribueix als Comuns la potestat d’expressar, gestionar i protegir els seus interessos sota el principi d’autogovern.
+Vist que el Consell de Comú va aprovar el 19 de desembre del 2002 l’Ordinació de la Funció Pública del Comú d’Encamp, que presenta diverses incorreccions formals que s’han d’esmenar i que al llarg d’aquests anys ha sofert successives modificacions, motiu pel qual es fa necessària la publicació d’un text refós del seu articulat per a una millor comprensió de la mateixa.
+El Consell de Comú, en la sessió del 3 de novembre del 2011, ha aprovat la modificació de l’Ordinació de la Funció Pública del Comú d’Encamp, del 19 de desembre del 2002, modificada pels acords del Consell de Comú del 7 de gener i 5 de novembre del 2003, del 16 de gener del 2007, del 14 de gener del 2009, del 28 de juliol del 2010 i del 28 de febrer del 2011, i la publicació del text refós del seu articulat.
