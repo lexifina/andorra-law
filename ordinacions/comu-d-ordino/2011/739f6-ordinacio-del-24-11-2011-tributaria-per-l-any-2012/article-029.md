@@ -1,0 +1,13 @@
+# Article 29
+Taxa per la realització d’informes tècnics
+1. Fet generador
+És la realització d’un informe tècnic sol·licitat sobre aspectes que són competència del Comú.
+2. Base de tributació
+És un preu fix per informe tècnic emès i un preu fix per còpia certificada.
+3. Tipus de gravamen
+Import per informe realitzat: 177,34 €.
+Import per còpia certificada: 21,62 €.
+Import variable en funció de les despeses reals justificades que han estat necessàries.
+4. Pagament
+En el moment de presentar la sol·licitud es fa efectiva la part de la quota tributària corresponent a l’import fix per informe tècnic.
+A la data de la resolució favorable es fa efectiva la resta de la quota tributària corresponent i el pagament es fa per càrrec domiciliat al compte de l’entitat bancària legalment establerta al Principat d’Andorra que designi l’obligat tributari o subsidiàriament per ingrés davant les oficines comunals.
