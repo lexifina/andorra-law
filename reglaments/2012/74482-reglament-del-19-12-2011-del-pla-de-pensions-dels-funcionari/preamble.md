@@ -1,0 +1,2 @@
+Reglament del pla de pensions dels funcionaris i agents de l’administració de caràcter indefinit del Comú de La Massana
+Vista l’Ordinació de la funció pública de La Massana, i donant compliment a allò que disposen els articles 79 i 80 d’aquest text normatiu, la Junta de Govern en data 14 de desembre del 2012, ha acordat aprovar el Reglament regulador del pla de pensions, dels funcionaris i agents de l’administració de caràcter indefinit.
