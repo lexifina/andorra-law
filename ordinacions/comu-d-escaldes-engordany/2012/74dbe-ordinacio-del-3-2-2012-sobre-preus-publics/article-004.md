@@ -1,0 +1,160 @@
+# Article 4
+Preus públics per a la utilització privativa o aprofitament especial degudament autoritzat del sol, subsòl o vol d’un bé de domini públic comunal:
+4.1.- Instal·lació de Rètols comercials o publicitaris i indicadors de serveis turístics.
+Fet generador: constitueix el fet generador l’autorització per a la instal·lació de rètols publicitaris o anunciadors d’activitats comercials, industrials i/o professionals, serveis turístics, Bars, Restaurants i Hotels.
+Import: Independentment de les modalitats de rètols establerts a l’Ordinació sobre publicitat, l’import d’aquest preu públic s’estableix de la manera següent:
+a/ Rètols frontals: 14,35 € anyals per m2, amb un mínim de 23,00 € i un màxim de 3.200 €.
+b/ Rètols amb volada damunt la voravia: 24,60 € anyals per m2, amb un mínim d’imposició de 35 €
+c/ Rètols situats a la coberta dels edificis: 24,60 € anyals per m2, amb un mínim d’imposició de 35 €
+d/Rètols indicadors de serveis turístics: 332,10 € anyals, per unitat.
+e/ Cartells i similars: 4,10 € per m2
+f/ Cintes visuals: 25,60 € anyals per metre lineal
+g/ En els casos previstos a, b, c, d, i e, s’aplicarà, en concepte d’autorització d’instal·lació, un import fix de 55,35 €; en el cas de l’apartat f/, 153,75 € pel mateix concepte.
+El pagament d’aquest preu públic és anyal i es merita el primer dia de l’any natural.
+En el cas que l’autorització es lliuri després del dia 1 de gener, el preu públic es merita a la data de l’inici de l’activitat. En aquest cas el preu es calcula proporcionalment al nombre de trimestres naturals que restin per finalitzar l’any, incloent el de la data en què s’ha lliurat l’autorització d’instal·lació.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Escaldes-Engordany, en els casos de primeres autoritzacions, i per càrrec domiciliat al compte que el beneficiari designi en una entitat Bancària legalment autoritzada a Andorra, pel que fa a les liquidacions anyals successives.
+4.2.- Tanques publicitàries i lones
+Fet generador: constitueix el fet generador l’autorització per a la instal·lació de tanques publicitàries, pantalles i lones a les façanes dels edificis, o en tots els casos, en espais privats amb vistes al domini públic.
+Import: l’import d’aquest preu públic s’estableix de la manera següent:
+a/ Tanques publicitàries: 25,60 € per m2
+b/ Lona 4,10 € per m2
+c/ Tanques amb lames giratòries 49,20 € per m2
+d/ Pantalles 102,50 € per m2
+El pagament d’aquest preu públic és anyal i es merita el primer dia de l’any natural.
+En el cas que l’autorització es lliuri després del dia 1 de gener, el preu públic es merita a la data de l’inici de l’activitat. En aquest cas el preu es calcula proporcionalment al nombre de trimestres naturals que restin per finalitzar l’any, incloent el de la data en què s’ha lliurat l’autorització d’instal·lació.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Escaldes-Engordany, en els casos de primeres autoritzacions, i per càrrec domiciliat al compte que el beneficiari designi en una entitat Bancària legalment autoritzada a Andorra, pel que fa a les liquidacions anyals successives.
+En tots els casos a), b), i c), s’aplicarà, en concepte d’autorització d’instal·lació, un import fix de 107,60 €, per unitat; en el supòsit d), s’aplicarà un import fix de 205 € pel mateix concepte.
+4.3.- Guals
+Fet generador: constitueix el fet generador l’autorització d’una reserva de pas a través de la voravia per a l’accés de vehicles a edificis i solars.
+Import: l’import d’aquest preu públic s’estableix a raó de 56,35 € anyals per metre lineal, amb una llargada mínima de 2 metres i màxima de 4 metres.
+El pagament d’aquest preu públic és anyal i es merita el primer dia de l’any natural.
+En el cas que l’autorització es lliuri després del dia 1 de gener, el preu públic es merita a la data de l’inici de l’activitat. En aquest cas el preu es calcula proporcionalment al nombre de trimestres naturals que restin per finalitzar l’any, incloent el de la data en què s’ha lliurat l’autorització del gual.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Escaldes-Engordany, en els casos de primeres autoritzacions, i per càrrec domiciliat al compte que el beneficiari designi en una entitat Bancària legalment autoritzada a Andorra, pel que fa a les liquidacions anyals successives.
+Les primeres autoritzacions comporten el pagament de la pintura, a raó de 3,75 € metre lineal i la placa identificativa del gual, a raó de 25,60 €.
+4.4.- Contenidors, tanques d’obra, bastides, grues d’obra, reserves d’espai i terrasses de bar.
+Fet generador: constitueix el fet generador l’autorització per a l’ocupació de la via pública amb contenidors, tanques d’obra, bastides, grues d’obra, reserves d’espai i terrasses de bar.
+Import: l’import d’aquest preu públic s’estableix de la manera següent:
+Contenidors: l’emplaçament de contenidors a la via pública, per a dipòsit temporal de runa i enderrocs provinents de les obres, cotitzarà a raó de 18,45 € per contenidor i per dia. Si es tracta de contenidors tipus “sac”, cotitzaran a raó de 5,50 € per unitat i dia.
+Tanques d’obra: l’ocupació de la via pública amb tanques d’obra, cotitza en funció del procés constructiu de l’edifici, com segueix:
+· 1,28 € per metre quadrat i per dia fins a la rasant del carrer, sempre que l’ocupació depassi els sis mesos.
+· 133,25 € si la durada de l’ocupació es inferior o igual a sis mesos.
+· 3,75 € per metre quadrat i per dia, a partir del nivell de la rasant del carrer.
+Bastides: l’emplaçament de bastides a la via pública, per a l’execució d’obres o treballs a les façanes, cotitza a raó de 1,28 € per m2 i per dia.
+Quan les referides obres siguin destinades a millora o embelliment de la façana de l’edifici, aquestes quedaran exonerades de cotització pel concepte d’ocupació de la via pública, durant el termini de 30 dies, per cada façana. Més enllà del referit termini, cotitzaran 1,75 € per metre quadrat i dia.
+Grues d’obra i muntacàrregues: l’emplaçament amb caràcter temporal de grues i muntacàrregues d’obra a la via pública cotitza un preu fet de 1.230,00 € els sis primers mesos en concepte d’instal·lació i un preu fet de 3,75 € per metre quadrat i per dia a partir el sisè mes.
+Reserva d’espai a la via pública: la reserva d’espai d’estacionament a la via pública davant dels hotels, per a càrrega i descàrrega d’equipatges de passatgers, cotitza en funció dels metres lineals de reserva, a raó de 160 €/any per metre lineal.
+Les reserves d’espai han de tenir una longitud mínima de 5 metres i màxima de 15 metres.
+Les primeres autoritzacions comporten el pagament de la pintura, a raó de 36€ metre lineal i la instal·lació i subministrament de la placa identificativa del gual, a raó de 123 €.
+Reserva d’espai a la via pública amb caràcter temporal: l’ocupació de la via pública amb tanques de senyalització mòbils, per a la realització de treballs ocasionals, petites reparacions, operacions de càrrega i descàrrega de materials o mobiliari, cotitza a raó de 1,25€ per metre quadrat i per dia.
+Terrasses de bar: d’acord amb el Reglament d’ocupació de la via pública amb terrasses de bar, de data 18 de març del 2005, cotitzen tenint en compte la classificació dels carrers establerta a l’article 19.4 de l’Ordinació Tributària, d’acord amb el següent preu fet:
+Categoria 3a: 16,70 €/m2 i per mes.
+Categoria 4a: 11,95 €/m2 i per mes.
+Categoria 6a: 11,10 €/m2 i per mes.
+Categoria 7a: 9,45 €/m2 i per mes.
+Categoria 8a: 5,85 €/m2 i per mes.
+El pagament d’aquest preu públic és mensual i es merita el dia de l’obtenció de la llicència per tota la seva durada. Nogensmenys, durant l’any 2012, els titulars de llicències per a l’explotació de terrasses de bar, es beneficiaran d’una reducció del 40 %.
+4.5.- Estacionament de vehicles a la via pública i aparcaments públics oberts.
+Fet generador: constitueix el fet generador l’estacionament temporal de vehicles a les vies públiques, en els llocs expressament habilitats, o en els aparcaments públics oberts.
+Import: l’import d’aquest preu públic s’estableix de la manera següent:
+a) Zones regulades
+Zona blava | 1,25 €/ hora
+Zona blava tarifa diürna BUS | 2,50 €/hora
+Zona blava tarifa nocturna BUS | 22 € (de les 18h a les 8h.)
+El pagament d’aquest preu públic s’efectua en el moment de la retirada del corresponent tiquet lliurat pels expenedors.
+b) Aparcaments horitzontals i verticals
+| Preu | Preu abonat | Horari | Horari | Plaça | Moto | Tarifa especial | Tarifa nocturna per dia
+| Hora (1) | 24h. | diürn (2) | nocturn | doble 24h. | 24h. | 13h. |
+Caldea* | 1,6 € | 70,00 € | 38€/46€ | 30,00 € | 121,00 € | 25,00 € | 54,00 € |
+Els Vilars* | 1,6 € | 70,00 € | 38€/46€ | 30,00 € | - | - | - |
+Fener* | 1,20 €/1,60 € | 61,00 € | 38€/46€ | 26,00 € | - | - | 54,00 € | 1,50 €
+Prat Gran-Autocars | 2,80 € (3) | 275 € | - | - | - | - | - |
+Falgueró i Plaça de l’Església* | 1,20 €/1,60 € | | | | | | | 1,50 €
+Teulades | | 70,00 € | | | 121,00 € | 25,00 € | |
+St. Jaume | | 37,00 € | | | | | |
+Engolasters | | 37,00 € | | | | | |
+Comunals amb parcmetres | | 108€/Trim. | | | | | |
+Boïgues* | 1,60 € | 70,00 € | | | | 25,00€ | |
+Prat del Roure* | 1,60 € | 72,5 € | | | | | |
+Clot d’Emprivat, N.Unides i Parnal* | 1,20€/1,60 € | 70,00 € | 46€/56€ | 26,00 € | | | | 1,50 €
+(1) de dilluns a divendres/de dissabte a diumenge
+(2) de dilluns a divendres/de dilluns a diumenge
+(3) màxim 28 € dia.
+(*) la facturació, en els aparcaments controlats per equips de control, es realitzarà per fraccions de 15 minuts.
+Els aparcaments Fener, Vilars, Boïgues, Prat del Roure, Nacions Unides, Clot d’Emprivat, Parnal, Falgueró i Plaça de l’Església tenen la primera 1/2 hora gratuïta
+La tarifa nocturna s’aplica de les 21h a les 8h.
+Els aparcaments Fener, Nacions Unides, Clot d’Emprivat, Parnal, Falgueró i Plaça de l’Església s’aplica la tarifa diürna de 1,60 els dies següents de l’any 2012:
+· Dilluns 20 de febrer
+· Divendres 6, dilluns 9 i 30 d’abril
+· Dimarts 1 i dilluns 28 de maig
+· Dilluns 13, dimarts 14 i dimecres 15 d’agost
+· Dilluns 10 i dimarts 11 de setembre
+· Divendres 12 d’octubre
+· Dijous 1 i divendres 2 de novembre
+· Dijous 6, divendres 7, dilluns 24, dimarts 25, dimecres 26 i dilluns 31 de desembre.
+Nous abonaments a l’aparcament del Prat Gran:
+abonament de 3 dies | 73,20 €
+abonament de 5 dies | 121,95 €
+El pagament dels abonaments és mensual i es merita el primer dia de cada mes. Aquest s’efectua per càrrec domiciliat al compte que el beneficiari designi en una entitat Bancària legalment autoritzada a Andorra.
+4.6 Subministrament d’aigua termal.
+Fet generador: constitueix el fet generador l’autorització d’embrancament pel subministrament d’aigua termal de la xarxa pública
+Import: l’import d’aquest preu públic s’estableix en funció del volum de consum, de la manera següent:
+- d’1 litre a 20m3 3,90 €/m3
+- cada m3 de més 2,30 €/m3
+El pagament d’aquest preu públic és trimestral, en funció dels m3 consumits. No obstant s’estableix una quantitat mínima de consum de:
+- 7m3 per habitatges, apartaments, locals i similars
+- 4m3 per habitació en hotels, residències, i similars
+El pagament s’efectua per càrrec domiciliat al compte que el beneficiari designi en una entitat Bancària legalment autoritzada a Andorra.
+4.7 Lloguer i venda de nínxols. Preus de diferents serveis.
+Fet generador: constitueix el fet generador la compra o arrendament de nínxols, panteons o columbaris dels cementiris comunals, la compra de làpides així com la contractació dels diferents serveis de cementiri.
+Import: l’import d’aquests preus públics s’estableix de la manera següent:
+a/ Preus de venda dels nínxols i columbaris del Cementiri de La Plana:
+Forats amb ossera comuna venuts per unitats:
+· Primer forat: 1.373,50 €
+· Segon forat: 1.562,00 €
+· Tercer forat: 1.179,00 €
+· Quart forat: 1.002,00 €
+Panteons: 17.500,00 €
+Columbaris (inclou marc):
+· Primer compartiment: 960,00 €
+· Segon compartiment: 1.120,00 €
+· Tercer compartiment: 932,00 €
+· Quart compartiment: 842,00 €
+· Cinquè compartiment: 767,00 €
+· Sisè compartiment: 707,00 €
+b/ Preus de lloguer dels nínxols:
+· Primer forat: 536,00 €
+· Segon forat: 612,00 €
+· Tercer forat: 460,00 €
+· Quart forat: 383,00 €
+c/ Venda de làpides i marcs pels columbaris i nínxols:
+· Làpides nínxols 124,00 €
+· Làpides columbaris 51,00 €
+· Marcs columbaris 266,50 €
+d/ Preus dels diferents serveis als Cementiris:
+· Preu fet per inhumació: 212,00 €
+· Preu fet per exhumació: 253,00 €
+· Crida 22,00 €
+· Servei d’enterrament 246,00 €
+El pagament d’aquests preus públics es fan efectius directament a les oficines del Comú, en el moment de la seva contractació.
+e) Forn crematori del Cementiri de la Plana
+· Expedient administratiu de recepció 23,73 €
+· Preparació del fèretre per cremació 40,40 €
+· Drets de cremació i sala de vetlla 472,70 €
+· Disc identificatiu 50,50 €
+· Desferetració de zenc 50,50 €
+· Cremació de restes 315,12 €
+f) Urnes
+· Urna núm. 1 108,07 €
+· Urna núm. 2 146,45 €
+· Urna núm. 3 187,86 €
+· Urna Econatour biodegradable 243,41 €
+El pagament dels preus públics corresponents als epígrafs e) i f) s’efectuen directament a les oficines de l’empresa concessionària.
+4.8.- Fires
+Per l’ocupació de la via pública amb instal·lacions temporals, siguin comercials o d’esbarjo, pròpies de fires, festes majors, i altres, s’apliquen els següents preus públics en funció de la superfície d’ocupació:
+· Fins a 36 m2 174,00 €
+· Més de 36 m2 5,00 €, per metre quadrat.
+4.9 Preu itineraris permanents (Ordinació de senyalització d’itineraris d’iniciativa privada):
+· Instal.lació de plaques i fites: 13,50 €/hora
+· Subministrament de la placa: 3,50 €
+· Subministrament de la fita: 46,50 €
+· Ocupació del sòl: 10,00 € any per senyal
