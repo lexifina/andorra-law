@@ -1,0 +1,6 @@
+## Capítol tercer. Mètode d’integració global
+## Secció 1a. Descripció del mètode
+# Article 9
+Definició
+1. El mètode d’integració global té com a finalitat oferir la imatge Fidel del patrimoni, de la situació financera i dels resultats de les societats del grup considerant el conjunt d’aquestes societats com una sola entitat que informa. D’aquesta manera, el grup de societats ha de qualificar, reconèixer, valorar i classificar les transaccions en el marc d’aquestes normes de conformitat amb la substància econòmica de les mateixes i considerant que el grup actua com un subjecte comptable únic, amb independència de la forma jurídica i del tractament comptable que hagin rebut les transaccions en els comptes anuals individuals de les societats que el componen.
+2. L’aplicació del mètode d’integració global consisteix en la incorporació al balanç, al compte de pèrdues i guanys, l’estat de canvis en el patrimoni net i l’estat de fluxos d’efectiu de la societat obligada a consolidar, de tots els actius, passius, ingressos, despeses, fluxos d’efectiu i altres partides dels comptes anuals de les societats del grup, un cop realitzades les homogeneïtzacions prèvies i les eliminacions que resultin pertinents, d’acord amb el que disposen els articles següents.
