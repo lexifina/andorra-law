@@ -1,0 +1,3 @@
+Decret
+Vista la disposició addicional de la Llei 26/2011, del 29 de desembre, de modificació de la Llei 30/2007, del 20 de desembre, de la comptabilitat dels empresaris, modificada per la Llei 8/2010, del 22 d’abril, que encomana al Govern que publiqui al Butlletí Oficial del Principat d’Andorra, mitjançant el decret corresponent, el text refós de l’articulat de la Llei, incloses totes les modificacions i addicions i les precisions aportades per la mateixa Llei, en el termini de trenta dies a partir de la data d’entrada en vigor de la Llei esmentada;
+A proposta del ministre d’Economia i Territori, el Govern, en la sessió del 15 de febrer del 2012, ha aprovat el Decret següent:
