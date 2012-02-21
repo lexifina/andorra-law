@@ -1,0 +1,7 @@
+# Article 38
+Primera aplicació del procediment de posada en equivalència
+1. Quan s’apliqui per primera vegada el procediment de posada en equivalència, la participació en la societat es valorarà en el balanç consolidat per l’import que el percentatge d’inversió de les societats del grup representi sobre el patrimoni net de la societat, circumstància que exigirà reconèixer la inversió pel seu cost excepte en el cas excepcional que regula el segon paràgraf de l’apartat 2 d’aquest article.
+Aquest import figurarà a l’actiu del balanç consolidat sota la denominació “participacions posades en equivalència”.
+2. Si la diferència entre l’import a què la participació estava comptabilitzada en els comptes individuals i el valor a què s’ha fet referència en l’apartat anterior és positiva, el fons de comerç posat de manifest s’inclourà en l’import en llibres de la inversió recollit a la partida «participacions posades en equivalència» i s’informarà d’en la memòria.
+En el cas excepcional que la diferencia sigui negativa es reconeixerà en el compte de pèrdues i guanys consolidat com un resultat positiu. No obstant això, abans de reconèixer l’esmentat ingrés s’han d’avaluar novament els imports descrits a l’apartat 1 d’aquest article.
+3. Els resultats generats per la societat posada en equivalència es reconeixeran des de la data en què s’adquireix una participació del 20 per 100 o més dels drets de vot.
