@@ -1,0 +1,3 @@
+## CAPITOL IV. BESTIAR
+# ARTICLE 25
+Tots els veïns de la Parròquia que facin entrar bestiar foraster a la mateixa, a les 24’00 hores hauran de dividir-lo en tingudes màximes de 400 bèsties als emprius, i de 1.500 als cortons, i als 3 dies d’ésser a la Parròquia vindran obligats a denunciar-los al Comú i pagar l’estrany. A l’infractor de la present, se l’imposarà una sanció de 300,51 Euro això si no denuncia el bestiar en el temps fixat. Aquesta denuncia deurà ésser feta per escrit i signada per l’amo que representarà el ramat, i si es pot comprovar que passa de la tinguda, pagarà en concepte de sanció 1,20 Euro per cap.
