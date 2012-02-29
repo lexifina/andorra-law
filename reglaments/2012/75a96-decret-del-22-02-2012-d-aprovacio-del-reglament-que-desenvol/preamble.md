@@ -1,0 +1,5 @@
+Decret d’aprovació del reglament que desenvolupa la cotització reduïda a la Caixa Andorrana de Seguretat Social de les persones que treballen per compte propi
+La disposició addicional quinzena de la Llei 17/2008, del 3 novembre, de la Seguretat Social, regula les condicions que permeten a determinades persones que desenvolupen una activitat per compte propi gaudir d’una reducció de la cotització. En particular, poden gaudir d’aquesta reducció si el resultat i la xifra dels seus negocis no superen determinats llindars, segons que desenvolupin serveis professionals i empresarials o altres tipus de negocis.
+La Llei disposa que es definiran per reglament les activitats incloses en els negocis relacionats amb serveis professionals i empresarials, i la documentació acreditativa del compliment dels requisits establerts.
+També escau regular per reglament aspectes del procediment administratiu per obtenir la reducció de cotització i la data en què té efecte la concessió de la reducció.
+A proposta de la ministra de Salut i Benestar, el Govern aprova aquest Decret en la sessió del 22 de febrer del 2012.

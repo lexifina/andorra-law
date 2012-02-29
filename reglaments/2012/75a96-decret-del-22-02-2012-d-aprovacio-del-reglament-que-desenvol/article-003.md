@@ -1,0 +1,11 @@
+# Article 3
+1. La sol·licitud a què es refereix l’article 2 s’ha de formalitzar en l’imprès oficial establert per la Caixa Andorrana de Seguretat Social per a aquest tipus d’expedient. L’imprès és a disposició dels interessats a les oficines de la Caixa Andorrana de Seguretat Social i al seu portal a Internet.
+2. La sol·licitud ha de contenir les dades personals i les dades de l’activitat o les activitats que donen lloc a la cotització com a treballador per compte propi, segons la Classificació d’activitats econòmiques d’Andorra (CAEA).
+3. En el cas d’acollir-se a l’apartat 1.a) de la disposició addicional quinzena de la Llei 17/2008, cal fer constar la data d’inici de l’activitat o les activitats per compte propi.
+4. En el cas d’acollir-se a l’apartat 1.b), es fa constar la xifra anual de negocis i el resultat de l’exercici econòmic de l’any immediatament anterior a la data de la sol·licitud, per a cadascuna de les activitats que donin lloc a cotització. La sol·licitud s’ha d’acompanyar d’una còpia del compte de pèrdues i guanys, formulat d’acord amb el règim simplificat.
+Igualment s’han de fer constar a la sol·licitud les retribucions percebudes per qualsevol concepte pel titular de l’activitat i per les altres persones que treballin i convisquin amb el titular, a fi d’integrar-les en el resultat.
+5. La Caixa Andorrana de Seguretat Social i el ministeri encarregat del Registre de Dipòsit de Comptes han d’establir un protocol de col·laboració per tal de verificar la certesa de la informació i la documentació presentada per la persona interessada.
+Article 4
+1. Amb la sol·licitud i la documentació presentades, la CASS instrueix l’expedient d’acord amb el Reglament de procediment administratiu de la seguretat social.
+2. En les resolucions favorables de les persones que s’acullen al supòsit previst a l’apartat 1.a) de la disposició addicional quinzena, la Caixa Andorrana de Seguretat Social concedeix la reducció a partir del primer dia del mes següent de la data de la sol·licitud i fins que expiri el termini de 24 mesos a comptar de l’inici de l’activitat.
+3. En les resolucions favorables de les persones que s’acullen al supòsit previst a l’article 1.b), la Caixa Andorrana de Seguretat Social concedeix la reducció per un any, a comptar del primer dia del mes següent de la data de la sol·licitud.
