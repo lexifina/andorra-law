@@ -1,0 +1,3 @@
+# Disposició addicional primera
+1. La potestat investigadora té per objecte esbrinar si uns determinats béns o drets són propietat del comú, en concórrer dues circumstàncies: la inexistència de dades o documents que justifiquin la propietat o possessió a favor del comú o un tercer, i d’altra, per l’existència d’indicis de que aquest bé pot ser propietat del comú.
+2. En cas que apareguin com a titulars el comú i un particular, i el comú pretengui reclamar la seva propietat, haurà d’exercitar les accions corresponents en la Jurisdicció Civil i no podrà exercir la potestat d’investigació, ja que aquesta facultat no permet pertorbar la posició d’aquells que apareixen com a titulars.
