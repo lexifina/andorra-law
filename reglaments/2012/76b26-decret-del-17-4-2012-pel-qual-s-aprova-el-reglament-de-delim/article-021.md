@@ -1,0 +1,7 @@
+## Secció primera. Procediment
+# Article 21
+Procediment de recuperació d’ofici
+1. L’inici de l’expedient se sotmetrà a l’acord de la Junta de Govern i pot ser iniciat d’ofici o a instància d’un particular, prèvia base documental en què s’acrediti la possessió. En cas que els límits de les finques siguin imprecisos, s’ha d’atermenar prèviament.
+2. L’expedient te caràcter contradictori, donant audiència als interessats mitjançat la publicació al BOPA de l’anunci i al tauler d’edictes del comú, i la notificació personal. S’establirà un termini màxim, no inferior a 2 (dos) mesos, per a la presentació de documents i la realització d’al·legacions, que acreditin la legítima possessió de l’immoble respecte al bé usurpat al comú.
+3. Exhaurit el termini per a la presentació dels documents probatoris i de les al·legacions, la Comissió del Cadastre valorarà l’autenticitat dels documents i de les al·legacions presentades i realitzarà un informe proposant la decisió a la Junta de Govern que, posteriorment, decidirà. En el supòsit que s’apreciï la complementació de qualsevol prova aportada, es regirà per allò establert a aquest efecte en el Codi de l’Administració.
+4. L’acord resolutori es publicarà al BOPA i al tauler d’edictes del comú, es notificarà als interessats i serà executiu des de la seva publicació. Es podrà interposar recurs en els termes establerts en el Capítol VI d’aquest reglament.

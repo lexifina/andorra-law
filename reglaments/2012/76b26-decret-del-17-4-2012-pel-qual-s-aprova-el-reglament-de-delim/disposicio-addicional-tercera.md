@@ -1,0 +1,3 @@
+# Disposició addicional tercera
+1. Per a l’exercici de la recuperació d’ofici comunal, és un requisit indispensable que existeixi una completa identitat entre allò que es posseeix pel comú i allò usurpat pel particular. En cas contrari, és necessari realitzar un atermenament.
+2. Els documents acreditatius de la possessió seran innecessaris en cas dels carrers i espais de pas oberts al públic en general i no aquells d’ús privatiu o restringit. És prova patent de la possessió l’afecció a l’ús públic, que es posa de manifest mitjançant els signes aparents de l’existència de la via i de l’ús col·lectiu.
