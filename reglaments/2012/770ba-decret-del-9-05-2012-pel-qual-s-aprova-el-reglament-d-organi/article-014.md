@@ -1,0 +1,6 @@
+# Article 14
+Cessament i substitució dels vocals
+1. Els vocals cessen en el seu càrrec quan hagi transcorregut el període per al qual es van nomenar, quan deixin de mantenir relació laboral amb l’organisme o amb el membre del Sistema que els ha designat, si escau, quan es trobin en un supòsit previst legalment de prohibició per exercir el càrrec o per dimissió voluntària.
+2. Les vacants que es donin a la Comissió Gestora les ha de proveir, tan aviat com sigui possible, l’INAF o el membre del Sistema que hagi designat els llocs en què s’hagi produït la vacant, si escau. El vocal que substitueix ha d’exercir el càrrec pel període de temps que quedi al vocal substituït, de manera que, en tot cas, tots els càrrecs de la Comissió escollits per l’INAF, per la seva banda, i tots els escollits per l’ABA, per l’altra, finalitzaran en la mateixa data.
+3. En un termini no inferior a tres mesos abans de finalitzar el període per al qual van ser nomenats, l’INAF o l’ABA, segons correspongui, han de procedir a proposar els nous vocals –o la reelecció– per un nou període de nomenament, i han d’assegurar en tot cas la plena continuïtat de l’òrgan, sense intermitències.
+4. L’INAF duu un registre dels nomenaments i dels cessaments dels vocals de la Comissió Gestora.
