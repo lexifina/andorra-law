@@ -1,0 +1,2 @@
+# Disposició derogatòria
+A l’entrada en vigor del present Reglament queda derogat el Reglament d’impagats del Servei de Telecomunicacions d’Andorra del 15 d’octubre del 2008, així com les disposicions contingudes en les Condicions Generals i/o Condicions Particulars de qualsevol dels contractes de serveis de telefonia, internet i/o televisió subministrats pel Servei de Telecomunicacions d’Andorra, que contradiguin qualsevulla disposició del present Reglament.
