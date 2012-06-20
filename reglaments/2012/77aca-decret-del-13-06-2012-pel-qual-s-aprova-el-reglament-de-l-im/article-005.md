@@ -1,0 +1,18 @@
+# Article 5
+Entitats parcialment exemptes
+1. Les entitats parcialment exemptes a què es refereix l’article 8.2 de la Llei de l’impost s’han de donar d’alta al Registre Tributari de l’impost sobre societats i portar la comptabilitat d’acord amb el Pla general de comptabilitat d’Andorra. En cas que aquestes entitats no resultin obligades a portar comptabilitat, han de portar un registre d’ingressos i despeses on han d’anotar mensualment les partides d’ingressos i despeses corresponents.
+Els ingressos i les despeses s’han de registrar seguint el principi de meritació que es preveu en la Llei de l’impost. Això implica que la imputació d’ingressos i despeses s’ha de fer en funció del corrent real de béns i serveis que els mateixos béns i serveis representin i amb independència del momemt en què se’n produeix el cobrament i el pagament.
+2. L’exempció afecta només les rendes derivades del compliment del seu objecte social o finalitat específica, incloses les derivades dels elements transmesos i afectes al dit compliment. No obstant això, els obligats tributaris a què es refereix l’apartat 2 de l’article 8 de la Llei de l’impost estan totalment exempts de tributació per aquest impost quan els seus ingressos resultants d’activitats accessòries no emparades per l’exempció que preveu aquest precepte siguin inferiors a 10.000 euros anuals.
+3. Aquestes entitats han de presentar la declaració de l’impost per les rendes exemptes i les no exemptes.
+4. Per aplicar l’exempció parcial prevista en aquest article, l’entitat ha de comunicar al Ministeri de Finances la seva opció pel règim referit mitjançant la declaració censal corresponent.
+5. Les entitats parcialment exemptes han d’elaborar una memòria econòmica que contingui la informació següent:
+a) Identificació de les rendes exemptes i no exemptes de l’impost sobre societats amb indicació dels ingressos i les despeses de cadascuna.
+b) Identificació dels ingressos, les despeses i les inversions corresponents a cada projecte o activitat realitzada per l’entitat per al compliment dels seus fins estatutaris o del seu objecte. Les despeses de cada projecte es classifiquen per categories, tals com despeses de personal, despeses per serveis exteriors o compres de material.
+c) Especificació i forma de càlcul de les rendes i els ingressos que deriven del compliment del seu objecte social, així com la descripció del seu destí.
+d) Retribucions, dineràries o amb espècie, satisfetes per l’entitat als seus patrons, representants o membres de l’òrgan de govern, tant en concepte de reembors de les despeses que els hagi ocasionat l’acompliment de la seva funció, com en concepte de remuneració pels serveis prestats a l’entitat.
+e) Percentatge de participació que posseeix l’entitat en societats mercantils, incloent-hi la identificació de l’entitat, la denominació social i el número de registre tributari (NRT).
+f) Retribucions percebudes pels administradors que representin l’entitat en les societats mercantils en què participi, amb indicació de les quantitats que hagin sigut objecte de reintegrament.
+g) Convenis de col·laboració empresarial en activitats d’interès general subscrits per l’entitat, amb la identificació del col·laborador que hi participi i amb la indicació de les quantitats rebudes.
+h) Indicació de les activitats prioritàries de mecenatge que desenvolupi l’entitat, si escau.
+i) Indicació de la previsió estatutària relativa al destí del patrimoni de l’entitat en cas de dissolució, i en cas que la dissolució hagi tingut lloc en l’exercici, del destí donat al referit patrimoni.
+6. L’entitat ha de presentar la memòria econòmica al Ministeri de Finances en el moment de presentar la declaració de l’impost.
