@@ -1,0 +1,7 @@
+Decret d’aprovació del Reglament d’ús de l’Auditori Nacional d’Andorra
+Exposició de motius
+L’Auditori Nacional d’Andorra, que depèn del Ministeri de Cultura i és gestionat per la Unitat d’Acció Cultural (en endavant, l’Auditori), és un espai de referència dins el món musical andorrà que compta amb més de 20 anys d’història.
+L’any 2001, el Govern va aprovar un Reglament d’ús que ha estat vigent fins a l’actualitat; posteriorment, durant els anys 2002 i 2003, s’hi van realitzar unes obres de millora d’infraestructures i de dotació de nous equipaments tècnics que han comportat un augment considerable de la demanda d’utilització.
+Amb el pas dels anys, el Reglament aprovat ha esdevingut incomplet per a la bona conservació d’un recinte tan emblemàtic. Tot i que és voluntat del Ministeri de Cultura posar l’Auditori Nacional a la disposició del màxim nombre d’organismes, entitats i persones perquè continuï sent un espai viu, proper i accessible, els elevats costos de manteniment que ocasionen les repetides cessions han propiciat que el Ministeri de Cultura consideri necessari revisar-ne les condicions d’utilització i actualitzar-ne les tarifes de lloguer per tal que els usuaris continuïn gaudint d’un servei de qualitat, i la gestió de l’Auditori sigui sostenible i respongui millor a les necessitats i les demandes d’utilització.
+Per aquest motiu, a proposta del ministre de Cultura, el Govern, en la sessió del dia 4 de juliol del 2012, aprova el següent
+Decret
