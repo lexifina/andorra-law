@@ -1,0 +1,4 @@
+# Article 8
+Liquidació
+1. El titular d’una inversió estrangera directa que pretengui fer-ne la liquidació total o parcial ha de presentar davant del notari andorrà que intervingui en l’operació el model oficial de “Liquidació d’inversió estrangera” degudament emplenat. Igualment, com a requisit necessari per formalitzar la liquidació de la inversió, ha d’exhibir el model oficial de “Declaració d’inversió estrangera”, corresponent a la declaració de la inversió que es liquida, o la certificació del Registre d’Inversions Estrangeres que acrediti que la inversió s’ha registrat.
+2. En el cas de desinversions (o liquidacions) parcials d’inversions estrangeres declarades mitjançant un o diversos models oficials de “Declaració d’inversió estrangera”, s’han de formalitzar tants models oficials de “Liquidació d’inversió estrangera” referits a un model oficial de “Declaració d’inversió estrangera” com siguin necessaris.

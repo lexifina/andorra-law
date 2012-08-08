@@ -1,0 +1,4 @@
+# Article 13
+Liquidació
+1. La persona titular d’una inversió estrangera en immobles que en pretengui la liquidació total o parcial ha de presentar davant del notari andorrà que intervingui en l’operació el model oficial de “Liquidació d’inversió estrangera” degudament omplert. Igualment, com a requisit necessari per formalitzar la liquidació de la inversió, ha d’exhibir el model oficial de “Declaració d’inversió estrangera”, corresponent a la declaració de la inversió que es liquida, o la certificació del Registre d’Inversions Estrangeres que acrediti que la inversió està registrada.
+2. En el cas de desinversions parcials, bé per canvi d’un o diversos dels titulars d’una propietat indivisa, bé per transmissió de part dels immobles declarats en un mateix model oficial, s’ha de declarar al Registre d’Inversions Estrangeres la desinversió parcial.
