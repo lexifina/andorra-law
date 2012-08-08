@@ -1,0 +1,6 @@
+# Article 12
+Procediment de liquidació dels imports dipositats
+1. El Servei d’Immigració envia les ordres de liquidació parcials o totals degudament emplenades a l’INAF. Cada ordre ha d’indicar l’import que s’ha de liquidar, la referència que ha de permetre efectuar el càrrec al subcompte corresponent i el beneficiari del xec, i ha d’estar signada per una persona autoritzada. A aquest efecte, el Servei d’Immigració ha de facilitar prèviament a l’INAF una mostra de totes les signatures autoritzades per ordenar pagaments.
+2. Totes les demandes de liquidació rebudes després dels dos dies hàbils anteriors al dia 15 de cada mes i dels dos dies hàbils abans del final del mateix mes, s’han d’executar mitjançant l’emissió de xecs nominatius amb data de l’últim dia hàbil del mes referit.
+3. Totes les demandes de liquidació rebudes els dos dies hàbils abans del dia 15 de cada mes i després dels dos últims dies hàbils del mes precedent, s’han d’executar mitjançant l’emissió de xecs nominatius amb data 15 del mes en curs o, si no és hàbil, el dia hàbil següent.
+4. El Servei d’Immigració és responsable de lliurar en mà a l’INAF les ordres de pagaments i l’INAF és responsable de lliurar en mà al Servei d’Immigració els xecs corresponents. En cada cas, s’han de signar els acusaments de recepció pertinents.
