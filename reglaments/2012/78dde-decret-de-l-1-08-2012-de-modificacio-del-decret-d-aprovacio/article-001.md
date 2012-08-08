@@ -1,0 +1,4 @@
+# Article 1
+Es modifica la disposició derogatòria del Reglament d’emmagatzematge i subministrament d’hidrocarburs, del 3 de novembre del 2010, que queda redactada com segueix:
+“Disposició derogatòria
+Queden derogats, en relació amb l’emmagatzematge i el subministrament d’hidrocarburs, els articles de l’1 al 22, l’apartat de sancions i la disposició final de la Reglamentació de seguretat i els aparells d’utilització d’hidrocarburs en habitacions, del 31 de maig de 1976, modificada pel Decret del 25 d’octubre del 2006, el Reglament de seguretat per a dipòsits enterrats d’hidrocarburs, del 14 de desembre de 1978, i els articles del 6 al 17 del Reglament per al control dels punts de venda fixos i mòbils de carburants, del 3 de juny de 1981, així com totes les disposicions de rang igual o inferior que s’oposin al que estableix aquest Decret”.
