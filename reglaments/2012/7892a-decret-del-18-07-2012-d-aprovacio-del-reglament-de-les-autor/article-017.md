@@ -1,0 +1,5 @@
+# Article 17
+Recursos econòmics que generarà l’activitat
+1. La persona sol·licitant d’una autorització de residència per raons d’interès científic, cultural i esportiu ha d’acreditar que l’activitat per desenvolupar en el marc de la seva autorització generarà els recursos econòmics suficients que li permetin, tant a ella com a les persones a càrrec seu, residir a Andorra durant el temps de vigència de l’autorització, tal com preveu l’article 101.a) de la Llei 9/2012, de modificació de la Llei qualificada d’immigració.
+2. A aquest efecte, ha d’aportar una còpia de qualsevol document que acrediti la xifra d’ingressos derivats, durant l’any anterior a l’obtenció de l’autorització, de l’activitat dins la qual s’emmarca l’autorització esmentada.
+La persona sol·licitant pot aportar, entre d’altres, una còpia del balanç i del compte de pèrdues i guanys del darrer exercici, o dels llibres o registres d’ingressos i despeses exigits d’acord amb la legislació de l’estat d’origen corresponents al darrer exercici, o la declaració de renda de l’any anterior al país de la darrera residència.

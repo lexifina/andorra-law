@@ -1,0 +1,9 @@
+## Capítol cinquè. Regularització de la situació de les persones a càrrec
+# Article 18
+Regularització de la situació de les persones a càrrec
+En cas que el titular principal d’una autorització de residència sense treball sigui baixa per defunció o sigui baixa voluntària al Servei d’Immigració, o en cas de resolució ferma d’anul·lació o de no-renovació de l’autorització d’immigració de residència sense treball, i que la resta de les persones a càrrec desitgin romandre a Andorra, aquestes persones han de regularitzar la seva situació com a immigrants en el termini màxim d’un any.
+## Capítol sisè. Renovació de les autoritzacions d’immigració de residència sense treball
+Article 19
+Renovació de les autoritzacions d’immigració de residència sense treball
+1. Per tal de verificar el compliment de tots els requisits previstos a la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, el Govern pot demanar, en el moment de la renovació de les autoritzacions d’immigració de residència sense treball, tota la documentació que afecti el titular principal i les persones a càrrec.
+2. En el moment de la renovació s’ha de presentar com a mínim una sol·licitud normalitzada segons el model oficial degudament emplenada, amb una fotografia, el certificat d’inscripció al comú de residència, el document públic o el contracte privat en cas d’adquisició d’un nou habitatge o d’un contracte d’arrendament en vigor, i adjuntar-hi l’últim rebut o un altre mitjà de prova com els rebuts d’electricitat, telèfon i aigua, el document acreditatiu de la vigència de l’assegurança prevista a l’article 90.c) de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, i els documents acreditatius que demostrin que les persones a càrrec del titular principal continuen depenent econòmicament d’aquest darrer.

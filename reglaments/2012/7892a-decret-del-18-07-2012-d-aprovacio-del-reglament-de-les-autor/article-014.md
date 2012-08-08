@@ -1,0 +1,8 @@
+## Capítol tercer. Autoritzacions de residència per a professionals amb projecció internacional
+# Article 14
+Viabilitat econòmica de l’activitat i recursos econòmics que generarà
+1. La persona sol·licitant d’una autorització de residència en concepte de professional amb projecció internacional ha d’acreditar la viabilitat econòmica de l’activitat que pretén dur a terme i demostrar que aquesta activitat generarà els recursos econòmics suficients que li permetin, tant a ella com a les persones a càrrec seu, residir a Andorra durant el temps de vigència de l’autorització, tal com preveu l’article 99.a) de la Llei 9/2012, de modificació de la Llei qualificada d’immigració.
+2. A aquest efecte, ha d’aportar la documentació següent:
+a) Si ja ha desenvolupat l’activitat en un altre país abans d’obtenir l’autorització, una còpia de qualsevol document acreditatiu de la situació financera de l’activitat i, en particular, de la xifra d’ingressos i despeses del darrer exercici tancat abans de presentar la sol·licitud.
+La persona sol·licitant pot aportar, entre d’altres, una còpia del balanç i del compte de pèrdues i guanys del darrer exercici, o dels llibres o registres d’ingressos i despeses exigits d’acord amb la legislació de l’estat d’origen corresponents al darrer exercici, o la declaració de renda de l’any anterior al país de la darrera residència.
+b) Si l’activitat que ha de desenvolupar és nova, el pla de negoci que especifiqui les projeccions de resultats derivats de l’activitat durant els primers tres anys i que contingui una memòria explicativa de les perspectives de l’activitat, acompanyat de tots els documents justificatius que permetin acreditar les assumpcions i les dades emprades per elaborar el pla de negoci.

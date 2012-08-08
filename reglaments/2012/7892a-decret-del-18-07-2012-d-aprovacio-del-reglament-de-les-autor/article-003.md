@@ -1,0 +1,4 @@
+# Article 3
+Assegurança
+1. La persona que sol·licita, a títol principal, una autorització d’immigració de residència sense treball, ja sigui per a si mateixa i/o per a altres persones al seu càrrec, ha de presentar un document acreditatiu d’una assegurança que cobreixi de forma suficient i vàlida per al Principat d’Andorra qualsevol tipus de despesa mèdica o sanitària durant tot el període de vigència de les autoritzacions atorgades tant al titular principal com a les persones al seu càrrec, de conformitat amb el que preveu l’article 90.c) de la Llei 9/2012, de modificació de la Llei qualificada d’immigració.
+2. Si, a títol excepcional, la pòlissa no cobreix tot el període de vigència de l’autorització d’immigració de residència sense treball, la persona sol·licitant ha de presentar una declaració jurada en la qual es compromet a renovar-la fins a la data de finalització de la seva autorització.
