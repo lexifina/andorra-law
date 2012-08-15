@@ -1,0 +1,5 @@
+# Article 12
+Segons la Llei de caça vigent, són espècies caçables regulables:
+1. Les que són perilloses per a la salut o la seguretat públiques.
+Aquestes espècies o individus poden ser definits com a espècies caçables regulables quan un agent de l’autoritat transmet els fets al Departament de Patrimoni Natural.
+2. Les que causen danys importants a les activitats agrícoles, forestals o a la fauna o la flora en general.
