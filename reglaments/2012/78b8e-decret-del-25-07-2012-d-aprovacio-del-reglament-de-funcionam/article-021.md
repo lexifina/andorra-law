@@ -1,0 +1,3 @@
+# Article 21
+El 50%, com a mínim, de les llicències especials de caça acompanyada, es distribueixen entre els caçadors que figuren en el Cens de Residència de la parròquia on està situat el vedat de caça, seguint l’odre de prioritats establert en l’article 23 d’aquest Reglament. En cas que el vedat de caça cobreixi més d’una parròquia, aquestes llicències es distribueixen en funció del terreny corresponent.
+Els caçadors estrangers no residents poden ser adjudicataris del 10%, com a màxim, de les llicències especials de caça acompanyada, que se sorteja juntament amb els caçadors andorrans i/o residents, segons l’apartat 4 de l’article 24 d’aquest Reglament.
