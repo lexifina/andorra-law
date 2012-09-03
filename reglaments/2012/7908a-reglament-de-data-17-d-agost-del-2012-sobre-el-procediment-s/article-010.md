@@ -1,0 +1,5 @@
+# Article 10
+Activitats que es poden acollir al procediment simplificat
+Les activitats que es poden acollir al procediment simplificat d’obertura i trasllat de comerç, de modificació de les activitats comercials i de canvi de titular i de nom comercial es detallen en l’annex 1 del Reglament del Govern, sempre que l’establiment comercial en el qual es desenvolupen aquestes activitats tingui una superfície oberta al públic que no sobrepassi els 200 m2. Les activitats relacionades en aquest annex recullen un seguit d’activitats que, pel seu objecte i per les seves dimensions, no representen raonablement un risc per a les persones, els béns i el medi ambient.
+Precisió
+Els establiments que tenen una superfície oberta al públic superior a 200 m2 i les activitats que no estiguin incloses en aquest annex han de seguir el procediment ordinari, que consisteix que els serveis competents de l’Administració, o els òrgans i les empreses que aquesta darrera delegui abans d’atorgar l’autorització administrativa corresponent, verifiquin prèviament totes les condicions tècniques i administratives.

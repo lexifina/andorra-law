@@ -1,0 +1,5 @@
+# Article 8
+Declaració inexacta o falsa
+En el cas que una vegada presentada la declaració de responsabilitat se’n comprovi la inexactitud o la falsedat, l’Administració, mitjançant el procediment escaient, promou l’anul·lació de l’autorització lliurada, amb els impediments consegüents que genera aquest fet per a l’exercici de l’activitat sol·licitada, i el comú ordena el tancament immediat del comerç, sense perjudici de les altres sancions que legalment es puguin promoure.
+Si la causa de la inexactitud o de la falsedat és fàcilment esmenable, el comú requereix el declarant a fi que, en un termini màxim de tretze dies hàbils, repari el motiu de discordança i adapti les iniciatives adoptades al contingut de l’autorització. Si la persona sol·licitant no dóna el compliment degut al requeriment efectuat, el comú ordena el tancament immediat del comerç i, als efectes escaients, ho notifica al Govern.
+La competència comunal per ordenar el tancament immediat del comerç l’exerceix el cònsol major.
