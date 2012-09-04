@@ -1,0 +1,3 @@
+# Article 3
+Limitació dels drets constitucionals
+En aplicació d’aquesta declaració i mentre l’estat d’urgència estigui en vigor, se suspèn el ple exercici dels següents drets dels ciutadans: llibertat d’acció, detenció legal, interrogatori dels detinguts o dels presoners, llibertat de moviment, dret de reunió i de manifestació, dret a portar armes, que figuren als articles 5, 6, 9, 26 i 33 i a l’apartat 2 de l’article 38 de la Constitució política de la República de Guatemala. Queden excloses les reunions de caràcter político-electoral, religiós, esportiu i artístic, així com totes les reunions estudiantils.
