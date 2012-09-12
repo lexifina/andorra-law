@@ -1,0 +1,3 @@
+# Article 43
+1. L’aportació d’aigua nova als vasos ha de ser la suficient per garantir el manteniment de la qualitat de l’aigua i perquè es mantingui el nivell necessari per al funcionament del sistema de recirculació, sempre que compleixi els paràmetres indicats als annexos I, II i IV. El buidatge de la instal·lació s’ha de fer d’acord amb les característiques de la instal·lació, de forma que es garanteixi un estat de manteniment correcte.
+2. El ministeri titular de la salut pot variar aquests valors quan d’acord amb el tipus d’instal·lació i el seu funcionament determini que no suposa un risc per la salut dels usuaris.

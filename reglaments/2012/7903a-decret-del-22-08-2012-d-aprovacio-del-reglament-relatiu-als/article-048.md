@@ -1,0 +1,4 @@
+# Article 48
+1. Els productes químics per al tractament sistemàtic de l’aigua no es poden afegir mai directament als vasos. Cal disposar de sistemes de dosificació que funcionin conjuntament amb el sistema de recirculació i que permetin, si és necessari, la dissolució total dels productes utilitzats per al tractament.
+2. Cal mantenir les màximes precaucions pel que fa a l’emmagatzematge i la manipulació dels productes, que han d’estar fora de l’abast dels usuaris.
+3. El que s’estableix en aquest article en relació amb els productes químics utilitzats per al tractament de l’aigua s’entén sense perjudici del compliment de les disposicions sobre la declaració, la manipulació, els criteris de qualitat, les normes d’envasament, l’etiquetatge, la comercialització i qualsevol altra que els afecti.
