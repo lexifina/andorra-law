@@ -1,0 +1,6 @@
+# Article 27
+Contingut
+1. En els assentaments s’ha de recollir l’acte objecte d’inscripció amb el detall de la natura del document que s’ha d’inscriure, la data i el lloc del document o els documents i les dades de la seva autorització o expedició, així com el nom de les persones que hi intervenen.
+2. També s’ha de recollir el número de l’assentament, la data de l’assentament i la signatura de la persona encarregada del Registre.
+3. Els espais en blanc dels assentaments s’han d’inutilitzar amb una ratlla.
+4. Els assentaments s’han de practicar seguint un ordre correlatiu, i a l’efecte de no repetir dades o altres circumstàncies ja inscrites es poden substituir per simples referències.
