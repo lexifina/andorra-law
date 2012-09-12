@@ -1,0 +1,2 @@
+# Article 16
+En el cas de les piscines descobertes, a les zones de platja s’ha d’instal·lar com a mínim una dutxa cada 20 m o fracció de perímetre. Les dutxes s’han de distribuir a l’entorn del vas, preferentment a prop de les escales, i amb un desguàs directe que no permeti que l’aigua recirculi cap a la piscina. Les dutxes han de garantir un flux d’aigua desinfectada. El paviment de la dutxa, si és diferent del de la zona de platja de la piscina, ha de ser antilliscant de grau mitjà (entre 18º i 23º), d’acord amb la norma EN 13451-1.

@@ -1,0 +1,2 @@
+# Article 33
+A les piscines de més de 300 m2 de làmina d’aigua és obligatòria l’existència d’infermeria, dotada com a mínim de l’equipament que s’indica als apartats de l’annex V, de telèfon amb informació dels serveis d’urgència, i d’un rentamans proper, amb aigua calenta i freda. La infermeria s’ha de senyalitzar adequadament, ha de ser de fàcil accés des de la piscina, i ha de permetre l’evacuació immediata del recinte, sota la responsabilitat del personal sanitari o del socorrista.

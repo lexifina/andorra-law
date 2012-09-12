@@ -1,0 +1,3 @@
+# Article 46
+1. Les substàncies que es poden emprar en els processos de tractament de l’aigua dels vasos són les que figuren a l’annex III d’aquest Reglament. Aquestes substàncies s’han d’utilitzar d’acord amb el que preveuen els estàndards internacionals que els siguin aplicables, i respectant en cada cas els requisits d’ús que exigeixi el ministeri encarregat de la salut.
+2. Totes les substàncies que es vulguin fer servir per tractar l’aigua que no s’incloguin a l’annex III d’aquest Reglament s’han sotmetre prèviament a la consideració del ministeri encarregat de la salut, que n’ha d’autoritzar l’ús.

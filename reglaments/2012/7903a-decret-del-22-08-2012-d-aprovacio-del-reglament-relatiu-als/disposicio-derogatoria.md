@@ -1,0 +1,2 @@
+# Disposició derogatòria
+Amb l’entrada en vigor d’aquest Reglament es deroguen el Reglament de piscines d’ús col·lectiu, del 21 de març de 1996, i el Reglament de modificació del Reglament de piscines d’ús col·lectiu, del 13 de maig del 2009, així com qualsevol altra disposició anterior de rang igual o inferior a aquest Reglament, en tot el que s’oposi, contradigui o resulti incompatible amb el que s’hi estableix.

@@ -1,0 +1,7 @@
+# Article 54
+1. Les piscines d’ús col·lectiu més grans de 200 m2 de superfície de làmina d’aigua han de disposar de servei de socorrisme aquàtic. El nombre de socorristes, que es calcula basant-se en la capacitat expressada en m2 de làmina d’aigua de tots els vasos, ha de ser el següent:
+- Un (1) socorrista per a superfícies entre 200 m2 i 500 m2 de làmina d’aigua.
+- Dos (2) socorristes per a superfícies de més de 500 m2 de làmina d’aigua.
+En piscines de més de 1.000 m2 de superfície de làmina d’aigua, el ministeri encarregat de la salut ha de fixar en cada cas el nombre de socorristes necessaris. Així mateix, es reserva el dret de fixar l’obligatorietat de disposar de socorristes i el seu nombre, quan estimi que es requereix una vigilància més eficaç, independentment de la superfície de làmina d’aigua.
+2. Les instal·lacions subjectes a aquest Reglament de menys de 200 m2 de làmina d’aigua que estiguin ubicades en centres educatius han de disposar de servei de socorrisme aquàtic obligatòriament. Per a aquests centres,dita tasca pot ser adscrita al monitor o acompanyant sempre que disposin de la formació corresponent segons el que disposa el present reglament.
+En cas que grups d’aquests centres educatius es desplacin sota la seva responsabilitat a altres instal·lacions que no disposin d’aquest servei, aquestes instal·lacions l’han d’habilitar durant el desenvolupament de l’activitat.
