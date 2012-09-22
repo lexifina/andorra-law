@@ -1,0 +1,2 @@
+# Article 5
+Les parts contractants celebren consultes sobre el compliment de les obligacions que es deriven del Conveni, especialment en el cas d’una zona humida que s’estengui pels territoris de més d’una part contractant o d’una conca hidrogràfica compartida per diverses parts contractants. Al mateix temps, s’esforcen per coordinar i donar suport a les polítiques i les regulacions actuals i futures relatives a la conservació de les zones humides i de la seva flora i fauna.
