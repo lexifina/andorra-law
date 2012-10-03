@@ -1,0 +1,3 @@
+# Article 1
+Objecte
+La Comissió Consultiva del Patrimoni Parroquial (en endavant CCP) adoptarà les funcions previstes en el Pla d’ordenació i urbanisme de la parròquia d’Encamp (POUPE) i en les seves successives modificacions, avaluant els nivells de protecció urbanística dels béns culturals, els sistemes, el paisatge urbà i el medi ambient, havent d’assumir les competències decisòries en aplicació directa de la normativa urbanística, en els casos que afectin les qüestions de la seva competència, mentre no s’aprovin els programes específics o les figures de planejament urbanístic derivat corresponents, i en substitució d’aquests.
