@@ -1,0 +1,10 @@
+# Article 85
+Documentació que cal presentar
+La sol·licitud ha d’anar acompanyada de la documentació següent:
+a) El projecte signat per un tècnic competent i visat, si escau, pel col·legi professional corresponent, que comprengui:
+- El plànol de situació de la finca, sobre la cartografia oficial d’Andorra a l’escala amb més nivell de definició disponible.
+- El plànol topogràfic d’emplaçament de la finca, a escala 1:200 amb les coordenades oficials d’Andorra (Lambert III) amb les cotes d’altimetria referides a l’anivellament general d’Andorra, en el qual s’expressi la situació de la finca, amb referència als vials existents i amb assenyalament de la vegetació i de les construccions existents i indicant en planta i alçat les finques i les propietats veïnes que es poden veure afectades per les actuacions projectades.
+- Els plànols del projecte.
+- La memòria descriptiva de les característiques del projecte, l’activitat i els usos, amb indicació del termini màxim d’execució previst.
+b) L’estudi geològic dels terrenys, en el cas que sigui preceptiu en compliment de la legislació sectorial d’aplicació per raó de la matèria.
+c) L’estudi de l’impacte ambiental i cultural, i dels mitjans de protecció de l’entorn previstos, en el cas que sigui preceptiu en compliment de la legislació sectorial d’aplicació per raó de la matèria.
