@@ -1,0 +1,5 @@
+# Article 14
+Sancions
+Les infraccions lleus se sancionen amb una multa de 300 a 500 €; les greus, amb una multa de 501 a 1.000 €, i les molt greus són sancionades amb una multa de 1.001 a 3.000 €.
+Per a la gradació de les sancions es tenen en compte la gravetat dels fets i el grau de culpabilitat de cada infractor.
+En tots els casos, la sanció és compatible amb altres sancions previstes a la normativa vigent.
