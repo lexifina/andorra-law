@@ -1,0 +1,5 @@
+# Article 15
+Règim del sòl urbanitzable
+1. Els terrenys classificats com a sòl urbanitzable poden ser transformats en sòl urbà consolidat i ulteriorment edificats, mitjançant l’aprovació i execució dels plans parcials o especials corresponents.
+2. Mentre no es produeixi la seva transformació en sòl urbà consolidat, els terrenys classificats com a sòl urbanitzable estan subjectes a les mateixes actuacions d’excepció i en les mateixes condicions que estableix la Llei general d’ordenació del territori i urbanisme en relació amb el sòl no urbanitzable.
+Igualment hi són permeses, en règim d’obres i actuacions provisionals, els projectes destinats a ús d’habitatge unifamiliar, a ús hoteler en forma d’allotjament turístic del tipus borda rural, a ús de restauració en forma de construccions rústiques, a ús de magatzem, a la construcció de bordes i cabanes de tipologia de muntanya, i a les instal·lacions pròpies de les activitats forestal, agrícola i ramadera, en les condicions previstes a la Llei general d’ordenació del territori i urbanisme.
