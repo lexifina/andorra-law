@@ -1,0 +1,7 @@
+# Article 119
+Quotes d’urbanització
+1. Els propietaris han d’abonar les quotes d’urbanització que els girin els comuns en la quantia que, en proporció als seus drets i aprofitaments, s’hagi determinat per a cada un en aprovar-se la reparcel·lació conjuntament amb el Pla especial.
+2. Els propietaris han d’abonar al Comú les quotes d’urbanització quan manifestin interès d’executar, totalment o en part, els treballs d’urbanització restants previstos al Pla especial, d’acord als termes de l’article 116.c) de la Llei general d’ordenació i urbanisme parroquial, o bé quan sol·licitin una llicència de construcció en la parcel·la que els hagi correspost, en el cas que no hagin format part del grup promotor de les obres d’urbanització restants. Tant en un cas com en l’altre el cost de les despeses d’urbanització s’ha d’incrementar amb l’IPC anual, conforme disposa l’article 116 de la Llei general d’ordenació del territori i urbanisme.
+3. Els propietaris poden optar entre efectuar el pagament de les quotes d’urbanització en metàl·lic o mitjançant terrenys edificables d’un valor equivalent al del cost de la urbanització al seu càrrec.
+4. Els propietaris poden optar per abonar al Comú les quotes d’urbanització corresponents a les obres executades per la Corporació Local, abans dels terminis fixats a l’apartat 2.
+5. Si els propietaris no satisfan les quotes d’urbanització o no aporten els terrenys per materialitzar la seva contribució en espècies, dins dels terminis fixats, el comú ha de reclamar-les per la via executiva.
