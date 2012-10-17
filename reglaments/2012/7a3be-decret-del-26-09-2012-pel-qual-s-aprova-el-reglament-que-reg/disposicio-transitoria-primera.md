@@ -1,0 +1,2 @@
+# Disposició transitòria primera
+S’estableix un període d’un any des de l’entrada en vigor d’aquest Reglament perquè s’adeqüin a la nova senyalització els espais en què està prohibit fumar i que estan senyalitzats amb els rètols facilitats pel Govern d’acord amb el Reglament que regula determinats aspectes de la venda i el consum de productes del tabac, del 16 de juny del 2004. Durant aquest període d’un any, la retolació que facilita actualment el ministeri encarregat de la salut pot conviure amb la retolació que es facilitava amb anterioritat al present Reglament.

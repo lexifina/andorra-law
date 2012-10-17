@@ -1,0 +1,3 @@
+# Article 5
+Sales prefabricades
+D’acord amb la Llei de seguretat i qualitat industrial vigent, es poden instal·lar totes les sales prefabricades que compleixin les normes tècniques europees que garanteixin el marcatge CE, i per tant, disposin de la seva certificació lliurada pel fabricant i l’instal·lador nacional. Si no és així, es poden instal·lar totes les que disposin de la normativa nacional d’origen en països de l’àmbit de l’Espai Econòmic Europeu, sempre que les característiques tècniques d’aquestes sales de fumadors prefabricades compleixin com a mínim els criteris establerts en aquest Reglament.
