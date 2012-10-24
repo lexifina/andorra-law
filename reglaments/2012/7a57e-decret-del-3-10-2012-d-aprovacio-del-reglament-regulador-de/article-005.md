@@ -1,0 +1,8 @@
+# Article 5
+Comprovació dels equips de treball
+1. L’empresari s’ha de preocupar que els equips de treball amb una seguretat que depèn de les condicions d’instal·lació se sotmetin a una comprovació inicial –després d’haver-los instal·lat i abans de la posada en marxa per primera vegada–, i a una comprovació després de cada muntatge en un lloc nou o en un emplaçament nou. Aquestes comprovacions les ha d’efectuar el personal competent, d’acord amb la legislació vigent, a fi de garantir una instal·lació correcta i el bon funcionament d’aquests equips de treball.
+2. L’empresari s’ha de preocupar que els equips de treball sotmesos a influències susceptibles d’ocasionar deterioraments que puguin provocar situacions perilloses estiguin subjectes a:
+a) Comprovacions periòdiques i, si escau, proves periòdiques, efectuades per personal competent, d’acord amb la legislació vigent.
+b) Comprovacions excepcionals, efectuades per personal competent, d’acord amb la legislació vigent, cada vegada que es produeixin esdeveniments excepcionals que puguin tenir conseqüències perjudicials per a la seguretat de l’equip de treball, com transformacions, accidents, fenòmens naturals o manca d’ús prolongat, a fi de garantir el compliment de les disposicions de seguretat i de salut, i detectar i solucionar a temps els deterioraments esmentats.
+3. Els resultats de les comprovacions s’han d’anotar i han d’estar a disposició de l’autoritat competent. A més, s’han de conservar durant un temps apropiat.
+Quan els equips de treball en qüestió s’utilitzin fora de l’empresa han d’anar acompanyats d’una prova material de la realització de l’última comprovació.
