@@ -1,0 +1,8 @@
+# Article 6
+Elecció dels equips de protecció individual
+1. Per a l’elecció dels equips de protecció individual l’empresari ha de dur a terme les actuacions següents:
+a) Analitzar i avaluar els riscos existents que no es puguin evitar o limitar suficientment per altres mitjans. En l’annex 2 d’aquest Reglament hi figura un esquema indicatiu per fer l’inventari dels riscos.
+b) Definir les característiques que han de tenir els equips de protecció individual per garantir-ne la funció, tenint en compte la naturalesa i la magnitud dels riscos que hagin de protegir, així com els factors addicionals de risc que puguin constituir els mateixos equips de protecció individual o la seva utilització.
+c) Comparar les característiques dels equips de protecció individual que hi ha al mercat amb les característiques que es defineixen al paràgraf anterior.
+2. Un cop elegit l’equip de protecció individual, en funció del resultat de les actuacions desenvolupades segons el que disposa l’apartat anterior, l’empresari ha de verificar la conformitat de l’equip escollit amb les condicions i els requisits que estableix l’article 4 d’aquest Reglament.
+3. La determinació de les característiques dels equips de protecció individual a què es refereix aquest article s’ha de revisar en funció de les modificacions que es produeixin en qualsevol de les circumstàncies i condicions que van motivar-ne l’elecció. Referent a això, s’han de tenir en compte les modificacions significatives que l’evolució de la tècnica determini en els riscos, en les mesures tècniques i organitzatives, en els mitjans de protecció col·lectiva per al seu control i en les prestacions funcionals dels equips de protecció individual.
