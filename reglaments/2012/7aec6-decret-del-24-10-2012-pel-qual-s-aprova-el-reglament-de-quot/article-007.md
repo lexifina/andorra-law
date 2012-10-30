@@ -1,0 +1,4 @@
+# Article 7
+Autoritzacions d’immigració temporals en el marc de l’article 41 de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, i condicions de concessió
+1. D’acord amb aquest Reglament, i en aplicació de l’excepció prevista a l’article 41 de la Llei qualificada d’immigració vigent, el treballador que anteriorment hagi estat titular d’una autorització d’immigració temporal per al mateix tipus d’ocupació laboral que pretén ocupar ha d’acreditar una formació adequada o un any d’experiència en relació amb aquesta ocupació, ja que es té en compte l’experiència acumulada en temporades anteriors.
+2. El treballador que anteriorment no ha estat titular d’una autorització d’immigració, o ho ha estat en una ocupació professional diferent de la que pretén ocupar, ha d’acreditar una formació adequada o dos anys d’experiència per al lloc de treball sol·licitat.
