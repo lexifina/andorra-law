@@ -1,0 +1,2 @@
+# Article 1r.
+S’aprova un suplement de crèdit per un import de 3.500.000€ a la partida pressupostària 50201/602100 (Servei tècnic/Construcció d’edificis) per fer front a la despesa d’adjudicació directa al Sr. Josep ADSERÀ GRIFÉ, per a la redacció del projecte i direcció facultativa, i a l’empresa LOCUB, SA, per a la construcció, de l’obra “Dependències comunals i plaça pública als entorns de la Casa de la Vall, fase C”.
