@@ -1,0 +1,3 @@
+# Article 6
+Persones autoritzades per a l’ús del segell oficial “Andorra producte agrícola”
+Poden utilitzar el segell oficial “Andorra producte agrícola” les persones físiques o jurídiques que siguin titulars d’una explotació agrària degudament inscrita al Registre d’Explotacions Agràries del Departament d’Agricultura i que produeixin, elaborin i/o transformin a Andorra algun producte agroalimentari que, en complir tots els requisits i reunir totes les condicions que s’estableixen en aquest Reglament, hagi estat autoritzat a l’ús del segell oficial mitjançant la resolució escaient del Departament d’Agricultura.
