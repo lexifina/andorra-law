@@ -1,0 +1,3 @@
+# Article 4
+Projecte d’instal·lació fotovoltaica
+Per a la realització d’instal·lacions subjectes a aquest Reglament, tant si són de nova construcció com si constitueixen una modificació de les existents, per reforma o ampliació d’aquestes instal·lacions, cal que un tècnic competent i autoritzat elabori un projecte d’instal·lació fotovoltaica en què es compleixin les disposicions generals d’aquest Reglament i del document 4 de l’annex. El projecte quedarà automàticament registrat en el moment en què es presenti al ministeri competent en matèria d’energia i sense que això pressuposi que el projecte compleix les exigències reglamentàries.
