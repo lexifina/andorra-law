@@ -1,0 +1,7 @@
+# Article 6
+Registre de Certificació de l’Eficiència Energètica en l’Edificació
+1. Es crea el Registre de Certificació de l’Eficiència Energètica en l’Edificació, de caràcter públic i que té com a finalitat inscriure els documents reconeguts per oferir informació objectiva sobre les característiques energètiques dels edificis registrats.
+2. La certificació de l’eficiència dóna informació exclusivament sobre l’eficiència energètica de l’edifici i no suposa, en cap cas, l’acreditació del compliment de cap altre requisit exigible.
+3. La certificació de l’eficiència energètica en l’edificació s’ha de presentar al ministeri competent en matèria d’energia, segons el model normalitzat que determini aquest ministeri. A la certificació de l’eficiència energètica en l’edificació s’hi ha d’adjuntar l’informe d’eficiència energètica en l’edificació.
+4. El ministeri competent en matèria d’energia emet un número de registre corresponent a la certificació de l’eficiència energètica en l’edificació. L’emissió d’aquest número de registre per part del ministeri competent en matèria d’energia no pressuposa que la certificació de l’eficiència energètica compleix les exigències reglamentàries.
+5. La responsabilitat de l’emissió de la certificació de l’eficiència energètica en l’edificació recau exclusivament en el tècnic competent autoritzat que la redacta i suposa una presumpció de compliment de les prescripcions previstes en aquest Reglament.
