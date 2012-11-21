@@ -1,0 +1,3 @@
+# Article 14
+Excepció per a determinats moviments i transport amb documents d’identificació simplificats o sense
+No obstant el que disposa l’article 13, apartat 1, el Departament d’Agricultura pot autoritzar el moviment o el transport dins del país dels èquids a què fa referència aquest apartat no acompanyats del passaport equí, a condició que vagin acompanyats del document d’identificació equina (DIE) o, en el cas d’animals importats en règim temporal, d’un document simplificat anomenat “targeta intel·ligent”, emès per l’organisme emissor del document d’identificació i que contingui la informació del codi del transponedor i del titular o propietari.

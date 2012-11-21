@@ -1,0 +1,3 @@
+# Article 6
+Excepció aplicable a la formalització de la secció I del document d’identificació
+No obstant el que indica l’article 5, apartat 2, quan un transponedor estigui implantat de conformitat amb l’article 11, o s’apliqui una marca alternativa individual, indeleble i visible, de conformitat amb l’article 12, no és necessari indicar la informació que es preveu al capítol “descripció” de la secció I, part A, ni al capítol ”esquema” de la secció I, part B, del document d’identificació; en comptes d’omplir l’esquema es pot utilitzar una fotografia o una imatge que contingui els detalls suficients per identificar l’animal equí.
