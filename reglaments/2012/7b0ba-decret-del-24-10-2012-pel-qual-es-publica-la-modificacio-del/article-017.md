@@ -1,0 +1,7 @@
+# Article 17
+Permís administratiu per raó de reducció de la jornada laboral de 800 hores
+1. El personal de l’Administració general amb més de cinc anys de servei actiu continuat pot sol·licitar un permís administratiu de reducció de la jornada laboral de 800 hores a realitzar en un període de 24 mesos, sempre que les necessitats del servei ho permetin, en els supòsits següents:
+a) Per raons familiars greus.
+b) Per raó d’estudis.
+2. En el supòsit previst en l’apartat 1 a), en la sol·licitud prèvia adreçada al director o secretari d’Estat del seu departament, la persona interessada ha de fer constar el nom i el parentiu que l’uneix amb el familiar, així com els fets o les circumstàncies que justifiquen la cura i/o el certificat mèdic corresponent.
+3. En el supòsit previst en l’apartat 1 b) el permís serà pel temps necessari per assistir a les classes presencials, exàmens i altres esdeveniments els quals sigui indispensable la presència de l’alumne per poder aprovar els estudis. En la sol·licitud prèvia adreçada al director o secretari d’Estat del seu departament, la persona interessada ha d’adjuntar tota la documentació relativa a la inscripció, la matrícula, el tipus de formació, la carrera o el pla d’estudis corresponent. Per sol·licitar un nou permís per aquesta raó, ha d’haver transcorregut un mínim de dos anys a comptar de l’acabament del darrer permís administratiu no retribuït obtingut.
