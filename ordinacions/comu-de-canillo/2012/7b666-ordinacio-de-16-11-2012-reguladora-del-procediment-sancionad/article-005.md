@@ -1,0 +1,4 @@
+# Article 5
+1. Si la denuncia dirigida a una persona física no es pot notificar en el moment de la constatació de la infracció, es realitzarà al domicili que consti en els registres comunals o en qualsevol altre domicili que hagi designat la persona interessada. Si es tracta d’una persona jurídica, a banda, també es podrà realitzar la notificació en el domicili de qualsevol dels establiments socials, comercials o industrials dels que en sigui titular administratiu.
+2. També es podrà realitzar la notificació de la denúncia quan la persona s’adreci a les oficines del Comú.
+3. Si en el moment de practicar la notificació no es trobés ningú al domicili o si qui s’hi trobés la refusés, es farà constar aquesta circumstància en la diligència de notificació, juntament amb el dia, l’hora i la identitat de l’agent notificador, i es procedirà a la notificació per Edicte publicat al Butlletí Oficial del Principat d’Andorra.
