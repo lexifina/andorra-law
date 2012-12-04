@@ -1,0 +1,2 @@
+# Article 1r
+S’aprova una transferència de crèdit per destinar la quantitat de 50.000 € a la partida pressupostària 67102-100-60820 “Equipament esportiu”, procedent de les partides 10106-200-60400 “Circulació-Vehicles” (25.000 €) i 40103-201-60400 “Serveis-Vehicles” (25.000 €), amb l’objecte de fer front a les despeses derivades de l’adquisició d’aparells per a la renovació de la zona cardio del gimnàs de les Piscines Comunals.
