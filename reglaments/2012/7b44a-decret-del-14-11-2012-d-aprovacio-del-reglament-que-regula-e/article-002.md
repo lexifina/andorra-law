@@ -1,0 +1,11 @@
+# Article 2
+Autorització administrativa sanitària
+1. L’obertura i el funcionament d’un servei de salut laboral requereix, de forma prèvia a l’inici de la seva activitat, l’obtenció de l’autorització administrativa sanitària atorgada pel ministeri encarregat de la salut, així com la inscripció al Registre de Centres, Serveis i Establiments Sanitaris i Sociosanitaris. Aquesta autorització també és necessària per al trasllat, el tancament, les modificacions de les activitats, el canvi de titular o el canvi de professional responsable del servei de salut laboral.
+2. Per obtenir l’autorització d’obertura i funcionament cal presentar una sol·licitud amb la documentació que estableix la normativa que regula el procediment per aconseguir l’autorització administrativa sanitària de centres, serveis i establiments sanitaris juntament amb la informació següent:
+a) Personal adscrit al centre: titulació, funcions i activitats que realitzarà, dedicació horària i organigrama.
+b) Dades dels centres sanitaris als quals es delegui part de les activitats de la vigilància de la salut, com les anàlisis clíniques o el diagnòstic per la imatge, així com la documentació que acrediti aquesta delegació.
+c) Relació dels protocols de vigilància de la salut que aplicaran degudament referenciats.
+3. El ministeri encarregat de la salut resol de forma favorable o desfavorable la sol·licitud presentada, després de comprovar el compliment del que estableixen aquest Reglament i la normativa que regula el procediment per obtenir l’autorització administrativa sanitària de centres, serveis i establiments sanitaris.
+4. El ministeri encarregat de la salut pot verificar, amb la periodicitat i els procediments d’inspecció i control que estimi oportuns, el manteniment de les condicions i el compliment dels requisits que van permetre l’obtenció de l’autorització administrativa sanitària.
+5. Cal notificar al ministeri encarregat de la salut les modificacions que es produeixin en relació amb les condicions en què es va atorgar l’autorització administrativa sanitària.
+6. L’obtenció de l’autorització administrativa sanitària del servei de salut laboral és preceptiva a l’obtenció de l’acreditació definitiva del servei de prevenció per part del Departament de Treball.
