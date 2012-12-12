@@ -1,0 +1,16 @@
+## Capítol segon. Exercici de l’activitat del joc del bingo
+# Article 3
+Condicions tècniques de les sales de joc del bingo
+1. La pràctica del joc del bingo només pot tenir lloc, exclusivament i necessàriament, a les sales autoritzades, on no es pot celebrar cap altre joc ni activitat, amb l’única excepció del joc del quinto i dels serveis complementaris de bar, cafeteria i restaurant per a la clientela.
+2. Les sales de joc del bingo han d’estar estructurades de forma que en el bingo tradicional les extraccions de boles, tant si es fan de manera física com si es fan per procediment informàtic, siguin visibles per tots els participants, bé directament, bé mitjançant la utilització de monitors, de manera que es garanteixi la simultaneïtat de la visió i la possibilitat de cantar els premis per als jugadors.
+3. Les sales de joc del bingo han de disposar d’un circuit tancat de televisió i d’un sistema acústic suficient per garantir la plena difusió de les jugades.
+4. Les instal·lacions de les sales de joc del bingo han de reunir totes les condicions i els requisits establerts amb caràcter general per la normativa que regula els locals de concurrència pública, així com les reglamentacions específiques en matèria de seguretat industrial que hi puguin ser aplicables.
+5. L’alçada lliure mínima del local ha de ser de 2,80 metres. No obstant això, s’admeten zones del local amb una alçada de 2,25 metres com a mínim sempre que no representin més del 50% de la superfície total de la sala de joc. Als lavabos, l’alçada no pot ser inferior a 2,10 metres.
+6. El local ha de respectar un volum mínim de 4 m3 per persona i un sistema de ventilació capaç d’extreure o renovar una quantitat d’aire de com a mínim 3 volums per hora, llevat de la zona destinada a fumadors, en què s’apliquen les disposicions previstes en la seva reglamentació específica.
+7. A les sales de joc del bingo hi ha d’haver un espai mínim d’1,5 metres quadrats per persona, al qual cal afegir la superfície destinada a serveis. Les sales de joc del bingo no poden admetre un nombre de visitants que excedeixi la capacitat màxima assenyalada en l’autorització.
+8. L’accés a les sales ha de ser sempre directe des del carrer.
+9. Les sales de joc del bingo han de tenir en un lloc visible l’autorització governativa corresponent i la capacitat màxima autoritzada.
+10. Si es vol implantar i explotar la modalitat de joc del bingo amb màquines de videobingo, l’espai on s’ubiquin les màquines ha de ser independent del lloc on es porta a terme el joc del bingo tradicional.
+11. Les màquines de videobingo que s’instal·len no es poden col·locar en llocs on dificultin o impedeixin l’evacuació, la circulació i la distribució dels assistents a la sala de joc, i han d’estar col·locades sobre suports propis. No es consideren suports propis els taulells del bar, les taules i altres objectes destinats a altres usos.
+12. Les màquines de videobingo en què puguin jugar dos o més jugadors de forma simultània es consideren tantes màquines com persones jugadores les puguin utilitzar simultàniament.
+13. El joc del bingo interconnectat mitjançant cartrons virtuals solament es pot practicar a les sales que disposin d’autorització específica per implantar aquesta modalitat de joc, i s’hi aplica el que disposa el capítol sisè d’aquest Reglament.

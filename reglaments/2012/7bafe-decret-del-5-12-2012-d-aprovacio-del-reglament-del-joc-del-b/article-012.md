@@ -1,0 +1,4 @@
+# Article 12
+Marques de fàbrica de les màquines de videobingo
+1. Tota màquina de videobingo ha de portar gravat de manera indeleble i abreujada un codi d’identificació. Aquest codi ha de correspondre al codi que l’òrgan competent del joc assigni a cada una de les màquines. En el cas particular de la importació de màquines que disposin d’un codi d’identificació lliurat per un altre òrgan competent en matèria de joc estranger, l’òrgan competent andorrà ha de respectar, sempre que es pugui, el mateix codi d’identificació.
+2. Tanmateix, els circuits integrats on s’emmagatzemen els programes de joc o memòria han d’estar coberts per un paper opac als raigs ultraviolats, amb la indicació del fabricant i el model a què correspon, que s’ha d’autodestruir si s’intenta manipular-lo, sense perjudici que es disposi d’altres mecanismes protectors que en garanteixin la integritat.
