@@ -1,0 +1,8 @@
+# Article 33
+Premi de superbingo
+1. El premi de superbingo és un premi especial de caràcter suplementari al premi de bingo previst en l’article 32 anterior i que s’atorga al jugador o als jugadors que aconsegueixen un bingo amb un nombre de boles cantades inferior o igual al límit que en cada cas estableixi l’empresa operadora a l’inici de la partida, i que ha d’estar comprès entre un mínim de 45 i un màxim de 60 boles.
+2. És potestat del director de sala determinar en quina partida o partides hi ha un premi de superbingo, sense cap altra condició que anunciar-ho prèviament als jugadors.
+3. En cas que el darrer premi de superbingo del dia que ha tingut lloc a la sala no hagi tingut cap guanyador, el valor del premi s’ha de lliurar obligatòriament al guanyador o als guanyadors del premi de bingo de l’última partida de la sessió.
+4. El fons que ha de constituir el premi de superbingo es nodreix de l’aportació d’un mínim del 2% i un màxim del 5% de l’import total dels cartrons venuts en cada partida. La suma entre el percentatge destinat al premi de la línia, previst en l’article 31 d’aquest Reglament, i el destinat al fons del premi del superbingo no ha de ser inferior al 10% de l’import total recaptat amb la totalitat dels cartrons venuts de la partida.
+5. Les empreses explotadores de les sales de bingo estan facultades per fer aportacions al fons per al premi de superbingo i a altres premis addicionals a la combinació de bingo, fins a un màxim de 1.000 euros diaris, que es dedueixen del pot de bingo.
+6. El funcionament, la recaptació i la distribució del premi de superbingo s’han de controlar mitjançant sistemes informàtics i han de figurar al registre de boles sortides corresponent.
