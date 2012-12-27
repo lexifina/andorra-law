@@ -1,0 +1,2 @@
+# Disposició transitòria
+Tota l’activitat publicitària, subjecte a aquesta ordinació no regularitzada, s’ha de regularitzar o retirar, en el termini de 3 (tres) mesos a comptar de la data d’entrada en vigor d’aquesta ordinació. Transcorregut el termini esmentat, es podran incoar els pertinents procediments sancionadors així com els expedients de restitució a l’estat anterior i retirada corresponents.
