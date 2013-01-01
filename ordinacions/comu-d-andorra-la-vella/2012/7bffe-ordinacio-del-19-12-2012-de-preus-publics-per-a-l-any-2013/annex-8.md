@@ -1,0 +1,35 @@
+## Títol III. Preus públics per la prestació de serveis
+# Annex 8: Escoles bressol (Article 16)
+Concepte | Import / percentatge
+Per mes |
+Jornada sencera | 325,95 euros
+Matí | 223,65 euros
+Tarda | 153,15 euros
+Per 3 setmanes |
+Jornada sencera | 244,85 euros
+Matí | 167,50 euros
+Tarda | 114,50 euros
+Per 2 setmanes |
+Jornada sencera | 163,25 euros
+Matí | 111,85 euros
+Tarda | 76,85 euros
+Per 1 setmana |
+Jornada sencera | 81,60 euros
+Matí | 56,20 euros
+Tarda | 38,20 euros
+Per 1 dia |
+Jornada sencera | 12,20 euros
+Matí i dissabtes matí prèvia reserva de plaça abans del dimecres a les 12 h | 8,50 euros
+Tarda | 5,85 euros
+Preu hora | 1,30 euros
+Reserva de plaça | 159,00 euros
+Quota semestral de material |
+Nivell I i II | 15,00 euros
+Nivell III i IV | 30,00 euros
+Preu agenda | 5,30 euros
+Preu orla | 15,90 euros
+Preu cd fotos recull anyal | 5,30 euros
+Preu cançoner i CD | 10,00 euros
+Àpat de les escoles bressol del Comú d’Andorra la Vella per dia | 3,00 euros
+Descompte d’un 50% per segon germà i que resideixin a la parròquia. |
+Altres descomptes que pugui aprovar la Junta de Govern |
