@@ -1,0 +1,10 @@
+# Article 18
+Instal·lació temporal de terrasses i expositors comercials
+1. Fet generador
+L’obtenció de la resolució favorable per instal·lar temporalment una terrassa de bar o restaurant, o per ubicar un expositor comercial d’establiment comercial.
+2. Import
+A) Terrassa de bar o restaurant, 13,50 € per metre quadrat pel període establert.
+B) Expositors 1 € anual (dimensions màximes, els metres lineals corresponents a les ¾ parts dels de la llargada de la façana principal de l’establiment).
+El Comú es reserva la facultat de limitar o denegar la sol·licitud per garantir l’espai necessari per a la circulació dels vianants.
+3. Pagament
+El pagament s’efectua a la data de la resolució favorable, per càrrec domiciliat al compte de l’entitat bancària legalment establerta al Principat d’Andorra que designi l’obligat tributari o subsidiàriament per ingrés davant les oficines comunals.
