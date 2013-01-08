@@ -1,0 +1,2 @@
+# Disposició transitòria
+No obstant, el disposat a l’article 17.2, a partir de l’entrada en vigor d’aquesta Ordinació, el temps transcorregut no generarà drets per al càlcul del complement d’antiguitat, però si per determinar quan es completa el període de tres anys; en aquell moment, la persona afectada té dret a percebre la part proporcional del complement o trienni que correspongui al temps transcorregut des de l’inici del còmput i fins al dia en que s’hagi començat a aplicar aquesta Ordinació
