@@ -1,0 +1,12 @@
+# Article 7
+Ús d’Internet.
+1. La navegació a través de la xarxa d’Internet es realitza amb finalitats professionals.
+Els empleats son els únics responsables de les sessions iniciades a internet que es realitzin a través dels equips informàtics que tenen a la seva disposició.
+El Comú es reserva el dret a filtrar el contingut al qual pot accedir l’empleat mitjançant Internet des dels equips informàtics propietat del Comú, així com registrar els accessos realitzats des dels mateixos. Per a la realització d’aquesta tasca de comprovació (el registre dels accessos realitzats) serà preceptiu que l’empleat afectat hagi donat el seu consentiment en els termes establerts a l’article 2.2 del present reglament.
+2. La utilització de tota adreça personal en horari de treball només pot ser ocasional, havent de restringir al màxim la seva utilització dintre de la jornada laboral, sense interferir, per tant, en el normal desenvolupament de la seva activitat professional.
+3. No es pot accedir a les xarxes socials d’internet, exceptuant aquells serveis que per les seves pròpies característiques es trobin autoritzats a accedir-hi. Igualment queda prohibida la utilització de programes P2P o similars, la utilització de xats o programes de conversació en temps real, així com la utilització d’Internet per a finalitats recreatives.
+4. En cap cas pot fer-se ús dels correus electrònics posats a disposició dels empleats o de la connexió a Internet a través dels servidors del comú per enviar missatges il·legals, il·lícits, ofensius, atemptatoris contra la dignitat humana, contra els drets fonamentals, contra la pròpia entitat o que siguin susceptibles de ser considerats com a delicte.
+5. L’empleat té accés al correu electrònic mentre romangui vigent la seva relació professional amb el comú. En el moment de l’extinció de la relació laboral, s’interromprà l’accés a la bústia de correu professional a disposició de l’empleat.
+6.En cap cas l’empleat podrà modificar les configuracions dels navegadors dels equips informàtics.
+7. Queda prohibit l’accés, el buidatge i l’emmagatzematge de pàgines amb continguts il·legals. Tampoc es permetrà l’emmagatzematge en els equips informàtics propietat del Comú de continguts buidats des de Internet que violin la legislació vigent sobre propietat intel·lectual i drets d’autor.
+8. Qualsevol incident de seguretat relacionat amb Internet, haurà de esser comunicat al superior jeràrquic o al departament d’informàtica.
