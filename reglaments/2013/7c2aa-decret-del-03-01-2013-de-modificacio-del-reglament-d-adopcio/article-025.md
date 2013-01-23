@@ -1,0 +1,2 @@
+# Article 25
+La sol·licitud d’adopció internacional es formula per a un país concret. Tot i això, a petició dels sol·licitants, i en consideració a la viabilitat o a les dificultats existents o sobrevingudes, els sol·licitants poden orientar de nou la sol·licitud vers un altre país, amb la valoració prèvia del Servei d’Adopció i l’autorització de la Direcció de Serveis Socials i sempre que el país d’origen del menor ho permeti.
