@@ -1,0 +1,4 @@
+# Article 6
+1. Correspon a la Direcció de Serveis Socials l’organització del procediment d’acreditació de les persones o de les entitats col·laboradores així com l’exigència de la documentació pertinent, la determinació de les seves funcions, el control de les seves activitats i l’aprovació dels seus honoraris professionals de conformitat amb els principis generals i les recomanacions de la Conferència de l’Haia dictades de conformitat amb el Conveni relatiu a la protecció dels infants i a la cooperació en matèria d’adopció internacional de 29 de maig de 1993.
+2. Els principis d’actuació, les competències i obligacions així com les funcions de les persones i de les entitats col·laboradores que intervenen en les adopcions internacionals quedaran establerts en un contracte que, un cop acreditats, hauran de subscriure amb la Direcció de Serveis Socials.
+3. L’acreditació de les persones o de les entitats col·laboradores s’ha de fer país per país.
