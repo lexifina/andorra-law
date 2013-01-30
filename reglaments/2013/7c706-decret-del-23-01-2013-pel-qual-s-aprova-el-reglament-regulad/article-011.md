@@ -1,0 +1,4 @@
+# Article 11
+Concurrència i incompatibilitat amb altres programes
+Per a les empreses que s’acullin a aquest Programa, els beneficis que comporta són compatibles amb els d’altres programes que es puguin aprovar en desenvolupament del Reglament per al foment de polítiques actives d’ocupació, de l’1 de juliol del 2010, llevat que s’indiqui altrament al programa corresponent.
+Per als treballadors destinataris d’aquest Programa, la contractació és incompatible amb la prestació econòmica per desocupació involuntària regulada al Reglament regulador de les prestacions econòmiques d’atenció social, del 23 de juny del 2010, i amb altres programes que es puguin aprovar per desenvolupar el Reglament per al foment de polítiques actives d’ocupació, de l’1 de juliol del 2010, llevat que s’indiqui altrament al programa corresponent.
