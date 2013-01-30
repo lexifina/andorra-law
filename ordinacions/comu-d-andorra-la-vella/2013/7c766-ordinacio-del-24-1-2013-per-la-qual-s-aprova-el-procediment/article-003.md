@@ -1,0 +1,3 @@
+# Article 3
+Aplicació directa de la reducció, per als espais destinats a terrasses, trasters i aparcaments, en les unitats immobiliàries que hagin obtingut llicència de primera ocupació amb posterioritat a l’entrada en vigor del POUP d’Andorra la Vella
+L’aplicació del percentatge del 40% en el còmput de la propietat edificada, en els espais construïts dedicats a terrasses, trasters i aparcaments, es realitza de forma directa en totes aquelles unitats immobiliàries que han obtingut llicència de primera ocupació, decretada pel comú, amb posterioritat a l’aprovació definitiva del POUP d’Andorra la Vella.
