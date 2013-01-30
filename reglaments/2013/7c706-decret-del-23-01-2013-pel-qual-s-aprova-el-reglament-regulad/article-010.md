@@ -1,0 +1,6 @@
+# Article 10
+Import, durada i pagament de la subvenció
+L’import de la subvenció per fomentar la contractació, mitjançant un contracte inicial per una durada de sis mesos, amb la previsió d’una pròrroga d’aquest contracte per una durada de sis mesos més, seguides de la contractació indefinida posterior, és de 150 € mensuals, equivalent a un import total de 2.250 € per quinze mesos de contractació.
+El pagament de la subvenció es fa, segons com evolucioni la contractació, per trimestres complets i vençuts a comptar de la data d’inici de la relació laboral.
+La situació d’incapacitat laboral transitòria del treballador determina la pèrdua de la subvenció per a aquest període, a excepció dels períodes de curta durada que, de manera acumulada, no sobrepassin els nou dies en el conjunt del trimestre durant el qual es desenvolupa el contracte.
+L’acabament anticipat de la relació laboral per qualsevol causa suposa la finalització de la subvenció i la baixa del beneficiari en aquest Programa, sense perjudici de l’obligació, si escau, de restituir les subvencions rebudes, en seguiment del que disposa l’article 19 del Reglament per al foment de polítiques actives d’ocupació, de l’1 de juliol del 2010.
