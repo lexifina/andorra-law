@@ -1,0 +1,7 @@
+# Article 9
+Ús del parc mòbil
+1. El parc mòbil del comú només s’ha d’utilitzar per a les finalitats que li són pròpies a cada vehicle. En aquest sentit, poden utilitzar els vehicles comunals les persones autoritzades expressament.
+2. No es poden realitzar trasllats cap a destins extralaborals, encara que estiguin compresos dins del circuït de treball o la jornada. Tampoc es poden estacionar els vehicles comunals en domicilis privats.
+3. En la seva utilització és vetllarà per optimitzar els trasllats, bé dissenyant els circuïts i planificacions, o bé agrupant els viatges per tal d’evitar una major despesa.
+4. Si en el desenvolupament d’una funció pròpia del servei es produeix qualsevol dany, anomalia o avaria en el vehicle, cal avisar immediatament el responsable de l’àrea per tal de formalitzar els documents escaients. Sense perjudici de les responsabilitats a què pugui estar sotmesa la persona responsable dels danys. Així mateix, si mentre s’està utilitzant algun dels vehicles del parc mòbil del comú, el treballador és sancionat per infracció d’algun dels articles del Codi de la circulació, l’esmentat treballador haurà de fer-se càrrec de l’import de la sanció imposada.
+5. Com a norma general, tots els desplaçaments s’han de fer col·lectivament, a fi d’estalviar recursos i organitzar degudament les tasques. S’entén per desplaçament col·lectiu aquell que suposa el trasllat de més d’una persona.
