@@ -1,0 +1,3 @@
+# Article 3
+Eines de comunicació
+El comú proveeix als seus empleats amb unes determinades eines de comunicació, que són mitjans tècnics de la seva propietat, per a la realització de les tasques que tenen encomanades dins de la corporació. Entre aquests mitjans s’inclouen a títol merament enunciatiu i no restrictiu els equips informàtics o telefònics, els programes i sistemes informàtics i les xarxes informàtiques. En aquest sentit, el tractament de totes les dades des dels diferents equips es fa d’acord amb el que disposa la Llei 15/2003, del 18 de desembre, qualificada de protecció de dades personals.
