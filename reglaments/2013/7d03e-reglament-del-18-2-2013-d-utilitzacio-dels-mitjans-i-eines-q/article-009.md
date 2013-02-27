@@ -1,0 +1,7 @@
+# Article 9
+Ús del parc automobilístic
+1.El parc automobilístic del Comú només s’ha d’utilitzar per a les finalitats que son pròpies a cada vehicle. En aquest sentit, tan sols poden utilitzar els vehicles propietat del Comú les persones que hi són autoritzades expressament.
+2.Queda prohibit utilitzar un vehicle propietat del Comú per realitzar viatges o transports cap a destins extra laborals, encara que estiguin compresos dins del circuit de treball o la jornada laboral. També queda prohibit estacionar els vehicles comunals en domicilis privats.
+En la utilització dels vehicles, es vetllarà per optimitzar els trasllats, bé dissenyant els circuits i planificacions, o agrupant els viatges, per tal d’evitar una major despesa.
+Com a norma general, tots els desplaçaments amb vehicles del Comú s’han de fer col·lectivament, a fi d’estalviar recursos i organitzar degudament les tasques.
+3. Si, en el desenvolupament d’una funció pròpia del servei, es produeix qualsevol dany, anomalia o avaria en el vehicle, cal avisar immediatament al responsable de l’àrea per tal de formalitzar els documents escaients, sense perjudici de les responsabilitats a què pugui estar sotmesa la persona responsable dels danys. Així mateix, si mentre s’està utilitzant algun dels vehicles propietat del Comú, el treballador és sancionat per infracció d’algun dels articles del Codi de la circulació, l’esmentat treballador haurà de fer-se càrrec de l’import de la sanció imposada.
