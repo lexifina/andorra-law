@@ -1,0 +1,2 @@
+# Article 29
+L’arxiver/a ha d’actualitzar de forma regular la taula/el calendari de conservació/eliminació de documentació, on constaran com a mínim les dades següents: el número de registre d’eliminació, la sèrie documental o el tipus de documentació, el metratge, les dates extremes, el tipus de resolució (conservació permanent, eliminació total o parcial), el mostreig que se n’hagi realitzat, la data de l’acord de Junta de Govern, la data de l’acord del Consell de Comú i la data d’execució.

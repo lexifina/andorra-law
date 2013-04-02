@@ -1,0 +1,2 @@
+# Article 33
+El responsable de la unitat administrativa únicament podrà disposar de la documentació prestada durant un termini màxim de dos mesos. Aquest termini pot ser prorrogable un mes més. En cas de superar el termini establert, l’arxiver/a comunal n’informarà al titular de la Secretaria general, per tal que els documents siguin reintegrats immediatament a l’arxiu comunal i s’adoptin les mesures que es considerin oportunes.

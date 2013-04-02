@@ -1,0 +1,2 @@
+# Article 45
+De tota edició en la qual s’utilitzin reproduccions de documents procedents de l’Arxiu del Comú de Canillo s’hauran de lliurar dos exemplars al SdACC, prèviament a la seva comercialització, per tal que s’incorpori al seu fons. Aquesta condició és vàlida tant per a edicions de llibres, com per a vídeos, cartells o d’altres productes sobre materials aptes per a la reproducció d’imatges. Segons el tipus d’edició el SdACC podrà establir altres condicions de reproducció.

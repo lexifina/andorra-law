@@ -1,0 +1,2 @@
+# Article 39
+Les persones que deteriorin llibres, documents o qualsevol mena d’objectes hauran d’indemnitzar el prejudici causat, el qual s’establirà a partir d’un informe pericial. Els danys ocasionats maliciosament i els possibles robatoris es posaran en coneixement del/la secretari/secretària general perquè ho posi en coneixement del Govern d’Andorra i de les instàncies i jurisdiccions que consideri oportunes.
