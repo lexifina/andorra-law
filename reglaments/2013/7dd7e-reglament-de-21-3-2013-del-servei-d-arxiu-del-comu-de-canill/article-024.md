@@ -1,0 +1,2 @@
+# Article 24
+L’Arxiu del Comú de Canillo podrà ingressar documentació provinent d’adquisicions, donacions, dipòsits, cessions temporals i comodats establerts amb particulars, previ acord d’acceptació del Consell de Comú, en les condicions que es convinguin. És signarà per duplicat un document de donació o contracte de cessió, un per la persona o institució privada que porta a terme la donació o cessió i un altre per al Comú, al qual s’adjuntarà un inventari de la documentació lliurada.
