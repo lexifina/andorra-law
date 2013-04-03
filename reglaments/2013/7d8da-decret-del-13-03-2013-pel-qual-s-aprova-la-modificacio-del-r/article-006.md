@@ -1,0 +1,13 @@
+# Article 6
+Documentació que cal presentar
+Aquest tipus d’ajut se sol·licita en el model oficial i cal adjuntar-hi la documentació següent:
+a) La documentació assenyalada a la sol·licitud per acreditar la identitat de la persona o les persones sol·licitants.
+b) El títol de propietat de l’habitatge, el títol de domini o qualsevol altre dret que es tingui sobre l’habitatge en els termes de l’article 5.
+c) Si l’habitatge està buit, cal presentar un document escrit en què es comprometi a destinar l’habitatge rehabilitat a ús propi o al lloguer.
+d) Els pressupostos del cost de les obres de rehabilitació que es vulguin dur a terme emesos per empreses autoritzades i establertes al país signats per ambdós parts.
+e) Per a les actuacions destinades a obtenir el certificat d’habitabilitat o a la millora de les condicions d’habitabilitat aplicables, un informe tècnic que ha d’incidir en l’adequació de les instal·lacions i les condicions d’habitabilitat que presenta l’habitatge i la justificació dels treballs que cal efectuar per assolir els nivells d’habitabilitat suficients per obtenir el certificat d’habitabilitat o les millores que es poden assolir per millorar-ne els paràmetres d’habitabilitat, elaborat per un arquitecte, un arquitecte tècnic o un aparellador legalment establert al país i autoritzat pel Govern a exercir.
+f) Per a les actuacions destinades a millorar el comportament tèrmic i/o acústic de l’habitatge, un informe tècnic que justifiqui les actuacions projectades, les millores previstes per a cada actuació i el compliment de la normativa vigent elaborat per un empresari legalment establert al país. En les actuacions de canvi de finestres i portesfinestra l’informe haurà d’indicar especialment quin és el valor del coeficient de transmitància U de l’envidrament i de l’estructura que el suporta. En actuacions d’instal·lació d’equips d’aprofitament de l’energia aerotèrmica cal presentar la memòria indicada en la lletra E de l’annex 1.
+g) En cas que l’habitatge no disposi del certificat o la cèdula d’habitabilitat en vigor, un document que acrediti que estan en procés d’obtenir-la i que la presentaran en finalitzar la rehabilitació.
+h) La declaració d’afectació de béns segons el model H3 T003 signada per totes les persones propietàries.
+i) Un recull fotogràfic de l’estat inicial de l’indret, el material i/o les instal·lacions objecte de la sol·licitud d’ajut de rehabilitació i, sempre que sigui possible, una fotografia, mapa o plànol de la situació exacta de l’habitatge.
+j) La documentació a què fan referència les lletres d, e, f, i i s’ha de presentar en paper i en format digital.
