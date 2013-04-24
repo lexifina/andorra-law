@@ -1,0 +1,5 @@
+# Article 15
+Recollida d’escombraries
+1. Als efectes d’aquesta Ordinació, es consideren escombraries els residus sòlids urbans la recollida del qual és competència del Comú, i que no estan compresos en cap de les categories de recollida selectiva que regulen els articles anteriors. No són escombraries els residus qualificats com a perillosos, d’acord amb la Llei de residus.
+2. Les escombraries s’han de tancar en bosses o sacs de plàstic degudament lligats, i han de ser dipositades dins dels contenidors corresponents.
+3. Els titulars de bars, restaurants, establiments del ram hoteler, i altres establiments comercials o industrials, i d’edificis d’habitatge han de disposar d’un contenidor d’escombraries, segons el model homologat pel Comú. Aquests contenidors s’han de dipositar a la via pública diàriament, a l’hora de recollida establerta pel Comú i han de ser retirats de la via pública després que s’hagi efectuat la recollida. Els propis titulars han de tenir cura de la higiene i la funcionalitat dels contenidors de forma periòdica, i són responsables del seu mal ús.

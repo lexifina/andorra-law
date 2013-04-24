@@ -1,0 +1,6 @@
+## Capítol III. Recollida selectiva de residus
+# Article 9
+Vidre
+1. A efectes de la recollida selectiva, es considera vidre tot tipus d’envasos de vidre transparent o de color, utilitzats per les ampolles d’aigües minerals, vi, licors, cerveses, refrescos, conserves, menjars preparats i altres semblants, sense el tap. No queden compresos dins d’aquesta categoria els vidres de finestres, miralls, fluorescents, vidre pla o armat, bombetes, ni ceràmica, que no poden ser dipositats en el contenidor de vidre, i han de ser portats a la deixalleria.
+2. Els usuaris domèstics han de dipositar el vidre dins els contenidors específics de color verd que es troben distribuïts per la Parròquia.
+3. Els titulars de bars, restaurants, establiments del ram hoteler, i altres establiments comercials o industrials han de recollir de forma selectiva el vidre i, amb aquesta finalitat, han de disposar d’un contenidor segons el model homologat pel Comú. Aquests contenidors s’han de dipositar a la via pública el dia i hora de recollida establerta pel Comú i han de ser retirats de la via pública després que s’hagi efectuat la recollida. Els propis titulars han de tenir cura de la higiene i la funcionalitat dels contenidors de forma periòdica, i són responsables del seu mal ús.
