@@ -1,0 +1,5 @@
+# Article 3
+Inscripció d’ofici del cessament de l’activitat
+1. En cas que el Comú hagi d’instar d’ofici el cessament de l’activitat d’un negoci, ho notifica al titular administratiu del negoci i, en el seu cas, al propietari del local on està ubicat, a fi que puguin al·legar tot allò que en dret escaigui, en el termini de 10 dies hàbils, a comptar de l’endemà de la data de notificació. Posteriorment i en qualsevol cas, el Comú publica al Butlletí Oficial del Principat d’Andorra l’expedient de cancel·lació del mateix negoci, a fi que tota persona interessada per la decisió pugui al·legar, en el termini de 10 dies hàbils comptats des de l’endemà de la data de publicació, tot allò que en dret consideri convenient.
+2. Esgotat el termini de publicació, el Comú examina les al·legacions que eventualment hagin estat formulades i adopta la resolució corresponent.
+3.- Quan la resolució és favorable al cessament definitiu de l’activitat, el Comú procedeix a inscriure la baixa al seus Registres de comerç i indústria i notifica aquesta decisió al Govern.
