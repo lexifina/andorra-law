@@ -1,0 +1,3 @@
+# Article 5
+Neteja de voreres
+Amb la finalitat de poder mantenir una parròquia amb les millors condicions, els propietaris dels edificis, parcel·les o solars, podran col·laborar amb els serveis de neteja del Comú, mantenint neta la vorera en la part afrontant a la seva propietat i, amb aquesta finalitat, a escombrar o fer escombrar i netejar el sector de voravia corresponent. La neteja no es podrà fer amb aigua quan, per raó de la temperatura, hi hagi el risc de provocar gel; tampoc es podran utilitzar productes químics susceptibles d’afectar la salut de les persones o dels animals que hi transiten.

@@ -1,0 +1,5 @@
+# Article 4
+Neteja dels espais de caràcter privat
+1. La neteja i conservació dels espais de caràcter privat en condicions d’higiene i salubritat correspon als particulars. Als efectes d’aquesta Ordinació, es consideren espais de caràcter privat els locals oberts al públic, les urbanitzacions privades, els passatges privats, els patis interiors, les galeries comercials, els jardins de titularitat privada, els terrenys i solars sense edificar, i altres espais de titularitat privada.
+2. Els propietaris dels espais de caràcter privat són responsables del compliment de les obligacions establertes en aquest capítol que s’hi refereixen. En les situacions de propietat horitzontal, la responsabilitat és de la comunitat de propietaris; quan es tracti de copropietat ordinària, la responsabilitat és solidària de tots els copropietaris.
+3. Les persones titulars d’autoritzacions de comerç, indústria o serveis són responsables solidaris amb el propietari de l’immoble del compliment de les obligacions establertes en aquest capítol.
