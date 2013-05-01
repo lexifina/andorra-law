@@ -1,0 +1,7 @@
+# Article 27
+Aigua potable
+- Es col·locarà tub de fossa d’acer Gamma Natural Standard de DN 100 mm de la casa Pont à Mousson o similar (diàmetre segons projecte presentat i aprovat per un enginyer) PN16. S’inclouen juntes, brides, colzes, tes, etc així com una capa 15,00 cm de sorra en llit i recobriment del tub en 70,00 cm d’alçada i la cinta de senyalització. Inclòs tots els treballs, materials i accessoris necessaris.
+- Es realitzarà l’embrancament d’edificis a la xarxa, mitjançant tub P.E. (diàmetre segons projecte presentat i aprovat per un enginyer) i Pn 16 amb el corresponent comptador i una arqueta paragel model citernuo 1180 de la marca HOUT o similar, boca de clau model Pam Chaussée o similar, aixetes model Yacuo SE5402 de la marca HOUT o similar i collarins model LP88 (55/300) Gros Bossage de la marca HOUT o similars. S’inclouen tots els elements auxiliars. Inclòs tots els treballs, materials i accessoris necessaris.
+- Poste d’incendi marca SANT GOBAIN o similar amb sistema paragel DN 100.
+- Es col·locarà un registre de mides mínimes 2x2x2 m. de formigó, inclòs encofrat, armadures, solera de formigó, embrancament, escales d’accés de polipropilè amb marc i tapa de tres fulles de fossa classe 400 marca Norico o similar. Inclòs tots els treballs, materials i accessoris necessaris.
+- Es col·locaran reguladors de pressió marca Bayard o similar model hidrostab amunt-avall sèrie K1 50 pn 16, aixetes, filtres, ventoses de tres funcions, juntes, valvuleria, brides, colzes, tes, etc. Inclòs tots els treballs, materials i accessoris necessaris.
