@@ -1,0 +1,2 @@
+# Article 16
+Els requisits per a cada una de les categories queden establerts pels apartats tramats que figuren en l’annex 2 (“Categories”) d’aquest Reglament, de manera que aquests requisits són obligatoris per a les respectives categories. En aquest mateix annex 2 figuren els punts que es poden obtenir pel sistema de puntuació flexible, que són els que figuren en els apartats sense tramar amb la indicació de la puntuació de manera que obtingui obligatòriament les puntuacions mínimes exigides per a les respectives categories i per a cada secció.

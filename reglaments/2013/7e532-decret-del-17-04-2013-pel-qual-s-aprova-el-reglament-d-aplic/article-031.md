@@ -1,0 +1,5 @@
+# Article 31
+El ministeri encarregat del turisme ha de confeccionar un catàleg d’allotjaments rurals, en paper o suport informàtic, amb el recull de totes les dades de la classificació; és a dir, categoria i, si escau, segells especials, a més de tots els altres indicatius (denominació comercial, adreça, telèfon, fax, correu electrònic, serveis i altres dades d’interès per a l’usuari). Aquest catàleg s’ha d’actualitzar cada any.
+## Capítol sisè. Assegurances obligatòries
+Article 32
+Tot allotjament rural ha de subscriure obligatòriament, en una entitat asseguradora autoritzada per operar al Principat d’Andorra, una pòlissa d’assegurança de responsabilitat civil per danys a tercers en una quantia suficient per cobrir danys eventuals, i ha de mantenir en tot moment la vigència de l’assegurança. Les persones físiques o jurídiques titulars d’un allotjament rural han d’exhibir i presentar l’acreditació de la subscripció i la vigència de les assegurances obligatòries als serveis del Govern que ho requereixin.

@@ -1,0 +1,3 @@
+# Article 4
+És obligatori que tot establiment d’allotjament rural estigui degudament autoritzat administrativament, que estigui inscrit en el Registre de Comerç i Indústria, amb l’objecte propi de l’activitat comercial d’explotació d’una casa rural o explotació d’una borda rural, i que compleixi totes les altres condicions necessàries de tot ordre per ser explotat. Tots aquests requisits són previs per poder accedir a la classificació i, en general, als altres continguts d’aquest Reglament.
+La unitat empresarial d’explotació d’un allotjament rural ha d’estar composta per una única titularitat empresarial i ha de desenvolupar l’activitat de casa/borda rural de forma habitual.

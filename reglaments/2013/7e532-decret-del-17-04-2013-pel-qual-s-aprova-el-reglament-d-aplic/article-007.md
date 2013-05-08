@@ -1,0 +1,2 @@
+# Article 7
+La categoria de la classificació d’allotjament rural s’assigna mitjançant un barem que comprèn les condicions obligatòries per a cada una de les categories a què es vulgui acollir l’establiment, més una puntuació mínima obligatòria que es determina per diverses opcions pel que fa a l’exterior i l’entorn, estances interiors, servei d’esmorzar (només en la modalitat de lloguer d’habitacions) i serveis.
