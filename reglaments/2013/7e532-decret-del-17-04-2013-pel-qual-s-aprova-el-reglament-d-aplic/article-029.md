@@ -1,0 +1,2 @@
+# Article 29
+Amb posterioritat al procediment d’autoqualificació i d’inspecció i una vegada l’establiment tingui assignada la seva categoria, el ministeri encarregat del turisme pot fer noves inspeccions per revisar les dades i l’exactitud de la classificació de la categoria i dels segells especials, en qualsevol moment i d’ofici o a instància degudament acreditada i fonamentada de la part interessada.

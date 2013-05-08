@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament d’aplicació de la Llei 8/2012 del 17 de maig, de modificació de la Llei general de l’allotjament turístic, del 30 de juny del 1998, per a la classificació dels allotjaments rurals i per a la utilització del segell oficial de control i garantia “Placa de classificació casa/borda rural d’Andorra” que entrarà en vigor a l’endemà de ser publicat al BOPA.
+Reglament d’aplicació de la Llei 8/2012, del 17 de maig, de modificació de la Llei general de l’allotjament turístic, del 30 de juny del 1998, per a la classificació dels allotjaments rurals i per a la utilització del segell oficial de control i garantia “Placa de classificació casa/borda rural d’Andorra”
