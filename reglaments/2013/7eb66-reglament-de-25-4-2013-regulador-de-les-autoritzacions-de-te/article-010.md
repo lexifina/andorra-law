@@ -1,0 +1,5 @@
+# Article 10
+Assegurança i Responsabilitat Civil
+El titular de l’establiment haurà de subscriure una pòlissa de responsabilitat civil sobre la instal·lació i en benefici dels usuaris, a nom del titular del negoci i validada per una empresa d’assegurances del Principat d’Andorra, que garanteixi suficientment els riscos i danys que es puguin derivar de la instal·lació, utilització i desmuntatge de la terrassa, ja sigui per respondre davant el Comú de Canillo o bé a terceres persones i també per persones introduïdes pel titular de la llicència, obligant-se a cobrir aquests riscos.
+La pòlissa de responsabilitat civil haurà d’incloure almenys els següents riscos: incendi, explosió,ventades, filtracions o fuites d’aigua, caigudes de neu, de glaç i/o caiguda de lloses de les cobertes. El capital assegurat per la responsabilitat civil haurà d’ésser d’un mínim de 300.000 euros.
+El resguard de la pòlissa d’assegurança haurà de presentar-se en un termini no superior a 10 dies hàbils comptats des de la resolució d’autorització condicionada del Comú de Canillo. En cas que no es presenti aquesta documentació, restarà sense efectes la resolució.
