@@ -1,0 +1,9 @@
+# Article 14
+Admissió de les sol·licituds
+1. El Comú de la Massana iniciarà la tramitació a mesura que rebi les sol·licituds. Les sol·licituds que compleixin els requisits establerts en aquest Reglament s’admetran, i les que no els compleixin no s’admetran. La no admissió s’ha de justificar i fonamentar per escrit.
+2. Durant la tramitació de les sol·licituds, el Comú de la Massana pot instar el sol·licitant, de manera fefaent, a rectificar algun error en l’emplenament de les sol·licituds. En aquest supòsit, el sol·licitant ha de realitzar la correcció en el termini de 5 dies hàbils.
+3. Una vegada finalitzat el termini i tramitades totes les sol·licituds es confeccionarà una darrera llista provisional en la qual es relacionaran les sol·licituds admeses i les no admeses i la raó de la no admissió. Les llistes esmentades estaran a disposició dels sol·licitants.
+4. Els sol·licitants que no hagin estat admesos podran presentar un escrit d’al·legacions degudament signat. Aquest escrit ha de contenir el número de sol·licitud, les dades personals i el motiu d’al·legació, i s’ha d’entrar al Servei de Tràmits del Comú, dins del termini establert en la darrera llista provisional de sol·licituds admeses i no admeses.
+No s’admeten a cap efecte els escrits d’al·legacions que arribin més tard de la data límit de presentació.
+5. El Comú de la Massana, o la comissió designada, analitzarà, en el termini de 30 dies hàbils, les al·legacions i les resoldrà fonamentadament. La decisió del Comú serà definitiva i invariable. La resolució es comunicarà mitjançant la publicació de la llista corresponent al Comú de la Massana, i també per carta a l’interessat.
+6. Un cop resoltes les al·legacions, es confeccionaran les llistes definitives de sol·licitants admesos i de sol·licitants no admesos, que estaran a disposició de tots els sol·licitants.

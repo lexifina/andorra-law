@@ -1,0 +1,8 @@
+## Capítol quart. Procediment d’adjudicació
+# Article 15
+Procediment d’adjudicació
+El procediment d’adjudicació dels habitatges es farà de la manera següent:
+1. En cas que el nombre de sol·licitants admesos es correspongui al nombre habitatges disponibles o sigui inferior, tots els sol·licitants seran afavorits en l’adjudicació, amb el benentès que compleixin totes les condicions estipulades en aquest Reglament.
+2. En cas que el nombre de sol·licitants admesos sigui superior al nombre d’habitatges disponibles, es procedirà a un sorteig mitjançant un notari de les valls per determinar els sol·licitants afavorits. Aquest sorteig es farà d’acord amb el que s’estipula en l’article 16 d’aquest Reglament.
+3. Un cop s’hagin determinat els sol·licitants afavorits, sigui directament, sigui per sorteig, es procedirà a un sorteig per determinar la unitat immobiliària que correspondrà a cada sol·licitant afavorit. Aquest sorteig es farà d’acord amb el que s’estipula en l’article 16 d’aquest Reglament.
+4. Si no hi ha prou sol·licituds admeses per adquirir la totalitat dels habitatges, es procedirà a convocar un nou termini de presentació de sol·licituds pel nombre d’habitatges que quedin disponibles en aquell moment, i es modificaran les condicions d’accés per fer-les gradualment més obertes, a excepció del valor econòmic, que no variarà. I així successivament cada tres mesos dins d’un període de dos anys a comptar del primer termini obert. Un cop hagi transcorregut aquest període de dos anys, els habitatges i les places d’aparcament i de traster que no hagin estat adjudicats quedaran a disposició de la societat ASTRA SA, que els podrà vendre o llogar sense cap tipus de limitació o condició.

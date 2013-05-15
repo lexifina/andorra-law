@@ -1,0 +1,4 @@
+# Article 13
+Gestió de les dades facilitades
+1. En compliment de la Llei de protecció de dades de caràcter personal (LOPD), s’informa el sol·licitant que les dades facilitades s’inclouran en un fitxer automatitzat el responsable del qual és el Comú de la Massana, amb la finalitat de poder tramitar la sol·licitud d’habitatge. Així mateix, s’informa de la possibilitat d’exercitar els drets d’accés, rectificació i cancel·lació de les dades personals o bé de revocar el consentiment atorgat a la sol·licitud, en els termes i les condicions previstos a la LOPD mitjançant un escrit dirigit al Comú de la Massana.
+2. El sol·licitant autoritza el Comú de la Massana –com a organisme públic que intervindrà en el procediment d’adjudicació dels habitatges, segons s’especifica en aquest Reglament– a utilitzar les dades per a aquest procés.
