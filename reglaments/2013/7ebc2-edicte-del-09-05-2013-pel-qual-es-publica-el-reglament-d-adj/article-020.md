@@ -1,0 +1,5 @@
+# Article 20
+Contracte de promesa de compravenda
+Per obtenir la condició d’adjudicatari és necessari i imprescindible, a més de les altres condicions estipulades, que el sol·licitant afavorit signi, en aquest moment del procés, el corresponent contracte de promesa irrevocable de compravenda amb la societat ASTRA SA i aporti en el mateix moment 6.000 € en les condicions que estipuli el contracte. Si la venda no es perfà per causes imputables al sol·licitant afavorit, aquest sol·licitant perdrà l’aportació, i si no es perfà per causes imputables a la part venedora, aquesta part li haurà de retornar el doble de l’import aportat, és a dir 12.000 €.
+Aquest contracte se signa per exemplar triplicat, i una còpia la custodia el Comú i passa a formar part de la documentació del procés. En el document s’especificarà el termini d’entrega de l’habitatge, que en cap cas podrà ser superior a 24 mesos des del moment de la notificació per part del Comú al sol·licitant afavorit amb la condició d’adjudicatari.
+En el moment de signar aquest contracte amb la societat ASTRA SA s’entregarà una còpia del plànol de la unitat immobiliària i de la seva memòria de qualitats.

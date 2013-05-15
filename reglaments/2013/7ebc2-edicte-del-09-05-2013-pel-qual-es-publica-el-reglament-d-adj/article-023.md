@@ -1,0 +1,5 @@
+## Capítol sisè. Signatura de l’escriptura de compravenda
+# Article 23
+La subscripció de l’escriptura de compravenda
+1. Un cop els habitatges estiguin finalitzats, ASTRA SA citarà l’adjudicatari a signar l’escriptura, i li comunicarà el dia i l’hora per a la formalització. En el moment de signar l’escriptura ha de fer efectiu el pagament de l’import d’adquisició de l’habitatge.
+2. També ha d’aportar l’import de les depeses de comunitat de veïns que s’hagin establert. La no-aportació de qualsevol dels imports esmentats suposa la pèrdua de la condició d’adjudicatari i de tots els drets a signar l’escriptura, així com la pèrdua dels 6.000 € entregats en el moment de signar el contracte de promesa de compravenda. En aquest supòsit es requerirà al sol·licitant de millor rang i amb major preferència de la llista d’espera que compleixi els requisits d’accés a l’habitatge en qüestió, tal com s’assenyala en aquest Reglament, que formalitzi tot el procediment per aconseguir la condició d’adjudicatari.

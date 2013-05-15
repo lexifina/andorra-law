@@ -1,0 +1,6 @@
+# Article 16
+Sorteig per designar els sol·licitants afavorits i determinar les unitats immobiliàries que els corresponguin
+1. Quan el nombre de sol·licitants admesos sigui superior al d’habitatges disponibles es procedirà al sorteig corresponent per designar els sol·licitants afavorits així com per determinar els sol·licitants admesos que integraran les llistes d’espera.
+2. El sorteig serà públic i se celebrarà davant notari mitjançant un sistema manual amb dos bombos, on s’introduiran, en el número 1, unes boles amb cadascun dels números de les sol·licituds admeses, i en el bombo número 2, unes boles amb el detall de cadascuna de les unitats immobiliàries per adjudicar. Un cop s’hauran introduït totes les boles als bombos, degudament comprovades pel notari, aquest darrer, degudament assistit, extraurà del bombo 1 una bola amb el número d’un dels sol·licitants admesos i a continuació extraurà del bombo número 2 una bola amb el número de la unitat immobiliària que se li adjudicarà, i així successivament.
+3. Aquest ordre d’extracció o designació determinarà el resultat del sorteig.
+Un cop s’hauran determinat totes les unitats immobiliàries es continuaran extraient els números de sol·licitants per confeccionar la llista d’espera.
