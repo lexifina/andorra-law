@@ -1,0 +1,5 @@
+# Article 5
+Liquidacions posteriors de l’impost sobre l’activitat dels comerços inscrits en el Registre de Comerços Oberts fins a 24 hores
+1. Els serveis encarregats dels tributs liquiden l’impost sobre l’activitat dels comerços que vulguin obrir fins a 24 hores, dels comerços inscrits en el Registre, dins del termini de trenta dies naturals posteriors al meritament de l’impost, tenint en compte les dades que figuren en el Registre.
+2. Una vegada liquidat l’impost corresponent, els serveis encarregats dels tributs comuniquen al titular del comerç l’import de la quota tributària. El titular del comerç disposa d’un termini de deu dies per fer efectiu el pagament de la quota tributària.
+3. La manca de pagament de la quota tributària dins del període establert en l’apartat anterior suposa la retirada de l’autorització especial prevista en l’article 2 de la Llei 92/2010, del 16 de desembre, d’horaris comercials i de dret al descans setmanal en diumenge per a les persones que treballen en el comerç, modificada per la Llei 07/2011, del 12 d’agost.
