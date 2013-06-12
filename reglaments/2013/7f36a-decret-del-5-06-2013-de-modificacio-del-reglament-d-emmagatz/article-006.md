@@ -1,0 +1,3 @@
+# Article 6
+Es modifica l’article 44, paràgraf 2 del Reglament, que queda redactat com segueix:
+“En casos excepcionals, a petició i mitjançant una proposta raonada, el ministre competent pot autoritzar l’execució de modificacions parcials de les instal·lacions existents, sempre que la part modificada s’adapti a aquest Reglament i que hi hagi instal·lat el dispositiu de seguretat que interromp automàticament l’ompliment quan se n’aconsegueix el nivell màxim. Aquest dispositiu ha de tenir el marcatge CE i ha de complir les especificacions que preveu la norma EN13616 i sempre que sigui possible ha de ser del tipus A2 (800 kPa). En tot cas s’haurà d’acreditar que el dipòsit d’emmagatzematge reuneix les condicions reglamentàries d’estanquitat.”

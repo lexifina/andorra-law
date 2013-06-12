@@ -1,0 +1,2 @@
+# Disposició transitòria primera
+Les empreses instal·ladores i reparadores i els organismes de control autoritzats per fer instal·lacions de calefacció o instal·lacions de fluids per a estacions de servei que vulguin exercir les activitats incloses en aquest Reglament han de justificar que disposen dels recursos i dels mitjans previstos al capítol desè d’aquest Reglament abans del 31 de desembre del 2013.
