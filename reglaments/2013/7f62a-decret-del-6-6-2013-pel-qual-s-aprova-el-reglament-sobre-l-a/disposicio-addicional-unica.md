@@ -1,0 +1,2 @@
+# Disposició addicional única
+Tot allò no establert en aquest reglament i que per raó de la matèria és competència del Govern, com el tipus de caseta, la quantitat màxima de material pirotècnic que hi pot haver a cada caseta, l’edat mínima per a la compra d’articles pirotècnics, l’emmagatzematge de productes pirotècnics sobrants, el llibre de registre corresponent als moviments del material pirotècnic i altres característiques de seguretat, és preceptiu l’informe favorable del departament del Govern competent en aquesta matèria.
