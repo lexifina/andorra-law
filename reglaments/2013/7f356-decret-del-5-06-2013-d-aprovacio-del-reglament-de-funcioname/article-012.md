@@ -1,0 +1,2 @@
+# Article 12
+Les espècies que es poden capturar mitjançant l’aplicació d’un pla de caça en un vedat de caça són les espècies sotmeses a un pla de caça segons el Reglament d’aplicació de la Llei de caça. L’isard (Rupicapra pyrenaica pyrenaica) pot ser sotmès a un pla de caça segons l’article 33 de la Llei de caça, del 13 d’abril del 2000.

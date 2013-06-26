@@ -1,0 +1,4 @@
+# Article 52
+1. L’operació del tir nocturn s’ha de fer mitjançant l’ús d’una arma llarga ratllada o una escopeta de caça menor. La munició autoritzada per poder efectuar el tir nocturn amb escopeta de caça menor és el cartutx bala (un únic projectil).
+2. En funció de cada cas, el personal tècnic corresponent del Departament de Patrimoni Natural determina si és o no necessari l’acompanyament durant el tir nocturn per part del personal de l’Administració degudament autoritzat. Aquest acompanyament per part del personal de l’Administració autoritzat té la missió de vetllar sobre el terreny pel compliment estricte del que s’hagi definit a l’autorització. En el transcurs del tir nocturn, el caçador ha de complir les indicacions que li faci el personal de l’Administració autoritzat.
+3. La peça o les peces capturades queden en propietat del caçador que hagi realitzat el tir nocturn. En qualsevol cas, el caçador és responsable de la peça o de les peces abatudes.
