@@ -1,0 +1,3 @@
+# Article 51
+La persona que fa la comunicació dels danys pot sol·licitar a l’Administració l’autorització per efectuar, ella mateixa, un tir nocturn.
+En cas que la persona que fa la comunicació dels danys no disposi de la corresponent llicència de caça de la temporada en curs i del permís d’arma llarga ratllada (tipus D) o d’escopeta de caça menor (tipus E), pot sol·licitar l’autorització perquè un caçador col·laborador pugui efectuar el tir nocturn. Aquest caçador ha de ser titular de la llicència corresponent i del permís d’arma llarga ratllada (tipus D) o d’escopeta de caça menor (tipus E). Queden exempts d’adjuntar el permís d’arma (tipus E) els caçadors de nacionalitat andorrana que cacin amb escopeta.

@@ -1,0 +1,2 @@
+# Article 42
+Davant d’una comunicació de danys causats a activitats agrícoles, forestals o a la flora en general als vedats de caça, el personal tècnic corresponent del Departament de Patrimoni Natural, a demanda escrita del propietari o titular de l’explotació, i d’acord amb la Comissió Tècnica del Vedat de Caça, pot autoritzar, amb una verificació prèvia, que es duguin a terme batudes organitzades amb gossos.

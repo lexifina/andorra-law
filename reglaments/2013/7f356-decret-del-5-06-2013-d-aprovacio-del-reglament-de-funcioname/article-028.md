@@ -1,0 +1,3 @@
+# Article 28
+1. El bander acompanyant, quan s’hagi abatut una peça, en determina, en presència del caçador, l’edat i el sexe, i anota aquestes dades i les característiques de l’animal a les fitxes editades a aquest efecte, incloent-hi el dia, l’hora i el lloc de la captura, i també el nom i els cognoms del caçador que ha matat la peça. El caçador adjudicatari i el bander han de signar la fitxa en prova de conformitat amb les dades que s’hi reflecteixen. El Departament de Patrimoni Natural o el Cos de Banders pot fer una presa de mostres orgàniques de les peces abatudes.
+2. La peça caçada queda com a propietat del caçador, que s’ha de fer càrrec del transport i de la destinació final de la peça sencera.
