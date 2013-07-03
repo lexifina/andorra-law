@@ -1,0 +1,2 @@
+# Disposició transitòria segona. Inscripció al Registre Oficial d’Establiments de Productes Fitosanitaris
+Les empreses ja presents al Principat que es dediquen a l’emmagatzematge o a la comercialització de productes fitosanitaris d’ús agrícola, així com les empreses de serveis d’aplicació de productes fitosanitaris d’ús agrícola, disposen de sis mesos comptats a partir de l’entrada en vigor d’aquest Reglament per inscriure’s al Registre Oficial d’Establiments de Productes Fitosanitaris.
