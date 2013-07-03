@@ -1,0 +1,2 @@
+# Disposició transitòria sisena. Modificació i adaptació dels locals d’empreses de comercialització, emmagatzematge i/o de serveis d’aplicació de productes fitosanitaris
+Les empreses de distribució i comercialització de productes, així com les empreses de serveis d’aplicació de productes fitosanitaris, disposen d’un any comptat a partir de la data d’aplicació del Reglament per adequar les seves instal·lacions a la normativa.

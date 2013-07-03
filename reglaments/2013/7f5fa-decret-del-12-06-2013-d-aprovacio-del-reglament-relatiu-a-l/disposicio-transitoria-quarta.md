@@ -1,0 +1,2 @@
+# Disposició transitòria quarta. Formació equivalent per als titulars d’explotacions en actiu
+Els titulars de les explotacions i/o les persones que utilitzin productes fitosanitaris d’ús agrícola de les empreses agropecuàries registrades al Registre d’Explotacions Agràries d’Andorra amb data anterior a l’entrada en vigor d’aquest Reglament hauran de seguir, amb caràcter obligatori i convocatòria prèvia del ministeri encarregat de l’agricultura, una formació convalidable i equivalent a la necessària per obtenir el carnet d’aplicador de productes fitosanitaris de tipus bàsic.
