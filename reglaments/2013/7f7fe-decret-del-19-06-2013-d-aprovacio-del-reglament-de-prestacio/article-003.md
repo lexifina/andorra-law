@@ -1,0 +1,3 @@
+# Article 3
+La persona física o jurídica que atorgui aquest contracte amb el SAAS ha de dipositar una pòlissa d’assegurança de responsabilitat civil contractada a una entitat asseguradora legalment establerta a Andorra, que respongui de la seva responsabilitat derivada de l’activitat privada que correspongui.
+Igualment, la persona, física o jurídica que atorgui aquest contracte ha de dipositar una fiança bancària lliurada per una entitat bancària legalment establerta a Andorra per fer front a les responsabilitats derivades de la seva activitat, així com al pagament de les tarifes establertes. L’import de la fiança el determina el SAAS en cada cas, d’acord amb la finalitat esmentada i amb els serveis fixats en el contracte corresponent.
