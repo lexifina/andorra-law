@@ -1,0 +1,6 @@
+# Article 5
+Exempcions relatives als règims duaners i fiscals
+Primer. Per aplicar l’article 17 de la Llei de l’impost i amb la reserva de les disposicions aplicables que segueixen, els procediments establerts per a la posada dels béns sota qualsevol dels règims duaners següents s’apliquen mutatis mutandi en relació amb les exempcions de l’impost general indirecte.
+Sense perjudici de les modalitats específiques previstes en aquest apartat, les condicions d’atorgament, de garantia, de posada, de sojorn i de tancament dels béns en un dels mencionats règims especials són idèntiques, mutatis mutandi, a les desenvolupades en els reglaments aplicables relatius als règims duaners corresponents. Segon. Les exempcions en els lliuraments de béns i les prestacions de serveis relacionats amb els règims compresos a l’article 17 de la Llei de l’impost queden condicionades al compliment dels requisits següents:
+1. Que les operacions es refereixin als béns que es destinen a ser utilitzats en els processos efectuats a l’empara dels règims esmentats, d’acord amb el que disposa la legislació duanera.
+2. Que l’adquirent dels béns o el destinatari dels serveis hagi comunicat al Departament de Duanes les operacions exemptes de les quals sigui destinatari, en un document normalitzat aprovat per aquest mateix Departament.
