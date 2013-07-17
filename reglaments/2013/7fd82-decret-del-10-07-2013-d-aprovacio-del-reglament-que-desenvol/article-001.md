@@ -1,0 +1,3 @@
+# Article 1
+Als efectes del que estableix l’apartat 1.b de la disposició addicional quinzena de la Llei 17/2008, del 3 d’octubre, de la seguretat social, tenen consideració d’activitats relacionades amb serveis professionals i empresarials les activitats econòmiques que no siguin estrictament comercials. Són activitats estrictament comercials les que consisteixen en el lliurament de béns sense que aquests béns hagin estat objecte de transformació prèvia.
+Es consideren activitats relacionades amb serveis professionals i empresarials les que desenvolupen els administradors o membres dels òrgans d’administració de les societats mercantils.
