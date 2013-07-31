@@ -1,0 +1,3 @@
+# Article 17
+El ministeri responsable de la caça expedeix, per a cada component de la colla, una anella personal i només transferible dins la colla.
+A part de les anelles personals per a cada component de la colla, s’expediran, a nom del cap de colla, el nombre d’anelles addicionals necessàries per completar el nombre de captures a les colles que disposin de més d’una captura adjudicada. Aquestes anelles també són transferibles dins la colla i s’utilitzaran en cas que un component de la colla, després d’abatre i anellar una de les peces atribuïdes, vulgui continuar caçant, i fins que la colla abati totes les captures adjudicades. D’aquesta manera, tot caçador de la colla pot disposar d’una anella no utilitzada, sempre que hi hagi captures adjudicades per efectuar.
