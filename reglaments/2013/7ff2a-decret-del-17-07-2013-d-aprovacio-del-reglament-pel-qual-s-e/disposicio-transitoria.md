@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els centres, serveis o establiments sanitaris que efectuïn activitats pròpies d’ortopèdia i/o d’audiopròtesi i que no hagin sol·licitat la seva autorització administrativa sanitària i/o que no comptin amb els professionals especificats a l’article 4 d’aquest Reglament, disposen d’un termini de sis (6) mesos per regularitzar la seva situació demanant els permisos administratius corresponents.
