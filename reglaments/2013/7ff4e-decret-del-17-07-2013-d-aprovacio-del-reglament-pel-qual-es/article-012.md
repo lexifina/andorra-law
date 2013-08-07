@@ -1,0 +1,4 @@
+# Article 12
+1. En el cas que no s’hagi presentat la documentació necessària o que la documentació aportada no sigui suficient, correcta o no permeti valorar adequadament la sol·licitud, es requerirà a la persona sol·licitant que, en un termini de deu (10) dies hàbils, aporti la documentació complementària.
+2. En el supòsit de tenir coneixement del tancament d’un centre sanitari o sociosanitari sense que la persona titular ho hagi sol·licitat, es verifica aquest fet mitjançant una inspecció i s’aixeca una acta. Amb la notificació prèvia a la persona interessada, es procedeix d’ofici a cancel·lar l’autorització administrativa sanitària i la inscripció al Registre.
+Totes aquestes accions es duen a terme sense perjudici de l’exigència de les responsabilitats que corresponguin com a conseqüència de l’omissió de la sol·licitud de tancament.
