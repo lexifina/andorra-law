@@ -1,0 +1,5 @@
+# Article 6
+1. Abans d’iniciar els tràmits administratius per obtenir l’autorització, la persona sol·licitant pot efectuar una consulta de caràcter informatiu al ministeri encarregat de la salut per saber els requisits que ha de complir el centre sanitari i sociosanitari, així com la documentació específica que ha d’aportar.
+La resolució d’aquesta consulta no dóna lloc a recurs, atès el seu caràcter merament informatiu.
+2. En el cas de projectes tècnicament complexos, si el centre sanitari i sociosanitari sol·licitant no ha desenvolupat de manera suficient tots els aspectes necessaris per tenir una visió completa de les seves activitats i del seu funcionament, el ministeri encarregat de la salut pot atorgar una autorització administrativa sanitària prèvia, que cal ratificar com a definitiva un cop s’hagi concretat el projecte.
+3. L’autorització administrativa sanitària prèvia caduca si, una vegada transcorregut un (1) any comptat a partir de l’endemà de la data d’emissió d’aquesta autorització, no s’han executat les activitats objecte d’autorització ni s’ha demanat ni atorgat una pròrroga.
