@@ -1,0 +1,3 @@
+# Article 4
+1. El carnet BCJ és personal i intransferible i s’ha de presentar al conductor cada vegada que es vol accedir al bus. També s’ha de presentar, si així ho requereix, la persona representant de la companyia d’autobusos o l’autoritat competent comunal. A aquest efecte, els agents de circulació comunals en servei s’entenen autoritzats per efectuar el requeriment.
+2. El carnet dóna dret al seu titular a utilitzar el Bus Comunal d’acord amb els horaris i recorreguts establerts pel comú i sense límit de viatges. Tanmateix, els menors de 12 anys han d’anar obligatòriament acompanyats d’un responsable major d’edat que, per accedir al bus, ha d’abonar el preu del trajecte d’acord amb la tarifa de preus establerta pel comú.
