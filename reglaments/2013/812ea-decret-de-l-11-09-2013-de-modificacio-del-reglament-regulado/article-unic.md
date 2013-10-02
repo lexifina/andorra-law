@@ -1,0 +1,16 @@
+# Article únic
+S’aprova el Decret de modificació del Reglament regulador de la inspecció tècnica de vehicles, que entrarà en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Decret de modificació del Reglament regulador de la inspecció tècnica de vehicles, del 12 de novembre del 2008
+Article 1
+L’article 12 del Reglament regulador de la inspecció tècnica de vehicles queda redactat com segueix:
+“Article 12
+Qualificació de la inspecció
+En funció dels defectes observats, el resultat de la inspecció pot ser favorable o desfavorable, i aquesta inspecció, condicionada o negativa.
+Es considera favorable la inspecció en la qual no es constata cap defecte greu. En el cas de constatar l’existència de defectes lleus, l’usuari ha de reparar el vehicle abans d’una nova inspecció periòdica. En cas que aquests defectes lleus no hagin estat corregits en la inspecció periòdica següent, el resultat de la inspecció serà condicionada.
+Es considera condicionada la inspecció en la qual es constata un defecte greu o un o més defectes lleus no reparats des de la darrera inspecció periòdica. En el cas que el resultat de la inspecció sigui condicionada, s’han de reparar els defectes en el termini més breu possible i, en qualsevol cas, en un termini inferior a un mes, i s’ha de passar una nova inspecció per constatar que s’han corregit tots els defectes greus i, si escau, els lleus.
+Es considera negativa la inspecció en què es constata un defecte molt greu o més de tres defectes greus. En aquest supòsit, la persona titular del certificat de matriculació del vehicle, també anomenat permís de circulació, l’ha de lliurar a l’òrgan competent, en el termini més breu possible i en tot cas dins el límit fixat en la notificació. En aquest cas està prohibit circular amb el vehicle, llevat que es traslladi al taller de reparacions i d’aquí al taller del Servei d’Inspecció Tècnica de Vehicles. Excepcionalment, segons l’estat del vehicle, es pot ordenar que el transport fins al taller de reparacions, o a un altre lloc que determini el propietari, es faci amb grua.
+Una vegada efectuades les reparacions necessàries, el vehicle ha de passar una nova inspecció per constatar que compleix les condicions de seguretat legalment establertes, i en cap cas inferiors a les que estableix el fabricant. Si el resultat de la nova inspecció és favorable, l’usuari ha de presentar el certificat favorable davant l’òrgan competent, el qual lliura a la persona titular o a la persona autoritzada el certificat de circulació.
+En tots els casos, si l’usuari es presenta a una nova inspecció, una vegada efectuades les correccions, en un termini màxim de quinze (15) dies naturals, a comptar de l’endemà de la inspecció, es computa a efectes econòmics com una única inspecció. Transcorregut aquest termini, es computa com una nova inspecció i s’han d’abonar novament els preus públics vigents per a aquesta activitat.
+Transcorregut un mes des de la data de la darrera inspecció, aquesta s’efectua sobre la totalitat del vehicle.
+En cas d’una nova inspecció motivada per defectes greus o molt greus, l’òrgan competent pot exigir el certificat corresponent lliurat pel taller on s’hagin efectuat els treballs de reparació conforme el vehicle compleix les condicions de seguretat legalment establertes.”
+Cosa que es fa pública per a coneixement general.
