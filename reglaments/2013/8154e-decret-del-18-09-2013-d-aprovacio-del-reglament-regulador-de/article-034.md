@@ -1,0 +1,7 @@
+# Article 34
+Concepte i objectiu
+1. La prestació econòmica per desocupació involuntària és atorgada pel Govern d’Andorra a favor dels treballadors que han quedat en situació de desocupació involuntària i que es comprometen a participar en accions de formació i capacitació laboral i a acceptar les propostes adequades de treball.
+2. Es considera desocupació involuntària la situació en què es troba el treballador que tot i voler i poder treballar perd la feina totalment, de forma aliena a la seva voluntat. No es considera desocupació involuntària l’originada pel desistiment unilateral del treballador sense motiu justificat i la resolució del contracte per mutu acord de les parts.
+3. En el supòsit d’acomiadament per causa disciplinària del treballador, perquè aquest es pugui beneficiar de la prestació haurà de provar que ha impugnat el seu acomiadament davant l’òrgan judicial competent.
+En el supòsit que l’acomiadament sigui declarat justificat per sentència ferma, el treballador perd automàticament el dret a continuar percebent la prestació, així com les expectatives de cobrament en situacions de desocupació futures per les que es pugui veure afectat, pel temps durant el qual s’hagi beneficiat incorrectament de la prestació.
+4. La prestació consisteix en una ajuda econòmica adreçada a l’atenció de les necessitats bàsiques i a l’accés a serveis i activitats essencials del treballador i la seva família, en els termes establerts en el present capítol.
