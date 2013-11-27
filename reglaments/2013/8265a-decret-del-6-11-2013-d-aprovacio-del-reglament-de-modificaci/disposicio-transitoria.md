@@ -1,0 +1,2 @@
+# Disposició transitòria
+Mentre no s’estableixi la plantilla orgànica del Centre Hospitalari Andorrà d’acord amb l’establert a l’article 3.5 i 3 bis d’aquest Reglament, la plantilla orgànica del Centre s’integra per personal, inclosos els facultatius, en règim laboral o liberal, que durant els darrers 12 mesos anteriors a l’aprovació d’aquest Decret hagin desenvolupat una activitat laboral o professional efectiva en aquest centre.
