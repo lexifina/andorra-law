@@ -1,0 +1,2 @@
+# Article 49
+La documentació s’ha de consultar en l’àrea habilitada per aquesta finalitat. Les persones que consultin la documentació hauran de conservar-ne l’ordre intern i tractar-la de forma adequada. Les persones que malmenin o deteriorin els documents, o els béns i equips de l’Arxiu, podran ser sancionades i obligades a indemnitzar els danys causats d’acord amb la valoració que es realitzi, previ informe de la persona responsable del SAC i sense perjudici d’altres responsabilitats administratives o penals que se’n poguessin derivar.
