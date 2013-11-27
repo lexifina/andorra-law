@@ -1,0 +1,2 @@
+# Article 12
+Les funcions de la persona responsable del SAC contemplades en el present Reglament podran ser assumides, de manera temporal, totalment o parcialment, per altres tècnics proposats pel Comú, quan això estigui justificat per motiu de vacances, baixes, permisos, excepte en allò que faci referència a les funcions que li hagin estat encomanades específicament per la Corporació. Així mateix, les funcions del personal de suport podran ser encomanades totalment o parcialment a altres persones del mateix Comú pels mateixos motius i amb les mateixes excepcions.

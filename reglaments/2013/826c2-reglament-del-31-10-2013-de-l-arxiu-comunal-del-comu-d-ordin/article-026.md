@@ -1,0 +1,2 @@
+# Article 26
+Des del SAC es comprovarà si la documentació transferida correspon a la indicada en el formulari. En el cas que no s’ajusti a les normes establertes pel SAC, que la seva descripció no sigui suficientment detallada o que contingui error o omissió, o que la seva instal·lació no fos la correcta, es retornarà al servei remitent tot indicant les deficiències. No s’admetrà el seu ingrés al SAC fins que no s’hagin corregit aquestes deficiències.

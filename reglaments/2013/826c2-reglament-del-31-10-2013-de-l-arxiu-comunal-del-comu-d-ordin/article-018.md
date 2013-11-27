@@ -1,0 +1,2 @@
+# Article 18
+La inclusió en el Quadre de Classificació de noves sèries documentals és funció exclusiva del SAC, el qual haurà de prendre en consideració els criteris o propostes de les unitats productores de documentació. Qualsevol modificació a nivell formal, del contingut o de tramitació de les sèries documentals ja existents, haurà de ser comunicada al SAC per tal que aquest procedeixi a una nova avaluació i actualitzi, si escau, el Quadre de Classificació i calendaris corresponents.

@@ -1,0 +1,2 @@
+# Article 24
+La documentació es transferirà convenientment ordenada i descrita, sense còpies ni elements que no hi guardin relació, prèvia eliminació dels elements materials que la puguin deteriorar. Sense el compliment d’aquestes condicions no podrà ser acceptada la transferència, llevat que hi consti una diligència específica del cap del departament o del servei productor, o en el seu defecte del secretari i/o secretària general de la Corporació, que informi d’aquestes circumstàncies i de les seves causes.

@@ -1,0 +1,2 @@
+# Article 8
+Els documents generats o rebuts pels càrrecs electes i per les persones que els assessoren o de la seva confiança són part integrant de la documentació o fons de la Corporació. En finalitzar l’exercici de les seves funcions o de les tasques de representació política que els és pròpia, el SAC es farà càrrec dels seus documents que hauran de quedar a l’arxiu de gestió del departament corresponent o bé hauran d’ingressar a l’Arxiu Comunal.

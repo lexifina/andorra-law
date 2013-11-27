@@ -1,0 +1,3 @@
+# Article 15
+El SGD és fonamenta en l’aplicació del Quadre de Classificació de la documentació comunal i en la normalització dels documents des del moment de la seva creació o recepció. El SGD ha de garantir el seguiment i la localització de qualsevol document en tots i cadascun dels circuits de l’actuació administrativa, les condicions de la seva transferència, la seva conservació i el seu accés.
+La classificació de la documentació en suport electrònic i/o digital en l’estructura d’organització dels fitxers i carpetes en xarxa ha de coincidir amb el quadre de classificació funcional de la documentació, i només podrà ser ampliada, suprimida o modificada previ acord de Junta de Govern a proposta de l’arxiver/a o del titular de la Secretaria General.
