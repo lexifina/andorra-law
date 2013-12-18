@@ -1,0 +1,11 @@
+# Article 9
+Reconeixement de la condició de gos de teràpia o gos d’assistència
+El reconeixement de la condició de gos utilitzat amb un objectiu terapèutic o assistencial es realitza amb la sol·licitud prèvia mitjançant el Servei de Tràmits i es dirigeix al Registre d’Animals de Companyia, per part del propietari o titular del gos. En aquesta sol·licitud, el propietari o titular ha d’incloure la informació següent:
+1) Còpia dels documents d’identificació de l’animal per al qual se sol·licita l’obtenció de la condició de gos de teràpia o gos d’assistència.
+2) Acreditació documental que l’animal ha estat ensinistrat en un centre especialitzat i legalment establert, per dur a terme un acompanyament terapèutic o assistencial.
+3) Memòria explicativa del tipus de treball terapèutic o assistencial per al qual el gos ha estat ensinistrat.
+El Departament d’Agricultura verifica que les dades del Registre són correctes, en cas que es tracti de gossos prèviament registrats al RAC, o bé procedeix a registrar l’animal de conformitat amb el que estableix l’article 7 d’aquest Reglament, prèviament a atorgar el reconeixement de la condició de gos de teràpia o gos d’assistència.
+El Departament d’Agricultura revisa la documentació acreditativa presentada i valora l’atorgament del reconeixement en funció de la informació continguda en la sol·licitud. En cas de denegar el reconeixement sol·licitat, es pot presentar un recurs en els termes establerts al Codi de l’Administració.
+El Departament d’Agricultura pot sol·licitar l’opinió d’altres serveis de l’Administració en el moment de valorar el contingut documental acreditatiu presentat, especialment pel que fa als resultats provats sobre les persones que es beneficien de l’acompanyament de gossos amb finalitats terapèutiques o assistencials.
+En la inscripció al RAC, el Departament d’Agricultura fa constar, ultra les dades referenciades en l’article 7, l’especialitat terapèutica o assistencial del gos, així com les entitats, públiques o privades, a les quals l’animal està destinat a prestar els serveis.
+Un cop realitzada la inscripció al Registre, el Departament d’Agricultura emet un document acreditatiu d’inscripció i d’obtenció de la condició de gos de teràpia o gos d’assistència.
