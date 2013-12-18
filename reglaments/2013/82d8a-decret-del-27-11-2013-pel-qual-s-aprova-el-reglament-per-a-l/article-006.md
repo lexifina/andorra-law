@@ -1,0 +1,4 @@
+# Article 6
+Gestió dels sistemes d’identificació
+1) Els veterinaris legalment establerts que realitzin la identificació d’animals de companyia s’han de proveir del material necessari descrit en l’article 3 d’aquest Reglament. La gestió de les dades generades pel procés d’identificació d’un animal de companyia correspon al Registre d’Animals de Companyia, per garantir-ne la fiabilitat i la confidencialitat.
+2) Són vàlides les identificacions dels animals que provinguin de fora d’Andorra sempre que s’ajustin al que estableix l’article 3, quan hagin estat realitzades per entitats o persones autoritzades i d’acord amb la normativa aplicable en el lloc de procedència de l’animal, i quan se n’acrediti la identificació mitjançant un document que estableixi, almenys, les dades que preveu l’article 4.2. En cas contrari els animals s’han d’identificar segons els sistemes i en els terminis fixats en aquest Reglament.
