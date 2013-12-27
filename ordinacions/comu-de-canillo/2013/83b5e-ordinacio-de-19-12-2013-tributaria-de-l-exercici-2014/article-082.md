@@ -1,0 +1,5 @@
+# Article 82
+Gestió de l’impost: liquidació, notificació i pagament
+1. D’acord amb les dades del projecte sotmès a aprovació, el Comú procedeix d’ofici a la liquidació de l’impost, i la notifica a l’obligat tributari, mitjançant el document liquidatori corresponent, que inclou les dades següents: obligat tributari, fet generador, quota tributaria i, si fos el cas, bonificacions i deduccions de la quota.
+2. El pagament de la quota resultant s’ha de fer efectiu amb anterioritat a la retirada de la llicència urbanística administrativa, juntament amb la quota tributària que en deriva d’aquesta, de la de la taxa d’autorització d’embrancament a la xarxa pública d’aigua i clavegueram, i la de la quota tributària de rètol d’autorització d’obra.
+3. Sense el pagament de les respectives quotes tributàries, i la retirada física de l’autorització de la llicència urbanística, aquesta no té eficàcia, i qualsevol actuació urbanística es considera efectuada sense llicència i comporta infracció urbanística, essent d’aplicació el títol XI de la Llei general d’ordenació del territori i urbanisme.
