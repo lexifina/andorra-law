@@ -1,0 +1,4 @@
+# Article 66
+Recursos Administratius
+Contra els actes i les resolucions administratives del Comú d’Encamp en matèria de preus públics, els obligats al pagament poden interposar recurs d’alçada, en la forma i els terminis previstos pel Codi de l’administració.
+La interposició de qualsevol recurs no implica la suspensió de l’acte o de la resolució que n’és objecte. Contra la desestimació expressa o tàcita del recurs administratiu els recurrents poden interposar recurs jurisdiccional, en la forma i els terminis previstos per la llei.
