@@ -1,0 +1,2 @@
+# Article únic
+S’aprova el Decret de modificació de l’article 5 i dels annexos 2 i 3 del Decret del 17-04-2013 del Reglament d’aplicació de la Llei 8/2012, del 17 de maig, de modificació de la Llei general de l’allotjament turístic del 30 de juny del 1998, per a la classificació dels allotjaments rurals i per a la utilització del segell oficial de control i garantia “Placa de classificació casa/borda rural d’Andorra”, que entra en vigor l’endemà que es publiqui al Butlletí Oficial del Principat d’Andorra.
