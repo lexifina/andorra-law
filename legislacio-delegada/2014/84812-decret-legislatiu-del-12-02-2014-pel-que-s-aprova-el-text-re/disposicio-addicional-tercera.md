@@ -1,0 +1,3 @@
+# Disposició addicional tercera
+1. Les inversions estrangeres directes consistents en la participació estrangera en entitats operatives del sistema financer andorrà resten subjectes a la corresponent autorització prèvia del Govern d’acord amb el que estableix la normativa vigent en matèria d’inversió estrangera.
+2. Tanmateix, no tenen la consideració d’inversions estrangeres i, per tant, no queden subjectes a la normativa vigent en matèria d’inversió estrangera, les inversions de les entitats operatives del sistema financer andorrà que tinguin una participació estrangera superior o igual al 50 per cent, les quals es regeixen d’acord amb la normativa específica del sector financer i estan sotmeses a la supervisió de l’INAF.
