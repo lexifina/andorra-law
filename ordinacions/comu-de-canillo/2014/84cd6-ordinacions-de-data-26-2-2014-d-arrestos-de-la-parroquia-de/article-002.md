@@ -1,0 +1,4 @@
+# Article 2
+Sense perjudici de l’activitat dels serveis comunals, tot propietari roman obligat a treure i netejar la neu i el gel acumulats a la voravia que confronti amb la seva propietat i mantenir-la en les degudes condicions de circulació i utilització per a les persones i serveis.
+Així mateix la obligació de seguretat es fa extensiva a la neu i gel acumulat als llosats, devent evitar la seva acumulació a fi d’evitar el perill que suposa per a les persones i vehicles.
+A banda de la responsabilitat civil que s’escaigui, les infraccions a la present disposició seran sancionades amb una multa per l’import de 151 Euro per cada vegada que es produeixi la infracció, podent-se doblar aquest import en cas de reiteració en la infracció. A més el Comú de Canillo efectuarà la neteja de la voravia amb les despeses a càrrec de l’infractor.
