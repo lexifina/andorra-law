@@ -1,0 +1,4 @@
+# Article 68
+Els establiments comercials que vulguin dedicar-se a la venda d’animals precisaran la prèvia autorització del Comú, ultra aquelles altres que siguin precises i el compliment de les disposicions de la Llei de Tinença d’Animals.
+Roman prohibit l’accés d’animals a tota mena de locals destinats a la fabricació, emmagatzematge, transport, venda o manipulació d’aliments. Els propietaris d’establiments oberts al públic com hotels, pensions, residències, restaurants, bars, cafeteries, caves, magatzems, botigues i similars podran prohibir l’accés i permanència d’animals en els seus establiments. No obstant, l’accés i permanència d’animals en els dits establiments, comportarà, necessàriament, el compliment dels requisits de portar collar, la xapa numerada de matrícula i subjectats amb una corretja o cadena.
+Roman prohibida la presència i circulació d’animals de tota mena a les piscines públiques i a les pistes d’esquí.

@@ -1,0 +1,3 @@
+# Article 71
+Tota persona o entitat que pretengui portar a terme una perforació per a la captació d’aigües, “sigui quina sigui la seva finalitat”, haurà de presentar una demanda al Comú, acompanyant a la mateixa un plànol de situació i una memòria amb la descripció tècnica de tots els elements referents a la captació, no podent iniciar cap treball sense la prèvia i preceptiva autorització d’aquesta Corporació.
+El Comú es reserva la facultat d’autoritzar o no la perforació sol·licitada, i d’imposar en el primer cas les reserves i condicions que consideri pertinents, fent-ho constar en el corresponent Decret.

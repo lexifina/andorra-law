@@ -1,0 +1,2 @@
+# Article 10
+Queda vedat per a la peixena del bestiar menut un bocí de terreny en la contrada del bosc dels Plans i Aldosa. Aquest vedat comença al rierot de Forat del Riu sortint per la cabana de l’equasser, i d’allà tirant pla fins al cap de l’allau, i d’allí tirant cresta de roc avall fins a la cruïlla del camí de l’allau i d’allí peu del bosc enllà passant peu del roc Susplanàs cloent al mateix forat del riu. La sanció a imposar és de 0,03 Euro per cap de bestiar menut. Aquest vedat ha estat marcat i fitat per una Comissió del Comú.
