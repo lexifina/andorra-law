@@ -1,0 +1,7 @@
+# Article 8
+Obligacions relatives a la seguretat
+1. La persona contractista es compromet a observar les normes vigents sobre seguretat i particularment les relatives a la capacitat màxima dels espais, a sortides d’emergència i mesures contra incendis. En cap cas, es poden introduir a l’edifici materials inflamables, ni instal·lar objectes que bloquegin o dificultin les sortides de les sales o de l’edifici de La Llacuna.
+2. La persona contractista s’obliga a observar o, segons el cas, a exigir de les persones físiques o jurídiques amb les quals subcontracta els serveis de muntatge de tot tipus d’instal·lacions, l’estricta observança de la legislació en matèria de seguretat i higiene en el treball, responent dels danys i perjudicis que es poden ocasionar per accident en el qual intervé culpa o negligència. Als efectes esmentats, ha de contractar una assegurança de responsabilitat civil i una altra de multiriscos en relació amb els béns i equipaments que cobreixi suficientment les possibles eventualitats.
+3. En cap cas, el Comú es fa responsable dels objectes introduïts per part del contractista o de les persones que participen a l’acte que aquest organitza.
+4. Sense perjudici d’autorització expressa per part del Comú, no es permet l’entrada d’animals, amb excepció dels gossos pigall.
+5. No es permet la utilització de productes inflamables dins de les instal·lacions, sense perjudici de prèvia autorització escrita per part del Comú.
