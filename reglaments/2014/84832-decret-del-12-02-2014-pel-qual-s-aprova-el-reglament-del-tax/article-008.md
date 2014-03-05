@@ -1,0 +1,3 @@
+# Article 8
+Únicament el servei de TOI està sotmès a servei permanent de vint-i-quatre (24) hores, a règim tarifari per aparell taxímetre autoritzat i a control administratiu d’explotació en els termes d’aquest Reglament.
+Les empreses de TOI han d’inscriure els vehicles al Registre de Gestió de Llicències de Taxi i han d’indicar el nombre de torns que estan disposades a fer. L’augment o la disminució dels torns no es pot fer sense l’autorització prèvia del ministeri competent. Les possibles modificacions s’han d’inscriure al Registre de Gestió de Llicències de Taxi. Els vehicles inscrits en una central de reserves del taxi autoritzada es regeixen per les normes d’organització de la central, i els torns han de ser autoritzats pel ministeri competent.

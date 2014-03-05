@@ -1,0 +1,3 @@
+# Article 86
+El carnet de xofer de taxi té la mateixa validesa i caducitat que la categoria del permís de conduir necessari. La renovació del carnet de xofer està condicionada al fet que el xofer estigui inscrit com a conductor de taxi en una targeta de transport, a més d’haver superat la revisió mèdica oficial especial, que ha de justificar presentant el certificat mèdic oficial especial.
+Si un conductor de taxi no exerceix com a tal durant un període de tres (3) anys de forma ininterrompuda, ha de presentar-se novament a les proves d’idoneïtat i de capacitació que convoqui el ministeri competent.
