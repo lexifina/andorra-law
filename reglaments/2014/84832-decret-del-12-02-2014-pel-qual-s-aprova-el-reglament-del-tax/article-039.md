@@ -1,0 +1,2 @@
+# Article 39
+La pròrroga s’autoritza per períodes de deu (10) anys. En cas que la persona titular tingui més de seixanta (60) anys, la caducitat és per al mateix període de temps que li falta per complir els setanta (70) anys, edat en què no pot renovar la categoria de permís de conduir necessària per exercir la professió de conductor de taxi. En cada renovació, les condicions d’atorgament de la llicència de taxi poden canviar en benefici del bon funcionament del servei de taxi i dels usuaris.

@@ -1,0 +1,5 @@
+# Article 87
+El conductor de taxi ha de fer un (1) dia de descans setmanal. El dia de descans setmanal s’inicia a les sis (6) hores del mateix dia i finalitza a les sis (6) hores de l’endemà.
+No obstant això, durant el període hivernal, des de l’1 de desembre fins al 30 d’abril, el conductor pot treballar durant el dia de descans, sempre que el recuperi durant l’any en curs. En aquest cas, a l’inici del període hivernal, el conductor ha d’informar per escrit a la central de reserves del taxi dels dies de descans que treballarà i dels dies de treball que descansarà a posteriori per recuperar-los. Qualsevol modificació en la previsió dels dies de descans treballats, ha de ser comunicada a la central. En tot cas, la central de reserves del taxi ha d’informar al moment de la situació del conductor sempre que el ministeri competent ho requereixi.
+En el cas de no estar inscrit en una central de reserves del taxi, el conductor ha d’informar per escrit al ministeri competent.
+Tot l’anterior s’entén sense perjudici del compliment del que especifica el Codi de relacions laborals vigent.
