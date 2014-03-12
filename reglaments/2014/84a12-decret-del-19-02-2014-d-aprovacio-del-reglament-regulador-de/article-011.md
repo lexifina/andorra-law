@@ -1,0 +1,5 @@
+# Article 11
+Origen i comunicació de les dades del Registre Central d’Immigració
+1. Les dades de caràcter personal introduïdes al Registre Central d’Immigració provenen exclusivament de les sol·licituds presentades en matèria d’immigració i dels documents que les acompanyen, dels expedients, dels recursos administratius i contenciosos, de les decisions judicials, de les enquestes fetes pel Servei d’Immigració, i de les comunicacions que realitzen altres entitats de naturalesa pública.
+2. Les dades de caràcter personal introduïdes al Registre Central d’Immigració només es poden cedir a l’autoritat judicial i a altres organismes públics que ho sol·licitin i per als quals és necessari conèixer la situació d’immigració d’una persona determinada, amb vista al compliment de les finalitats que els són pròpies.
+3. Les dades de caràcter estadístic que es poden extreure del Registre Central d’Immigració serveixen per gestionar les quotes d’immigració i per elaborar les quotes futures. Aquestes dades poden ser trameses a altres serveis de l’Administració pública i poden ser objecte de publicació.
