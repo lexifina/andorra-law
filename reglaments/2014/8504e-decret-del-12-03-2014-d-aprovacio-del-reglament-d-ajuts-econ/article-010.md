@@ -1,0 +1,9 @@
+# Article 10
+Obligacions dels sol·licitants i dels punts de venda adherits al Programa
+Els sol·licitants i els punts de venda han de complir les obligacions següents:
+1. Seguir el procediment establert en aquest Reglament.
+2. Autoritzar l’Administració a verificar les dades indicades en les sol·licituds presentades, així com en la documentació que s’hi incorpori, i a sol·licitar la informació rellevant a qualsevol organisme públic o privat per verificar qualsevol concepte que es prengui en consideració per adjudicar l’ajut, sense perjudici del que estableix la Llei de protecció de dades personals vigent.
+3. Sotmetre’s a les actuacions de comprovació que pot dur a terme el Govern, en relació amb els requisits i els procediments aplicables.
+4. No tenir cap deute pendent amb l’Administració pública.
+5. Col·laborar amb els tècnics que intervenen en el procés de valoració de la sol·licitud i facilitar-los les tasques.
+6. Destinar els ajuts atorgats a la finalitat concreta a la qual estan destinats.
