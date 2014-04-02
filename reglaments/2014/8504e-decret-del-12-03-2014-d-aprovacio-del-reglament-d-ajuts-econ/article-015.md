@@ -1,0 +1,4 @@
+# Article 15
+Presentació de les sol·licituds
+1. Les sol·licituds d’ajuts s’han de formalitzar amb els formularis oficials, acompanyats de la documentació que s’estableix en l’article 13 d’aquest Reglament. Les sol·licituds es canalitzen necessàriament mitjançant els punts de venda prèviament adherits al Programa, de conformitat amb el que estableix l’article 11.1 d’aquest Reglament.
+2. Les sol·licituds d’ajuts s’han de formalitzar dins els terminis previstos en l’edicte d’obertura de convocatòria. La convocatòria es dóna per finalitzada en els terminis previstos en l’edicte o si fos abans, fins que s’esgoti de la partida econòmica assignada. En cas que un sol·licitant renunciï a un ajut abans de percebre’l, l’import inicialment previst torna a estar disponible per a l’atorgament d’altres ajuts dins de la mateixa convocatòria.
