@@ -1,0 +1,5 @@
+# Article 16
+Grups de treball
+1. El funcionament del Comitè pot recolzar-se, quan així es requereixi, en grups de treball operatius, que poden ser de caràcter temporal –amb un objectiu concret- o permanent, amb encàrrec concret de treballar una temàtica específica. El Comitè els pot crear a proposta de qualsevol dels seus membres.
+2. La composició d’aquests grups de treball pot ser diversa, en funció de la seva naturalesa i objectius, i poden incorporar persones de formació i trajectòria professional variada i relacionada amb el tema a tractar, malgrat no siguin membres del Comitè. Amb tot, cal que el grup sigui coordinat per un membre del Comitè i que, a poder ser, altres membres també en formin part. Els integrants dels grups de treball també tenen obligació de reserva.
+3. Qualsevol altra activitat endegada pel Comitè – organització de simposis, reunions sessions de treball i de difusió- es fa mitjançant els pertinents grups de treball ad hoc, sota la supervisió del ministeri encarregat de la salut.
