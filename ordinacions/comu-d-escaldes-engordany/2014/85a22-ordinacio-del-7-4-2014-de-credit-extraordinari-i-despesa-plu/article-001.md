@@ -1,0 +1,2 @@
+# Article 1
+S’aprova una ordinació de crèdit extraordinari i despesa plurianual, per un import de 2.400.000 €; 950.000 € dels quals per a l’exercici 2014 i 1.450.000 € per a l’exercici 2015; per fer front a les obres de desmunt i adequació de la parcel·la propietat del Comú situada a la urbanització el Falgueró, destinada a la partida pressupostària 50103-200-60711 “Adequació d’aparcaments”, atenent el que disposen els articles 71 i 77.4 de la Llei de les finances comunals.
