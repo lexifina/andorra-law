@@ -1,0 +1,6 @@
+# Article 4
+Finançament del programa
+1. El finançament del programa Renova s’efectua amb la dotació que es consigni anualment a la Llei del pressupost.
+2. Un cop aprovat el pressupost de l’exercici anual, i a proposta del ministre responsable de l’habitatge, el Govern aprova la convocatòria per acollir-se als ajuts que estableix el programa Renova, que es publica al Butlletí Oficial del Principat d’Andorra.
+3. Es considera esgotat el pressupost disponible habilitat per a l’execució del programa Renova quan es presenti la darrera sol·licitud d’ajut que exhaureixi l’import establert en la convocatòria anual del programa. A aquest fet se li dóna la mateixa publicitat que a la convocatòria, amb la indicació de la data de registre d’aquesta darrera sol·licitud. No obstant això, i amb posterioritat a aquest moment, es poden seguir registrant sol·licituds d’ajut per l’ordre rigorós de presentació, supeditades al fet que es produeixin desestimacions o renúncies de sol·licituds d’ajut prèvies que puguin alliberar pressupost. Però en cap cas el registre o la presentació d’aquestes sol·licituds no genera un dret a percebre l’ajut.
+4. En qualsevol cas, el pressupost del programa Renova pot incrementar-se sempre que hi hagi disponibilitats pressupostàries que ho possibilitin. A aquesta decisió se li dóna la mateixa publicitat que a la convocatòria del programa.
