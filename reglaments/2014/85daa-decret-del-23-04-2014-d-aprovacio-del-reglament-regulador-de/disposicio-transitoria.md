@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els crèdits preferents sol·licitats durant la vigència del Decret, del 16 de març del 2011, de qualificació d’interès nacional i social d’un programa destinat al finançament privilegiat per a la rehabilitació d’habitatges i per a la rehabilitació d’edificis d’ús d’habitatges que estiguin pendents de formalitzar-se a l’entrada en vigor d’aquest Reglament, es formalitzen en les condicions establertes en aquell Decret.
