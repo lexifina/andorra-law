@@ -1,0 +1,4 @@
+# Article 31
+Unipersonalitat sobrevinguda i pèrdua de la unipersonalitat
+1. En cas de produir-se l’adquisició o la pèrdua del caràcter unipersonal de la societat després de la constitució de la societat, el soci únic o els socis, segons correspongui, han d’atorgar l’escriptura pública de la declaració d’adquisició o pèrdua de la unipersonalitat en el termini d’un mes des de la data d’adquisició o pèrdua d’aquest caràcter unipersonal.
+2. La inscripció de l’adquisició o la pèrdua de la unipersonalitat es fa mitjançant una escriptura pública que ha de contenir la declaració que s’ha produït l’adquisició o la pèrdua del caràcter unipersonal de la societat i la identitat del soci únic, atorgada pel notari, que té l’obligació de trametre’n una còpia al Registre de Societats Mercantils, en el termini de quinze dies naturals comptadors des de la data d’atorgament de l’escriptura pública.

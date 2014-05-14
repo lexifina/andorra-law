@@ -1,0 +1,5 @@
+# Article 40
+Sucursals de societats estrangeres
+1. Les societats estrangeres que estableixin una sucursal al territori del Principat d’Andorra han d’inscriure-la al Registre de Societats Mercantils, mitjançant la presentació de l’escriptura pública atorgada davant d’un notari andorrà.
+2. A l’escriptura pública de constitució d’una sucursal de societat estrangera hi han de figurar les dades previstes a l’article 5.4 de la Llei de societats anònimes i de responsabilitat limitada. El notari autoritzant té l’obligació de verificar que es compleixin els requisits legals i, en especial, que les activitats que constin a l’objecte de la sucursal figurin en l’objecte social de la seva societat matriu. A aquest efecte, la societat matriu ha de facilitar al notari la documentació acreditativa corresponent.
+3. Els requeriments, les notificacions i les citacions que s’hagin de fer a la societat estrangera que tingui oberta una sucursal al Principat d’Andorra es fan al domicili de la sucursal que figuri inscrit en el Registre de Societats Mercantils.
