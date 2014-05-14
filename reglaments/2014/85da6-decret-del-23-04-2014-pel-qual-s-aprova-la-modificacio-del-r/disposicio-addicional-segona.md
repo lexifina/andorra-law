@@ -1,0 +1,3 @@
+# Disposició addicional segona
+Quan l’Administració té coneixement d’infants en situació de perill es tenen en compte les sol·licituds presentades per la família encara que no reuneixin els requisits dels articles 13.3 i 13.4 d’aquest Reglament, i sempre que visquin en territori andorrà i compleixin la resta de requisits. També es valoraran segons aquest criteri les sol·licituds presentades fora de termini, d’acord amb el que estableix l’article 15.
+Aquestes situacions s’han d’avalar mitjançant una valoració social per part dels treballadors socials d’atenció primària del ministeri competent en matèria d’atenció social.
