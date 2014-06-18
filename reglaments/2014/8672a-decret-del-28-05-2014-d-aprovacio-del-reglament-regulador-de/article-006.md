@@ -1,0 +1,4 @@
+# Article 6
+Inici del procediment
+1. El procediment s’inicia mitjançant una comunicació o denúncia presentada per qualsevol persona física o jurídica. La denúncia s’ha de presentar en un imprès oficial al Servei de Tràmits del Govern, amb indicació de la identitat de la persona que la formula, del relat dels fets i de la data de la seva producció i, si és possible, de la identitat de les persones presumptament responsables. No tenen la consideració de comunicació o denúncia els escrits en què no consta identificada clarament la persona que els presenta.
+2. L’òrgan competent també pot iniciar el procediment d’ofici quan tingui coneixement, per qualsevol altre mitjà, de situacions, actes o fets que puguin constituir intrusisme, una actuació professional irregular o una altra actuació professional sancionable.
