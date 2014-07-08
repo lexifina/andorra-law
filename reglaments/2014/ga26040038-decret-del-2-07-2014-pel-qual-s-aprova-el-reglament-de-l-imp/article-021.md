@@ -1,0 +1,4 @@
+# Article 21
+Devolucions relatives al comerç de productes farmacèutics
+Els obligats tributaris que tinguin com a activitat principal el comerç de productes farmacèutics dins del territori andorrà, i que en totes les declaracions presentades per cadascun dels períodes de liquidació de l’any natural immediatament anterior, la quantia de les deduccions hagi superat l’import de les quotes meritades, tenen dret a la devolució del saldo existent que tinguin a favor seu a la finalització de cada període de liquidació, d’acord amb el que preveu l’article 71 bis de la Llei.
+Els obligats tributaris que optin per sol·licitar la devolució del saldo al seu favor al termini de cada període de liquidació hauran de presentar la declaració censal corresponent, que tindrà efecte a partir del període de presentació i fins que es renunciï mitjançant declaració censal a l’opció indicada.
