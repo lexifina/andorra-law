@@ -1,0 +1,6 @@
+# Article 14
+Comunicació de dades per part del pagador de les rendes
+1. El pagador de les rendes del treball ha de comunicar al ministeri encarregat de les finances la informació relativa a les retribucions fixes i les retribucions variables a satisfer als obligats tributaris que comencin una relació laboral amb ell, d’acord amb la seva estimació, basada en les estipulacions contractuals i altres circumstàncies previsibles.
+2. La persona o entitat pagadora de les rendes del treball pot comunicar al ministeri encarregat de les finances les variacions produïdes en el curs del període impositiu relatives a l’import de les rendes del treball a satisfer a l’obligat tributari, sempre i quan tals variacions siguin superiors o inferiors en més d’un vint per cent a les rendes prèviament considerades per calcular el percentatge de retenció o ingrés a compte.
+La persona o entitat pagadora de les rendes té la obligació en tot cas de comunicar al ministeri encarregat de les finances les baixes del seus treballadors.
+3. L’obligació de comunicació regulada en aquest article no és aplicable en el cas de rendes del treball no sotmeses a l’obligació de cotització a la Caixa Andorrana de Seguretat Social.

@@ -1,0 +1,2 @@
+# Disposició addicional segona. Forma de pagament de les retencions i dels ingressos a compte de les rendes del treball a través de la Caixa Andorrana de Seguretat Social corresponents al primer període de declaració de l’any 2015.
+Perquè produeixi efecte la variació de la forma de pagament en el primer ingrés de les retencions i ingressos a compte a què es fa referència a l’incís final del quart paràgraf de l’apartat 1 de l’article 18 del Reglament, l’opció per aquesta variació haurà de comunicar-se al Departament de Tributs i de Fronteres abans del 31 de desembre de 2014.

@@ -1,0 +1,8 @@
+# Disposició transitòria tercera. Obligacions formals en relació amb el règim especial per a residents sense activitat lucrativa
+1. Els obligats tributaris que optin per l’aplicació del règim especial per a residents sense activitat lucrativa previst a la disposició transitòria tercera de la Llei de l’impost ho han de comunicar al ministeri encarregat de les finances, mitjançant la presentació d’una comunicació d’acord amb el model oficial que s’aprovi a aquest efecte.
+Aquesta comunicació s’ha de presentar dins d’un termini de tres mesos comptats des del primer dia del primer període impositiu en què sigui d’aplicació aquest impost.
+2. Els obligats tributaris que, havent optat per l’aplicació del règim especial per a residents sense activitat lucrativa, renunciïn a la seva aplicació, ho han de comunicar al ministeri encarregat de les finances mitjançant la presentació d’una comunicació, d’acord amb el model oficial que s’aprovi a aquest efecte.
+Aquesta comunicació s’ha de presentar en qualsevol moment de l’any anterior al començament del període impositiu en què hagi de tenir efectes la renúncia.
+3. Els obligats tributaris acollits al règim especial per a residents sense activitat lucrativa han de presentar una declaració davant el ministeri encarregat de les finances, a través de la qual liquidaran el gravamen especial al qual es fa referència a l’apartat 3 de la disposició transitòria tercera de la Llei de l’impost.
+Aquesta declaració s’ajustarà al model oficial que s’aprovi a aquests efectes i es presentarà en els mateixos terminis que els establerts amb caràcter general per a la declaració de l’impost.
+Cosa que es fa pública per a coneixement general.
