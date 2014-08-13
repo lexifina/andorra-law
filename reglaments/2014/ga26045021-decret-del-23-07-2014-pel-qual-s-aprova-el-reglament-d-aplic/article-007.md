@@ -1,0 +1,16 @@
+## Capítol IV. Aportacions a plans de pensions i altres instruments de previsió social
+# Article 7
+Requisits dels plans de pensions i altres instruments de previsió social
+La reducció prevista a l’apartat 1 de l’article 39 de la Llei de l’impost resulta d’aplicació a les aportacions i contribucions realitzades als plans de pensions i altres instruments de previsió social que compleixin les característiques següents:
+a) Que s’instrumentin a través d’un contracte d’assegurança o de qualsevol altra modalitat contractual, i tinguin per objecte exclusiu proporcionar una prestació complementària en el moment de la jubilació, defunció o invalidesa, en benefici de la persona a favor de la qual es constitueixen.
+En tot cas, la jubilació ha de ser la principal contingència coberta per l’instrument. Quan es tracti de contractes d’assegurança, s’entén que aquesta condició es compleix quan el valor de la provisió matemàtica corresponent a la contingència de jubilació sigui almenys el triple del sumatori de les aportacions o primes corresponents a les contingències de defunció i invalidesa.
+b) Que les contribucions o primes siguin realitzades o satisfetes bé per l’obligat tributari o bé per l’empresari amb qui l’obligat tributari mantingui una relació laboral.
+c) Que l’obligat tributari sigui al mateix temps el prenedor, assegurat i beneficiari de l’instrument. No obstant això, en relació amb la contingència de defunció, es pot designar beneficiari a una altra persona. Així mateix, quan es tracti de plans de pensions o instruments promoguts per l’empresari amb qui l’obligat tributari mantingui una relació laboral, serà l’empresari qui tingui la condició de prenedor o promotor.
+d) Que, quan es tracti de contribucions realitzades per l’empresari, aquestes s’imputin fiscalment al partícip a qui es vincula la prestació, transmetent-li de forma irrevocable el dret a la percepció de la prestació futura.
+e) Que el pla de pensions o l‘instrument de previsió social es contracti amb una entitat financera o d’assegurances constituïda conforme a dret andorrà o bé una entitat estrangera autoritzada per realitzar l’activitat financera o asseguradora al Principat d’Andorra.
+No obstant això, quan es tracti de plans de pensions o instruments promoguts per l’empresari amb qui l’obligat tributari mantingui una relació laboral, no serà necessari el compliment del requisit indicat al paràgraf anterior.
+f) Que la facultat de fer efectius, totalment o parcialment els drets econòmics derivats de l’instrument per part de la persona a qui corresponguin només sigui possible, amb independència de les situacions indicades a l’apartat a), en els casos següents:
+i. En situacions de desocupació de l’assegurat o partícip amb una durada superior a 24 mesos.
+ii. En situacions de malaltia greu. S’entén que es dóna una situació de malaltia greu quan aquesta suposi la baixa laboral de l’assegurat o partícip durant un període superior a 12 mesos.
+iii. Quan l’assegurat o partícip traslladi la seva residència fiscal fora del territori andorrà.
+No obstant això, el prenedor o partícip del pla de pensions o de l’instrument de previsió social pot mobilitzar els seus drets consolidats a un altre pla o instrument que reuneixi les condicions d’aquest article, sense disposar d’aquests drets, i sense que allò suposi l’obtenció de renda per l’impost.
