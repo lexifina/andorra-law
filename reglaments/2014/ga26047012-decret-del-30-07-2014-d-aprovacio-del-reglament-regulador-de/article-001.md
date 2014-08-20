@@ -1,0 +1,4 @@
+## Capítol primer. Disposicions generals
+# Article 1
+Objecte
+L’objecte d’aquest Reglament és establir un programa per fomentar la contractació de treballadors desocupats inscrits al Servei d’Ocupació en situació de recerca de treball, per part de les empreses que reuneixin els requisits per acollir-se al Programa i formalitzin la contractació amb les condicions de salari i d’horaris laborals previstes, mitjançant una subvenció de 150 euros mensuals durant dotze mesos i un ajut econòmic individual al treballador que reuneixi els requisits del programa, durant el mateix període, vinculat al cost del transport, amb la finalitat que el temps i les despeses esmerçats en el desplaçament i les dificultats de conciliar la vida laboral i la familiar no siguin un impediment per intermediar les ofertes i les demandes de llocs de treball, o evitin una rotació de personal excessiva.
