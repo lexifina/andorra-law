@@ -1,0 +1,3 @@
+# Article 4
+Criteris personals
+A l’efecte del que preveu la normativa reguladora dels ajuts a l’estudi, els criteris personals són els que fan referència a la situació personal del sol·licitant independentment de la seva situació socioeconòmica. Aquests criteris són ser orfe de pare i mare i/o haver estat declarada com a persona amb discapacitat. Les persones que són orfes de pare i mare, les persones tutelades pel Govern d’Andorra i les declarades com a discapacitades amb un grau igual o superior al 66% (tercer grau) tenen dret a percebre un ajut, sempre que compleixin els criteris acadèmics establerts en aquest Reglament.

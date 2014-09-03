@@ -1,0 +1,5 @@
+# Article 17
+Condicions per a l’atorgament de la beca d’esquí extraescolar i determinació de l’import
+1. La beca d’esquí extraescolar només s’atorga als alumnes de nivells obligatoris que presentin una situació socioeconòmica i familiar precària. Aquesta circumstància familiar és valorada pels treballadors socials del ministeri competent en matèria de benestar social mitjançant l’expedició d’una valoració social que sol·licita el ministeri competent en matèria educativa en el decurs de la tramitació de les sol·licituds corresponents.
+La valoració social ha de ser emesa en el termini màxim de 15 dies hàbils des que es presenta la sol·licitud quan el cas sigui conegut pels treballadors socials del Govern, i de 30 dies hàbils per als nous casos.
+2. L’import de la beca d’esquí extraescolar correspon al preu del forfet d’esquí extraescolar fixat a l’edicte publicat al Butlletí Oficial del Principat d’Andorra. L’import de la beca d’esquí extraescolar es determina per a cada curs en la convocatòria anual dels ajuts a l’estudi.

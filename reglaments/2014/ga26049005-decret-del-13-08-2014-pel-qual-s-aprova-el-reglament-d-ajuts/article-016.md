@@ -1,0 +1,8 @@
+# Article 16
+Determinació de l’import de la beca de menjador escolar i de la beca de manutenció
+1. L’import de la beca de menjador escolar correspon al preu fixat per l’òrgan gestor del menjador escolar de cada centre educatiu per a cada curs escolar.
+Per als alumnes amb al·lèrgies i/o intoleràncies alimentàries, el preu serà l’equivalent al fixat per la cuina centralitzada. Per als alumnes que s’acullen a menús especials no lligats a al·lèrgies o intoleràncies alimentàries, el preu serà l’equivalent al preu ordinari.
+2. El ministeri competent en matèria educativa comunicarà als centres docents respectius la relació dels alumnes que siguin beneficiaris d’una beca de menjador escolar, a l’efecte que l’òrgan gestor del servei de cada centre docent li acrediti, mitjançant certificació, l’import del preu d’aquest servei per a tot el curs escolar corresponent.
+El ministeri competent en matèria educativa transferirà directament a l’òrgan gestor del servei de cada centre docent els imports de les beques de menjador escolar dels alumnes beneficiaris que tingui escolaritzats.
+3. L’import de la beca de manutenció per als centres que disposen de servei de menjador correspon al preu fixat per l’òrgan gestor del menjador escolar.
+4. L’import de la beca de manutenció per als centres que no disposen de servei de menjador es determina tenint en compte el nombre de dies lectius del curs acadèmic a Andorra, i el fet que totes les jornades lectives setmanals siguin fragmentades en horari de matí i tarda. L’import de la beca de manutenció es determina per a cada curs en la convocatòria anual dels ajuts a l’estudi.

@@ -1,0 +1,5 @@
+# Article 23
+Acreditació dels membres de la unitat familiar
+1. Els components d’una unitat familiar s’estableixen segons les dades que la persona sol·licitant consigna al formulari d’ajut a l’estudi, sens perjudici de les facultats de comprovació que corresponen al ministeri competent en matèria educativa. Això no obstant i dins del termini previst per a l’esmena de mancances de les sol·licituds, aquest ministeri pot demanar a la persona sol·licitant que aporti documentació acreditativa del contingut de la seva sol·licitud.
+2. Si algun component de la unitat familiar té la condició d’estudiant, la persona sol·licitant ho ha d’acreditar mitjançant l’original de la matrícula corresponent.
+3. Si algun component de la unitat familiar té la condició de discapacitat de segon o tercer grau o es troba en situació d’inhabilitació total per a l’activitat laboral, la persona sol·licitant ho ha d’acreditar mitjançat l’informe dels ministeris competents en matèria de benestar social, de salut o de la Caixa Andorrana de Seguretat Social, segons correspongui.
