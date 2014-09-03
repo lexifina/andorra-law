@@ -1,0 +1,3 @@
+# Article 30
+Del conjunt d’anelles d’una colla establerta només poden estar tancades tantes anelles com captures atorgades tingui la colla, i totes les altres han d’estar obertes i s’han de retornar al Departament de Patrimoni Natural. Qualsevol anella de la colla –exceptuant les anelles que han estat tancades en el moment de la captura i controlades pel personal de l’Administració– retornada tancada o indegudament manipulada o deteriorada es considera captura d’una unitat no fixada reglamentàriament pel Govern.
+En cas que es perdin o no es retornin una o diverses anelles –exceptuant les anelles que han estat tancades en el moment de la captura i controlades pel personal de l’Administració, es consideren captures d’una unitat no fixada reglamentàriament pel Govern.
