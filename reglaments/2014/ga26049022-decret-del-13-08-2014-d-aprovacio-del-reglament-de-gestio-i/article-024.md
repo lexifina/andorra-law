@@ -1,0 +1,2 @@
+# Article 24
+Qualsevol peça transportada trossejada i/o amb pell o sense, i/o amb cap o sense, encara que una part porti l’anella reglamentària, es considera una unitat no fixada reglamentàriament pel Govern. Només es poden tallar les extremitats per les articulacions carpianes i tarsianes i en aquestes últimes els tendons han de quedar units a l’articulació de forma que l’anella tancada no es pugui extreure.
