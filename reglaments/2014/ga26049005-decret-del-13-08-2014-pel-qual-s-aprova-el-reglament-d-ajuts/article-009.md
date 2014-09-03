@@ -1,0 +1,11 @@
+# Article 9
+Supòsits de progressió insuficient
+1. A l’efecte del que preveu la normativa reguladora dels ajuts a l’estudi, es considera que una persona beneficiària d’un ajut a l’estudi, matriculada segons els paràmetres establerts en els articles 5, 6 i 7 d’aquest Reglament, progressa de forma insuficient quan:
+1.1. En ensenyaments de batxillerat i formació professional presencial, l’estudiant no obté les condicions acadèmiques mínimes per passar al curs següent.
+1.2. En ensenyaments universitaris de primer i segon cicle presencials, l’estudiant suspèn en dos ocasions la mateixa assignatura, ja sigui anual, quadrimestral o semestral. També es considera que la progressió no és adequada quan l’estudiant no aprova com a mínim el 90% de les assignatures o els crèdits matriculats.
+1.3. En ensenyaments de batxillerat i de formació professional a distància, l’estudiant no aprova el 100% de les assignatures a les quals s’ha matriculat.
+1.4. En ensenyaments universitaris de primer i segon cicle a distància, l’estudiant no aprova la totalitat dels crèdits o les assignatures a les quals s’ha matriculat.
+No obstant els punts anteriors, a instància de la persona beneficiària, i per tal de mantenir l’ajut, el ministeri competent en matèria educativa podrà tenir en consideració l’historial acadèmic de l’estudiant quan es tracti de primers cursos d’ensenyaments superiors que tinguin processos selectius.
+2. Els supòsits d’incapacitat a què fa referència l’article 20 de la Llei 9/2014 s’acrediten mitjançant certificació mèdica emesa per un facultatiu autoritzat per a l’exercici de la professió mèdica a Andorra i l’informe psicosocial emès pel ministeri competent en benestar social.
+3. No obstant els apartats anteriors, una persona beneficiària d’un ajut a l’estudi per a ensenyaments postobligatoris podrà efectuar un canvi d’estudis sense perdre l’ajut, sempre que aquest canvi s’efectuï immediatament després d’acabar el primer curs dels estudis precedents i quan no hagi incorregut en un dels supòsits establerts en l’apartat 1 d’aquest article.
+4. Els supòsits de progressió insuficient descrits en aquest article, a excepció de l’apartat 1.1, són també aplicables als estudiants declarats com a persones amb discapacitat i als estudiants acreditats com a esportistes d’alt rendiment.

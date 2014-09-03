@@ -1,0 +1,5 @@
+# Article 20
+Determinació de l’import de les beques de residència
+1. El Govern estableix en la convocatòria anual l’import màxim de les beques de residència a l’estranger d’acord amb la proposta que li formula el ministeri competent en matèria educativa. Aquesta proposta es determina en funció de la mitjana del preu de les residències i els pisos d’estudiants emprats més habitualment pels alumnes d’Andorra.
+2. En el supòsit d’alumnes d’ensenyaments de nivell preobligatori, obligatori, batxillerat, formació professional no superior i ensenyament superior amb necessitats educatives especials escolaritzats a l’estranger, l’import d’aquesta beca es pot incrementar a fi de cobrir les despeses dels desplaçaments diaris entre el lloc de residència i el centre docent, i el concepte de residència d’estudiants es pot substituir pel de pis compartit; en ambdós casos sempre que ho recomani l’informe oficial corresponent, emès per una autoritat andorrana.
+L’import màxim de la beca de residència es determina en la convocatòria anual dels ajuts a l’estudi.
