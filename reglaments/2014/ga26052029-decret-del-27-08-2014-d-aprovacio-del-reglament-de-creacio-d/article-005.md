@@ -1,0 +1,3 @@
+# Article 5
+Consell de Gestió del SAAS
+El director general, conjuntament amb el director assistencial i el director econòmic i de recursos generals conformen el Consell de gestió del SAAS, d’acord amb el què disposa l’article 6.4 de la seva llei de creació, podent-se fer assistir durant les seves sessions per la resta de responsables directius i comandaments que formen part de les respectives estructures i serveis que en depenen jeràrquicament o fins i tot d’aquell personal tècnic o de suport que es puguin estimar oportú i necessari en cada moment, d’acord amb les temàtiques que s’hagin de tractar, sense perjudici del que es pugui preveure en el seu reglament intern de funcionament.
