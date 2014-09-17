@@ -1,0 +1,5 @@
+# Article 2
+Funció i estructura de la Direcció assistencial del SAAS
+1. Li correspon a la Direcció assistencial assistir a la Direcció general en tot allò que aquesta li pugui encomanar en relació a l’activitat assistencial del SAAS, fent-se especialment càrrec de l’organització de les funcions i dels recursos que configuren l’àrea assistencial de totes les unitats organitzatives del SAAS, sense perjudici de les funcions pròpies dels càrrecs de comandament que els reglaments de desplegament de cadascuna d’aquestes unitats organitzatives puguin preveure.
+2. La Direcció assistencial del SAAS, per ordre jeràrquic, s’estructura per mitjà de les figures d’un director assistencial i un sotsdirector assistencial.
+3. Aquesta estructura directiva, amb les funcions que en aquest reglament s’atribueixen a cadascun dels nivells jeràrquics respectius, unifica i engloba els quadres directius assistencials de les diferents unitats organitzatives que conformen el SAAS d’acord amb l’establert a l’article 4 de la Llei de creació del SAAS abans esmentada.
