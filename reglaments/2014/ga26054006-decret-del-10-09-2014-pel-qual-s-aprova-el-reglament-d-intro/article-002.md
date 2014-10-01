@@ -1,0 +1,4 @@
+# Article 2
+Despatx de Duana habilitat
+1. El Despatx de Duana fronterer habilitat per dur a terme els tràmits duaners de mercaderies que s’introdueixen al territori duaner del Principat d’Andorra des de França o que surten del territori duaner del Principat d’Andorra en direcció a França és el Despatx de Duana de Porta, excepte quan es tracti de la sortida de mercaderies sensibles en direcció a França.
+2. Les persones que han d’efectuar tràmits duaners per exportar mercaderies sensibles han de presentar la mercaderia i la declaració d’exportació al Despatx de Policia del Pas de la Casa. Els agents de Policia comuniquen als agents de Duana del Despatx de Duana de Porta la presentació de la mercaderia i de la declaració d’exportació. Els agents de Duana enregistren la declaració al Despatx de Duana de Porta i controlen, si escau, la mercaderia.
