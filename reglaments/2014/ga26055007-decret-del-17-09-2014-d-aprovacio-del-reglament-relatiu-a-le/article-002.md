@@ -1,0 +1,5 @@
+# Article 2
+Àmbit d’aplicació
+1. Aquest Reglament és aplicable, pel que fa a les divises i els distintius d’identificació, als membres del Cos Penitenciari que hi són adscrits específicament, sense perjudici de les disposicions concretes relatives als membres del Cos Penitenciari jubilats i al personal administratiu, tècnic administratiu i tècnic que hi és adscrit però que pertany al Cos General.
+2. Aquest Reglament és aplicable, pel que fa a les distincions, les recompenses i les gratificacions no consolidables per serveis extraordinaris, als membres del Cos Penitenciari que hi són adscrits específicament, i també al personal administratiu, tècnic administratiu i tècnic que hi és adscrit però que pertany al Cos General, sense perjudici de la possibilitat d’atorgar distincions a autoritats estrangeres i a persones que no formen part del Cos Penitenciari.
+3. Aquest Reglament és també aplicable, si escau, als membres del Cos Penitenciari i al personal administratiu, tècnic administratiu i tècnic que hi és adscrit, en període de formació o prova.
