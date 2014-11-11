@@ -1,0 +1,6 @@
+# Article 3r
+La present Ordinació entrarà en vigor el mateix dia de la seva publicació íntegra en el Butlletí Oficial del Principat d’Andorra.
+Cosa que es fa pública per a coneixement general.
+La Massana, 5 de novembre de 2014
+El cònsol major
+David BARÓ RIBA
