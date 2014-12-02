@@ -1,0 +1,2 @@
+# Article 1
+S’aprova un crèdit extraordinari, per un import total de 190.000 € per fer front a les obres d’adequació de les parcel·les de lloguer situades a la urbanització el Falgueró, destinat a les partides pressupostàries 50103-200-60711 “Adequació d’aparcaments” (140.000 €), i 50103-202-60780 “Àrees verdes i parcs” (50.000 €), atenent el que disposa l’article 71 de la Llei de les Finances Comunals.
