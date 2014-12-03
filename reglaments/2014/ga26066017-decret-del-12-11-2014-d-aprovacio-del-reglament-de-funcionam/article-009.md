@@ -1,0 +1,16 @@
+# Article 9
+Seguiment de la prova pilot
+Amb la finalitat de vetllar pel bon desenvolupament de la prova pilot, es creen dos comitès de seguiment, d’acord amb les composicions i funcions següents:
+1. Comitè Operatiu de la prova pilot: aquest Comitè està compost pel coordinador general de la prova pilot, que actua com a tècnic associat al seguiment de la prova en representació del ministeri encarregat de la salut, els MCR adherits a la prova pilot i les IG que hi hagin estat assignades des del SAAS.
+Aquest comitè té com a funció principal reconduir les disfuncions, les incidències i els dubtes de caràcter menor que puguin aparèixer al llarg de la pràctica diària habitual durant el desplegament de la prova pilot. Els membres del Comitè Operatiu es poden fer assistir pels PER i pels altres professionals sanitaris implicats a la prova pilot sempre que ho estimin necessari.
+Les disfuncions que siguin detectades pel Comitè i que es puguin considerar prou rellevants per comprometre el desenvolupament correcte de la prova pilot, s’eleven i es posen en coneixement immediat del Comitè Estratègic de Gestió de la prova pilot als efectes oportuns.
+El Comitè es reuneix de forma ordinària, almenys un cop cada tres mesos, i pot convocar, si les parts així ho convenen, tantes reunions extraordinàries com s’estimin necessàries.
+2. Comitè Estratègic de Gestió de la prova pilot: aquest Comitè està compost del coordinador general de la prova pilot del ministeri encarregat de la salut, i dels respectius òrgans de representació institucional del mateix ministeri, de la CASS i del SAAS, així com d’una representació de l’Associació de Diabètics d’Andorra (ADBA).
+Aquest comitè té com a funció vetllar permanentment pel desplegament correcte de la prova pilot, i en particular aportar les solucions tècniques que es puguin estimar més adients en cas que apareguin disfuncions i incidències de caràcter major que puguin comprometre la continuïtat de la prova pilot, incloent, quan escau, el desenvolupament de les propostes que puguin necessitar la decisió de l’òrgan polític del Govern. Els membres del Comitè Estratègic es poden fer assistir per experts de referència sempre que ho estimin necessari.
+El Comitè es reuneix de forma ordinària almenys un cop cada mes, i pot convocar, si les parts així ho convenen, tantes reunions extraordinàries com s’estimin necessàries.
+Article 10
+Monitoratge i avaluació de la prova pilot
+1. Amb la finalitat de monitoritzar i avaluar aquesta prova pilot de forma objectiva, es defineix un conjunt d’indicadors (qualitatius, quantitatius i d’eficiència) d’acord amb el que s’estableix a l’annex V d’aquest Reglament.
+2. Correspon al Comitè Estratègic de Gestió de la prova pilot realitzar aquesta avaluació de forma continuada al llarg de tota la durada de la prova pilot, i elevar al Govern, en finalitzar la prova, l’informe definitiu de valoració corresponent, en el qual es fan constar les observacions i recomanacions que, al seu parer, estimi necessari proposar en relació amb els probables ajustaments que calgui introduir al MAAS.
+3. El Govern fa públic aquest informe final d’avaluació de la prova pilot, als efectes oportuns.
+Cosa que es fa pública per a coneixement general.
