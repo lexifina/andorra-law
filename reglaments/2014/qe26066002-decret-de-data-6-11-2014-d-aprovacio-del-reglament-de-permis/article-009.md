@@ -1,0 +1,7 @@
+# Article 9
+Permís administratiu per raó d’atenció a un fill menor de nou mesos
+1. El personal del Comú d’Encamp té el dret d’obtenir un permís administratiu de dues hores diàries, distribuïdes en dos períodes d’una hora cada un o en un de sol, a elecció de la persona interessada, per atendre el seu fill menor de nou mesos. En cas de part múltiple, el permís administratiu és de tres hores.
+2. El permís obtingut per raó d’atenció a un fill menor de nou mesos, es pot compactar per un total de 40 dies naturals ininterromputs, o a 60 dies naturals en cas de part múltiple, a gaudir immediatament a continuació de la data d’alta del període de descans establert per la normativa vigent.
+3. En el supòsit que el pare i la mare de l’infant treballin al Comú d’Encamp i gaudeixin d’aquest dret, el permís només es pot atorgar a un sol d’ells indistintament sempre que l’altre no gaudeixi del període de descans establert per la normativa vigent. En el cas que el pare o la mare no treballi al Comú d’Encamp, s’ha d’aportar una declaració jurada especificant que no gaudeix d’aquest permís.
+4. En la sol·licitud prèvia adreçada al cap del seu Departament, la persona interessada ha d’adjuntar una còpia simple del certificat de naixement del Registre Civil, o del certificat que acredita l’adopció emès pel ministeri competent en matèria d’adopció.
+5. Quan l’horari de treball de la persona interessada no és de jornada completa, el permís administratiu és proporcional al temps efectiu treballat.
