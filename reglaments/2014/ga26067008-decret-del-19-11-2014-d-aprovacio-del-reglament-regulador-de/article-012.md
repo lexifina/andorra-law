@@ -1,0 +1,5 @@
+# Article 12
+Custòdia i manteniment de les armes de foc i dels mitjans coercitius autoritzats
+1. El control de la custòdia i el manteniment de les armes de foc i dels mitjans coercitius autoritzats, a fi de garantir la seguretat en utilitzar-los, és responsabilitat de la Direcció del Cos Penitenciari i, si escau, dels membres del Cos que formen part de la Comissió Tècnica d’Avaluació i Control dels Mitjans Coercitius i en qui es delegui expressament aquesta responsabilitat.
+2. Els mitjans coercitius de defensa són dipositats en armaris o armers situats en zones del Centre Penitenciari que es consideren idònies als efectes de garantir la seguretat i, alhora, permetre la intervenció més ràpida possible. Aquests mitjans són custodiats i mantinguts pels membres del Cos que formen part de la Comissió Tècnica d’Avaluació i Control dels Mitjans Coercitius.
+3. Les armes de foc i els mitjans coercitius de control i seguretat són custodiats i mantinguts pels membres del Cos que els tinguin respectivament assignats.

@@ -1,0 +1,3 @@
+# Article 1
+Objecte
+És objecte d’aquest Reglament la regulació del port i l’ús de les armes de foc i dels mitjans coercitius autoritzats per part dels membres del Cos Penitenciari en l’exercici de les funcions que tenen encomanades; la regulació de les obligacions de registre, informació, formació, custòdia i manteniment associades al port i l’ús d’aquestes armes de foc i mitjans coercitius autoritzats; l’establiment de les garanties mèdiques que emparen els interns del Centre Penitenciari en relació amb l’ús d’aquestes armes i mitjans coercitius, i la regulació de la composició, les funcions i el funcionament de la Comissió Tècnica d’Avaluació i Control dels Mitjans Coercitius.
