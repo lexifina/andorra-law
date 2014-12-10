@@ -1,0 +1,6 @@
+# Article 8
+Port dels mitjans coercitius autoritzats
+1. Els mitjans coercitius de control i seguretat assenyalats als números i) i ii) de la lletra a) de l’article 7 els poden dur els membres del Cos Penitenciari de forma permanent i quotidiana en totes les instal·lacions i les dependències del Centre Penitenciari.
+2. Els mitjans coercitius de defensa assenyalats a la lletra b) de l’article 7 els poden dur els membres del Cos Penitenciari en totes les instal·lacions i dependències del Centre Penitenciari. Tanmateix, el port d’aquests mitjans coercitius no té caràcter permanent i quotidià i es troba directament vinculat amb l’ús que se’n pot fer d’acord amb l’apartat 3 de l’article 9.
+3. En qualsevol cas, el port dels mitjans coercitius autoritzats per part dels membres del Cos Penitenciari queda condicionat al fet que també estiguin subjectes al port de les armes de foc.
+4. El port i l’ús dels mitjans coercitius autoritzats per part dels membres del Cos Penitenciari requereixen haver rebut i superat la formació específica i continuada que en aquesta matèria estableixi el director del Cos Penitenciari, amb l’aprovació del ministre competent en matèria d’interior, en els termes que preveu l’article 13.
