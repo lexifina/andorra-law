@@ -1,0 +1,3 @@
+# Article 17
+Operacions de finançament
+Es faculta els cònsols perquè, a proposta del conseller de finances, i previ informe de la intervenció Comunal, concertin les operacions de renovació de les operacions de crèdit obertes en exercicis precedents.
