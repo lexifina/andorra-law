@@ -1,0 +1,2 @@
+Reglament del pla de pensions dels funcionaris i agents de l’administració de caràcter indefinit del Comú de La Massana
+Amb l’objectiu d’adaptar el pla de pensions que actualment té al Comú de la Massana a les noves normatives legislatives del Principat d’Andorra, i donant compliment a allò que disposen els articles 79 i 80 de l’Ordinació de la funció pública de la Massana, la Junta de Govern en data 10 de desembre del 2014, ha acordat aprovar el text refós del Reglament regulador del pla de pensions, dels funcionaris i agents de l’administració de caràcter indefinit.
