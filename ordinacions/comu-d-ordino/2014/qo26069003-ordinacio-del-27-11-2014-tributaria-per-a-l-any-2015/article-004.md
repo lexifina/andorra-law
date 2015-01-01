@@ -1,0 +1,5 @@
+# Article 4
+Exercici de la potestat comprovadora i sancionadora
+1. El Comú és competent per comprovar el compliment de les obligacions i els drets tributaris comunals, d’acord amb la Llei 21/2014 de bases de l’ordenament tributari i la Llei de les Finances Comunals. Aquesta competència es desenvolupa en el títol IX de la present Ordinació.
+2. El Comú és competent per definir infraccions i aplicar sancions per incompliment de la normativa comunal en relació als tributs que li són propis, segons els termes establerts en la Llei 21/2014 de bases de l’ordenament tributari, la Llei de les Finances Comunals i d’aquesta Ordinació. Aquesta competència es desenvolupa en el títol VII de la present Ordinació.
+Per l’exercici de la potestat sancionada s’hauran de respectar els principis de legalitat, tipicitat, no-concurrència, responsabilitat, proporcionalitat i presumpció de bona fe de l’obligat tributari, especialment quan concorri dol o culpa i d’acord amb l’establert al Títol IV de la Llei 21/2014 de bases de l’ordenament tributari.
