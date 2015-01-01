@@ -1,0 +1,48 @@
+# Article 15
+Realització d’activitats, instal·lacions i ocupacions temporals de via pública a la parròquia.
+1. Fet generador
+És l’obtenció de la resolució favorable per a l’ocupació temporal d’espais públics per a diversos conceptes:
+a) Terrasses: Instal·lació temporal de terrasses de bar o establiments del ram de l’hoteleria o la restauració a la via pública.
+b) Venda ambulant o sedentària: Realitzada per una persona física o jurídica fora d’un establiment comercial permanent, a la via pública, en llocs i dates variables.
+c) Elements annexos a establiment comercial principal: Les ocupacions de la via pública que tinguin caràcter temporal o constitueixen un ús especial del domini públic, que no estiguin expressament prohibides, i que estiguin relacionades directament amb un comerç radicat a la parròquia d’Ordino, com poden ser màquines de venda automàtica, expositors o qualsevol altre element anàleg.
+d) Per motiu d’obres:
+d.1) Contenidors: Instal·lació a la via pública de contenidors per a la recollida d’escombreries procedents d’obres.
+d.2) Bastides: Instal·lació d’estructures provisionals aixecades davant d’una façana per a facilitar la construcció, reparació o pintura de murs i parets.
+d.3) Grues: Instal·lació de grues amb estructura metàl·lica desmuntable, especialment dissenyada per treballar en la construcció o de grues mòbils, que permetin l’elevació de càrregues i que posseeixi capacitat de moviment autònom.
+d.4) Altres elements relacionats amb el desenvolupament d’obres i no previstos als apartats anteriors com poden ser les tanques d’obra.
+d.5) Subministrament de lona microperforada.
+e) Publicitat estàtica:
+e.1) Cartells: Per a l’exposició d’anuncis impresos.
+e.2) Rètols, banderes, banderoles i pancartes: Instal·lació de suports publicitaris temporals sobre teles, lones, plàstics, panells o material de poca consistència i duració.
+e.3) Cavallets: instal·lació de cavallets davant dels establiments comercials a la via pública.
+f) Altres conceptes d’ocupació de via pública, sotmesos a l’obtenció d’autorització i no inclosos en els apartats a) a e) anteriors.
+És d’obligat compliment obtenir l’autorització prèvia per a l’ocupació d’espais públics d’acord amb l’establert a l’Ordinació corresponent. L’incompliment d’aquest precepte pot ser motiu d’infracció.
+No estan subjectes al pagament d’aquest preu, les ocupacions de la via pública realitzades per compte de l’Administració pública, entitats de dret públic o societats públiques, o les empreses subcontractades per aquestes, ni les ocupacions relacionades amb el desenvolupament d’esdeveniments turístics, esportius i/o culturals, realitzades per a terceres persones i que siguin considerades expressament d’interès públic per part del Comú d’Ordino.
+Les empreses no subjectes hauran de documentar la circumstància que justifica la no subjecció mitjançant el certificat corresponent d’estar treballant per una administració pública o entitat de dret públic.
+2. Imports
+Mínim 24 h, sense possibilitat de fraccionament per hores.
+a) Terrasses
+a.1 Durada anual renovable: | 16 € per m2
+a.2 Temporada d’estiu: | 13,50 € per m2
+a.3 Temporada d’hivern: | 9,50 € per m2
+b) Venda ambulant o sedentària: 1,25 € per m2 i per dia
+c) Elements annexos a establiment principal:
+c.1 Durada anual renovable: | 16 € per m2
+c.2 Llicència temporal o puntual: | 0,10 € per m2 i per dia
+d) Per motiu d’obres:
+d.1 Contenidors: | 1,25 € per m3 i dia.
+d.2 Bastides: | 1,25 € per m2 i dia.
+d.3 Grues: | 1,25 € per m2 i dia.
+d.4 Altres elements: | 1,25 € per m2 i dia.
+d.5 Subministrament de lona microperforada: | 3,50 x 1,70: 100 € per lona.
+e) Publicitat estàtica:
+e.1 Cartells: | 0,05 € per cartell
+e.2.a Rètols, banderes, banderoles i pancartes. Durada anual renovable: | 2 € per any
+e.2.b Rètols, banderes, banderoles i pancartes. Llicència temporal o puntual: | 0,50 € per dia
+e.3.a Cavallet. Durada anual renovable: | 2 € per any
+e.3.b Cavallet. Llicència temporal o puntual: | 0,50 € per dia
+f) Altres ocupacions de via pública
+Per autorització | 1,25 € per m2 i dia.
+3. Pagament
+El pagament s’efectua a la data de la resolució favorable o en el moment de sol·licitar l’autorització, per càrrec domiciliat al compte de l’entitat bancària legalment establerta al Principat d’Andorra que designi l’obligat tributari o subsidiàriament per ingrés davant les oficines comunals, segons el període sol·licitat.
+Per les renovacions tàcites anuals, s’efectuarà per càrrec domiciliat al compte de l’entitat bancària legalment establerta al Principat d’Andorra que designi l’obligat tributari o subsidiàriament per ingrés davant les oficines comunals, a partir del seu meritament.
