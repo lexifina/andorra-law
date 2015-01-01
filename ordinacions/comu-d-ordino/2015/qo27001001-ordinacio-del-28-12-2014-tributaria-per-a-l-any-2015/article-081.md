@@ -1,0 +1,5 @@
+## TÍTOL VII. Recaptació en període de constrenyiment règim d’infraccions i sancions
+## Capítol I.- Recaptació en període de constrenyiment
+# Article 81
+Inici del període de constrenyiment
+El període de constrenyiment s’inicia quan, vençut el període voluntari, hi ha hagut un incompliment, total o parcial.
