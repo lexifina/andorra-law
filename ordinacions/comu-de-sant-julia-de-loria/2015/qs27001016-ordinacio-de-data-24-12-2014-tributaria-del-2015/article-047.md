@@ -1,0 +1,4 @@
+# Article 47
+Taxa sobre l’autorització de radicació d’un comerç o d’una indústria o de l’exercici d’una activitat professional
+La taxa sobre l’autorització de radicació d’un comerç o d’una empresa o de l’exercici d’una activitat professional és un tribut, el fet generador de la qual és l’obtenció d’una autorització de radicació en el territori parroquial, d’un comerç o d’una indústria o de l’exercici d’una activitat professional. A efectes tributaris, s’entén com a nova autorització de radicació, qualsevol autorització de canvi del nom del titular, del nom comercial, del domicili o de l’activitat inicialment autoritzats.
+També s’inclou en el fet generador les modificacions de canvi de titular quan el sol·licitant s’aculli al reglament sobre el procediment simplificat per a les sol·licituds d’obertura i trasllat de comerç, de modificació de les activitats comercials i de canvi de titular i de nom comercial.
