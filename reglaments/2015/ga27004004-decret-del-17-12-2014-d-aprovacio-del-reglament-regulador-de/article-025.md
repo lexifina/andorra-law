@@ -1,0 +1,4 @@
+# Article 25
+Situació econòmica desfavorable o d’insolvència sobrevinguda
+1. En els processos civils i administratius no es pot atorgar el benefici de la defensa i l’assistència tècnica lletrades gratuïtes a la part actora una vegada hagi interposat la demanda, i a la part defenent una vegada hagi presentat la contesta a la demanda, llevat que en la sol·licitud acreditin que les circumstàncies vinculades a la situació econòmica desfavorable o d’insolvència han sobrevingut amb posterioritat.
+2. En els processos penals, no es pot atorgar el benefici de la defensa i l’assistència tècnica lletrades gratuïtes a l’acusador privat o particular una vegada hagi interposat la querella, llevat que en la sol·licitud acrediti que les circumstàncies vinculades a la situació econòmica desfavorable o d’insolvència han sobrevingut amb posterioritat.

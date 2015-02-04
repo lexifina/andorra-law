@@ -1,0 +1,7 @@
+# Article 13
+Control dels torns d’ofici
+1. El Col·legi Oficial d’Advocats d’Andorra duu un registre cronològic de la defensa i l’assistència tècnica lletrades prestades en virtut dels torns d’ofici on consta la identitat de l’advocat que les ha prestat i el nombre i el tipus d’aquestes assistències, i en què s’especifica la data de la finalització, que ha de coincidir amb la data de la fermesa de la resolució judicial que ha posat fi als recursos eventuals que s’hagin interposat en el marc del procés corresponent.
+2. El president de la Batllia duu un registre en els mateixos termes indicats a l’apartat anterior, degudament certificat pel secretari judicial adscrit a la presidència de la Batllia, en què s’especifica la data de la finalització de les assistències prestades.
+3. El Col·legi lliura cada tres mesos al ministeri encarregat de la justícia una còpia del registre esmentat a l’apartat 1 d’aquest article, amb la relació de les assistències que hagin finalitzat en els darrers tres mesos.
+4. El president de la Batllia lliura cada tres mesos al ministeri encarregat de la justícia, a través del Consell Superior de la Justícia, una còpia del registre esmentat a l’apartat 2 d’aquest article, amb la relació de les assistències que hagin finalitzat en els darrers tres mesos.
+5. Els registres esmentats en aquest article poden ser duts per mitjans informàtics que en garanteixin plenament el contingut.
