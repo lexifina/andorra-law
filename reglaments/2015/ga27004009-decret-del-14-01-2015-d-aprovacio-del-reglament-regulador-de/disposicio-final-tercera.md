@@ -1,0 +1,2 @@
+# Disposició final tercera
+En el termini d’un mes a partir de l’entrada en vigor d’aquest Reglament, el secretari d’Estat de Funció Pública i el director del Cos de Prevenció i Extinció d’Incendis i Salvaments, segons correspongui, han d’adoptar les disposicions oportunes l’efecte de modificar, si escau, la denominació de les ocupacions professionals tipus i dels llocs de treball dels membres del Cos d’acord amb el que estableixen l’article 16 i l’annex 1 d’aquest Reglament.

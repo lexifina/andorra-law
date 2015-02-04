@@ -1,0 +1,4 @@
+# Article 14
+Estructura funcional
+1. El Cos de Prevenció i Extinció d’Incendis i Salvaments està integrat pels llocs de treball que es corresponen als membres del Cos que hi són adscrits, d’acord amb el sistema de classificació professional que estableix el capítol I del títol II de la Llei de la funció pública. Els membres del Cos tenen encomanades les funcions pròpies i específiques que s’assenyalen a l’apartat 2 de l’article 5.
+2. Els llocs de treball que es corresponen als membres del Cos, i també els llocs de treballs que es corresponen als funcionaris o agents de l’Administració que pertanyen al Cos general i que són adscrits al Departament de Prevenció i Extinció d’Incendis i Salvaments, són proveïts en la forma i les condicions fixades pel capítol II del títol II de la Llei de la funció pública i pel Reglament de selecció, promoció i carrera professional de l’Administració general.

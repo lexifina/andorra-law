@@ -1,0 +1,4 @@
+# Article 8
+Missió
+1. La missió del Cos de Prevenció i Extinció d’Incendis i Salvaments i dels seus membres consisteix fonamentalment a garantir la seguretat civil i vetllar pel compliment de les normes que es refereixen a l’acció en incendis i salvaments, d’acord amb les funcions de prevenció i extinció d’incendis, de salvaments, de transport sanitari i d’actuacions en accidents i davant de situacions de perill i emergència, així com amb les funcions tècniques, de control i d’inspecció que tenen atribuïdes o que els són encomanades, sense perjudici de les competències dels altres departaments i serveis de l’Administració general i de les altres administracions en les matèries relacionades.
+2. Correspon al Cos dur a terme els treballs tècnics relacionats amb la seguretat civil, els incendis i els salvaments, d’acord amb la normativa que correspongui per raó de la matèria.

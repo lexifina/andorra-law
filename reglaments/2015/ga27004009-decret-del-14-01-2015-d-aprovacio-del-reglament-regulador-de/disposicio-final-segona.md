@@ -1,0 +1,2 @@
+# Disposició final segona
+En el termini de sis mesos a partir de l’entrada en vigor d’aquest Reglament, el director o el director adjunt del Cos de Prevenció i Extinció d’Incendis i Salvaments han d’aprovar, amb el vistiplau del ministre competent en matèria d’interior, les guies de referència de cada unitat i secció o grup, que en regulin els aspectes específics relatius al funcionament no establerts en aquest Reglament.
