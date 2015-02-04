@@ -1,0 +1,5 @@
+# Article 3
+Entitats col·laboradores
+1. Tenen la consideració d’entitats col·laboradores en la realització de treballs o serveis en benefici de la comunitat l’Administració general i l’Administració de justícia. A aquest efecte, aquestes entitats han de facilitar de forma periòdica al ministeri competent en matèria de justícia una relació dels treballs o serveis que ofereixen.
+També poden tenir la consideració d’entitats col·laboradores en la realització de treballs o serveis en benefici de la comunitat les altres administracions públiques, els organismes autònoms, les entitats parapúbliques i les societats públiques, com també les associacions, les fundacions i les altres entitats privades que desenvolupin activitats d’utilitat o d’interès per a la col·lectivitat i que no tenen ànim de lucre.
+2. A excepció de l’Administració general i l’Administració de justícia, la consideració d’entitat col·laboradora requereix l’establiment previ d’un conveni de col·laboració amb el ministeri competent en matèria de justícia.
