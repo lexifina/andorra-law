@@ -1,0 +1,6 @@
+# Article 11
+Comunicació dels torns de guàrdia
+1. El Col·legi Oficial d’Advocats d’Andorra lliura al director del Cos de Policia, de forma mensual i prèvia a l’inici del període corresponent, la relació que hagi establert dels advocats que assumeixen diàriament la defensa i l’assistència tècnica lletrades mitjançant el torn de guàrdia davant el Cos de Policia.
+2. També lliura als presidents de la Batllia, del Tribunal de Corts i del Tribunal Superior de Justícia, amb la mateixa periodicitat i anticipació, la relació que hagi establert dels advocats que assumeixen diàriament la defensa i l’assistència tècnica lletrades mitjançant els torns de guàrdia davant els batlles i els tribunals.
+3. Qualsevol modificació sobrevinguda en la relació mensual dels advocats que assumeixen la defensa i l’assistència tècnica lletrades mitjançant els torns de guàrdia ha de ser comunicada al director del Cos de Policia o als presidents de la Batllia, del Tribunal de Corts i del Tribunal Superior de Justícia, segons el cas, en el termini més breu possible.
+4. La relació esmentada ha d’incloure la identitat i el número de telèfon de contacte dels advocats que assumeixen cadascuna de les guàrdies, sigui com a titulars, sigui com a primer suplent, segon suplent o tercer suplent.
