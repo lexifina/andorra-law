@@ -1,0 +1,6 @@
+# Article 4
+Àmbit d’actuació
+1. L’àmbit d’actuació del Cos de Prevenció i Extinció d’Incendis i Salvaments és tot el territori del Principat d’Andorra. També pot actuar fora del territori andorrà en supòsits excepcionals o d’emergència, quan la naturalesa de la situació ho requereixi, per ordre del ministre competent en matèria d’interior o de l’autoritat competent, o en compliment del que disposin els convenis o els acords internacionals vigents.
+2. Els membres del Cos poden rebre o impartir cursos de formació dins el territori andorrà en les matèries de la seva competència o que estiguin relacionades amb la seva missió, amb l’autorització prèvia del director o el director adjunt del Cos.
+3. Per ordre del ministre competent en matèria d’interior o de l’autoritat competent, o en compliment del que disposin els convenis o els acords internacionals vigents, els membres del Cos també poden rebre o impartir cursos de formació fora del territori andorrà en les matèries de la seva competència o que estiguin relacionades amb la seva missió.
+4. El desplegament territorial dels membres del Cos s’efectua mitjançant una xarxa de quatre parcs de bombers, situats a Santa Coloma, al Pas de la Casa, a Canillo i a la Massana, amb l’objectiu de garantir l’eficàcia i la celeritat en l’acompliment de les funcions que tenen encomanades.
