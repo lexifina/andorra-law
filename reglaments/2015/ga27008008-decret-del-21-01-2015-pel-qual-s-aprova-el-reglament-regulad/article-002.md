@@ -1,0 +1,4 @@
+# Article 2
+Règim jurídic
+1. El Programa per al foment de la contractació i la formació pràctica en el si de l’empresa dels joves actius de 16 a 20 anys, d’ara endavant el programa, desenvolupa les previsions establertes al Reglament per al foment de polítiques actives d’ocupació, de l’1 de juliol del 2010, a títol de condicions generals, llevat de la consulta prèvia prevista a l’article 15, amb la finalitat d’agilitar els tràmits i assolir l’objectiu de la contractació temporal de manera ràpida.
+2. La relació laboral s’estableix entre el treballador i els comuns, les entitats parapúbliques, les societats públiques o les empreses, i es regula per la Llei 35/2008, del 18 de desembre, del Codi de relacions laborals. El Departament de Treball, adscrit al ministeri encarregat del treball, queda exonerat de qualsevol qüestió que pugui sorgir en la relació laboral establerta entre les parts.
