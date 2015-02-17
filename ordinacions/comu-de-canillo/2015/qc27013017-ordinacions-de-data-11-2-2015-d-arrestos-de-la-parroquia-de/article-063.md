@@ -1,0 +1,5 @@
+# ARTICLE 63
+Atesa la conveniència de garantir la pràctica de l’activitat comercial dins els límits que prescriuen les autoritzacions lliurades pel Comú, així com la igualtat de condicions entre tots els comerciants, assegurant alhora la intimitat i la tranquil·litat dels consumidors, queda prohibida tota activitat publicitària efectuada en la via pública mitjançant la interpel·lació directa i personal dels vianants, ja sigui de manera verbal o lliurant informació escrita, fotogràfica o qualsevol altra.
+Els infractors seran sancionats amb una multa de 601,01 Euro la primera vegada, 1.502,53 Euro la segona i la clausura de l’establiment comercial, si es reincideix una tercera vegada.
+Es consideren infractors als presents efectes, i són sancionats per separat i acumuladament, tant l’empresa o la persona que promou la publicitat, com l’empresa publicitària que hagi pogut ser contractada per l’anterior i porti a terme l’activitat sancionada.
+Qualsevol altra forma de publicitat realitzada en la via pública ha de ser autoritzada prèviament pel Comú.
