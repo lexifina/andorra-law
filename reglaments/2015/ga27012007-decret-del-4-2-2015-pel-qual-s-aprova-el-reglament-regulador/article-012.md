@@ -1,0 +1,4 @@
+# Article 12
+Concurrència i incompatibilitat amb altres programes
+Per als organismes o les entitats que s’acullin a aquest Programa, els seus beneficis són compatibles amb els d’altres programes que es puguin aprovar en desenvolupament del Reglament per al foment de polítiques actives d’ocupació, de l’1 de juliol del 2010, llevat que s’indiqui altrament al programa corresponent.
+Per als destinataris d’aquest Programa, la contractació és incompatible amb la prestació econòmica per desocupació involuntària regulada al Reglament regulador de les prestacions econòmiques d’atenció social vigent, i amb altres programes que es puguin aprovar per desenvolupar el Reglament per al foment de polítiques actives d’ocupació, de l’1 de juliol del 2010, llevat que s’indiqui altrament al programa corresponent, com també amb el desenvolupament de qualsevol activitat remunerada per compte propi o aliè.
