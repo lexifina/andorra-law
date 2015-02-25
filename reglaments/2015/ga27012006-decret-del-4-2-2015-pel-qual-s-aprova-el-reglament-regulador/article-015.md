@@ -1,0 +1,15 @@
+# Article 15
+Tramitació de les sol·licituds i documentació
+1. Tramitació prèvia al Servei d’Ocupació
+a) L’àmbit organitzatiu de l’Administració general o de l’Administració de justícia interessat ha de presentar al Servei d’Ocupació una oferta de treball específica per al Programa de treball temporal en benefici de la col·lectivitat, segons el model de l’annex I.
+b) El Servei d’Ocupació preselecciona els treballadors desocupats que reuneixin els requisits de l’oferta de treball i els perfils personal i professional que s’adaptin més bé a aquesta oferta de treball, prioritzant els candidats que no hagin estat mai contractats en programes en benefici de la col·lectivitat i amb l’autorització prèvia dels mateixos treballadors, i facilita el contacte amb l’oferent.
+c) L’àmbit organitzatiu de l’Administració general o de l’Administració de justícia interessat selecciona un o diversos treballadors d’entre els candidats proposats pel Servei d’Ocupació.
+2. Presentació de la sol·licitud al Servei de Tràmits
+a) L’àmbit organitzatiu de l’Administració general o de l’Administració de justícia interessat ha de presentar la sol·licitud específica per acollir-se al Programa per a cadascun dels treballadors que hagi seleccionat en el marc del Programa de treball temporal en benefici de la col·lectivitat.
+b) L’àmbit organitzatiu de l’Administració general o de l’Administració de justícia interessat, en ser destinatari del Programa, ha d’adjuntar a la sol·licitud:
+- El contracte de treball específic del Programa al qual s’obliguen ambdós parts en cas que s’aprovin els beneficis d’aquest Programa.
+- La descripció dels serveis en benefici de la col·lectivitat que desenvolupa l’àmbit organitzatiu de l’Administració general o de l’Administració de justícia, a la prestació dels quals ha de contribuir la persona beneficiària del Programa mitjançant el seu treball.
+- El document d’autorització de domiciliació bancària signat pel treballador seleccionat per ser beneficiari del Programa, amb la finalitat que es pugui domiciliar el pagament de la retribució prevista en el supòsit que la sol·licitud es resolgui favorablement.
+Si alguna sol·licitud objecte d’aquest Programa no compleix el que s’ha esmentat, es requereix a la persona interessada que ho esmeni en un termini de deu dies hàbils. Si no ho fa així, s’entén que desisteix de la seva sol·licitud, i es dicta la resolució corresponent.
+En el cas que un cop finalitzat el període de sis mesos de contractació, el destinatari del Programa necessiti contractar novament un treballador per un altre període de sis mesos, haurà de presentar al Servei d’Ocupació una nova oferta de treball i el Servei d’Ocupació preseleccionarà els candidats segons el que disposa l’apartat 1.
+En cas que, un cop efectuada aquesta preselecció, el Servei d’Ocupació només pugui proposar candidats que ja hagin estat contractats en programes anteriors, amb l’autorització prèvia dels mateixos treballadors, el Servei d’Ocupació facilitarà el contacte amb l’oferent, que podrà seleccionar i contractar aquests candidats per un altre període de sis mesos.
