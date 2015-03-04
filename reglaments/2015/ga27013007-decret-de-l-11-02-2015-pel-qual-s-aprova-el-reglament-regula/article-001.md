@@ -1,0 +1,4 @@
+## Capítol primer. Disposicions generals
+# Article 1
+Objecte
+El Programa per al foment de l’ocupació en zones geogràfiques allunyades, d’ara endavant el programa, té per objecte fomentar la contractació de treballadors desocupats inscrits al Servei d’Ocupació en situació de recerca de treball, per part de les empreses que reuneixin els requisits per acollir-se al programa i formalitzin la contractació amb les condicions de salari i d’horaris laborals previstes, mitjançant una subvenció i un ajut econòmic individual al treballador que reuneixi els requisits del programa vinculat al cost del transport, amb la finalitat d’evitar que el temps i les despeses esmerçats en el desplaçament i les dificultats de conciliar la vida laboral i la familiar siguin un impediment per intermediar les ofertes i les demandes de llocs de treball, o provoquin una rotació de personal excessiva.
