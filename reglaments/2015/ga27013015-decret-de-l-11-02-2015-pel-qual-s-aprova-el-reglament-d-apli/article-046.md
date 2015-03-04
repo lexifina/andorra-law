@@ -1,0 +1,15 @@
+# Article 46
+Dilacions atribuïbles a l’obligat tributari
+1. Es considera “dilació atribuïble a l’obligat tributari” el període de temps en què el procediment s’ha perllongat a causa de l’incompliment o l’obstrucció de l’obligat tributari.
+2. Entre altres casos, s’entén que hi ha dilació atribuïble a l’obligat tributari quan aquest obligat tributari:
+a) Sol·liciti ajornaments o pròrrogues de termini.
+b) No aporti la documentació o les explicacions en el termini requerit, o bé les aporti de forma incompleta.
+c) L’aportació per part de l’obligat tributari de nous documents i proves una vegada realitzat el tràmit d’audiència o d’al·legacions.
+3. La dilació es computa des del dia següent al fixat per a la compareixença o des del dia següent al dia del termini per atendre el requeriment fins al dia que es compleixi el que s’ha sol·licitat de forma íntegra.
+En el supòsit que l’Administració tributària pugui obtenir la informació requerida a l’obligat tributari directament d’altres organismes públics del Principat, de l’estranger o d’entitats internacionals, la dilació es computa des del dia següent al dia del termini per atendre el requeriment fins al dia que es compleixi el que s’ha sol·licitat de forma íntegra o fins al dia en què s’ha obtingut la informació directament de tercers, si és abans.
+En el cas descrit en l’apartat c anterior, des del dia següent a la finalització del tràmit fins al dia en què s’aportin els documents. Quan aquests documents hagin estat requerits durant el procediment, s’aplica el que disposa el paràgraf anterior.
+4. La paralització del procediment iniciat a instància de l’obligat tributari per manca de compliment d’un tràmit indispensable per dictar resolució, pel temps que transcorri des del dia següent al dia en què es consideri incomplert el tràmit fins al seu compliment per l’obligat tributari, sense perjudici de la possibilitat que se’n declari la caducitat, amb l’advertència prèvia a l’interessat.
+5. El retard en la notificació de les propostes de resolució o de liquidació, pel temps transcorregut des del dia següent al dia en què s’ha fet un intent de notificació fins que es produeixi.
+6. En el cas de presentació per l’obligat tributari de declaracions, de comunicacions de dades o de sol·licituds de devolucions addicionals o substitutives d’altres presentades amb anterioritat, la dilació es computa des del dia següent al de la finalització del termini de presentació o des del dia següent al de la presentació en els supòsits de presentacions fora de termini, fins al dia de la presentació de la declaració, comunicació de dades o sol·licitud de devolució, addicional o substitutiva.
+7. Quan l’òrgan competent detecti que existeix una dilació atribuïble a l’obligat tributari, ho manifesta a l’expedient. L’obligat tributari ha de ser assabentat del motiu de la dilació, de la data d’inici i final d’aquesta dilació i de les conseqüències de l’incompliment.
+8. La determinació de les dilacions no és susceptible de recurs, sense perjudici de la possibilitat d’impugnar la liquidació de la qual sigui causa.

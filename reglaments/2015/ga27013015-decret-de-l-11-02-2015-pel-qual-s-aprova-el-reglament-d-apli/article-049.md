@@ -1,0 +1,8 @@
+# Article 49
+Disposicions comunes a la representació legal i voluntària
+1. La representació s’acredita en la primera actuació. El fet de no presentar-la o que presenti defectes formals, no impedeix que es tingui per realitzat l’acte tributari, sempre que s’esmeni el defecte en un termini de deu dies.
+2. No són vàlids els actes realitzats per una persona que no tingui degudament acreditada la seva representació i no ho hagi esmenat. No obstant això, s’entén esmenat tàcitament, entre d’altres, quan l’obligat tributari impugni els actes en què hagi intervingut sense al·legar tal circumstància o efectuï l’ingrés o sol·liciti el fraccionament o l’ajornament del deute o de la sanció derivada del procediment.
+3. Quan en un procediment tributari s’actuï mitjançant representant es fa constar expressament en tots els documents tributaris que s’emetin i s’uneix a l’expedient el document acreditatiu de la representació.
+4. Acreditada o presumida la representació, correspon al representat provar la seva inexistència sense que pugui al·legar com a fonament de la nul·litat de les actuacions els vicis o defectes causats per ell.
+5. En cas que per resolució administrativa o judicial s’anul·li una liquidació per defectes en la representació, es retrauran les actuacions fins al moment en què s’hauria d’haver acreditat la representació. En aquest cas, conserven la seva validesa les proves i actuacions realitzades en què no hagi intervingut el representant que va actuar amb un atorgament viciat.
+6. Quan el representant acudeixi en el procediment acompanyat d’una altra persona, ha d’acreditar-se la conformitat de l’obligat tributari que conegui les actuacions en què intervé.

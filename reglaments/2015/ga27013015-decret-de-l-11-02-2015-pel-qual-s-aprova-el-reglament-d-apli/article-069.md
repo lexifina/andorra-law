@@ -1,0 +1,19 @@
+## Capítol tercer. Actuacions i procediments de comprovació de gestió
+## Secció primera. Actuacions i procediments de comprovació d’obligacions formals
+# Article 69
+Actuacions de comprovació censal
+1. La comprovació de la veracitat de les dades comunicades a les declaracions censals d’alta, modificació i baixa regulades en els articles 7 a 9 d’aquest Reglament, ambdós inclosos, es realitza d’acord amb les dades comunicades o declarades per l’obligat tributari, amb les dades que estiguin en poder de l’Administració, així com mitjançant l’examen físic i documental dels fets i circumstàncies en oficines, despatxos, locals i establiments de l’obligat tributari.
+2. L’Administració tributària pot requerir la presentació de les declaracions censals, l’aportació de la documentació que s’hagi d’acompanyar, la seva ampliació i l’esmena dels defectes advertits, i pot incorporar d’ofici les dades que hagin de figurar en els censos. En particular, es pot acordar l’alta d’ofici de l’obligat tributari que presenti autoliquidacions sense haver presentat prèviament la declaració censal.
+3. Els acords de baixa censal no eximeixen l’obligat tributari del compliment de les obligacions tributàries pendents.
+4. La rectificació de la situació censal es pot iniciar mitjançant requeriment de l’Administració perquè l’obligat tributari aclareixi o justifiqui la discrepància observada o les dades relatives a la seva declaració censal o mitjançant la notificació de la proposta de resolució quan l’Administració tributària disposi de dades suficients per formular-la. El procediment de rectificació censal pot ser conseqüència de la comprovació del domicili fiscal de l’obligat tributari.
+Quan l’obligat tributari manifesti la seva disconformitat amb les dades de les quals disposa l’Administració tributària, és aplicable el que disposa l’article 78, apartat 2, de la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari.
+Una vegada notificada la proposta de resolució, es concedeix a l’obligat tributari un termini de deu dies perquè al·legui el que consideri convenient per a la defensa dels seus drets.
+El procediment de rectificació censal s’acaba d’alguna de les maneres següents:
+a) Per resolució en què es rectifiquin les dades censals de l’obligat tributari.
+b) Per l’esmena, aclariment o justificació de la discrepància o de la dada objecte del requeriment per l’obligat tributari sense que sigui necessari dictar resolució expressa. D’aquesta circumstància es deixa constància expressa en diligència.
+c) Per caducitat, una vegada transcorregut el termini regulat en l’article 76, apartat 1, lletra d, de la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari, sense que s’hagi notificat la resolució expressa que posi fi al procediment.
+d) Per l’inici d’un procediment de comprovació de gestió o un procediment d’inspecció que inclogui l’objecte del procediment de rectificació de la situació censal.
+5. L’Administració tributària pot rectificar d’ofici la situació censal de l’obligat tributari sense necessitat d’instruir el procediment regulat en els punts anteriors en els supòsits següents:
+a) Quan així es derivi d’actuacions o procediments d’aplicació dels tributs en què hagi estat part el mateix obligat tributari i en els quals s’hagin realitzat actuacions de control censal.
+b) Quan així ho estableixi la normativa pròpia de cada tribut o quan durant un any i després de realitzar, almenys, tres intents de notificació no hagi estat possible la pràctica de notificacions a l’obligat tributari o quan s’hagin donat de baixa deutes per insolvència durant dos períodes impositius o de liquidació.
+6. La modificació efectuada d’acord amb el que disposa l’apartat anterior s’ha de comunicar a l’obligat tributari, llevat que durant un període superior a un any hagi resultat impossible la pràctica de notificacions en el domicili fiscal declarat.

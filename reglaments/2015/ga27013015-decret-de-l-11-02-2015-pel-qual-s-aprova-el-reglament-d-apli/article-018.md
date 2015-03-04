@@ -1,0 +1,6 @@
+# Article 18
+Assignació del número de registre tributari de les persones jurídiques i entitats sense personalitat
+1. L’Administració tributària ha d’assignar el número de registre tributari en el termini de tretze dies. L’Administració tributària pot comprovar la veracitat de les dades comunicades pels interessats en les seves sol·licituds de número de registre tributari. Quan de la comprovació resulti que les dades no són certes, l’Administració tributària, amb l’audiència als interessats, pot denegar l’assignació de l’esmentat número.
+Per tal d’assignar un número de registre tributari és necessari que els sol·licitants aportin una còpia de l’escriptura pública o un document suficient que acrediti la seva constitució i la seva inscripció a un registre públic, si escau.
+El signant de la declaració censal de sol·licitud, en cas de no ser el mateix obligat tributari, ha d’acreditar que actua en representació de la persona jurídica, entitat sense personalitat o col·lectiu que es compromet a la seva creació.
+2. L’Administració tributària pot exigir una traducció al català de la documentació aportada per a l’assignació del número de registre tributari quan la documentació estigui redactada en una altra llengua.
