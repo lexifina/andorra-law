@@ -1,0 +1,11 @@
+# Article 11
+Import, durada i pagament de la subvenció
+1. L’import total de la subvenció és de fins a 4.500 euros, per dotze mesos de contractació.
+2. El programa s’estructura en dos fases successives:
+a) En la primera, el període màxim de subvenció és de sis mesos per un import total de 3.300 €, que correspon a la suma de 550 € mensuals, sempre que el contracte de durada determinada de sis mesos específic del programa s’acompanyi de la formació pràctica en el si de l’empresa.
+En el supòsit que les parts convinguin formació teòrica, el beneficiari ha d’acreditar el cost de la formació teòrica que ha facilitat al treballador durant la vigència del contracte determinat de sis mesos, mitjançant la factura corresponent emesa per l’empresa o l’organisme prestador del servei i també l’acreditació bancària del pagament. L’import de la formació és a càrrec de l’empresa i se subvenciona al beneficiari mitjançant un únic pagament fins a un màxim de 300 €.
+b) En una segona fase es fomenta la contractació indefinida del treballador una vegada ha finalitzat el contracte de durada determinada, amb l’acreditació prèvia del contracte formalitzat, segons disposa l’article 16.4 d’aquest Reglament, mitjançant una subvenció de 150 € mensuals durant els sis primers mesos del contracte indefinit, com a màxim.
+3. Els imports de la subvenció prevista en la primera i en la segona fases es paguen als beneficiaris per trimestres complets i vençuts, a comptar de la data d’inici de la relació laboral.
+4. La situació d’incapacitat laboral transitòria del destinatari determina la pèrdua de la subvenció per a aquest període, a excepció dels períodes de curta durada que, de manera acumulada, no sobrepassin els nou dies en el conjunt del trimestre durant el qual es desenvolupa el contracte.
+5. L’acabament anticipat de la relació laboral per qualsevol causa suposa la finalització de la subvenció i la baixa del beneficiari en el programa, sense perjudici de l’obligació, si escau, de restituir les subvencions rebudes, d’acord amb el que disposa l’article 19 del Reglament per al foment de polítiques actives d’ocupació.
+6. La data prevista de finalització del contracte de durada determinada no queda alterada encara que, amb anterioritat, s’hagi suspès el contracte per les causes previstes a l’article 34 del Codi de relacions laborals.
