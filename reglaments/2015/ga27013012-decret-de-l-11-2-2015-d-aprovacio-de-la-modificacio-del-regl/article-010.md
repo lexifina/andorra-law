@@ -1,0 +1,10 @@
+# Article 10
+Drets dels beneficiaris de l’ajut
+1. Els beneficiaris tenen dret a l’atorgament de l’ajut si compleix amb els requisits establerts.
+2. Els beneficiaris d’un ajut en el marc d’aquest Reglament poden gaudir dels serveis professionals descrits en la resolució corresponent i per una durada que queda igualment fixada en la mateixa resolució. El Departament d’Agricultura comunica a les empreses prestadores de serveis les dades dels beneficiaris dels ajuts, previ consentiment d’aquests últims, i el termini establert per la realització de la prestació de servei que ofereixen. Les empreses prestadores de servei contacten amb els beneficiaris de la seva prestació de servei per iniciar els treballs.
+3. Els beneficiaris poden gaudir d’aquests serveis en el període comprès entre la data de resolució favorable de la seva sol·licitud i l’1 de desembre de l’any en curs.
+4. Els beneficiaris poden sol·licitar una pròrroga excepcional, d’una durada de dos mesos, del període inicialment previst per rebre les prestacions professionals fixades sempre que aquesta demanda estigui motivada per raons de força major que hagin impossibilitat la realització de la prestació de serveis en el període de vigència del Programa d’ajuts.
+5. Els beneficiaris tenen dret a rebre informació sobre els ajuts sol·licitats.
+6. Els beneficiaris tenen dret a la intimitat i a la confidencialitat de les dades i de la informació que consti en els seus expedients, protegides legalment, d’acord amb la Llei 15/2003, del 18 de desembre, qualificada de protecció de dades personals.
+7. Els beneficiaris tenen dret a renunciar per escrit a l’ajut, sempre que retornin l’equivalent en diners de l’assessorament tècnic ja rebut més els interessos legals generats des de la data de recepció de l’ajut, i qualsevol altra despesa que s’hagi generat.
+8. En cas que algun dels lots licitats quedés desert per manca d’empreses licitadores, el beneficiari te dret a incloure aquest mateix lot en la següent convocatòria del Programa sense haver de superar el pas descrit en l’article 8.1
