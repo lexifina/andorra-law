@@ -1,0 +1,18 @@
+# Article 28
+Sancions
+Tothom està obligat al compliment de les disposicions de la present Taba. Els imports de les sancions per incompliment seran els que es diuen tot seguit:
+- El ban per péixer al terreny propi d’Encamp mentre hi haurà les colles comunes serà de 2 euros per cap de bestiar menut. Per no denunciar en el termini establert el bestiar menut que es té a péixer en els bens comunals, la multa a satisfer serà de 100 euros; en el cas que la denúncia es fes de manera que comportés frau, la multa a pagar serà de 50 cèntims per cap.
+- Per no denunciar en el termini establert un ramat que es tingui a conlloc, la multa a satisfer serà de 100 euros.
+- El bestiar menut que entrarà a péixer, abans de la data fixada, als prats dels Cortals, Feritxet, Molina i altres qual peixena sigui del Comú pagarà el ban a 1 euro per cap.
+- El bestiar que anirà a péixer a les Costes després del 8 d’abril i abans de la data fixada pagarà la multa de 5 euros per cap el bestiar gros i 1 euro per cap el bestiar menut.
+- El qui no denunciï al padral el bestiar propi en la data fixada i no en doni l’exacta marca o senyal, serà castigat amb una multa de 2 euros per cap de bestiar gros i de 50 cèntims per cap de bestiar menut.
+- El preu del ban per cap de bestiar gros que s’encontri sense guarda, en contorns amb possessions, serà de 6 euros i el del bestiar menut de 2 euros per cap. Els qui donin vores o recullin herbes en propietats sembrades pagaran de ban a 100 euros.
+- El preu del ban per cap de bestiar gros que no pertanyi a les colles comunes i que s’encontri en les pastures reservades a l’eguassada i a la vacada serà de 6 euros i el del bestiar menut de 2 euros per cap.
+- Els porcs que causin algun perjudici, perquè no estan degudament anellats pagaran una multa de 5 euros per animal. El ban dels porcs que vaguin pel carrer serà de 2 euros per animal.
+- En el cas que no s’enterri de forma immediata una bèstia morta la sanció es fixa en 100 euros, amb l’obligació d’enterrar-la.
+- El qui peixi en terrenys vedats pagarà el ban de 6 euros per cap de bestiar gros i de 2 euros per cap de bestiar menut; el qui hi plegui herba pagarà la multa de 10 euros. El ban per péixer en una replantació forestal serà de 20 euros per cap el bestiar menut i de 100 euros per cap el bestiar gros.
+- Per l’extracció de llenya d’un vedat o per arrencar-la, en aquest cas encara que el terreny no sigui vedat, la multa serà de 3 euros per feix i de 6 euros per càrrega. Per extraure sense llicència fusta verda dels boscos vedats es pagarà una multa de 100 euros per arbre. Per cada arbre de fulla tallat es pagarà una multa de 100 euros i per cada avet, qualsevol que sigui la mida, la multa serà de 100 euros.
+- Per cada pi tallat sense llicència es pagarà una multa de 100 euros.
+- El qui faci baixar fustamenta verda essent el terreny gelat pagarà una multa de 100 euros.
+- Qui no retiri en el termini establert les fustamentes que tingui fetes en terrenys comunals rebrà una multa de 50 euros.
+- Per l’extracció de llosa sense autorització s’imposarà una multa de 200 euros.
