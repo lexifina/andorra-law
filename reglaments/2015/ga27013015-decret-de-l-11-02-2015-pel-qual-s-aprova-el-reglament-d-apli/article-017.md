@@ -1,0 +1,6 @@
+# Article 17
+Sol·licitud del número de registre tributari de les persones jurídiques i entitats sense personalitat jurídica
+1. Les persones jurídiques o entitats sense personalitat jurídica que siguin titulars de relacions de naturalesa o amb transcendència tributària han de sol·licitar l’assignació d’un número de registre tributari.
+En cas que no el sol·licitin, l’Administració tributària pot procedir d’ofici a donar-los d’alta en el Cens d’Obligats Tributaris i a assignar-los el número de registre tributari que correspongui.
+2. Quan es tracti de persones jurídiques o entitats sense personalitat jurídica que realitzin activitats empresarials o professionals, han de sol·licitar el seu número de registre tributari abans de la realització de qualsevol lliurament, prestació o adquisició de béns o serveis, de la percepció de cobraments o de l’abonament de pagaments, o de la contractació de personal laboral, efectuats per a l’exercici de la seva activitat. En tot cas, la sol·licitud s’ha de formular dins del mes següent a la data de la seva constitució o del seu establiment en territori andorrà.
+3. La sol·licitud s’ha de fer mitjançant la presentació de l’oportuna declaració censal d’alta.

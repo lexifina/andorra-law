@@ -1,0 +1,15 @@
+# Article 63
+Tramitació del procediment de rectificació d’autoliquidacions
+1. En la tramitació de l’expedient es comproven les circumstàncies que determinen la procedència de la rectificació. Quan juntament amb la rectificació se sol·liciti la devolució d’un ingrés efectuat, indegut o no, es comproven les circumstàncies següents:
+a) La realitat de l’ingrés, quan escaigui, i la seva falta de devolució.
+b) Que, en el cas de retencions i d’ingressos a compte, no hagin estat deduïts en una autoliquidació o s’hagin considerat, per l’Administració tributària, en una liquidació o una devolució feta com a conseqüència de la finalització d’un procediment d’aplicació dels tributs.
+c) Que, en el cas de tributs que hagin de ser legalment repercutits, concorrin els requisits següents:
+- Que la repercussió del tribut s’hagi efectuat mitjançant factura quan així ho estableixi la normativa pròpia del tribut.
+- Que s’hagin ingressat les quotes indegudament repercutides. Quan la persona o entitat que repercuteix indegudament el tribut tingui dret a la deducció total o parcial de les quotes per ella suportades o satisfetes, s’entén que les quotes indegudament repercutides han estat ingressades quan la persona o entitat les ha consignat en la seva autoliquidació, amb independència del seu resultat.
+L’Administració tributària condiciona la devolució al resultat de la comprovació que, si escau, realitzi de la situació tributària de la persona o de l’entitat que repercuteixi indegudament el tribut.
+- Que les quotes indegudament repercutides de les quals es demana la devolució no hagin estat tornades per l’Administració tributària a qui es van repercutir, a qui les va repercutir o a un tercer.
+- Que l’obligat tributari que hagi suportat la repercussió no tingui dret a la deducció de les quotes suportades. En el cas que el dret a la deducció sigui parcial, la devolució es limita a l’import que no sigui deduïble.
+d) La procedència de la seva devolució, el titular del dret a obtenir la devolució i la quantia.
+2. Als efectes del que preveu l’apartat anterior, l’Administració pot examinar la documentació presentada i contrastar-la amb les dades i els antecedents de què disposi. També pot realitzar requeriments al mateix obligat en relació amb la rectificació de la seva autoliquidació, inclosos els que es refereixin a la justificació documental d’operacions financeres que tinguin incidència en la rectificació sol·licitada. Així mateix, pot efectuar requeriments a tercers perquè aportin la informació que estiguin obligats a subministrar amb caràcter general o perquè la ratifiquin mitjançant la presentació dels justificants corresponents.
+3. En aquest procediment es poden sol·licitar els informes que es considerin necessaris.
+4. Finalitzades les actuacions, es notifica a l’interessat la proposta de resolució perquè en el termini de deu dies, comptats a partir del dia següent al de la notificació de la proposta, al·legui el que cregui convenient per a la defensa dels seus drets, llevat que la rectificació que s’acordi coincideixi amb la sol·licitada per l’interessat; en aquest cas es notifica sense més tràmit la liquidació que es practiqui.
