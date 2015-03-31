@@ -1,0 +1,2 @@
+# Article únic
+Es delega a la Junta de Govern la interposició i resolució dels recursos en via administrativa contra els actes del Comú d’Encamp, d’acord amb el que estableix l’article 124.1,b) de la Llei 45/2014, del 18 de desembre, de modificació del Codi de l’Administració, salvat en aquells supòsits en què la Llei preveu expressament com a competent el Consell de Comú, en aquest cas el recurs es formularà davant del mateix Consell de Comú.
