@@ -1,0 +1,3 @@
+# Annex.pdf
+Per a Targeta Especial d’Aparcament tipus TCA (Transport col·lectiu adaptat), no hi figurarà cap fotografia (1), es transcriurà el nom i cognom del propietari, el de l’empresa propietària o el de l’empresa que gestiona el vehicle (2), (3) s’indicarà la matrícula del vehicle que coincidirà amb el Certificat de matriculació (Carta Groga) i la signarà el propietari, el representant legal de l’empresa propietària o el de l’empresa que gestiona el vehicle (4). Al costat dret de la signatura hi figurarà el segell, si escau, amb la marca que l’identifica.
+Cosa que es fa pública per a coneixement general.
