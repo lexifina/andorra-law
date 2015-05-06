@@ -1,0 +1,2 @@
+# Article 30
+La quota de liquidació coincideix amb la quota de tributació. No obstant, pels casos de transmissions de participacions socials o accions, subjectes efectivament a aquest Impost, que s’hagi liquidat l’Impost sobre les plusvàlues en les transmissions patrimonials immobiliàries, la quota de liquidació d’aquest impost, serà minorada per l’import de la quota de liquidació satisfeta per l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries.
