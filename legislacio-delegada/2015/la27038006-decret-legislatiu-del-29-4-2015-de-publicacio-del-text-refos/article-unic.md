@@ -1,0 +1,9 @@
+# Article únic
+S’ordena la publicació al Butlletí Oficial del Principat d’Andorra del text refós de l’articulat de la Llei 21/2006, del 14 de desembre, de l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries, modificada per Llei 31/2007, del 20 de desembre, d’acompanyament del projecte de llei de pressupost per a l’exercici 2008, d’actualització dels tipus de gravamen, per la Llei 19/2008, del 3 d’octubre, de modificació de la llei 21/2006, del 14 de desembre, de l’impost’11 de desembre, de modificació de la Llei 5/2014, de 24 d’abril, de l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries, per la Llei 95/2010, del 29 de desembre, de l’impost de societats, per la Llei 17/2011, de l’1 de desembre, de modificació de la llei 95/2010, del 29 de desembre, de l’impost sobre societats, per la Llei 18/2011, de l’1 de desembre, de modificació de la llei 94/2010, del 29 de desembre, de l’impost sobre la renda dels no-residents fiscals, per la Llei 22/2011, del 29 de desembre, del pressupost per a l’exercici del 2012, per la Llei 35/2012, del 13 de desembre, del pressupost per a l’exercici del 2013, per la Llei 3/2014, del 23 de gener, del pressupost per a l’exercici del 2014, per la Llei 7/2015, del 15 de gener, del pressupost per a l’exercici del 2015, i per la Llei 8/2015, del 2 d’abril, de mesures urgents per implantar mecanismes de reestructuració i resolució d’entitats bancàries.
+Disposició final única
+Aquest Decret entra en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Cosa que es fa pública per coneixement general.
+Andorra la Vella, 29 d’abril del 2015
+Antoni Martí Petit
+Cap de Govern
+Text refós de la Llei 21/2006, del 14 de desembre, de l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries
