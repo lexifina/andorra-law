@@ -1,0 +1,5 @@
+# Article 18
+Tramitació del procediment per al reconeixement del dret a la devolució d’ingressos indeguts en els supòsits de les lletres a, b i c de l’article 14
+1.En la tramitació de l’expedient, l’òrgan competent de l’Administració tributària ha de comprovar les circumstàncies que determinen el dret a la devolució, la realitat de l’ingrés i la no-devolució posterior, així com la titularitat del dret i la quantia de la devolució, si escau.
+2.L’òrgan competent per a la tramitació pot sol·licitar els informes que consideri necessaris.
+3.Amb caràcter previ a la resolució, l’Administració tributària ha de notificar a l’obligat tributari la proposta de resolució perquè en un termini de deu dies, a comptar de l’endemà de la notificació, presenti les al·legacions i els documents i justificants que consideri necessaris. Es pot prescindir d’aquest tràmit quan no es tinguin en compte altres fets o al·legacions que els efectuats per l’obligat tributari o quan la quantia proposada per retornar sigui igual que la sol·licitada, exclosos els interessos moratoris.
