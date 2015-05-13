@@ -1,0 +1,6 @@
+# Article 3
+La condició de persona interessada en el procediment
+1.Es consideren persones interessades per iniciar un procediment dels previstos en aquest Reglament els obligats tributaris i els subjectes infractors.
+2. Sense perjudici del que estableix l’article 107 del Codi de l’Administració, del 29 de març de 1989, també es considera persona interessada qualsevol altra persona que pugui resultar afectada per l’acte o l’actuació tributària en els seus interessos legítims, personals i directes i es personi en el procediment, mentre no hagi recaigut resolució definitiva.
+3. Si durant la tramitació del procediment l’òrgan competent adverteix que hi ha altres titulars de drets o interessos legítims que no s’hagin personat en el procediment, se’ls ha de notificar l’existència del recurs perquè hi formulin al·legacions en el termini de deu dies comptats a partir de l’endemà de la notificació.
+4. Si l’òrgan competent considera pertinent examinar i resoldre qüestions no plantejades pels interessats, les ha d’exposar als que s’hagin personat en el procediment i els ha de concedir un termini de deu dies, comptats a partir de l’endemà de la notificació de l’obertura d’aquest termini, perquè formulin al·legacions.

@@ -1,0 +1,25 @@
+## Capítol cinquè. Suspensió dels actes revisats en via administrativa
+# Article 24
+Suspensió de l’acte impugnat
+1. La mera interposició del recurs administratiu no suspèn l’execució de l’acte impugnat.
+No obstant això, a sol·licitud de la persona interessada, se suspèn automàticament l’execució de l’acte impugnat en els supòsits següents:
+a) Quan a la interposició del recurs s’aporti alguna de les garanties que preveu l’article 141, apartat 7, de la Llei 21/2014, del 16 de desembre, de bases de l’ordenament tributari, en els termes que preveu aquest article.
+b) Quan a la interposició del recurs es faci un dipòsit de diners o valors públics.
+c) Quan es tracti de sancions, sense necessitat d’aportar garanties, fins que siguin fermes en via administrativa.
+2. Així mateix, a sol·licitud de la persona interessada, l’òrgan competent pot suspendre l’execució de l’acte impugnat en els supòsits següents:
+a) Sense necessitat d’aportar una garantia, quan s’apreciï que en dictar-lo s’ha pogut incórrer en un error aritmètic, material o de fet.
+b) Amb dispensa total o parcial de garanties, quan l’òrgan competent consideri que l’execució pot causar perjudicis de reparació impossible o difícil. La sol·licitud de suspensió ha d’acreditar aquests perjudicis de forma precisa.
+3. Els efectes de la suspensió es limiten al recurs en via administrativa. Les garanties que es constitueixin poden estendre la seva eficàcia a la via jurisdiccional posterior, si escau. En aquest cas, la garantia manté els seus efectes fins que l’òrgan judicial competent adopti la decisió sobre aquesta garantia.
+4. La garantia ha de cobrir l’import de l’acte impugnat, els interessos moratoris que generi la suspensió i els recàrrecs que puguin escaure en el moment de la sol·licitud de suspensió.
+Quan la garantia consisteixi en un dipòsit de diners o valors públics, els interessos moratoris han de ser els corresponents a dos mesos si cobreix només el recurs en via administrativa. Si estén els seus efectes a la via jurisdiccional, els interessos moratoris han de ser els corresponents a dos anys.
+5. La sol·licitud de suspensió s’ha de presentar davant l’òrgan competent de recaptació, mitjançant un escrit independent.
+6. La sol·licitud de suspensió ha d’anar acompanyada necessàriament del document en què es formalitzi la garantia aportada a què es refereix l’apartat 1, constituïda a disposició de l’òrgan competent. Quan la sol·licitud no s’acompanyi de la garantia, la sol·licitud no té efectes suspensius i es té per no presentada a tots els efectes. En aquest supòsit s’ha d’arxivar la sol·licitud i notificar-la a la persona interessada.
+7. Quan sigui necessària l’esmena de defectes del document en què es formalitzi la garantia d’acord amb el que disposa l’article 2, apartat 2, i hagin estat esmenats, l’òrgan competent n’ha d’acordar la suspensió amb efectes des de la sol·licitud. L’acord de suspensió s’ha de notificar a la persona interessada.
+Quan la persona interessada contesti dins del termini del requeriment, però no es considerin esmenats els defectes observats, es denegarà la suspensió.
+8. Quan se sol·liciti la suspensió en un moment posterior a la interposició del recurs, els efectes suspensius, si concorren els requisits exposats als apartats anteriors, s’han de produir a partir del moment de presentació de la sol·licitud.
+9. Quan en els supòsits d’estimació parcial d’un recurs s’hagi de dictar una nova liquidació, la garantia aportada ha de quedar afecta al pagament de la nova quota o quantitat resultant i dels interessos moratoris calculats d’acord amb l’article 23, apartat 6, de la Llei 21/2014, del 16 de desembre, de bases de l’ordenament tributari.
+10. Si en el moment de sol·licitar-se la suspensió el deute està en període voluntari d’ingrés, amb la notificació de la denegació s’inicia el termini que preveu l’article 51, apartat 2, de la Llei 21/2014, de 16 de desembre, de bases de l’ordenament tributari, perquè s’efectuï aquest ingrés.
+S’han de liquidar els interessos moratoris meritats a comptar de l’endemà del venciment del termini d’ingrés en període voluntari fins a la data de venciment del termini obert amb la notificació de la denegació. Si no s’efectua l’ingrés, els interessos s’han de liquidar fins a la data de venciment del termini esmentat, sense perjudici dels que es puguin meritar amb posterioritat d’acord amb el que disposa l’article 23 de la Llei 21/2014, del 16 de desembre, de bases de l’ordenament tributari.
+Si en el moment de sol·licitar-se la suspensió el deute està en període executiu, la notificació de l’acord de denegació implica que s’hagi d’iniciar el procediment de constrenyiment en els termes que preveu l’article 107, apartat 1, de la Llei 21/2014, del 16 de desembre, de bases de l’ordenament tributari, si no s’ha iniciat abans de la notificació esmentada.
+11. Les resolucions denegatòries de la suspensió són susceptibles de recurs en via jurisdiccional.
+12. Els casos de suspensió regulats en una norma específica s’han de regir pel que s’hi estableix.
