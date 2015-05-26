@@ -1,0 +1,2 @@
+# Article 1
+S’aprova un crèdit extraordinari per un import de 11.540,65 €, destinat a la partida pressupostària 5101-1510000-60000 “Adquisició de terrenys”, per ratificar l’avenç de fons acordat per fer front al pagament de l’impost general indirecte sobre el terreny de cessió obligatòria obtingut de la reparcel·lació de les finques situades dins el Pla Especial UA-Suble-45, així com els honoraris notarials relatius al projecte.
