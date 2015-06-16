@@ -1,0 +1,3 @@
+# Article 3 Temporalitat de l’ocupació dels espais públics.
+3.1. El Comú fixa cada any durant el mes de gener les dates dels períodes d’ocupació temporal possibles, havent escoltat prèviament el parer no vinculant dels comerciants de la zona a través de les associacions de comerciants de la zona.
+3.2. El Comú es reserva expressament la possibilitat, la resta de l’any, d’ocupar tot o part de l’espai públic concernit, per esdeveniments tradicionals, comercials, promocionals, benèfics o esportius, i pot, a aquesta ocasió, posar tot o part de l’espai públic en concurrència pública o adjudicar-lo directament, a títol onerós o gratuït, en funció de la conveniència i de la temàtica de l’esdeveniment que organitza.
