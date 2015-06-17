@@ -1,0 +1,4 @@
+# Article 8. Cessament de l’activitat de l’empresa
+1. Les empreses comuniquen el cessament definitiu de la seva activitat a la Caixa Andorrana de Seguretat Social, mitjançant el model oficial, quan l’activitat ha cessat completament, tots els assalariats i assimilats han estat donats de baixa i han presentat la sol·licitud administrativa de cessació d’activitat i, com a màxim, dins dels sis dies naturals següents al dia en què el cessament de l’activitat o la cancel·lació del negoci han estat inscrits en el registre corresponent del Govern.
+2. La comunicació ha d’anar acompanyada de la informació relativa a les persones treballadores per compte propi vinculades, quan sigui el cas.
+3. La comunicació de cessament en l’activitat no produeix l’extinció de les obligacions i les responsabilitats ja meritades per l’empresa amb el sistema de seguretat social, ni impedeix que se’n meritin de noves si l’empresa continua en activitat.
