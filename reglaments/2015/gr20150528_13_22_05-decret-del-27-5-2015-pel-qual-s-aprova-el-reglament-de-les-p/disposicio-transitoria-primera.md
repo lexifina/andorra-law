@@ -1,0 +1,3 @@
+# Disposició transitòria primera. Element objectiu
+Per al reconeixement de l’element objectiu de la invalidesa derivada d’accident laboral o de malaltia professional, i mentre no s’aprovi el barem tècnic a què fa referència l’article 3 d’aquest Reglament, s’aplica el Bareme indicatif d’invalidité. Accidents du travail et maladies professionnelles del 31 de març del 2003, publicat per l’Union des Caisses Nationales de Sécurité Sociale, i les actualitzacions successives. Els resultats de l’aplicació d’aquest barem es presenten en forma de percentatge.
+La Caixa Andorrana de Seguretat Social posa a disposició de qualsevol persona interessada aquest barem tècnic.
