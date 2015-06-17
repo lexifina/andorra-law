@@ -1,0 +1,6 @@
+# Disposició transitòria primera
+1. La persona que en el moment d’entrar en vigor la Llei 18/2014, del 24 de juliol, fos beneficiària d’una pensió de viduïtat temporal i hagués tingut entre 50 i 55 anys en el moment de la defunció de la persona assegurada, pot sol·licitar una pensió vitalícia si compleix les condicions que estableix l’article 183 de la Llei 17/2008, del 3 d’octubre, de la seguretat social.
+2. El canvi de pensió s’ha de sol·licitar abans del dia 1 de juny del 2016.
+3. El dret a la pensió vitalícia s’atorga amb efectes des de la data del fet causant.
+4. La valoració del dret a obtenir el complement no contributiu previst a l’article 184 de la Llei, s’efectuarà d’acord amb les condicions i als ingressos acreditats de la persona sol·licitant durant els períodes de referència de cada any.
+5. La diferència entre l’import total percebut de la pensió temporal i l’import que hauria estat satisfet si s’hagués percebut una pensió de viduïtat vitalícia des de l’inici del fet causant es regularitza mitjançant la deducció del 50% mensual de la pensió de viduïtat, inclòs el complement no contributiu, fins a retornar l’escreix. En cas que la pensió vitalícia sigui superior a la pensió temporal, la diferència a favor de la persona que rep la pensió serà regularitzada per la Caixa Andorrana de Seguretat Social en el termini màxim de 2 mesos.
