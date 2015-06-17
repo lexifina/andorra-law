@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+La persona assegurada que en el moment de l’entrada en vigor de la Llei 18/2014 percebés un complement no contributiu de la pensió de viduïtat vitalícia o un complement no contributiu de la pensió de jubilació, manté el dit complement mentre reuneixi les condicions per les quals li va ser reconegut i en sol·liciti la renovació d’acord amb l’article 9 d’aquest reglament.

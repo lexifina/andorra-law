@@ -1,0 +1,3 @@
+# Article 5. Determinació dels ingressos
+1. Es consideren “ingressos de la persona interessada” tots els ingressos que la persona interessada hagi percebut i per qualsevol dels conceptes que s’esmenten a l’apartat 2 següent, tant si han estat obtinguts al Principat d’Andorra com a l’estranger.
+2. Computen com a ingressos: les rendes del treball, les rendes de les activitats econòmiques, les rendes del capital immobiliari, les rendes del capital mobiliari i els guanys i pèrdues de capital, tal com queden definides en la Llei 5/2014, del 24 d’abril, de l’impost sobre la renda de les persones físiques.
