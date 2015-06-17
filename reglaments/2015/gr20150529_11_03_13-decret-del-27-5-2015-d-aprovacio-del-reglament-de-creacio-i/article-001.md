@@ -1,0 +1,2 @@
+# Article 1. Naturalesa
+La Comissió de Valoració Mèdica és un òrgan col·legiat adscrit a l’Àrea de Control Sanitari de la Caixa Andorrana de Seguretat Social, que assumeix les competències que determina aquest Reglament en matèria de valoració del grau de minva de la integritat corporal i del grau de deterioració prematur de l’organisme, que revisa les decisions mèdiques preses i du a terme qualsevol altra valoració mèdica encomanada per la direcció.
