@@ -1,0 +1,3 @@
+# Article 6. Prova en contrari del naixement o de l’extinció de l’obligació de cotitzar
+1. Les persones interessades poden provar, per qualsevol dels mitjans admesos en dret, que la situació que implica l’obligació de cotitzar no es va iniciar en la data notificada en sol·licitar l’alta, o que la finalització de la situació que determina l’obligació de cotitzar ha tingut lloc en una data diferent de la notificada a l’efecte d’extingir l’obligació de cotitzar.
+2. L’expedient que es tramiti en relació amb la modificació de la data d’alta o de baixa de la persona assegurada ha de resoldre també a propòsit de la devolució de quotes que resultin indegudament ingressades o del reintegrament de prestacions indegudament pagades, d’acord amb la normativa d’aplicació.

@@ -1,0 +1,4 @@
+# Article 28. Efectes de la falta de pagament de la cotització
+1. S’entén que hi ha falta de pagament de la cotització quan la persona obligada no ha pagat íntegrament la quota de cotització dins el període voluntari.
+2. La falta de declaració i/o de pagament de la quota de cotització en el període voluntari determina el meritament dels recàrrecs, d’acord amb el que preveu l’article següent, sense perjudici de les sancions que siguin procedents.
+3. En els supòsits de falta de cotització de persones assalariades donades d’alta, la quota de cotització deguda s’estima, a l’efecte de reclamació, en funció de les bases declarades pel subjecte responsable en els documents de cotització durant els mesos anteriors o, en el seu defecte, en base al salari mínim mensual oficial. Les persones interessades poden aportar en tot moment la prova de la base de declaració real, a l’efecte de regularització.
