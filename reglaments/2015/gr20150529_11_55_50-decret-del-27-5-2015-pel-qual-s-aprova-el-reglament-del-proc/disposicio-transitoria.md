@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els procediments iniciats abans de l’entrada en vigor d’aquest Reglament es continuen tramitant pel Reglament del procediment administratiu de la seguretat social, del 25 de novembre del 2009, sense perjudici de l’aplicació immediata de les normes procedimentals previstes per la Llei 18/2014, del 24 de juliol, de modificació de la Llei 17/2008, de la seguretat social, en allò que resultin més favorables.

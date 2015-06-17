@@ -1,0 +1,3 @@
+# Article 23. Prova
+1. A petició de la persona inculpada, o d’ofici després de rebre les seves al·legacions, l’instructor pot acordar l’obertura d’un període de prova, per un termini no superior a un mes. Excepcionalment, i de forma motivada, l’instructor pot establir un termini de prova superior a un mes, o prorrogar el que hagi decidit, quan la quantitat o la complexitat de les proves que hagi de practicar ho facin aconsellable.
+2. L’instructor ha de rebutjar les proves proposades per la persona inculpada quan resultin improcedents o innecessàries. El rebuig s’ha de motivar expressament, i ha de constar a la proposta de resolució.

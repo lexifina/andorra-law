@@ -1,0 +1,2 @@
+# Article 6. Òrgan competent per resoldre
+La Direcció General de la Caixa Andorrana de Seguretat Social és l’òrgan competent per resoldre els procediments, tant sancionadors com no sancionadors. Amb l’acord previ del Consell d’Administració, pot delegar la seva signatura en el director adjunt i en els directors de departament. Aquestes delegacions es publiquen al Butlletí Oficial del Principat d’Andorra.

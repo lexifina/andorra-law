@@ -1,0 +1,4 @@
+# Article 10. Inici d’ofici dels expedients
+1. Els expedients s’inicien d’ofici per acord de la Direcció General a proposta de qualsevol de les àrees de la Caixa Andorrana de Seguretat Social, a les quals en correspon la instrucció. Aquesta facultat és delegable; l’acord de delegació s’ha de publicar al Butlletí Oficial del Principat d’Andorra.
+2. Abans de l’acord d’inici de l’expedient, l’àrea competent de la Caixa Andorrana de Seguretat Social pot obrir un període d’informació prèvia per conèixer les circumstàncies concretes del cas, identificar els interessats i donar-los l’oportunitat d’iniciar el procediment.
+3. La decisió d’iniciar d’ofici el procediment s’ha de notificar als interessats, als quals s’ha d’oferir la possibilitat de consultar l’expedient i de presentar les al·legacions i els documents que estimin convenients, d’acord amb la llei, en el termini de 10 dies.

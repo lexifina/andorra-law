@@ -1,0 +1,4 @@
+# Article 30. Resolució presumpta per silenci
+1. Transcorregut un termini de dos mesos a comptar de la data de presentació d’un recurs al Consell d’Administració sense que s’hagi notificat la resolució corresponent, el recurs es considera resolt tàcitament per silenci administratiu, amb els efectes que s’indiquen en els apartats següents. En cas que s’hagi acordat la pròrroga del termini per resoldre el recurs, la resolució presumpta per silenci es produeix el dia en què finalitza la pròrroga.
+2. Amb caràcter general, el silenci té caràcter negatiu i, en conseqüència, el recurs es considera desestimat.
+3. Excepcionalment, quan la resolució recorreguda té per objecte el compliment dels requisits i les condicions establerts per la Llei de la seguretat social i els reglaments que la desenvolupen per tenir dret a les prestacions de la seguretat social, el silenci té caràcter positiu, i el recurs es considera estimat.

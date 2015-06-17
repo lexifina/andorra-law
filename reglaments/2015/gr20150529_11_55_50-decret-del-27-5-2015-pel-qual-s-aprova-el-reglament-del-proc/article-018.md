@@ -1,0 +1,2 @@
+# Article 18. Inici del procediment sancionador
+El procediment sancionador s’inicia sempre d’ofici, per acord de l’òrgan competent, que ho pot fer per iniciativa pròpia, a proposta de l’Àrea de Control Administratiu de la Caixa Andorrana de Seguretat Social, en virtut de les actes practicades en el desenvolupament de les seves funcions de control, o com a conseqüència de la denúncia presentada per una persona interessada o per un representant d’una organització sindical o empresarial.
