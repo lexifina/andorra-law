@@ -1,0 +1,6 @@
+## Capítol quart. Valoració de situacions d’invalidesa específiques
+# Article 10. Pensió d’invalidesa en situació de pluriactivitat
+1. En situació de pluriactivitat, el requisit de cotització mínima de l’article 167.2 de la Llei de la seguretat social es compleix tenint en compte les cotitzacions en ambdós règims, sempre que no se superposin.
+2. La pensió d’invalidesa en situació de pluriactivitat és la resultant d’addicionar la pensió que correspongui pel treball assalariat i la que correspongui per l’activitat per compte propi, segons les respectives regles de determinació.
+3. Les pensions concedides en situació de pluriactivitat en el moment del fet causant de la invalidesa derivada d’accident no laboral o malaltia comuna cotitzen en el règim d’assalariats i en el règim de persones que realitzen una activitat per compte propi, en funció dels punts de jubilació cotitzats en cada categoria respecte als punts totals cotitzats.
+4. Les pensions concedides en situació de pluriactivitat en el moment del fet causant de la invalidesa derivada d’accident de treball o de malaltia professional, cotitzen en el règim d’assalariats i en el règim de persones que realitzen una activitat per compte propi, en funció de la base de càlcul de cada categoria.
