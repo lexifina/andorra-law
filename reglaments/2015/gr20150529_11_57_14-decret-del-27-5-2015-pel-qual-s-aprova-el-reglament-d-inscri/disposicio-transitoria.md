@@ -1,0 +1,2 @@
+# Disposició transitòria
+En el termini màxim d’un any des de la promulgació d’aquest Reglament, la Caixa Andorrana de Seguretat Social ha d’implementar els mecanismes que permetin lliurar una targeta sanitària dels fills comuns a cada un dels progenitors, en els supòsits a què es refereix l’article 28.3 d’aquest Reglament, a fi d’automatitzar el pagament de les prestacions de reembossament en aquells supòsits.

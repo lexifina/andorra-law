@@ -1,0 +1,3 @@
+# Article 25. Alta a instància de la persona assalariada o assimilada
+1. Quan l’empresa a què presten serveis no compleix l’obligació de donar-les d’alta en el termini establert en aquest Reglament, les persones assalariades i assimilades poden sol·licitar l’alta directament a la Caixa Andorrana de Seguretat Social, en qualsevol moment posterior a la constatació d’aquell incompliment.
+2. En rebre la sol·licitud d’alta, la Caixa Andorrana de Seguretat Social demana la informació i la documentació necessàries per acreditar la condició de persona assalariada o assimilada del sol·licitant, i la identificació de l’empresa a què presta serveis.

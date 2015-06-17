@@ -1,0 +1,3 @@
+# Article 9. Actuació d’ofici en cas d’incompliment de les obligacions de l’empresa
+1. Quan la Caixa Andorrana de Seguretat Social té coneixement de l’incompliment de les obligacions d’inscripció, comunicació de noves dades, transmissió d’empreses o cessament de la seva activitat, procedeix, d’ofici, a regularitzar la situació d’acord amb la informació de què disposa, ho notifica a la persona interessada, i obre, quan sigui procedent, un expedient sancionador contra els responsables de la irregularitat.
+2. Els actes d’enquadrament s’entenen efectius des de la data en què s’acreditin produïts els fets que els motiven.

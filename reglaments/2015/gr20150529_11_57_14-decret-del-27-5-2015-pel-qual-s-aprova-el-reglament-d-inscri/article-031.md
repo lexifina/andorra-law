@@ -1,0 +1,5 @@
+# Article 31. Alta en el règim especial de l’article 223 ter de la Llei
+1. Les persones que reuneixen els requisits previstos a l’article 223 ter de la Llei de la seguretat social poden sol·licitar voluntàriament l’alta en el règim especial de persones assegurades voluntàries a la branca general i a la branca de jubilació.
+2. La sol·licitud d’alta ha de contenir la informació a què es refereix l’article 21.2. S’hi ha d’indicar, a més a més, una domiciliació bancària a la qual la Caixa Andorrana de Seguretat Social pugui girar la quota de cotització corresponent a aquest règim.
+3. La sol·licitud d’afiliació s’ha d’acompanyar d’un escrit signat per la persona assegurada en què declari que no realitza cap activitat laboral o assimilada, ni realitza cap activitat econòmica per compte propi.
+4. Les persones que estiguin cotitzant en aquest règim especial i que demanin la baixa no poden tornar a demanar l’alta en el mateix règim fins que no hagin transcorregut almenys vint-i-quatre mesos des de la data de la baixa.
