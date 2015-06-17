@@ -1,0 +1,2 @@
+# Disposició addicional quarta. Cotització de les persones que compleixen la pena de treballs en benefici de la comunitat
+Una disposició específica regularà el règim de les persones que realitzen treballs en benefici de la comunitat com a sanció penal. Mentre no es dicta aquesta disposició, el Govern cotitza per aquestes persones, únicament a la branca general, però al tipus del 10%. La base de cotització és el salari mínim oficial. Aquesta cotització dóna dret a prestacions de reemborsament.

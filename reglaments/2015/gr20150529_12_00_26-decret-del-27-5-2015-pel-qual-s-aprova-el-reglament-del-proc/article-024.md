@@ -1,0 +1,5 @@
+# Article 24. Persones internades en establiments penitenciaris que realitzen un treball assalariat
+La cotització de les persones internades en establiments penitenciaris que realitzen un treball assalariat es regeix pel règim general de cotització de les persones assalariades, amb les particularitats següents:
+a) Si la prestació de serveis assalariats té lloc dins de l’establiment penitenciari, el Govern ha de declarar i pagar la part patronal de la cotització a la Caixa Andorrana de Seguretat Social, inclosa la branca de jubilació, i ha de retenir i ingressar la part assalariada de la cotització. La base de cotització correspon al salari efectivament percebut.
+b) Si la prestació de serveis assalariats té lloc fora de l’establiment penitenciari, l’obligat a declarar i pagar la cotització és l’empresari, que reté i ingressa la part assalariada de la cotització. La base de cotització correspon al salari efectivament percebut.
+c) En qualsevol dels dos supòsits, si la base de cotització és inferior al salari mínim oficial mensual, s’aplica el que estableix l’article 19 d’aquest Reglament. La declaració i el pagament del complement corresponen al Govern.

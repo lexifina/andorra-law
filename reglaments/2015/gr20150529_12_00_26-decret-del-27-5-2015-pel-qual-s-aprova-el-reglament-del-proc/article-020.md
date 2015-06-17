@@ -1,0 +1,10 @@
+# Article 20. Cotització dels esportistes remunerats
+1. A l’efecte de la seguretat social, es consideren “esportistes remunerats” els practicants d’un esport, els entrenadors esportius i els auxiliars dels entrenadors que reben un salari o altra remuneració d’una entitat esportiva, tal com queden definides a la Llei de l’esport.
+No es consideren “esportistes”, i estan subjectes al règim general de la seguretat social, els directius i administradors de les entitats esportives, ni el seu personal administratiu, mèdic, sanitari i auxiliar.
+2. La base de cotització dels esportistes remunerats està constituïda per la remuneració global que percebin de l’entitat esportiva, amb caràcter únic o periòdic, incloses les fitxes, les primes, les gratificacions, les prestacions en espècie tals com alimentació, allotjament, posada a disposició d’un vehicle per a ús propi, i qualsevol altra remuneració.
+3. A l’efecte de la seguretat social, es consideren “remuneració”, i estan subjectes a cotització, les beques i els ajuts assimilables a un salari que tenen com a objectiu compensar l’absència d’ingressos que comporta la dedicació plena a la pràctica de l’esport. S’entén que ho són les que es perceben en fraccions mensuals durant més de tres mesos consecutius.
+4. No es computen en la base de cotització les quantitats següents:
+a Els premis en metàl·lic o en espècies que l’organitzador d’una competició esportiva lliuri als esportistes per raó del resultat obtingut en tornejos i altres proves, o de la seva participació en aquests tornejos i altres proves,.
+b Les beques i els ajuts que el Govern i el Comitè Olímpic Andorrà lliuren als esportistes en el marc dels programes d’ajut a l’esport, a excepció de les previstes a l’apartat 3.
+c El material esportiu i l’equipament que es faciliti gratuïtament als esportistes i que estigui destinat a la pràctica de l’esport.
+5. L’entitat esportiva que remunera l’esportista està subjecta a les obligacions de declarar, cotitzar i retenir la part assalariada de la quota de cotització a la seguretat social dels esportistes remunerats en les condicions del règim general de les persones assalariades.

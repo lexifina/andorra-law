@@ -1,0 +1,7 @@
+# Article 15.Ajornament i fraccionament de pagaments
+1. La Caixa Andorrana de Seguretat Social pot concedir ajornaments o fraccionaments per al pagament de cotitzacions i altres deutes amb la seguretat social, si els subjectes responsables del pagament li ho sol·liciten.
+2. La sol·licitud ha de contenir les dades precises per identificar la persona deutora, el seu domicili a l’efecte de notificacions, els motius que originen la sol·licitud i una proposta concreta de fraccionament o ajornament.
+3. L’ajornament o fraccionament es fa per la totalitat del deute existent en el moment en què es formalitza, inclosos els recàrrecs, els interessos, les costes i qualsevol altra despesa exigible.
+4. El Consell d’Administració de la Caixa Andorrana de Seguretat Social pot establir, amb caràcter general, quadres d’amortització del deute en funció del seu import, i els criteris d’aplicació de les sumes abonades a la rebaixa o liquidació del deute. En tot cas, les sumes rebudes s’apliquen amb prioritat al deute per cotitzacions dels treballadors assalariats.
+5. Si la sol·licitud d’ajornament o fraccionament és acceptada, se suspèn la meritació de recàrrecs des de la data en què va ser presentada. A partir d’aquesta data, el deute merita interessos moratoris.
+6. L’incompliment de qualsevol de les condicions o dels pagaments de l’ajornament o fraccionament concedits té els efectes previstos per la Llei de bases de l’ordenament tributari.

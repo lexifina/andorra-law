@@ -1,0 +1,3 @@
+# Article 22. Manca de pagament de les cotitzacions
+1. La manca de pagament de les cotitzacions de les persones assalariades no comporta la pèrdua dels drets de les prestacions de la branca general, sempre que l’empresari hagi presentat el document de cotització o la persona assalariada acrediti la condició d’assalariat, el seu salari i la identitat de l’empresari.
+2. En cas que, com a conseqüència d’una sol·licitud de prestacions, la Caixa Andorrana de Seguretat Social constati la manca de pagament de cotitzacions, procedeix immediatament a reclamar a l’empresa el pagament les cotitzacions, més els recàrrecs corresponents, sense perjudici de les sancions que siguin procedents.

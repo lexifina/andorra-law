@@ -1,0 +1,4 @@
+# Article 5. Extinció de l’obligació de cotitzar
+1. L’obligació de cotitzar s’extingeix amb el cessament de la relació laboral o assimilada, de l’activitat econòmica per compte propi, o de la situació que determina el naixement i la subsistència de l’obligació de cotitzar, sempre que es comuniqui la baixa en el temps i la forma establerts.
+2. En els casos en què no se sol·liciti la baixa, en què la sol·licitud es formuli fora de termini o en un model o mitjà diferent dels establerts, o quan la baixa s’hagi tramitat d’ofici o a instància de la persona assalariada, l’obligació de cotitzar no s’extingeix fins que la Caixa Andorrana de Seguretat Social resolgui l’expedient corresponent.
+3. La sol·licitud i el reconeixement de la baixa no extingeixen l’obligació de cotitzar si continua vigent la situació que determina l’existència d’aquesta obligació.
