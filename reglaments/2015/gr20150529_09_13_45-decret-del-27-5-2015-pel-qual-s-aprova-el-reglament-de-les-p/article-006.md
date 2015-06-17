@@ -1,0 +1,4 @@
+# Article 6. Prolongació
+1. Arribada la durada màxima de 12 mesos de la situació d’incapacitat temporal, la prestació per incapacitat laboral només es pot prolongar per decisió expressa de la Caixa Andorrana de Seguretat Social, que prèviament efectua o fa efectuar els controls mèdics que consideri necessaris per adoptar la decisió pertinent, tenint en compte les indicacions del metge o odontòleg tractant.
+2. Les prolongacions s’atorguen per períodes màxims de 6 mesos, renovables fins a un màxim de 3 anys a comptar de la data d’expedició del certificat mèdic inicial.
+La Caixa Andorrana de Seguretat Social acorda les prolongacions només en el cas que prevegi que l’assegurat es podrà reincorporar a la seva activitat i mentre no acordi l’alta de la persona assegurada abans d’expirar el dit termini, amb reconeixement d’una d’invalidesa, si escau.
