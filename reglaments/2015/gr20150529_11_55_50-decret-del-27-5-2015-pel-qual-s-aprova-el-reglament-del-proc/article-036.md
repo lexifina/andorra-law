@@ -1,0 +1,4 @@
+# Article 36. Difusió de les respostes
+La Caixa Andorrana de Seguretat Social publica a la seva pàgina web les respostes a les consultes que li han estat adreçades, després de suprimir qualsevol referència que permeti la identificació de les persones que les han formulat. També pot difondre per altres mitjans les respostes a les consultes que consideri de més gran transcendència i repercussió.
+Article 37. Modificacions de criteri
+La Caixa Andorrana de Seguretat Social pot modificar, de forma motivada, el criteri contingut en una resposta anterior. En aquest cas, notifica expressament el canvi de criteri a la persona o a les persones a les quals hagi notificat el criteri anterior, i ho fa saber al públic en general mitjançant anuncis a la seva pàgina web; en els casos que consideri de més gran transcendència i repercussió, també ho pot difondre per altres mitjans.

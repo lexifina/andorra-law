@@ -1,0 +1,5 @@
+# Article 24. Proposta de resolució
+1. En vista de les al·legacions, quan se n’hagin presentat, i de les proves practicades, quan sigui el cas, l’instructor formula una proposta de resolució, en què fixa de forma definitiva els fets, la seva qualificació jurídica, la persona o persones que en resulten responsables, i proposa la imposició de la sanció que correspongui, o bé el sobreseïment i arxiu de l’expedient.
+2. La proposta de resolució ha de contenir també, quan escaigui, la proposta de liquidació de les quotes per cotitzacions, recàrrecs i altres deutes que resultin dels fets constitutius d’infracció.
+3. L’instructor notifica la proposta de resolució a la persona inculpada, li concedeix un nou termini de deu dies per examinar l’expedient i formular al·legacions, i incorpora a l’expedient les que es presentin dins d’aquest termini. Pot ometre aquest tràmit quan la proposta de resolució no modifiqui el plec de càrrecs en relació amb els fets que es consideren provats, la seva qualificació jurídica, ni la sanció proposada.
+4. L’instructor eleva la proposta de resolució, juntament amb l’expedient, a l’òrgan competent per resoldre.

@@ -1,0 +1,2 @@
+# Article 19. Actuacions prèvies
+Abans d’acordar la incoació d’un expedient sancionador, l’òrgan competent pot encomanar a l’àrea a què correspongui per raó de la matèria l’obertura d’un període d’informació prèvia per conèixer les circumstàncies concretes dels fets i per identificar els presumptes infractors i els responsables. Com a conseqüència de la informació que obtingui, l’òrgan competent decideix l’obertura de l’expedient o l’arxiu de les actuacions.

@@ -1,0 +1,2 @@
+# Article 15. Resolució presumpta per silenci
+Transcorregut un termini de dos mesos des de la data de presentació d’una sol·licitud sense que s’hagi notificat la resolució corresponent, la sol·licitud es considera denegada tàcitament per silenci administratiu, i queda obert el termini per interposar-hi recurs. En cas que s’hagi notificat a la persona interessada la pròrroga del termini per resoldre, la resolució presumpta per silenci es produeix el dia en què finalitza la pròrroga.

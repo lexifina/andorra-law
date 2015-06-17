@@ -1,0 +1,3 @@
+# Disposició addicional. Facultatius independents especialistes en valoració
+El Ministeri responsable de la Salut designa els facultatius experts en valoració de patologies, discapacitats i dany corporal, sense vinculació amb les parts a què es refereix l’article 257 de la Llei de la seguretat social, estableix el preu dels informes de valoració, que ha de ser el mateix per a tots els facultatius experts, i inscriu els facultatius en una llista que publica al Butlletí Oficial del Principat d’Andorra i que es renova periòdicament.
+La designació del facultatiu, en cada cas, la fan els serveis del Ministeri responsable de la salut, a petició de l’instructor, per ordre de torn rotatori entre els facultatius inscrits a les llistes.

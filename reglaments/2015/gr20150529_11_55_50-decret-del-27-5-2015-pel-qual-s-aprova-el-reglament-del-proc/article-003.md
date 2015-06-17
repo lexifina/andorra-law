@@ -1,0 +1,2 @@
+# Article 3. Aportació de documents
+Els documents que es presenten a la Caixa Andorrana de Seguretat Social han de ser originals o còpies autenticades per una autoritat o un funcionari que tingui la facultat de fer-ho. Excepte en els supòsits en què es prevegi expressament una altra cosa, la Caixa Andorrana de Seguretat Social fa una còpia del document, en què deixa constància que ha tingut a la vista l’original o la còpia autenticada, incorpora la còpia a l’expedient, i retorna l’original a la persona interessada.
