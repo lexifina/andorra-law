@@ -1,0 +1,7 @@
+# Article 48
+Després de l’obertura d’un procediment sancionador pel Consell i de la recepció de la notificació del plec de càrrecs corresponent, el president nomena un instructor triat d’entre els membres de l’òrgan col·legial i comunica aquesta designació, per qualsevol mitjà que permeti atestar la data de recepció, fins i tot per via electrònica, al titular de la llicència que ha comès la presumpta infracció.
+Tots els actes del procediment són degudament notificats a l’operador o subjecte infractor.
+L’instructor és l’encarregat de dirigir la instrucció de l’expedient sancionador.
+L’operador encausat o subjecte infractor pot ser escoltat per l’instructor durant la fase d’instrucció. La seva audiència dóna lloc a l’establiment d’una acta signada. En cas de negativa a signar, l’instructor en fa menció. L’instructor pot escoltar qualsevol altra persona la declaració de la qual estimi útil. Les persones escoltades poden ser assistides per un assessor de la seva elecció.
+L’operador encausat o subjecte infractor té un termini de dos mesos a partir de la recepció del plec de càrrecs per transmetre les seves observacions per escrit a l’instructor, per qualsevol mitjà que acrediti la data de recepció, de forma fefaent.
+Aquest disposa del dret a presentar observacions orals o escrites al Consell, assistit si així ho desitja d’un assessor de la seva elecció. Des de la notificació dels càrrecs, disposa d’accés a la totalitat de l’expedient, sense perjudici de la protecció de qualsevol element, emparat pel secret empresarial degudament justificat.

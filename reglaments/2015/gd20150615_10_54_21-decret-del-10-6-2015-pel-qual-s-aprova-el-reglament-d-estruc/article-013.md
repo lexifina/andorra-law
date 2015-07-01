@@ -1,0 +1,3 @@
+# Article 13
+El Consell decideix sobre les conseqüències de la violació per part d’un dels seus membres de la prohibició de deliberar en un cas en què ell mateix, un membre del seu entorn immediat o, si escau, una persona jurídica en el si de la qual, durant els dos anys anteriors a la deliberació, ha exercit funcions o ha tingut un mandat, un interès, o ha representat una part interessada en el període establert a l’article 82.2 de la Llei, amb el benentès que el membre en qüestió no pren part en la votació.
+Les conseqüències d’aquest vot poden ser, sense perjudici de possibles mesures disciplinàries, l’anul·lació del vot i/o la pèrdua de les funcions de membre designat al si del Consell.
