@@ -1,0 +1,3 @@
+# Article 6
+El Consell es reuneix convocat pel president, que el pot reunir ordinàriament tantes vegades com cregui convenient en interès de l’organisme. La convocatòria pot fer-se per qualsevol mitjà, amb una antelació de quinze dies, com a mínim, a la data de celebració. No obstant això, de forma extraordinària, el president pot reduir el termini per raons d’urgència, motivant la convocatòria a l’obertura de la sessió.
+El president estableix l’ordre del dia de la sessió i l’adjunta a la convocatòria. Els projectes de decisió presentats poden anar acompanyats de documents explicatius que s’han de trametre als membres en els terminis previstos en el paràgraf anterior.

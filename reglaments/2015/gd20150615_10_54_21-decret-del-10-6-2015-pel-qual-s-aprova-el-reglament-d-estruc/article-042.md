@@ -1,0 +1,4 @@
+# Article 42
+En el marc de la col·laboració que la llei preveu, els ministeris competents han d’oferir al CRAJ l’assistència del servei de policia. El director general pot habilitar agents, amb assignació prèvia dels organismes i ministeris corresponents i competents, a l’efecte de portar a terme les enquestes administratives necessàries per a l’aplicació del control i la regulació establerts per la llei en el marc de les activitats de joc d’atzar.
+Les persones que resulten així habilitades han de formalitzar la designació i l’acceptació de la tasca encomanada davant del director general.
+Mitjançant informes, posen en coneixement les seves investigacions al director general, el qual al seu torn les posa en coneixement del president perquè el Consell pugui determinar quines mesures s’han d’adoptar.
