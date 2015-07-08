@@ -1,0 +1,10 @@
+# Article 20.Sol·licitud d’acreditació de les entitats de certificació
+1. L’entitat que estigui interessada a ser acreditada com a entitat de certificació ha d’omplir la sol·licitud oficial “Sol·licitud d’acreditació de les entitats de certificació de prestadors de serveis de confiança electrònica qualificats” amb número de referència A2-T002, que es podrà trobar a la pàgina web que contingui els tràmits del Govern i a la pàgina web de la Comissió Nacional d’Acreditació, i lliurar-la al Servei de Tràmits del Govern.
+2. A la sol·licitud esmentada s’hi ha d’adjuntar:
+a) Els estatuts de l’entitat, el reglament intern i qualsevol altre text que en regeixi el funcionament.
+b) Els noms, els cognoms i els càrrecs dels directius de l’entitat i dels membres del consell d’administració o dels òrgans directius amb capacitat legal de representació de l’entitat, així com una còpia dels poders que els atorguen aquesta capacitat.
+c) Els noms, els cognoms i la qualificació del personal de l’entitat que participa en el procés d’avaluació, així com l’extracte de punts de vellesa de la Caixa Andorrana de Seguretat Social d’aquest personal del període que desenvolupin la seva activitat laboral a l’entitat.
+d) La descripció de les activitats de l’entitat, de l’estructura i dels mitjans tècnics.
+e) La descripció dels procediments i dels mitjans materials que emprarà l’organisme per avaluar els serveis de confiança electrònica qualificats.
+f) Una declaració jurada de les persones detallades en la lletra b) d’aquest article, conforme l’entitat es troba al corrent de les seves obligacions tributàries i no es troba en cap dels supòsits d’incompatibilitat de la Llei de la contractació pública vigent.
+3. El Govern, i si escau la Comissió Nacional d’Acreditació, poden sol·licitar la informació complementària que necessitin, i efectuar comprovacions als locals de l’entitat sol·licitant, amb l’autorització prèvia escrita d’aquesta entitat. En cas que es negui a aquestes actuacions de comprovació, l’entitat sol·licitant perd el dret a l’acreditació.

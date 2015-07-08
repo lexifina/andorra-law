@@ -1,0 +1,2 @@
+# Article 40. Jerarquia de nivells inferiors
+La gestió i l’atorgament dels nombres d’identificador d’objecte posteriors als principals assignats per l’Autoritat Nacional de Registre d’OID queden sota la responsabilitat del titular de l’identificador d’objecte assignat, i s’han de regular per les normes genèriques aplicables pels organismes ITU-T i ISO/IEC, amb exclusió de qualsevol tipus de responsabilitat del Govern.

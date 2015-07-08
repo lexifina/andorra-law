@@ -1,0 +1,2 @@
+# Article 19. Independència de les entitats de certificació
+Les entitats de certificació de serveis de confiança electrònica qualificats han de garantir la seva plena independència i imparcialitat amb aquests prestadors de serveis de confiança electrònica, i amb els fabricants o els importadors de productes relacionats amb els serveis de confiança electrònica qualificats que sol·licitin la intervenció en el procés de certificació.
