@@ -1,0 +1,2 @@
+# Article 25. Sistemes de signatura electrònica per a la presentació d’escrits, sol·licituds i comunicacions
+L’Administració general només admet la presentació d’escrits, sol·licituds i comunicacions al seu Registre Electrònic que incorporin, almenys, una validació que resulti adequada i suficient per garantir la identitat, l’autenticitat i la integritat dels documents electrònics, en els termes que estableix el títol III d’aquest Reglament.

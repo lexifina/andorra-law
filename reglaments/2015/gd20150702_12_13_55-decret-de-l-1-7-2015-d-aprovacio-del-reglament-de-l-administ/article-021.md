@@ -1,0 +1,3 @@
+# Article 21. Normes de responsabilitat
+1. L’Administració general no és responsable, excepte indicació en contrari, del contingut, la integritat, la veracitat o l’actualització de cap dels vincles o enllaços que puguin trobar-se inclosos en una o diverses de les seves seus electròniques o altres pàgines web de la seva propietat; que corresponguin a un òrganisme o Administració pública diferent. Tampoc és responsable del seu accés per part dels usuaris, ni del resultat obtingut com a conseqüència d’aquest accés, ni dels danys i perjudicis que se’n puguin derivar.
+2. En aquest cas, la seu estableix els mitjans necessaris perquè l’usuari conegui si el vincle o hiperenllaç al qual accedeix correspon una seu electrònica o pàgina web de l’Administració general o a un tercer.
