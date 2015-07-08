@@ -1,0 +1,2 @@
+# Article 1r.
+S’aprova un suplement de crèdit per un import de 234.907,22€ a la partida pressupostària 80301/612000 (Centre Esportiu dels Serradells/Millora d’edificis) per fer front a l’adjudicació, mitjançant contractació directa, de treballs no previstos, associats a la realització dels treballs de reforç estructural i adequació arquitectònica al Centre Esportiu dels Serradells, fases 3 i 4, recinte i coberta de les piscines, a l’empresa LOCUB, SA.
