@@ -1,0 +1,8 @@
+# Article 13. Exigència i acreditació de la representació
+1. Els usuaris poden actuar per mitjà de representants en els procediments i tràmits administratius que es facin davant l’Administració general per mitjans electrònics, d’acord amb el que preveuen la legislació general i aquest Reglament. En aquests supòsits, la validesa de les actuacions realitzades resta subjecta a l’acreditació de la representació.
+2. El procediment d’acreditació de la representació quan es facin actuacions per mitjans electrònics es pot dur a terme a través de qualsevol dels mecanismes alternatius següents:
+a) Mitjançant la presentació d’apoderaments i altres instruments d’acreditació electrònica de la representació en suport electrònic.
+b) Mitjançant els certificats qualificats de signatura electrònica que incloguin la relació de representació i que siguin admesos de conformitat amb el que s’estableix en aquest Reglament.
+c) Mitjançant la declaració d’autorització per part d’un representant i la posterior comprovació de la representació als registres de l’Administració general o d’altres administracions o entitats amb què hagi signat un conveni de col·laboració.
+d) Mitjançant un registre electrònic de representació en el qual l’usuari habilita un tercer, amb la seva signatura electrònica, per realitzar actuacions concretes determinades per ell mateix, amb l’acceptació prèvia del tercer.
+e) Qualsevol altre sistema d’acreditació de la representació que habiliti l’Administració general en el marc de la legislació administrativa i d’aquest Reglament. L’Administració general pot, en qualsevol moment, demanar al representant l’acreditació de la representació.

@@ -1,0 +1,6 @@
+## Títol II. Ús dels mitjans electrònics pels òrgans col·legiats
+# Article 6. Normes generals
+1. Els òrgans col·legiats de l’Administració general poden fer ús de mitjans electrònics en les seves actuacions, en especial les relatives al seu funcionament intern per a la presa d’acords, sempre que es garanteixi l’autenticitat, integritat, conservació, disponibilitat i confidencialitat d’aquestes actuacions.
+2. Als efectes de l’apartat anterior, és imprescindible per a l’ús de mitjans electrònics que els presidents i els secretaris dels òrgans col·legiats, i si escau, la resta dels membres dels òrgans col·legiats, disposin de signatura electrònica qualificada, d’acord amb el que determina el títol III d’aquest Reglament.
+3. Els diferents reglaments interns de funcionament de cada òrgan col·legiat poden establir procediments telemàtics obligatoris per als seus membres. La tramesa de les comunicacions s’ha de realitzar a través d’un servei de lliurament electrònic qualificat.
+4. En tot cas, les disposicions i els acords que adoptin els òrgans col·legiats respecte al seu règim de funcionament no alteren el règim jurídic aplicable a les seves actuacions, tret de les especificacions estrictament necessàries per a la tramitació telemàtica.

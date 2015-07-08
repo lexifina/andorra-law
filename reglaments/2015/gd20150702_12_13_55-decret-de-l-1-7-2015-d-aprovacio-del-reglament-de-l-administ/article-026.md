@@ -1,0 +1,4 @@
+# Article 26. Presentació de documentació annexa i complementària
+1. Per iniciativa dels usuaris o per requeriment de l’Administració general, es poden presentar documents que acompanyin les sol·licituds, els escrits i els documents presentats, així com documentació complementària, sempre que compleixin els estàndards de format i els requisits de seguretat que es determinin a les Normes tècniques d’interoperabilitat i de seguretat, així com altres estàndards de format aprovats per l’Administració general.
+2. Quan aquesta documentació no es presenta en el mateix acte que la sol·licitud, escrit o document, l’usuari ha d’indicar el número de registre de la sol·licitud, escrit o document que acompanyi o complementi.
+3. El que disposa l’apartat 1 d’aquest article s’entén sense perjudici del dret de l’usuari a presentar la documentació annexa i complementària al Registre General, o per qualsevol altre mitjà admès per la normativa vigent.
