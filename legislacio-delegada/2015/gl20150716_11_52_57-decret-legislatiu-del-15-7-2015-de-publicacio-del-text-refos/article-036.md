@@ -1,0 +1,2 @@
+# Article 36. Termini per interposar la demanda
+El termini per interposar la demanda davant la Secció Administrativa del Tribunal de Batlles és d’un mes a comptar de la data de la notificació de l’acte, quan sigui impugnable directament per la via jurisdiccional, o de la data de la notificació de la resolució del recurs administratiu previ. Si no hi ha notificació, el termini és de sis mesos a comptar de la data en què la sol·licitud o el recurs s’hagin de considerar desestimats per silenci administratiu, d’acord amb les disposicions del Codi de l’Administració.

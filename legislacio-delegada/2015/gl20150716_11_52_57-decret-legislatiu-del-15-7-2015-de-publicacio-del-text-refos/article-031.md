@@ -1,0 +1,2 @@
+# Article 31. Gratuïtat
+El procediment davant la jurisdicció administrativa i fiscal és gratuït. Només es pot demanar a les parts l’avançament o reemborsament de les despeses efectuades en llur interès particular. L’import d’aquestes despeses serà calculat per aplicació de les tarifes establertes o serà taxat pel ponent de la Sala Administrativa del Tribunal Superior de Justícia d’Andorra o pel ponent de la Secció Administrativa del Tribunal de Batlles.
