@@ -1,0 +1,10 @@
+preamble.md
+article-unic.md
+disposicio-transitoria-primera.md
+disposicio-transitoria-segona.md
+disposicio-final.md
+disposicio-derogatoria.md
+disposicio-transitoria.md
+disposicio-final-2.md
+disposicio-derogatoria-2.md
+signatures.md
