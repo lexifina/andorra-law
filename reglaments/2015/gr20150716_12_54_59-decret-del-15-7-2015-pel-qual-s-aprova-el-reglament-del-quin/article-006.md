@@ -1,0 +1,4 @@
+# Article 6. Sol·licitud d’autorització
+1. Les persones físiques o jurídiques interessades a obtenir la llicència de la classe F per poder realitzar algun dels jocs d’atzar previstos en aquest Reglament, han d’adreçar la sol·licitud al CRAJ mitjançant l’imprès oficial que hi figura com a annex, amb una antelació mínima d’un mes abans de la data en la qual es preveu que tingui lloc el joc d’atzar per al qual es demana la llicència.
+2. S’ha de sol·licitar una autorització per cadascuna de les modalitats de joc que permet explotar la llicència de classe F.
+3. En tots els supòsits, cal aportar una descripció de les accions de caràcter cultural, esportiu, benèfic o recreatiu, segons correspongui en cada cas, a portar a terme mitjançant els fons que previsiblement s’obtinguin del joc d’atzar sol·licitat.
