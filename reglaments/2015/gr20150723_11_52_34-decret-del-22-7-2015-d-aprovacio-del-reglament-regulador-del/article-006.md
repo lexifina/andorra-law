@@ -1,0 +1,3 @@
+# Article 6. Actuacions prèvies
+1. Abans d’acordar la incoació del procediment, l’òrgan competent pot obrir un període d’informació prèvia per tal de determinar, amb caràcter preliminar, si es donen les circumstàncies que ho justifiquen. Les actuacions s’han d’orientar a determinar els fets susceptibles de motivar la iniciació del procediment, la identificació de la persona o les persones que en podrien ser responsables, i les altres circumstàncies rellevants.
+2. Les actuacions prèvies són realitzades pels òrgans que tinguin atribuïdes funcions d’investigació o inspecció en la matèria i, en el seu defecte, per la persona o l’òrgan que determini l’òrgan competent per a la iniciació del procediment.

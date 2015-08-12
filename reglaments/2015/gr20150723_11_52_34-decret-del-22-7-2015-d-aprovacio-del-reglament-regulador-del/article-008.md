@@ -1,0 +1,5 @@
+## Secció segona. Instrucció
+# Article 8. Actuacions de l’instructor
+1. Quan els fets estiguin recollits amb suficient precisió en una acta d’inspecció, una actuació prèvia, o una denúncia d’un funcionari o agent de l’Administració, l’instructor pot redactar immediatament el plec de càrrecs, amb el contingut previst a l’article 9. En aquest cas, notifica simultàniament la providència d’incoació i el plec de càrrecs a la persona o les persones que apareixen com a presumptament responsables.
+2. Altrament, l’instructor notifica la providència d’incoació a la persona o les persones que apareixen com a presumptament responsables, i ordena la pràctica de totes les actuacions que consideri adequades per esclarir els fets i per determinar les responsabilitats susceptibles de sanció. Després formula un plec de càrrecs, amb el contingut previst a l’article 9, o bé una proposta de sobreseïment i arxiu de l’expedient.
+3. A partir de la notificació de la providència d’incoació la persona o les persones expedientades poden examinar l’expedient.

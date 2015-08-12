@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els procediments sancionadors que s’hagin iniciat abans de l’entrada en vigor de la Llei 45/2014, del 18 de desembre, de modificació del Codi de l’Administració es continuen tramitant i resolent d’acord amb el Reglament regulador del procediment sancionador, del 21 d’octubre de 1998, sense perjudici de l’aplicació immediata dels drets de la persona expedientada que estableix l’article 123 ter del Codi de l’Administració.
