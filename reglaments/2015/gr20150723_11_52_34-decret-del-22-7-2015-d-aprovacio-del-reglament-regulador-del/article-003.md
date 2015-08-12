@@ -1,0 +1,4 @@
+# Article 3. Mesures cautelars
+1. En qualsevol moment del procediment, l’òrgan competent per resoldre, per iniciativa pròpia o a proposta de l’òrgan que ha dictat la providència d’incoació, si és un altre, o de l’instructor, amb audiència prèvia de les persones interessades per un termini comú de cinc dies i mitjançant un acord motivat, pot decidir les mesures cautelars que resultin adequades per garantir l’eficàcia de la resolució que pugui recaure.
+2. L’audiència prèvia a què es refereix l’apartat anterior pot ser substituïda per unes al·legacions posteriors a l’adopció de les mesures, per idèntic termini, en els casos en què les mesures podrien perdre la seva virtualitat o esdevenir ineficaces si es posposés la seva adopció fins després del tràmit d’audiència prèvia.
+3. Les mesures cautelars han de ser proporcionades a la finalitat perseguida i s’han d’aixecar tan aviat com perdin la seva finalitat.
