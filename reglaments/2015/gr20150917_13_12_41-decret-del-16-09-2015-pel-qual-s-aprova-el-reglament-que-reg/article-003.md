@@ -1,0 +1,6 @@
+# Article 3. Procediment per a la designació dels metges
+1. Els metges que desitgin dur a terme l’activitat de valoració de patologies, discapacitats i dany corporal com a metges experts independents en l’àmbit de la seguretat social han de comunicar-ho per escrit al ministeri responsable de la salut.
+A la comunicació s’ha d’aportar la documentació que acrediti que es compleix alguna de les condicions especificades a l’article 2 d’aquest reglament.
+2. El ministeri responsable de la salut publica al Butlletí Oficial del Principat d’Andorra el nom dels metges que poden ser designats com a metges independents experts en valoració de patologies, discapacitats i dany corporal en l’àmbit de la seguretat social.
+3. En el moment en què es sol·liciti l’informe del facultatiu independent, la Caixa Andorrana de Seguretat Social ho comunica al ministeri responsable de la salut, que designa el metge expert competent en l’afecció a considerar, per ordre de torn rotatori entre aquells que estiguin en disposició en el moment de la designació.
+4. L’ordre dels metges en la llista ve determinat per la data d’entrada de la comunicació amb la documentació escaient mencionada a l’article 3 d’aquest Reglament.
