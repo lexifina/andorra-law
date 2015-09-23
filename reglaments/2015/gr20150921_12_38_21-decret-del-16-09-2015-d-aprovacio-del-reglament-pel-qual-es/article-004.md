@@ -1,0 +1,4 @@
+# Article 4. Òrgan rector del procediment participatiu
+El Ministeri de Salut, Afers Socials i Ocupació és l’òrgan encarregat de liderar el procediment participatiu, valorar els suggeriments i les consideracions que s’hi efectuïn, així com decidir-ne la inclusió al projecte del Pla nacional de salut 2020.
+Per a la realització dels treballs que es deriven del procediment participatiu es crea la Comissió de Seguiment i de Valoració, que té per missió analitzar les consideracions i els suggeriments que s’efectuïn i proposar-ne la inclusió o no al Pla. En qualsevol cas, les decisions han de ser motivades.
+La decisió final de la proposta de redacció del PNS2020 correspon al MSASO, que el sotmet a coneixement i consideració, si escau, per a l’aprovació del Govern i la subsegüent tramesa al Consell General.
