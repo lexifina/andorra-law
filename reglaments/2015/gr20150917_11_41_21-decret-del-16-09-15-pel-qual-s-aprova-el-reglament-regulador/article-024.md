@@ -1,0 +1,3 @@
+# Article 24. Nombre de concursos amb intervenció d’atzar autoritzats per llicència
+1. El sol·licitant pot demanar un màxim de dos celebracions de concursos amb intervenció d’atzar dins del termini de vigència de la llicència, sempre que el valor agregat total dels premis a distribuir en el dit termini no sigui superior a cent cinquanta mil euros.
+2. Si en una única celebració, el valor dels premis a distribuir esgota el límit econòmic esmentat, en aquest cas, la celebració del concurs, també exhaureix el termini de vigència de la llicència i si la persona titular vol celebrar un altre concurs amb intervenció d’atzar, resta obligat a sol·licitar una nova llicència en les condicions previstes en aquest Reglament.

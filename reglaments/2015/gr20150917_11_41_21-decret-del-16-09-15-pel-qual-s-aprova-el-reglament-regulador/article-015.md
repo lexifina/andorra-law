@@ -1,0 +1,3 @@
+# Article 15. Publicitat i control
+1. Qualsevol mena de publicitat que es realitzi en relació amb algun dels jocs d’atzar inclosos en l’àmbit d’aplicació d’aquest Reglament ha de complir, a més del que disposa l’article 77 de la Llei, el que estableixen els apartats 1 i 2 de l’article 26 de la Llei 13/2013, del 13 de juny, de competència efectiva i protecció del consumidor.
+2. De conformitat amb l’article 79.4 de la Llei, la publicitat requereix una autorització prèvia del CRAJ, que pot ser presentada conjuntament amb la sol·licitud de la llicència del joc a celebrar i les particularitats de la qual s’han de justificar per escrit i annexar a la documentació complementària de l’imprès de la sol·licitud de la llicència.
