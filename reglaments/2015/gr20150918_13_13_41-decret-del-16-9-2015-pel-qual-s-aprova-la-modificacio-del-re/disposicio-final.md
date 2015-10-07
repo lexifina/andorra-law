@@ -1,0 +1,2 @@
+# Disposició final
+Compte tingut que el Reglament ja no requereix el compromís de la comunitat de propietaris de substituir o eliminar el sistema centralitzat de producció de calor, en els casos en que autoritzi la desconnexió d’algun propietari del sistema de distribució comú, s’allibera d’aquest compromís a les comunitats de propietaris que, en el marc de l’anterior Reglament, varen subscriure compromisos en aquest sentit.
