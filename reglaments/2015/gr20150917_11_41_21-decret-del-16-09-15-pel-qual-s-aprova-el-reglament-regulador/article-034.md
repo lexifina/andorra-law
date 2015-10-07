@@ -1,0 +1,3 @@
+## Capítol tercer. Règim fiscal
+# Article 34. Disposició general
+De conformitat amb l’article 86 de la Llei, estan exemptes d’imposició les participacions de loteria relacionades a l’apartat 1 de l’article 2 d’aquest Reglament, amb finalitat exclusivament benèfica i/o sense ànim de lucre, quan l’import màxim total estimat de la venda de les participacions de loteria d’un determinat sorteig, deduït l’import corresponent a l’adquisició dels bitllets de loteria, indicats a l’apartat 3 de l’article 29 d’aquest Reglament, i les despeses derivades de la seva comercialització, no sigui superior a cinc mil euros per sorteig.
