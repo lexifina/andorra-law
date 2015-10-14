@@ -1,0 +1,2 @@
+# Article 33. Caràcter provisional de les dades
+El ministeri encarregat de les finances pot comprovar, en un termini de tres anys a comptar de la data en què es fa efectiva la declaració o la devolució, la veracitat de les dades consignades, i exercir, si escau, les seves facultats per exigir el compliment dels deures tributaris d’acord amb els procediments que regula la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari.
