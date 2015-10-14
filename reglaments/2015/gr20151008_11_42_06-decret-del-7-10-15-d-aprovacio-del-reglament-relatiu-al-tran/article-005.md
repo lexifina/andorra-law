@@ -1,0 +1,7 @@
+# Article 5. Personal de seguretat encarregat del transport de fons
+1. El personal de seguretat encarregat del transport de fons ha de complir amb els requisits següents:
+a) No tenir antecedents penals per delictes relacionats amb l’activitat del transport de fons i complir el requisit d’honorabilitat definit en la Llei 4/2015, del 15 de gener, dels transports per carretera.
+b) Disposar d’un certificat mèdic que acrediti que el seu estat físic i mental és adequat per a la seva missió.
+c) Superar amb èxit com a mínim 200 hores de formació inicial ad hoc, sense incloure una formació eventual en l’ús d’armes de foc.
+Els requisits mínims de la formació inicial ad hoc mencionada a la lletra c) queden reflectits en l’annex VI. El personal de seguretat dels transportistes de fons ha de participar en activitats de formació complementària en les àrees establertes en el punt 3 de l’annex VI, com a mínim una vegada cada tres anys.
+2. Almenys un dels membres del personal de seguretat encarregat del transport de fons que viatja en el vehicle ha de tenir coneixements del nivell A1, com a mínim, dels idiomes utilitzats per les autoritats locals i la població en les zones pertinents de l’estat de trànsit i de l’estat d’acollida. A més, el vehicle ha d’estar en contacte permanent per ràdio a través del centre de control de l’empresa de transport de fons, amb una persona que disposi de coneixements del nivell B1, com a mínim, dels idiomes en qüestió, de manera que es garanteixi una comunicació eficaç amb les autoritats nacionals en tot moment.
