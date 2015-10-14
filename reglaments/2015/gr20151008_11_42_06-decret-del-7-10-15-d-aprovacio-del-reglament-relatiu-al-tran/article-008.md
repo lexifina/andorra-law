@@ -1,0 +1,3 @@
+# Article 8. Retirada de la circulació dels bitlles de banc neutralitzats
+Les empreses de transport de fons que operin d’acord amb aquest Reglament han de retirar de la circulació tots els bitllets que trobin en l’exercici de les seves activitats que puguin haver estat neutralitzats. Aquestes empreses han d’entregar els bitllets esmentats al banc central del seu estat d’origen, juntament amb una declaració escrita de la causa i la forma de neutralització.
+En cas que aquests bitllets siguin recollits en un estat d’acollida, el banc central de l’estat d’acollida ha de ser informat pel banc central de l’estat d’origen.
