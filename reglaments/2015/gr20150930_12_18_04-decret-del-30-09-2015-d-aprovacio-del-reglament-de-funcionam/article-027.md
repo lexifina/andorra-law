@@ -1,0 +1,3 @@
+# Article 27
+1. En el transcurs de la partida de caça, el caçador que hagi resultat adjudicatari ha de complir les indicacions que li faci el membre del Cos de Banders. En qualsevol cas el caçador és responsable de la peça abatuda.
+2. El caçador adjudicatari de dos captures agrupades en un pla de caça de compliment estricte únicament pot realitzar la captura de l’exemplar mascle quan hagi fet efectiva la captura de l’exemplar femella.

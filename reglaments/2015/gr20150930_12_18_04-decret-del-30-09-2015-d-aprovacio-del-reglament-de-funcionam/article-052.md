@@ -1,0 +1,3 @@
+# Article 52
+1. L’operació del tir nocturn al porc senglar s’ha de fer mitjançant l’ús d’una arma llarga ratllada o una escopeta de caça menor. La munició autoritzada per poder efectuar el tir nocturn amb escopeta de caça menor és el cartutx bala (un únic projectil).
+2. En funció de cada cas, el Cos de Banders determina si és o no necessari l’acompanyament durant el tir nocturn al porc senglar. Aquest acompanyament té la missió de vetllar sobre el terreny pel compliment estricte del que s’hagi definit a l’autorització. En el transcurs del tir nocturn al porc senglar el caçador ha de complir les indicacions que li faci el membre del Cos de Banders.
