@@ -1,0 +1,13 @@
+# Article 43. Pràctica dels embargaments
+1. En la pràctica de l’embargament s’apliquen les prescripcions de la Llei 44/2014, del 18 de desembre, de l’embargament i la Llei 43/2014, del 18 de desembre, del saig, sense perjudici del que preveu la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari.
+2. Si els béns embargables són en locals de persones o entitats diferents de l’obligat, s’ha d’ordenar, mitjançant la compareixença en els dits locals, al dipositari o al personal que depengui d’aquest últim el lliurament dels béns, que s’han de detallar en la diligència corresponent.
+En cas de negativa al lliurament immediat o quan aquest lliurament no sigui possible, es pot procedir al precintament o a l’adopció de mesures necessàries per impedir la substitució o l’aixecament, la qual cosa s’ha de fer constar en una diligència.
+Quan sigui necessari accedir als béns embargats a l’efecte d’identificar-los o executar-los, es pot requerir l’auxili de l’autoritat administrativa o judicial, segons escaigui.
+El que disposa aquest apartat s’ha de fer tenint en compte el que preveuen els articles 72, 89, 95 i 104 de la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari, en relació amb l’entrada en establiments i locals i les mesures d’assegurament que és possible adoptar.
+3. Quan en la fase de trava o en la d’execució es presumeixi que el resultat de l’alienació dels béns embargats pugui ser insuficient per cobrir el deute, s’han d’embargar altres béns i drets.
+Quan per la informació successivament obtinguda s’embarguin béns que en l’ordre d’embargament siguin anteriors a d’altres ja embargats però no realitzats, s’han de fer aquells abans.
+4. Una vegada realitzat l’embargament dels béns i els drets, la diligència s’ha de notificar a l’obligat al pagament i, si escau, al tercer titular, posseïdor o dipositari dels béns si no s’han realitzat amb ells les actuacions, així com el cònjuge de l’obligat al pagament quan els béns embargats estiguin en règim de guanys o es tracti de l’habitatge habitual, i als copropietaris o cotitulars.
+L’embargament, en cas de quotes de participació de béns que es posseeixin proindivís, s’ha de limitar a la quota de participació de l’obligat al pagament i s’ha de notificar als coparticipants.
+5. Si una vegada realitzat l’embargament es comprova que hi concorren les circumstàncies per considerar els béns inembargables, d’acord amb la Llei de l’embargament, se n’ha de fer l’aixecament.
+6. L’embargament s’ha d’executar en els seus estrictes termes, sense perjudici que l’obligat al pagament hi pugui interposar recurs.
+7. La inexistència de béns embargables coneguts per l’Administració o el saig l’execució dels quals permeti cobrar el deute s’ha de fer constar a l’expedient.

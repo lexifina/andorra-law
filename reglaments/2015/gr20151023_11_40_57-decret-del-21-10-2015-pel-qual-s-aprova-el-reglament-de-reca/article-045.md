@@ -1,0 +1,3 @@
+# Article 45. Embargament de diners en efectiu
+1. Quan s’embarguin diners en efectiu, l’òrgan de recaptació o el saig ho ha de fer constar en una diligència, de la qual ha d’emetre un duplicat. Un dels exemplars s’ha d’unir a l’expedient i l’altre ha de quedar en poder de l’obligat al pagament. Els diners s’han d’ingressar immediatament a l’Administració.
+2. Si es tracta de la recaptació de caixes, taquilles o similars d’empreses o entitats en funcionament, l’òrgan de recaptació o el saig pot acordar els pagaments que s’hagin de fer amb càrrec a aquesta recaptació, en la quantia necessària per evitar paralitzar-les.
