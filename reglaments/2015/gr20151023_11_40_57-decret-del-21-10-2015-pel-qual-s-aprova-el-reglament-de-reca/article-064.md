@@ -1,0 +1,4 @@
+# Article 64. Tramitació i resolució de la terceria
+1. L’òrgan competent per tramitar i resoldre la reclamació de terceria pot ordenar que es completi l’expedient amb els antecedents, informes, documents i dades que siguin necessaris. Igualment, ha de sol·licitar un informe de l’òrgan corresponent amb funcions d’assessorament jurídic, que l’ha d’emetre en el termini de quinze dies. La sol·licitud d’informe ha d’anar acompanyada de tots els documents de l’expedient de constrenyiment que puguin tenir transcendència per a la resolució de la terceria.
+2. La resolució s’ha de notificar en el termini de dos mesos des de la data d’entrada de la reclamació a l’òrgan competent per tramitar i resoldre.
+Transcorregut aquest termini sense que s’hagi notificat la resolució, es pot entendre desestimada la reclamació a l’efecte de formular la demanda judicial corresponent.

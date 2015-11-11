@@ -1,0 +1,2 @@
+# Article 4. Recaptació de recursos d’altres administracions públiques estrangeres o entitats internacionals o supranacionals
+El departament competent en matèria tributària ha de dur a terme les actuacions de col·laboració en la recaptació respecte als recursos tributaris de les administracions públiques estrangeres i d’altres entitats internacionals o supranacionals, en virtut de normes sobre assistència mútua o en el marc dels convenis per evitar la doble imposició o d’altres convenis internacionals.

@@ -1,0 +1,6 @@
+# Article 9. Mitjans i moment del pagament en efectiu
+1. El pagament dels deutes en efectiu o amb targeta s’ha de fer en la moneda oficial del Principat d’Andorra, llevat que la llei pròpia de cada tribut estableixi una altra cosa.
+2. S’entén pagat en efectiu el deute en el moment en què se’n fa l’ingrés davant de les caixes principals i auxiliars respectives, així com a les entitats bancàries que hagin subscrit el corresponent conveni de col·laboració aprovat pel Govern del Principat d’Andorra.
+3. Si el pagament s’efectua a través de les caixes principals i auxiliars respectives, així com d’entitats bancàries i d’altres organismes col·laboradors, es lliura al deutor un justificant en el qual figura la data del pagament i el seu import. Des de la data esmentada el deutor queda alliberat de l’import consignat, i és l’entitat bancària la responsable del pagament del deute, tret de prova fefaent d’error en la data o l’import.
+4. Les ordres de pagament donades pel deutor a les caixes principals i auxiliars respectives, així com les entitats bancàries i altres entitats col·laboradores, alliberen el deutor tributari. L’Administració ha de reclamar, des d’aquest moment, el deute a l’entitat esmentada.
+5. La quantitat màxima que es pot pagar en efectiu davant de les caixes de l’Administració tributària és de deu mil (10.000) euros.

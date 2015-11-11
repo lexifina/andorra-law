@@ -1,0 +1,2 @@
+# Article 21. Mesures cautelars en els procediments d’ajornament i fraccionament
+Si es presenta sol·licitud d’ajornament o fraccionament en període voluntari i concorren les circumstàncies de l’article 62.1 de la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari, es poden adoptar les mesures cautelars previstes al precepte esmentat per assegurar el cobrament del deute mentre es tramita la resolució sobre la sol·licitud presentada.

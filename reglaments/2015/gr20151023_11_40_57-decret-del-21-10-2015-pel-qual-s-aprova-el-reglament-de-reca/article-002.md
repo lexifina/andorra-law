@@ -1,0 +1,4 @@
+# Article 2.Concepte de gestió recaptadora
+1. La gestió recaptadora de l’Administració consisteix en l’exercici de la funció administrativa que condueix al cobrament dels deutes i sancions tributaris i altres drets econòmics de les finances publiques que hagin de satisfer els obligats al pagament.
+2. A l’efecte d’aquest Reglament, tots els drets de naturalesa pública a què es refereix aquest article es denominen deutes. Es consideren obligades al pagament les persones o entitats a les quals la Administració exigeix l’ingrés de la totalitat o part d’un deute.
+3. La gestió recaptadora es pot fer en període voluntari o en període executiu. El cobrament en període executiu dels recursos als quals es refereix el paràgraf anterior s’efectua pel procediment de constrenyiment que regula la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari i aquest Reglament.
