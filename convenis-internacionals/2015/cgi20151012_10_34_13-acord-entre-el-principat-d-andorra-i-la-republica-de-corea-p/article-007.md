@@ -1,0 +1,9 @@
+# Article 7. Possibilitat de denegar una sol·licitud
+1. La part requerida no està obligada a obtenir o subministrar informació que la part requeridora no seria capaç d’obtenir sota les seves pròpies lleis amb finalitats per a l’administració o l’execució de les seves pròpies lleis fiscals. L’autoritat competent de la part requerida pot denegar l’assistència quan la sol·licitud no estigui formulada de conformitat amb aquest Acord.
+2. Les disposicions d’aquest Acord no obliguen cap part contractant a proporcionar informació que pugui revelar secrets de caire comercial, empresarial, industrial o professional, ni procediments comercials. Excepte el que s’ha establert anteriorment, la informació descrita en l’apartat 4 de l’article 5 no serà considerada secret o procediment comercial pel simple fet que reuneixi els requisits establerts en aquest apartat.
+3. Les disposicions d’aquest Acord no obliguen cap part contractant a obtenir o proporcionar informació que pugui revelar comunicacions confidencials entre un client i un advocat, un procurador o qualsevol altre representant legal autoritzat, si aquestes comunicacions:
+a) es produeixen amb l’objectiu de sol·licitar o proporcionar assessorament legal, o
+b) es produeixen per ser emprades en procediments legals existents o en previsió.
+4. La part requerida pot denegar una sol·licitud d’informació quan el fet de revelar-la pugui ser contrari a l’ordre públic.
+5. Una sol·licitud d’informació no pot ser denegada pel fet que la reclamació fiscal que motiva la sol·licitud sigui objecte de litigi.
+6. La part requerida pot denegar una sol·licitud d’informació si la part requeridora sol·licita la informació per aplicar o fer executar una disposició de la legislació fiscal de la part requeridora, o qualsevol obligació relativa, que discrimini un nacional de la part requerida respecte a un nacional de la part requeridora en les mateixes circumstàncies.
