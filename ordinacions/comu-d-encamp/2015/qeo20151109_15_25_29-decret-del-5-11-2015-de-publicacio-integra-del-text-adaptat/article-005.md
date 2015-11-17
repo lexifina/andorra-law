@@ -1,0 +1,3 @@
+# Article 5. Vigilància i inspecció
+El Comú té el dret d’accedir a les propietats privades per fer la lectura de comptadors, i cap abonat pot oposar-s’hi. En cas de detectar un consum inadequat, anomalies en el comptador o possibles alteracions de la qualitat de l’aigua, l’abonat ha de facilitar, igualment, l’accés al Servei d’Aigües del Comú per realitzar la inspecció corresponent.
+Si el Servei d’Aigües del Comú comprova l’existència de derivacions clandestines, podrà inutilitzar-les immediatament. El Servei d’Aigües del Comú emetrà un informe justificatiu i s’incoarà un expedient sancionador.
