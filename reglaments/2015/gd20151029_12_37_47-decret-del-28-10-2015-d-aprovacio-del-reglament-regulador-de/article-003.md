@@ -1,0 +1,3 @@
+# Article 3. Missió i àmbit d’actuació
+1. La Unitat de Prevenció i Lluita contra la Corrupció és competent en matèria de prevenció i lluita contra la corrupció, i a aquest efecte impulsa i coordina les actuacions del Govern en aquesta matèria.
+2. La Unitat de Prevenció i Lluita contra la Corrupció, a través dels seus membres, representa el Principat d’Andorra prop dels organismes internacionals competents en l’àmbit de la prevenció i la lluita contra la corrupció, i coordina i enllaça les actuacions entre aquests organismes i els organismes nacionals, llevat que altres disposicions normatives estableixin el contrari.
