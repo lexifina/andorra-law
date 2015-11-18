@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquest Reglament té per objecte establir els criteris bàsics i fixar els procediments que cal seguir per a la utilització de la sala de festes i de congressos del Complex Esportiu i Sociocultural d’Encamp i de la sala de festes del Pas de la Casa, que depenen del Departament de Joventut i Esports, i de la sala d’actes de la Valireta, a Encamp, que depèn del Departament de Cultura i Social.
