@@ -1,0 +1,3 @@
+# Article 20
+1. El batlle instructor pot no incoar el procediment quan, tractant-se de menors d’edat i oït el Ministeri Fiscal, els fets comesos puguin trobar la seva correcció en l’àmbit educatiu i familiar, i n’ha d’informar el batlle de Menors als efectes oportuns, i l’àrea competent del ministeri encarregat de la justícia, perquè efectuïn el seguiment.
+2. Només són susceptibles de la correcció en l’àmbit educatiu i familiar establert en l’apartat anterior els menors que hagin comès infraccions tipificades com a delictes menors o contravencions en el Codi penal. No obstant això, si el menor ha comès amb anterioritat fets a què es refereix aquest article, s’ha d’incoar el procediment corresponent.
