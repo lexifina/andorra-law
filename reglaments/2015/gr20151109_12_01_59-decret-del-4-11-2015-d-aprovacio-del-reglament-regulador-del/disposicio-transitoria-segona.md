@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+El titular que disposi, d’acord amb la disposició transitòria primera, de més d’un carnet de les diferents categories previstes en aquest Decret pot sol·licitar, abans de la data de caducitat dels carnets, l’expedició d’un únic carnet que inclogui totes les categories de les quals disposi. En aquest cas, la vigència del nou carnet és la més llarga dels carnets dels quals disposa.
