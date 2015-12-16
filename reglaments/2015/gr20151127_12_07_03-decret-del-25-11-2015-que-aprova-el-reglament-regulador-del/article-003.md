@@ -1,0 +1,4 @@
+# Article 3
+La Comissió de Seguiment elabora la llista electoral dels diferents col·lectius i la publica en els centres de treball que correspongui. També pot ser consultada per via telemàtica sense possibilitat de còpia ni reproducció. Ambdós publicacions han de ser en tot cas simultànies.
+Seran electors els partícips adscrits a cada col·lectiu que ha d’elegir els seus representants a la Comissió de Seguiment.
+Els partícips que no constin a la llista electoral podran sol·licitar a la Comissió de Seguiment la seva inscripció en el termini màxim de 5 dies hàbils a comptar de la publicació de la llista d’electors en el centre de treball o de la publicació per via telemàtica. La resolució de la Comissió de Seguiment s’haurà d’efectuar motivadament per escrit en el termini màxim de 5 dies hàbils.

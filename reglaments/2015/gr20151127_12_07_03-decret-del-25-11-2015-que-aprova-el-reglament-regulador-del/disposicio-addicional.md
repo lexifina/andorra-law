@@ -1,0 +1,3 @@
+# Disposició addicional
+La Comissió de Seguiment del Pla de Pensions de la Funció Pública, integrada pels membres resultants del que preveu la disposició transitòria quarta de la Llei 23/2014, del 30 d’octubre, qualificada de creació i de regulació del Pla de pensions de la funció pública, convoca eleccions per elegir la totalitat dels representants de cada col·lectiu dins del termini màxim de dos mesos a comptar de l’entrada en vigor d’aquest Reglament. Les eleccions s’han de celebrar a la data que figuri en l’acord de convocatòria, que, en tot cas, no pot ser superior a un mes des de la dita convocatòria.
+Cosa que es fa pública per al coneixement general.

@@ -1,0 +1,7 @@
+Decret que aprova el Reglament regulador del procés de nomenament, substitució, remoció i renovació dels membres de la Comissió de Seguiment del Pla de Pensions de la Funció Pública
+Decret del 25-11-2015 que aprova el Reglament regulador del procés de nomenament, substitució, remoció i renovació dels membres de la Comissió de Seguiment del Pla de Pensions de la Funció Pública.
+La Llei 23/2014, del 30 d’octubre, qualificada de creació i de regulació del Pla de pensions de la funció pública disposa la creació de la Comissió de Seguiment, que és l’òrgan decisori que ha de resoldre totes les qüestions entorn del Pla de pensions que li atribueix la dita Llei.
+La Comissió de Seguiment està composta per dotze membres, vuit dels quals són representants dels partícips.
+L’article 15.1 de la Llei 23/2014 preveu que tots els aspectes relacionats amb el procés de nomenament, substitució, remoció i renovació dels membres de la Comissió de Seguiment representants dels partícips s’han de regular reglamentàriament.
+L’objecte d’aquest Reglament és regular aquest procés de nomenament, substitució, remoció i renovació dels membres de la Comissió de Seguiment representants dels partícips.
+A proposta de la Secretaria d’Estat de la Funció Pública, el Govern, en la sessió del 25 de novembre del 2015, aprova el Reglament regulador del procés de nomenament, substitució, remoció i renovació dels membres representants dels partícips en la Comissió de Seguiment del Pla de Pensions de la Funció Pública, amb el contingut següent:
