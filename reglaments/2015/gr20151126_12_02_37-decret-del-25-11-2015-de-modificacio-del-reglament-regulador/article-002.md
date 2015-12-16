@@ -1,0 +1,3 @@
+# Article 2
+Es modifica l’apartat 4.a de l’article 9 (Documentació genèrica), que queda redactat com segueix:
+“a) Les regles que regeixen el joc, amb una atenció especial a les que acompleixen les disposicions de l’article 2 de la Llei 37/2014, així com informació relativa a les característiques de les plataformes i els programes dels jocs d’atzar que s’utilitzen quan el joc d’atzar s’explota en línia o per mitjans telemàtics. Quan s’utilitzin programes o aplicacions informàtics d’acord amb els quals es determinin els guanyadors, el sol·licitant és el responsable de comprovar que es compleixen les disposicions esmentades. Aquestes regles han de ser públiques i disponibles per al participant, fins i tot abans que participi en el joc.”
