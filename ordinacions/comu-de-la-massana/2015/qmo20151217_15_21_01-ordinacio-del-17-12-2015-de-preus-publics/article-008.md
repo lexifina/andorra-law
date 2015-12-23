@@ -1,0 +1,2 @@
+# Article 8. Modalitats de pagament
+Amb caràcter general, l’import dels preus públics es farà efectiu mitjançant càrrec domiciliat al compte corrent d’una entitat financera que estigui autoritzada a operar en el Principat d’Andorra; alternativament, el deute pot fer-se efectiu mitjançant transferència bancària, xec o taló conformat i nominatiu a favor del Comú, targeta de crèdit i dèbit o bé en efectiu a les oficines comunals.
