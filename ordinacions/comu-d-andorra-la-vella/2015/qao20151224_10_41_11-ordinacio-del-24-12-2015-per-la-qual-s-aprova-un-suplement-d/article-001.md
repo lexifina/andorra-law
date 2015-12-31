@@ -1,0 +1,2 @@
+# Article 1r.
+S’aprova un suplement de crèdit per un import de 65.000€ a la partida pressupostària 80301/612000 (Centre Esportiu dels Serradells/Millora d’edificis) per poder pagar les despeses relatives als treballs de subministrament i instal·lació d’exutoris en façanes laterals, de subministrament de material d’aïllament i impermeabilitzant per a la coberta, i de col·locació del material d’aïllament i impermeabilitzant per resoldre els ponts tèrmics a les gelosies de la coberta.
