@@ -1,0 +1,15 @@
+## CAPÍTOL II. TAXES PER LA PRESTACIÓ DE SERVEIS PÚBLICS
+# Article 13. TAXA SOBRE L’AUTORITZACIÓ D’EMBRANCAMENT A LA XARXA DE CLAVEGUERAM I D’AIGUA POTABLE
+1. Naturalesa jurídica i fet generador
+La taxa sobre l’autorització d’embrancament a la xarxa de clavegueram i d’aigua potable és un tribut el fet generador de la qual és l’autorització administrativa, el dret continuat d’ús de les xarxes i les despeses d’embrancament des de la canonada general, segons apartat 41, capítol, VII del reglament de servei d’aigua potable de 24 de febrer de 1997, publicat al BOPA núm.17 de 5 de març de 1997.
+2. Obligat tributari
+Es obligat tributari principal per aquesta taxa, el titular beneficiari de la resolució favorable de la llicència d’embrancament.
+3. Base de tributació
+La base de contribució la constitueixen els metres quadrats construïts i les despeses efectives incorregudes pels serveis comunals.
+4. Tipus de gravamen
+El tipus de gravamen és de 19 euros per metre quadrat, més les costes reals dels treballs d’embrancament.
+5. Meritament
+La taxa s’acredita en la data de resolució de l’autorització; per defecte, en la data d’inici de gaudiment del servei.
+6. Gestió, declaració i liquidació
+Amb caràcter previ a l’execució dels treballs l’obligat tributari ha de fer efectiva la liquidació provisional de la taxa, d’acord amb el cost estimatiu de les obres, segons el pressupost elaborat pels serveis tècnics del Comú.
+En finalitzar els treballs i amb la documentació que ho acrediti, el Comú realitzarà la liquidació definitiva, descomptant-ne l’import de la liquidació inicial i exigint-ne l’ingrés del diferencial o bé reintegrant l’import en què la liquidació inicial excedeixi del de la liquidació definitiva.
