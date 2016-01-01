@@ -1,0 +1,71 @@
+# Article 35. Impost de radicació d’activitats comercials, empresarials i professionals
+1. Naturalesa jurídica i fet generador
+L’impost de radicació d’activitats comercials, empresarials i professionals és un impost de naturalesa directa que grava l’exercici d’una activitat comercial, empresarial o professional realitzada en el territori de la parròquia.
+El fet generador de l’impost és l’exercici de qualsevol de les referides activitats.
+Són activitats comercials, empresarials i professionals, les que impliquin l’Ordinació per compte propi de factors de producció materials i humans o d’algun d’ells, amb la finalitat d’intervenir en la producció, realització o comercialització de béns i serveis.
+2. Exempcions
+Es troben exempts de l’impost les activitats agrícoles realitzades per persones físiques.
+3. Obligats tributaris
+És obligat tributari la persona física o jurídica titular administrativa de l’autorització de l’activitat econòmica.
+4. Període impositiu i meritament
+El període impositiu és l’any natural. L’impost es merita el dia 1 de gener de cada any.
+En el cas de què l’activitat s’iniciï després de l’1 de gener, l’impost es merita a la data d’inici de l’activitat. En aquest cas la quota tributària es calcula proporcionalment al nombre de trimestres naturals que restin per finalitzar l’any, inclòs el de l’inici de l’activitat.
+En el cas de què l’activitat finalitzi abans del 31 de desembre, la quota tributària es calcula proporcionalment al nombre de trimestres naturals durant els quals s’ha dut a terme l’activitat, inclòs el de finalització de l’activitat.
+Si es sol·licita un canvi en l’activitat principal, l’obligat tributari haurà de satisfer la quota resultant de calcular l’impost a raó del nombre de trimestres naturals vençuts en els que s’ha dut a terme l’activitat anterior i pel que respecta a la nova activitat a raó del nombre de trimestres naturals que restin per finalitzar l’any, inclòs el trimestre d’inici d’aquesta nova activitat.
+5. Base de tributació
+La base de tributació es determina en funció dels metres quadrats de la superfície d’explotació, ponderada per un índex de localització.
+La superfície d’explotació és la superfície total dels locals destinats a la realització de l’activitat, expressada en metres quadrats i, si és el cas, mitjançant la suma de totes les seves plantes.
+En els casos següents s’ha de prendre com a superfície d’explotació un màxim del 40% de la superfície:
+a) Superfície no construïda o descoberta dedicada al dipòsit de matèries primeres o productes de qualsevol classe, i, en general a qualsevol aspecte de l’activitat de què es tracti, inclosos els aspectes accessoris o complementaris d’aquesta activitat, com la superfície ocupada per vals, jardins, zones de seguretat, etc.
+b) Superfície construïda o coberta dels magatzems i dipòsits de tot tipus.
+c) Superfície dels aparcaments coberts o descoberts, sempre que l’activitat desenvolupada a títol principal no sigui la d’aparcament.
+Als efectes de modular la base de tributació, els índex de localització establerts a la parròquia són els següents, distribuïts entre quatre categories de carrers:
+a) Primera categoria: índex 2
+b) Segona categoria: índex 1,25
+c) Tercera categoria: índex 1
+d) Quarta categoria: índex 0,5
+Si el lloc de radicació té entrada o accés per més d’un carrer, es tindrà en compte el carrer al qual correspongui l’índex més elevat.
+Aquelles empreses radicades a la parròquia i que tinguin la necessitat d’emmagatzemar material per la construcció i instal·lacions a l’aire lliure, hauran de sol·licitar l’ampliació de superfície de l’activitat econòmica corresponent i adequar-se a les normes fixades pel Departament de Medi Ambient.
+Les categories a les que es troben assignats els carrers de la parròquia són les següents:
+a) Primera: carrers del Pas de la Casa:
+· Avinguda del Consell General
+· Carrer Comtes de Foix
+· Carrer de les Abelletes
+· Carrer Pere d’Urg
+· Carrer dels Pareatges
+· Avinguda d’Encamp
+· Carrer de Catalunya
+· Carrer Bernat III
+· Carrer Sant Jordi
+· Carrer Major
+b) Segona: carrers d’Encamp:
+Des de la Rotonda d’Espialassos i l’Avinguda de François Miterrand, fins a l’encreuament del camí de la Posa, i, tots els altres carrers del Pas de la Casa, el Grau-Roig i el Port d’Envalira.
+c) Tercera: carrers d’Encamp:
+· Avinguda de la Barta
+· Plaça dels Arínsols
+· Avinguda de François Miterrand (des de plaça del Consell fins a la Rotonda d’Espialassos)
+· Plaça del Consell General
+· Avinguda de Joan Martí
+· Travessera del Jardí
+· Carrer Major
+d) Quarta:
+Tots els altres carrers d’Encamp i emplaçaments de la parròquia d’Encamp i tot el domini esquiable de l’estació d’esquí Pas de la Casa Grau-Roig.
+6. Tipus de gravamen
+El tipus de gravamen aplicable es calcula en euros per metre quadrat de la superfície d’explotació dels locals, atenent a l’activitat principal que es realitza, definida d’acord amb la Classificació d’activitats econòmiques d’Andorra (Annex 1 de l’Ordinació).
+7. Quota de tributació
+La quota tributària resulta d’aplicar a la base de tributació el tipus de gravamen.
+S’estableixen les següents quotes mínimes i màximes de l’impost:
+a) Mínima: resultant de (tipus de gravamen de l’activitat que correspongui x base de tributació de 20 metres quadrats x índex de localització del carrer.
+b) Màxima: 300.000 euros.
+8. Bonificacions
+Amb la voluntat d’afavorir la creació d’activitat, en el cas d’empresaris que iniciïn una nova activitat comercial, empresarial o professional, l’obligat tributari es pot beneficiar de les bonificacions següents:
+a) Reducció del 100% de les quotes tributàries que es meritin durant els primers 12 mesos a comptar des de l’inici de l’activitat.
+b) Reducció del 50% de les quotes tributàries que es meritin durant el segon any d’activitat.
+La bonificació no resulta aplicable en el cas d’haver-se exercit l’activitat amb anterioritat, encara que sigui com a conseqüència d’un canvi de titularitat.
+9. Gestió i liquidació
+Únicament s’autoritzaran activitats comercials, empresarials i/o professionals en locals i/o terrenys en els quals l’ús ho permeti. No s’autoritzarà cap activitats en edificacions en construcció no finalitzades.
+Amb caràcter previ a tramitar-se qualsevol sol·licitud relacionada amb l’impost, el bé immoble en el que radiqui l’activitat haurà d’estar degudament inscrit als registres comunals.
+Per tal d’efectuar les verificacions que cregui oportunes el Comú es reserva el dret de visitar i/o sol·licitar informació sobre qualsevol local destinat a una activitat comercial, empresarial i/o professional.
+En supòsits d’inici d’activitat, caldrà fer efectiva la quota tributària a la data d’autorització de l’obertura, d’exercici i inscripció al Registre de comerç del Comú.
+En el cas de finalització o cessament de les activitats, el Comú regularitzarà d’ofici la devolució d’ingrés de l’excés de quota tributària en el moment de resoldre sobre la sol·licitud de la baixa.
+Als efectes de què no es generi l’obligació tributària corresponent, en cas de baixa o cessament de les activitats resulta necessari que el titular presenti declaració de baixa del cens de radicació. En cas contrari, l’impost es meritarà i s’imposarà en els termes establerts a l’Ordinació. En aquest supòsit, l’obligat tributari no tindrà dret al retorn de la quota tributària.
