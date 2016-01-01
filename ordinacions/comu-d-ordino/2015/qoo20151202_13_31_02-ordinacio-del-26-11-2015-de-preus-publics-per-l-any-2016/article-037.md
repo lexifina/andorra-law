@@ -1,0 +1,20 @@
+# Article 37. Venda de fotocòpies, servei d’impressió informàtica, cd del Pla d’Ordenació i Urbanisme Parroquial i documents de contractació pública
+1. Fet generador
+El lliurament de fotocòpies, de les impressions informàtiques, del Cd del Pla d’Ordenació i Urbanisme parroquial, dels documents de contractació pública.
+2. Imports
+a) Fotocòpies
+Format A4 blanc i negre | 0,20 € per full
+Format A4 color | 1 € per full
+Format A3 blanc i negre | 0,40 € per full
+Format A3 color | 2 € per full
+Format especial | 1 € per full
+b) Impressions informàtiques
+Impressió informàtica blanc i negre | 0,20 € per full
+Impressió informàtica color | 0,50 € per full
+c) CD del Pla d’Ordenació i Urbanisme Parroquial: 33,87 €.
+d) Documents de contractació pública:
+Plec de bases fins a 30 fulls | 6,20 €
+Plecs de bases de més de 30 fulls | 12,40 €
+Plecs de bases en suport informàtic, de més de 700 KB | 72 €
+3. Pagament
+El pagament s’efectua a les oficines comunals, en el moment del lliurament de les fotocòpies o de les impressions informàtiques, del CD o del document de contractació pública.
