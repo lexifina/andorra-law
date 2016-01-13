@@ -1,0 +1,8 @@
+# Article 18. Remuneracions per funció pública
+1.
+a) Els sous, salaris i altres remuneracions similars pagats per un Estat contractant o per una de les seves subdivisions polítiques o entitats locals a una persona física en concepte de serveis prestats a aquest Estat, o a aquesta subdivisió o entitat, són imposables exclusivament en aquest Estat.
+b) No obstant això, aquests sous, salaris i remuneracions similars són imposables exclusivament en l’altre Estat contractant quan els serveis es presten en aquest Estat i la persona física és un resident d’aquest Estat i posseeix la nacionalitat d’aquest Estat sense posseir al mateix temps la nacionalitat del primer Estat.
+2.
+a) No obstant el que disposa l’apartat 1, les pensions i altres remuneracions anàlogues, pagades per un Estat contractant o per una de les seves subdivisions polítiques o entitats locals, ja sigui directament o amb càrrec a fons constituïts, a una persona física en concepte de serveis prestats a aquest Estat o aquesta subdivisió o entitat, són imposables exclusivament en aquest Estat.
+b) No obstant això, aquestes pensions i remuneracions anàlogues són imposables exclusivament en l’altre Estat contractant quan la persona física és un resident i posseeix la nacionalitat d’aquest Estat sense posseir al mateix temps la nacionalitat del primer Estat.
+3. Les disposicions dels articles 14, 15, 16 i 17 s’apliquen als sous, salaris, pensions i altres remuneracions anàlogues, pagats en concepte de serveis prestats en el marc d’una activitat econòmica exercida per un Estat contractant o per una de les seves subdivisions polítiques o entitats locals.

@@ -1,0 +1,3 @@
+# Article 20. Altres rendes
+1. Les rendes d’un resident d’un Estat contractant, vinguin d’on vinguin, no previstes en els articles precedents d’aquest Conveni són imposables exclusivament en aquest Estat.
+2. Les disposicions de l’apartat 1 no s’apliquen a les rendes altres que les rendes procedents de béns immobles tal com es defineixen a l’apartat 2 de l’article 6, quan el beneficiari d’aquestes rendes, resident d’un Estat contractant, exerceix en l’altre Estat contractant una activitat econòmica mitjançant un establiment permanent situat en aquest altre Estat, i quan el dret o el bé generador de les rendes està vinculat efectivament a aquest establiment permanent. En aquest cas, s’apliquen les disposicions de l’article 7.
