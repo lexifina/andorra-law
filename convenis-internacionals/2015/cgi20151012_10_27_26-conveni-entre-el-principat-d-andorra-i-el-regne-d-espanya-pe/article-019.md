@@ -1,0 +1,2 @@
+# Article 19. Estudiants
+Els imports que rep, per cobrir les seves despeses de manutenció, d’estudis o de formació pràctica, un estudiant, un aprenent o una persona en pràctiques que és, o hagi estat just abans d’arribar a un Estat contractant, resident de l’altre Estat contractant i que sojorna a l’Estat esmentat en primer lloc amb l’única finalitat de continuar els seus estudis o la seva formació pràctica, no poden ser imposables en aquest Estat, sempre i quan provinguin de fonts situades fora d’aquest Estat.
