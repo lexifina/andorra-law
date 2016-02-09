@@ -1,0 +1,5 @@
+# Article 2. Estat d’ingressos i despeses
+a) En l’estat de despeses del Comú de Canillo es concedeixen crèdits per fer front a les despeses per un import total de 15.506.722,00 euros amb uns crèdits de despeses corrents per un import total de 6.589.624,00 euros i uns crèdits per despeses de capital per un import de 8.917.098,00 euros.
+b) En l’estat de comptes de la societat E.N.S.I.S.A. per la temporada 2015/2016 es concedeixen crèdits per atendre la totalitat de les seves obligacions per un total de 29.779.742,00 euros. Els recursos previstos durant l’exercici se xifren en 32.110.000,00 euros.
+c) En l’estat de comptes del Palau de Gel d’Andorra es concedeixen crèdits per atendre la totalitat de les seves obligacions per un total de 1.443.934 euros. Els recursos previstos durant l’exercici se xifren en 1.443.934 euros.
+d) El pressupost de despeses del Comú de Canillo es finança amb els drets econòmics que es preveuen liquidar durant l’exercici, especificats en l’estat d’ingressos i estimats en un total de 15.506.722,00 euros.
