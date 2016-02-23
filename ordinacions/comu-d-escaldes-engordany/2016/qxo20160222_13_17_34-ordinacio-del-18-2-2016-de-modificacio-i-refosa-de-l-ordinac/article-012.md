@@ -1,0 +1,33 @@
+# Article 12. TAXA SOBRE L’ENLLUMENAT PÚBLIC
+1. Naturalesa jurídica i fet generador
+La taxa de serveis públics en general és un tribut el fet generador de la qual és la prestació de serveis d’enllumenat dels carrers, places i els espais públics en general de la parròquia.
+2. Exempcions
+En el cas de tractar-se d’activitats comercials, industrials i/o professionals, gaudeixen d’exempció de tributar per la taxa les persones físiques que realitzen activitats agrícoles.
+Addicionalment, el Comú podrà eximir o exonerar del pagament de la taxa a les següents persones:
+a) Als residents, persones físiques, que acreditin trobar-se en estat de necessitat, segons els requisits i modalitats establertes al Reglament d’exempcions fiscals i altres mesures de caràcter social.
+b) A les persones físiques o jurídiques que realitzin l’exercici d’una activitat comercial, empresarial i/o professional, en cas de suspensió de l’activitat per un termini superior a sis mesos, degudament acreditada mitjançant la corresponent sol·licitud. Aquesta exoneració s’atorgarà per un període màxim de dos anys, comptats des de la data de la resolució de suspensió.
+3. Obligats tributaris
+Ho són els següents:
+a) Les persones físiques censades al Comú, d’edat compresa entre els 18 i 65 anys.
+b) Les persones titulars d’una residència secundària a la parròquia.
+c) Les persones físiques o jurídiques titulars d’una autorització de radicació d’activitats comercials, empresarials o professionals al terme parroquial.
+4. Base de tributació
+És la següent:
+a) Per a les persones censades al Comú, la pròpia persona.
+b) Per a persones físiques titulars d’una residència secundària a la parròquia, també la pròpia persona.
+c) Per a persones físiques o jurídiques titulars d’una autorització de radicació d’activitats comercials, empresarials o professionals, la quota de tributació de l’impost de radicació d’activitats comercials, empresarials i professionals.
+5. Quota tributària
+Els imports de la taxa són els següents:
+a) Per a les persones físiques censades al Comú o bé per a les titulars d’una residència secundària a la parròquia: 10,35 euros per obligat tributari.
+e) Per a les persones que realitzen una activitat comercial, industrial i/o professional, la quota tributària és el resultat d’aplicar el 6% sobre la quota tributària de l’impost de radicació d’activitats comercials, empresarials i professionals, amb una quota màxima per a les activitats de les entitats bancàries (codi 652000 de Classificació d’Activitats Econòmiques d’Andorra) de 9.448,80 euros.
+6. Període impositiu i meritament
+La taxa és anual i es merita el primer dia de l’any natural o bé:
+a) El dia de la primera inscripció al cens comunal per als obligats tributaris que provenen d’altres països.
+b) A la data de la primera inscripció d’un bé immoble.
+c) A la data de l’autorització de radicació d’activitats comercials, empresarials o professionals.
+Quan una activitat comercial, empresarial o professional s’iniciï després de l’1 de gener, la taxa merita a la data d’autorització de radicació de l’activitat corresponent. En aquest cas, la quota tributària es calcula en proporció al nombre de trimestres naturals que restin per finalitzar l’any, inclòs el d’inici de l’activitat.
+En el cas que l’activitat finalitzi abans del 31 de desembre, la quota tributària es calcula proporcionalment al nombre de trimestres naturals durant els quals s’ha dut a terme l’activitat, inclòs el de finalització de l’activitat.
+7. Gestió, declaració i liquidació
+El pagament s’ha de fer efectiu a la data d’acreditació de l’impost, per càrrec domiciliat al compte de l’entitat bancària legalment establerta al principat d’Andorra, que designi l’obligat tributari o per ingrés a les oficines comunals.
+Prèvia acreditació del pagament de la taxa a la parròquia en la que s’hagi residit anteriorment, les persones que durant l’any canviïn de domicili dins el Principat d’Andorra, no tributaran per la taxa a la parròquia nova de residència.
+La tramitació per part del Comú d’expedients de baixa del cens, de canvi de domicili o bé de baixes de radicació d’activitats comercials, empresarials o industrials resta condicionada a què l’obligat tributari acrediti haver fet efectiva la totalitat dels deutes acreditats i no prescrits per raó de la taxa.
