@@ -1,0 +1,4 @@
+# Article 21. Sanitat
+S’ha d’avisar, en el més breu termini, i sempre abans de 72 hores, al ministeri responsable d’agricultura de tota bèstia morta; que s’haurà de traslladar a un centre de tractament autoritzat. Només en casos excepcionals, per trobar-se en zones de difícil accés, podrà ser autoritzada a ésser enterrada. En cas d’incompliment s’imposarà a l’infractor la sanció fixada a més de les despeses ocasionades.
+Del 15 de juny fins el 30 de setembre, només els carnissers degudament autoritzats poden guardar trenta caps de bestiar de llana a les corts dels pobles, però no poden estacionar-lo a les vies públiques. Està rigorosament privat a les persones que no paguen la quota de carnisser guardar bestiar de llana durant el susdit període als pobles.
+Tota persona que tingui corts situades a l’interior dels pobles haurà de respectar escrupolosament les normes de salubritat i d’higiene pública.
