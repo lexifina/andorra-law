@@ -1,0 +1,4 @@
+## Capítol II. Inscripció dels matrimonis i de les unions civils
+# Article 107
+S’inscriuen en el Registre Civil els matrimonis i les unions civils celebrats a Andorra d’acord amb les lleis andorranes sobre el matrimoni i les unions civils, i els matrimonis celebrats d’acord amb la llei canònica. També s’hi inscriuen els matrimonis civils i canònics, i els altres establerts en les lleis andorranes sobre matrimonis, i les unions civils i les institucions anàlogues, celebrats a l’estranger entre cònjuges almenys un dels quals és andorrà o resident a Andorra.
+Els efectes produïts per la celebració del matrimoni i la unió civil tenen reconeixement ple, legitimació i fe pública amb la pràctica de la seva inscripció. No obstant això, fins al moment de la inscripció al Registre Civil, el matrimoni o la unió civil no inscrits no poden perjudicar els drets adquirits de bona fe per tercers.
