@@ -1,0 +1,7 @@
+# Article 76
+1. Quan el naixement ha tingut lloc després dels 300 dies següents a la separació conjugal, sigui de fet, provada documentalment o per testimonis en expedient registral, sigui judicial, provisional o per sentència ferma, sense que hi hagi hagut reconciliació posterior, únicament es pot inscriure la paternitat del marit de la mare si resulta del consentiment o el reconeixement d’aquest sense oposició de l’esposa, a la qual s’ha de notificar, si és el cas, el dit reconeixement.
+2. La constància de la separació dels cònjuges, del reconeixement o del consentiment del marit i de la notificació a l’esposa, mare de l’inscrit, s’efectua per expedient registral.
+A manca del consentiment o el reconeixement del marit, a què es refereix el paràgraf anterior, únicament és inscriptible la paternitat resultant de declaració judicial.
+3. Per determinar la paternitat del nadó d’una dona casada, quan, a la data del naixement, fa menys de tres-cents dies que aquesta estava casada amb una persona altra que el seu espòs actual, preval la presumpció de paternitat de l’anterior espòs.
+Nogensmenys, si s’estableix, mitjançant expedient registral, la prova de l’existència d’una separació de cossos amb l’anterior espòs, per qualsevol motiu que sigui i durant almenys els tres-cents dies anteriors al naixement, preval la presumpció de paternitat del marit actual.
+4. En tot cas es pot recórrer als tribunals civils per instar una acció en impugnació d’aquella paternitat que, en aplicació de la presumpció legal, hagi prevalgut a nivell registral.
