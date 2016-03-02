@@ -1,0 +1,3 @@
+# Article 7. Exigibilitat
+Amb caràcter general, els preus públics són exigibles des de l’inici de la prestació del servei al que es refereixen. Tanmateix, es poden exigir pagaments anticipats o dipòsits previs a la realització del serveis. En aquest cas, si el servei no s’arriba a prestar per motius no imputables al sol·licitant, el Comú ha de retornar l’import conjuntament amb els interessos corresponents.
+En cas d’impagament, els deutes derivats dels preus públics poden ser exigits per la via administrativa i, en conseqüència, per via de constrenyiment, d’acord amb el procediment previst en la Secció Tercera, Capítol II, de l’Ordinació Tributària comunal vigent per a l’any 2016.
