@@ -1,0 +1,5 @@
+## Secció quarta. Altres vies d’extinció del deute tributari i de les sancions
+## Subsecció primera. La compensació
+# Article 59. Compensació
+Les quotes i, si és el cas, els deutes tributaris en general i les sancions, es poden extingir, total o parcialment, mitjançant compensació amb els crèdits que els obligats tributaris ostentin davant el Comú, sempre que aquest els hagi reconegut.
+La compensació pot tenir lloc d’ofici per part del Comú o a instància de l’obligat tributari. La presentació de la sol·licitud interromp el termini de pagament, que s’ha de reprendre en cas de denegació.
