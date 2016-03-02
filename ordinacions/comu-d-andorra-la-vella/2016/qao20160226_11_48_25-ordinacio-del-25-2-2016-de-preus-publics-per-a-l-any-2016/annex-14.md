@@ -1,0 +1,11 @@
+# Annex 14: Preus públics per la prestació de serveis administratius i la venda de diferents productes (Article 30)
+Concepte | Import / percentatge
+Ordinació tributària comunal | 10,40 euros
+Ordinació preus públics | 8,30 euros
+Còpies de documents dipositats als arxius del comú (suport CD o paper) |
+Per plànol | 4,04 euros
+Per còpia simple, format DIN A4 | 0,51 euros
+Per còpia simple, format DIN A4 color | 0,56 euros
+Per còpia simple, format DIN A3 | 1,01 euros
+Afegint en tots els casos per legalització de còpia | 5,10 euros
+Plaques d’identificació dels números dels carrers (inclòs sistema de fixació) | 15,20 euros
