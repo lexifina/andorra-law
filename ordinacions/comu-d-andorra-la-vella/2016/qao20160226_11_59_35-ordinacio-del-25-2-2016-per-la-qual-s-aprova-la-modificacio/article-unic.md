@@ -1,0 +1,23 @@
+# Article únic
+Es modifica l’article 25, Promoció interna; l’article 26, Inexistència de candidats per promoció interna; l’article 31, Provisió de places dels llocs de treball de director; i l’article 32, Del nomenament i cessament del funcionari com a director; de l’Ordinació de la funció pública del Comú d’Andorra la Vella, que queden redactats de la forma següent:
+“Article 25. Promoció interna
+Amb caràcter general, abans de la convocatòria d’ingrés dirigida als aspirants externs al Comú d’Andorra la Vella, s’ha de fer la convocatòria per cobrir les places vacants o de nova creació mitjançant promoció interna entre els funcionaris i agents de l’Administració de caràcter indefinit.
+Els requisits exigibles als candidats a les places vacants o de nova creació són els adequats al perfil del lloc de treball de què es tracti.
+A part de les proves específiques per a cada lloc de treball, les convocatòries de promoció interna han d’incloure la valoració dels aspectes següents:
+a) Experiència laboral en les places ocupades amb anterioritat, dels llocs de treball corresponents, amb informes dels caps immediats respectius.
+b) Qualsevol capacitació adquirida en cursos de formació que siguin d’interès per a la plaça que s’ha de cobrir.
+c) Experiència en l’àrea d’activitats on estigui adscrita la plaça vacant o de nova creació, amb informe dels caps immediats.
+d) Diversitat de funcions prestades per mobilitat funcional en interès del servei públic, amb la seva valoració associada.
+e) Resultats de l’avaluació de l’acompliment.”
+“Article 26. Inexistència de candidats per promoció interna
+Quan les places vacants o de nova creació no siguin cobertes per mitjà de promoció interna per falta de concurrència de personal propi, per no existir funcionaris o agents de l’Administració de caràcter indefinit amb qualificació suficient o perquè no reuneixen els requisits exigits per ocupar-les, aquestes places vacants o de nova creació s’han d’incloure en les convocatòries d’ingrés externes.”
+“Article 31. Provisió de les places dels llocs de treball de director
+Les places dels llocs de treball de director són proveïdes mitjançant lliure designació o per concurs intern, entre els funcionaris i agents de l’Administració de caràcter indefinit que siguin titulars de les places dels llocs de treball que estiguin inclosos en el Grup A i en el Grup B, del sistema de classificació establert, i que reuneixin els requisits definits pel lloc de treball de director en quant a coneixements, experiència o competències exigides.
+Excepcionalment, quan no existeixin funcionaris o agents de l’Administració de caràcter indefinit que reuneixin els requisits o quan no existeixin candidats interns interessats en el lloc de treball de director a ocupar, la plaça es podrà proveir mitjançant procediment selectiu d’ingrés extern. La persona contractada per aquest procediment no adquirirà l’estatut de funcionari o d’agent de l’Administració de caràcter indefinit i gaudirà d’un nomenament no superior a la durada del mandat comunal.
+Els directors són els alts càrrecs del Comú d’Andorra la Vella, i tenen les funcions que els atribueix la normativa vigent, i també les de direcció, planificació, organització i suport tècnic que els encomani la Junta de Govern.
+Els directors, tant si són proveïts internament com externa, poden ser destituïts en qualsevol moment pel Consell de Comú que els ha nomenat i, en tot cas, cessen quan aquell Consell de Comú queda dissolt, sense més responsabilitat que liquidar-los les remuneracions corresponents al temps treballat.”
+“Article 32. Del nomenament i cessament com a director
+Els titulars de les places dels llocs de treball de director són nomenats i destituïts lliurement pel Consell de Comú, mitjançant acte degudament publicat al Butlletí Oficial del Principat d’Andorra, a proposta de la Junta de Govern.
+Pel funcionari o agent de l’Administració de caràcter indefinit, el nomenament implica el manteniment de la seva plaça de procedència fins al moment del seu cessament com a director i l’assignació del complement de responsabilitat addicional a què es refereix l’article 60, el qual deixa de percebre un cop s’hagi produït el cessament.
+El director pren possessió del càrrec mitjançant jurament o promesa davant del Consell de Comú.
+Si el director funcionari o agent de l’Administració de caràcter indefinit ha ocupat el càrrec de director per un període superior a cinc (5) anys, a més de les retribucions de la seva plaça, se li assigna un complement salarial que s’anomena “reconeixement de la funció directiva”. La quantitat i l’actualització d’aquest complement s’ha d’establir reglamentàriament.”
