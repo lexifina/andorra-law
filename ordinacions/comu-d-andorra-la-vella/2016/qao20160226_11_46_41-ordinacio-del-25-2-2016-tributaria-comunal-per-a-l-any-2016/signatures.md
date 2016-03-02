@@ -1,0 +1,158 @@
+# Andorra la Vella, 25 de febrer del 2016
+P. O. del Comú
+Jordi PUY SEGURA
+Secretari general
+Vist i plau
+Conxita Marsol Riart
+Cònsol major
+ANNEX - RELACIÓ DE CATEGORIES DE CARRERS DE LA PARRÒQUIA I ÍNDEX DE LOCALITZACIÓ ASSOCIATS, ALS EFECTES DE LA BASE DE TRIBUTACIÓ DE LA TAXA SOBRE LA HIGIENE PÚBLICA, DE LA TAXA SOBRE L’ENLLUMENAT PÚBLIC I DE L’IMPOST DE RADICACIÓ D’ACTIVITATS COMERCIALS I PROFESSIONALS
+a) Categoria Primera: índex de localització 2, carrers:
+- Avinguda Meritxell
+- Plaça del Poble
+- Plaça Rebés
+b) Categoria Segona: índex de localització 1,5, carrers:
+- Avinguda Consell d’Europa
+- Avinguda Príncep Benlloch, a comptar del núm. 1 fins al núm. 35 del costat esquerre, i a comptar del núm. 2 fins al núm. 30 del costat dret
+- Carrer Babot Camp
+- Carrer Bonaventura Armengol
+- Carrer Bonaventura Riberaygua
+- Carrer Callaueta
+- Carrer Ciutat de Consuegra
+- Carrer de l’Aigüeta
+- Carrer de la Borda
+- Carrer de la Sardana
+- Carrer de la Unió
+- Carrer del Valira
+- Carrer Doctor Nequi
+- Carrer Joan Maragall
+- Carrer Josep Cornella Panicello
+- Carrer Josep Rossell Calva
+- Carrer Maria Pla
+- Carrer Mossèn Cinto Verdaguer
+- Carrer Mossèn Tremosa
+- Carrer Pau Casals
+- Carrer Pere d’Urg
+- Carrer Prat Primer
+- Carrer Roc dels Escolls
+- Carrer Roger Bernat III
+- Carrer Sant Esteve
+- Carrer Verge del Pilar
+- Passatge de l’Aigüeta
+- Passatge d’Europa
+- Plaça de la Sardana
+- Plaça Guillemó
+- Plaça Príncep Benlloch
+- Rambla Molines
+c) Categoria Tercera: índex de localització 1, carrers:
+- Avinguda de Tarragona
+- Avinguda del Fener
+- Avinguda Doctor Mitjavila
+- Avinguda Príncep Benlloch, a comptar del núm. 37 del costat esquerre, i del núm. 32 del costat dret
+- Avinguda Santa Coloma
+- Cap del Carrer
+- Carrer de la Roda
+- Carrer de la Vall
+- Carrer de la Vinyeta
+- Carrer Doctor Vilanova
+- Carrer la Llacuna
+- Carrer les Canals
+- Carrer Mossèn Enric Marfany
+- Carrer Pompeu Fabra
+- Carrer Prat de la Creu
+- Carrer Sant Salvador
+- Plaça Mestre Joan Roure
+d) Categoria Quarta: índex de localització 0,5 carrers:
+- Avinguda d’Enclar
+- Avinguda de Salou
+- Baixada del Molí
+- Baixador de l’Hortal
+- Callisa Ciutat Valira
+- Camí del Pont Pla
+- Camí del Roc de les Bruixes
+- Camí dels Sartells
+- Camí Ral
+- Camp Riberaygua
+- Carrer Anna Maria Janer
+- Carrer Antic Camí Ral
+- Carrer Antic Carrer Major
+- Carrer Bisbe Príncep Iglesias
+- Carrer Bonavista
+- Carrer Camp Bastida
+- Carrer Camp Pauet
+- Carrer Castell de Sant Vicenç
+- Carrer Castellà del Sucarà
+- Carrer Ciutat de Valls
+- Carrer Closes de Guillemó
+- Carrer d’Emprivat
+- Carrer de l’Abeurador
+- Carrer de l’Aern
+- Carrer de l’Alzinaret
+- Carrer de la Closa
+- Carrer de la Consòrcia
+- Carrer de la Creu Grossa
+- Carrer de la Grau
+- Carrer de la Grella
+- Carrer de la Plana
+- Carrer de la Sobrevia
+- Carrer de la Tartera
+- Carrer de la Vinya
+- Carrer de les Costes
+- Carrer de les Escoles
+- Carrer de les Lloses
+- Carrer de Solobre
+- Carrer de Tobira
+- Carrer del Cedre
+- Carrer del Currubell
+- Carrer del Falgueró
+- Carrer del Pui
+- Carrer del Puial
+- Carrer del Tossal
+- Carrer dels Barrers
+- Carrer dels Castanyers
+- Carrer dels Emprius
+- Carrer Doctor Molines
+- Carrer els Marginets
+- Carrer Esteve Albert
+- Carrer Esteve Dolsa Pujal
+- Carrer Fiter i Rossell
+- Carrer Font de Farrús
+- Carrer Font del Puial
+- Carrer Gil Torres
+- Carrer la Grandalla
+- Carrer Major
+- Carrer Mestre Xavier Plana
+- Carrer Mossèn Lluís Pujol
+- Carrer Parc Guillemó
+- Carrer Pobladó
+- Carrer Prada Casadet
+- Carrer Prada de Moles
+- Carrer Prada Motxilla
+- Carrer Prat del Rull
+- Carrer Prat Salit
+- Carrer Roc de l’Aldiás
+- Carrer Roureda de Malreu
+- Carrer Roureda de Sansa
+- Carrer Roureda Tapada
+- Carrer Sant Andreu
+- Carrer Solà del Jan-
+- Carrer Solà dels Sartells
+- Carrer Terra Vella
+- Carrer Tossalet i Vinyals
+- Carrer Verge del Remei
+- Carretera de la Comella
+- Carretera de la Margineda
+- Carretera de l’Obac
+- El Contrapàs
+- Grella Hermal
+- La Margineda
+- Pas del Pui
+- Passatge del Cedre
+- Passatge del Collet de Sant Vicenç
+- Passatge del Tossal
+- Passatge dels Marginets
+- Passatge Isabel Sandy
+- Plaça de la Consòrcia
+- Placeta de Santa Coloma
+- Placeta Monjó
+- Placeta Sant Esteve
+- Terra d’Encorcers
