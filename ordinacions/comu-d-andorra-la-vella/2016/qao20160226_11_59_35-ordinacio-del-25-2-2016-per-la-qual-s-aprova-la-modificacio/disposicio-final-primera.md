@@ -1,0 +1,3 @@
+# Disposició final primera
+A partir de la data d’entrada en vigor d’aquesta Ordinació s’aixeca la suspensió de l’aplicació de l’article 60 d) de l’Ordinació de la funció pública del Comú d’Andorra la Vella, relatiu al complement d’antiguitat. El període de suspensió transcorregut no genera drets per al càlcul del complement d’antiguitat, però el termini computat per aquest concepte abans de la suspensió es reprèn.
+Es manté en suspens l’aplicació de l’article 60 c) de l’Ordinació de la funció pública del Comú d’Andorra la Vella, relatiu al complement de millora derivat del sistema de gestió de l’acompliment.
