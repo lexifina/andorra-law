@@ -1,0 +1,13 @@
+## Capítol tercer. Prescripcions tècniques i administratives per a la utilització del sòl
+## Secció primera. Mesures de protecció i risc residual
+# Article 12. Mesures de protecció
+1. Als efectes d’aquest reglament, únicament es consideren les mesures de protecció permanents, tals com dics, rastells, xarxes, o altres, que estiguin fabricats o concebuts específicament per protecció d’allaus. Així mateix, en el cas de bastir un o varis edificis es poden adoptar mesures de protecció actuant sobre el mateix edifici amb reforços estructurals.
+2. Les mesures de protecció temporal que puguin existir a la zona, no s’han de tenir en compte com a protecció del terreny que es vol utilitzar, a excepció dels terrenys reglamentats a l’article 35.
+3. En zones qualificades de perillositat baixa, a criteri del tècnic redactor de l’estudi o la nota d’allaus, es poden adoptar mesures de protecció estructurals i constructives sense aplicació d’altres proteccions externes.
+4. Depenent de la zona reglamentària en què estigui situat un terreny, pot ser necessària l’aplicació de mesures constructives permanents de protecció activa, passiva o combinades.
+a) S’entén per mesura de protecció activa la que és capaç d’evitar el desencadenament de l’allau, o bé minimitzar-ne els efectes variant la seva trajectòria.
+b) Són mesures de protecció passiva les que actuen sobre la zona de flux i, una vegada desencadenada l’allau, són capaces d’aturar-la abans de que arribi a la zona que es vol protegir.
+5. El fabricant dels elements utilitzats com a mesures de protecció externes als edificis, com ara xarxes, rastells, etc., ha de lliurar a la direcció d’obra el certificat CE dels materials subministrats. En finalitzar l’obra d’instal·lació de les proteccions externes a les edificacions, la direcció d’obra ha de demanar el certificat de correcta instal·lació expedit pel subministrador del material.
+6. La implantació de proteccions en un terreny en cap cas no pot produir un nou risc o augmentar l’existent en altres terrenys susceptibles de veure’s afectats.
+7. El sol·licitant d’una autorització de pla parcial, de llicència d’urbanització, de construcció o d’edificació, ha d’acreditar a la sol·licitud que disposa del terreny, propi o aliè amb dret d’ús, per a la construcció i manteniment posterior de les proteccions. Aquest requeriment també és condició sine qua non per a l’aprovació de plans especials.
+8. En el cas de construcció d’una edificació, el llibre de l’edifici ha d’incloure, entre altra documentació, el projecte de les mesures de protecció, les successives revisions periòdiques i les operacions de manteniment efectuades.

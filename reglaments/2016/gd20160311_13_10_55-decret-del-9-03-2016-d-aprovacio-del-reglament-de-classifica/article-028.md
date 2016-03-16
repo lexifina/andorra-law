@@ -1,0 +1,5 @@
+# Article 28. Revisió i manteniment de les proteccions
+1. Les proteccions externes als edificis s’han de fer revisar periòdicament per un tècnic competent i autoritzat cada cinc (5) anys o menys. En el cas de terrenys classificats en zonificació R7, els boscos de defensa s’han de fer revisar periòdicament per un tècnic competent i autoritzat cada cinc (5) anys o menys.
+2. Si durant els períodes de temps estipulats al paràgraf anterior es produís un episodi d’allau suportat per les proteccions o pel bosc, s’ha de procedir a una revisió especial en el menor termini possible. El següent període començarà a comptar des de la data d’aquesta darrera revisió.
+3. En tot cas, el tècnic que realitza la revisió, ha d’emetre un informe detallant l’estat de les proteccions o del bosc de defensa. Si és el cas, l’informe de revisió de les proteccions ha de determinar les reparacions o reposicions pertinents per tal de mantenir-les en bon estat.
+4. Les despeses de revisió, manteniment, neteja, reparacions, reposicions, i totes les intervencions necessàries o convenients a criteri del tècnic, són a càrrec del propietari.
