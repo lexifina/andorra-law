@@ -1,0 +1,3 @@
+# Article 2. Naturalesa, objectiu i adscripció
+1. D’acord amb l’apartat 1 de l’article 20 de la Llei 1/2015, la CONPVGD es constitueix com un òrgan col·legiat específic del Govern de caràcter polític i tècnic, amb l’objectiu de formalitzar la coordinació i la cooperació dels diferents ministeris i departaments de l’Administració general implicats en la prevenció i la lluita contra la violència de gènere i domèstica, i garantir d’aquesta manera l’aplicació deguda de la Llei 1/2015.
+2. La CONPVGD s’adscriu al ministeri competent en matèria d’afers socials, i rep el suport tècnic i els mitjans necessaris per complir les funcions que té encomanades per l’Àrea de Polítiques d’Igualtat, que pertany al ministeri esmentat.
