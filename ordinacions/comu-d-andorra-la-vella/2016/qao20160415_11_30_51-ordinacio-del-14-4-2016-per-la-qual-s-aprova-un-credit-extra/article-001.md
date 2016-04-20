@@ -1,0 +1,2 @@
+# Article 1r.
+S’aprova un crèdit extraordinari per un import de 30.493€ a la partida pressupostària de nova creació 10101/229000 (Secretaria General/Imprevistos o insuficiències), per pagar les factures dels re-allotjaments dels afectats per les obres d’estabilització a la zona del Roc dels Corbs i la factura dels treballs per obrir un accés provisional entre el carrer Mestre Xavier Plana i el carrer Bonavista.
