@@ -1,0 +1,4 @@
+# Article 13. Procés sancionador
+En cas d’incompliment puntual de les normes d’utilització o comportaments no respectuosos envers les persones (usuaris i/o professionals) o l’entorn, l’equip educatiu de La Central s’entrevistarà, en la mesura del possible, amb la persona o persones implicades i prendrà les mesures que consideri més oportunes, inclosa l’expulsió temporal de l’espai.
+En cas que sigui un incompliment reiterat, i considerant-ho com a última opció, es valorarà per part de l’equip educatiu el dret d’admissió de la persona o persones que no hagin respectat la normativa.
+La tipologia d’infraccions (lleus, greus i molt greus), així com les sancions corresponents, es penjaran en un lloc visible de l’espai. Així mateix, la concreció de les mesures disciplinàries es comunicarà als usuaris infractors a través d’una carta que hauran de retornar signada per ells mateixos o, en el cas que siguin menors, pels seus pares, mares o tutors.
