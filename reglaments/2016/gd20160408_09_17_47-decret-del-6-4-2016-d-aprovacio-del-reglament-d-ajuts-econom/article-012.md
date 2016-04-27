@@ -1,0 +1,3 @@
+# Article 12. Ajuts que atorga el punt de venda adherit al programa
+El punt de venda adherit al programa ha de participar-hi de manera que proporcioni al beneficiari de l’ajut per la compra d’un vehicle nou de mobilitat elèctrica un descompte d’un import com a mínim igual a l’indicat en l’edicte d’obertura de convocatòria, en qualitat d’ajut.
+El punt de venda adherit al programa ha de participar-hi de manera que proporcioni al beneficiari de l’ajut per al desballestament associat a l’adquisició d’un vehicle nou de gasoil, gasolina o híbrid no endollable, energèticament eficient un descompte d’un import com a mínim igual a l’indicat en l’edicte d’obertura de convocatòria, en qualitat d’ajut compartit.
