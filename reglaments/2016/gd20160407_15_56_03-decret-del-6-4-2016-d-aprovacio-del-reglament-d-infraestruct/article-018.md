@@ -1,0 +1,3 @@
+# Article 18. Grau de protecció contra la penetració de l’aigua
+1. Quan l’estació de càrrega estigui instal·lada a l’exterior, la instal·lació s’ha de fer d’acord amb el que s’indica en el RIEBT, garantint, per tant, les canalitzacions IPX4.
+2. Les estacions de càrrega i altres quadres elèctrics associats han de tenir un grau de protecció mínim IPX4. Quan la base de presa de corrent o el connector no compleixin el grau IP anterior, aquest últim l’ha de complir la mateixa estació de càrrega mitjançant el seu disseny. El grau de protecció especificat per a l’estació de càrrega no s’aplica durant el procés de càrrega.

@@ -1,0 +1,4 @@
+# Article 12. Canalitzacions
+1. Les canalitzacions necessàries per a la instal·lació de punts de càrrega han de complir els requeriments que s’estableixen el RIEBT en funció del tipus de local on es faci la instal·lació (local de concurrència pública, local de característiques especials, etc.).
+2. Els cables des del SAVE fins al punt de connexió que formin part de la instal·lació fixa han de ser de tensió assignada mínima 750 V/ 1 kV, amb conductor de coure classe 5 o 6 (aptes per a usos mòbils) i resistents a totes les condicions previstes en el lloc de la instal·lació: mecàniques (per exemple, abrasió i impacte, sacsejades o aixafament), ambientals (per exemple, presència d’olis, radiació ultraviolada o temperatures extremes) i de seguretat (per exemple, deflagració o vandalisme).
+Quan els cables d’alimentació de les estacions de càrrega discorrin pel exterior, els cables han de ser de tensió assignada 1kV.
