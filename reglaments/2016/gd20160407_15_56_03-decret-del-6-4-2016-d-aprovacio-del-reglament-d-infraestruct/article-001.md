@@ -1,0 +1,4 @@
+# Article 1. Objecte
+Constitueix l’objecte d’aquest Reglament l’establiment de les prescripcions aplicables a les instal·lacions per a la càrrega de vehicles elèctrics.
+Les disposicions d’aquest Reglament s’apliquen a les instal·lacions elèctriques incloses en l’àmbit del Reglament d’instal·lacions elèctriques de baixa tensió vigent en endavant RIEBT, de data 2 de novembre del 1988, i posteriors modificacions, amb independència de si la titularitat d’aquestes instal·lacions és individual, col·lectiva o correspon a un gestor de càrregues, necessàries per a la càrrega dels vehicles elèctrics en llocs públics o privats. Aquest Reglament modifica i amplia l’àmbit d’aplicació de l’article 3 del RIEBT a vehicles automòbils elèctrics.
+Aquest Reglament entra a formar part del desplegament reglamentari de la Llei de seguretat i qualitat industrial aprovada el 22 de juny del 2000, d’acord amb l’article 9 de la mateixa Llei.
