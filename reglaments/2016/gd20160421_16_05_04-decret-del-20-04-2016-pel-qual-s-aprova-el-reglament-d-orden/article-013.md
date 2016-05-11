@@ -1,0 +1,9 @@
+# Article 13. Renovació dels plans d’estudis
+1. Els plans d’estudis tenen una vigència de deu cursos acadèmics a partir de l’inici de l’activitat docent.
+2. La institució o l’organisme que desenvolupa el pla d’estudis vigent sol·licita al departament encarregat de la qualitat educativa o a l’Agència de Qualitat de l’Ensenyament Superior d’Andorra, amb una antelació mínima d’un curs acadèmic previ a l’extinció del pla d’estudis, la seva renovació. El pla d’estudis es considera renovat quan el Govern en decreta la renovació al BOPA.
+3. Si les institucions no sol·liciten la renovació del pla d’estudis en el període establert, el Govern publica el període d’extinció al BOPA.
+Article 14. Modificació i extinció dels plans d’estudis conduents a títols estatals
+1. Les institucions o organismes notifiquen les propostes de modificació del pla d’estudis al departament encarregat de la qualitat educativa o a l’Agència de Qualitat de l’Ensenyament Superior d’Andorra i al ministeri competent en formació professional perquè les valorin d’acord amb la normativa vigent.
+2. Un cop aprovat el nou pla d’estudis, el pla d’estudis anterior comença el seu procés d’extinció, si escau.
+3. Un pla d’estudis també inicia el procés d’extinció quan no superi el procés d’acreditació previst en aquest Reglament, o bé quan per altres motius es deixi d’impartir.
+4. L’extinció d’un pla d’estudis implica la pèrdua del caràcter estatal, la qual cosa s’ha de publicar al BOPA. La institució o l’organisme que l’està impartint està obligat a crear una normativa que garanteixi el desenvolupament i l’acabament efectiu dels ensenyaments que haguessin iniciat els estudiants. Aquesta normativa ha de preveure en quins casos es considera abandonament dels estudis per part de l’estudiant. Aquesta normativa ha de ser pública.
