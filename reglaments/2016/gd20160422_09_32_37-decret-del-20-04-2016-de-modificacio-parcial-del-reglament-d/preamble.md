@@ -1,0 +1,4 @@
+Decret de modificació parcial del Reglament de l’Arxiu Nacional d’Andorra, del 6 d’abril del 2005
+Decret del 20-04-2016 de modificació parcial del Reglament de l’Arxiu Nacional d’Andorra, del 6 d’abril del 2005.
+L’objectiu d’aquesta modificació del Reglament de l’Arxiu Nacional d’Andorra, del 6 d’abril del 2005, és regular les condicions d’accés a la documentació de l’Arxiu a través de mitjans electrònics, revisar la consulta i les condicions i els sistemes de reproducció dels documents i adaptar aquest Reglament al Reglament organitzatiu de la Comissió d’Accés i Avaluació de la Documentació (CAAD), del 9 de setembre del 2015, atenent la seva funció en l’establiment dels criteris generals sobre l’aplicació de la normativa que regeix l’accés als documents públics.
+Pels motius esmentats, i a proposta de la ministra de Cultura, Joventut i Esports, el Govern, en la sessió del 20 d’abril del 2016, aprova aquest Decret amb el contingut següent:
