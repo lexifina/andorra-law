@@ -1,0 +1,2 @@
+# Article 5. Restitució i reclamació
+El saig no pot reclamar o rebre remuneracions diferents de les que s’estableixen en aquest Reglament, o que no s’ajustin als barems que s’hi preveuen. En cas contrari, el saig ha de restituir la quantitat indegudament percebuda o sol·licitar el pagament de la quantitat addicional que correspongui, sense perjudici de les responsabilitats disciplinàries o penals que se’n puguin derivar.
