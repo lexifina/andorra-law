@@ -1,0 +1,5 @@
+# Article 4. Execució i certificació final d’obra
+1. La instal·lació s’ha d’executar segons el que preveu aquest Reglament, els documents que el desenvolupen i les normes tècniques que siguin aplicables.
+2. Sense perjudici de les funcions que li atribueixi qualsevol altra norma, la direcció facultativa ha de vetllar perquè els treballs compresos dins de l’àmbit d’aplicació d’aquest Reglament s’executin amb estricta subjecció a la normativa aplicable.
+3. En finalitzar els treballs, el promotor de la instal·lació ha de presentar al ministeri competent en matèria d’energia el certificat final d’obra, segons el model que figura en l’annex 3, que acredita que els treballs s’han executat d’acord amb el projecte registrat i a la normativa apicable. En el supòsit que s’hagin efectuat modificacions respecte al projecte original, s’ha d’adjuntar un document en què es justifiquin les modificacions efectuades.
+El ministeri competent en matèria d’energia registra el certificat de final d’obra, sense que això pressuposi que l’obra compleix les exigències reglamentàries.

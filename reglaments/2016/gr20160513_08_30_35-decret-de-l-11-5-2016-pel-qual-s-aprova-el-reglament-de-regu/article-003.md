@@ -1,0 +1,4 @@
+# Article 3. Projecte d’instal·lació i preinscripció del projecte al Registre d’Instal·lacions Hidroelèctriques (RH)
+1. Per a la realització d’instal·lacions subjectes a aquest Reglament, tant si són de nova construcció com si es tracta de la modificació, reforma o ampliació d’instal·lacions preexistents, cal que un tècnic competent i autoritzat elabori un projecte d’instal·lació ajustat a les disposicions generals d’aquest Reglament i a les normatives vigents.
+2. El promotor de la instal·lació ha de sol·licitar al ministeri competent en matèria d’energia la preinscripció del projecte al Registre d’Instal·lacions Hidroelèctriques (RH). La preinscripció al RH no pressuposa que el projecte compleix les exigències reglamentàries.
+3. La sol·licitud de preinscripció al Registre d’Instal·lacions Hidroelèctriques (RH) ha d’anar acompanyada de l’informe de l’entitat distribuïdora previst a l’article 2.3, quan escaigui, i del projecte energètic.
