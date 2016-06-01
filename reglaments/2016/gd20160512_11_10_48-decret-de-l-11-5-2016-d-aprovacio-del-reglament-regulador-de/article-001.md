@@ -1,0 +1,2 @@
+# Article 1. Objecte del Reglament
+L’objecte d’aquest Reglament és establir els requisits per obtenir el certificat d’aptitud per a l’exercici de la professió d’advocat, que constitueix un dels requisits per ser admès al Col·legi Oficial d’Advocats d’Andorra com a membre exercent, d’acord amb la lletra e) de l’apartat 4 de l’article 7 de la Llei 48/2014, del 18 de desembre, de l’exercici de la professió d’advocat i del Col·legi Oficial d’Advocats d’Andorra (d’ara endavant, “La Llei 48/2014”).
