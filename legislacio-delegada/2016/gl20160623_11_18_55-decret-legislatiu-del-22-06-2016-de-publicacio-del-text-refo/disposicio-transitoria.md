@@ -1,0 +1,2 @@
+# Disposició transitòria (Llei del 5 d’abril de 1996)
+Fins que el Consell General no aprovi una modificació del Codi de la circulació que inclogui la possibilitat de donar de baixa provisionalment del registre de vehicles els que estan en poder de venedors de vehicles d’ocasió degudament inscrits sota aquesta activitat al Registre de Comerç i Indústria, produirà efectes de baixa, per als vehicles esmentats, el dipòsit de la carta groga en el departament encarregat del registre de vehicles.
