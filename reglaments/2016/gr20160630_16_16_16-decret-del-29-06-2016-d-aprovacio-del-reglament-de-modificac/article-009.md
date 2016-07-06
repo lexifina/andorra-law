@@ -1,0 +1,2 @@
+# Article 9
+La sol·licitud i el pagament de la llicència especial de caça de l’isard s’efectuen dins el període hàbil establert, al Servei de Tràmits de l’edifici administratiu del Govern o als serveis de tràmits del comuns, durant els dies laborables i els horaris oficials d’atenció al públic, o bé, en qualsevol moment del dia, mitjançant la presentació de la sol·licitud corresponent a l’oficina virtual de l’Administració si es disposa d’usuari i contrasenya del MIL de l’Administració.
