@@ -1,0 +1,3 @@
+# Article 20. Unitat de Conductes Addictives
+1. El servei o equip assistencial responsable de la salut mental del qual depèn la Unitat de Conductes Addictives (UCA) del Servei Andorrà d’Assistència Sanitària (SAAS), o l’organisme que el substitueixi, és una autoritat administrativa competent i té la potestat, sota el seu criteri mèdic, de notificar al CRAJ la identificació de les persones que, d’acord amb la Llei, han de ser inscrites en el Registre General d’Interdiccions d’Accés al Joc d’Atzar.
+2. A l’efecte de la inscripció respectiva, aquests serveis del SAAS, o el que els pugui substituir, han de facilitar al CRAJ les dades identificatives de la persona subjecta a aquesta inscripció.

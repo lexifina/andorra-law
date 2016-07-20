@@ -1,0 +1,2 @@
+# Article 21. Inscripció de les persones amb discapacitat psíquica
+De conformitat amb l’article 65 i l’article 69.1.i) de la Llei, les persones amb discapacitat psíquica només poden accedir a les sales de jocs d’atzar quan vagin acompanyades d’un tutor degudament nomenat. Com a norma general, no poden participar en cap joc d’atzar que es practiqui en aquestes sales, ni tampoc en activitats de jocs d’atzar proposades per un operador de joc en línia, llevat de la pràctica del quinto tradicional i sempre que per a aquesta pràctica disposin d’autorització del seu tutor legal.
