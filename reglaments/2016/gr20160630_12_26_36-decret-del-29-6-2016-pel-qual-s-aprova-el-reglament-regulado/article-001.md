@@ -1,0 +1,3 @@
+## Capítol primer. Disposicions generals
+# Article 1. Objecte
+El Programa de foment de l’ocupació i la formació en el sector privat, d’ara endavant “el programa”, té per objecte fomentar la contractació indefinida per part de les empreses dels treballadors desocupats inscrits al Servei d’Ocupació en situació de recerca de feina que formen part dels col·lectius de persones amb dificultats d’inserció al mercat laboral, mitjançant un procés formatiu que es desenvolupa principalment amb la pràctica o l’experiència professional adquirida en l’àmbit d’una empresa i que va acompanyat d’un procés formatiu teòric de caràcter bàsic en les situacions en què es consideri convenient, amb l’objectiu de millorar l’ocupabilitat d’aquestes persones.
