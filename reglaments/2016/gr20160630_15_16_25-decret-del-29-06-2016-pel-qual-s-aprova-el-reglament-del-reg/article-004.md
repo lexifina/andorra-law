@@ -1,0 +1,6 @@
+# Article 4. Estructura
+1. El Registre General del Consell Regulador Andorrà del Joc es compon dels registres següents:
+a) Registre General d’Interdiccions d’Accés al Joc d’Atzar, amb la finalitat de fer efectiva la limitació d’entrada de determinades persones a les sales de jocs d’atzar dels operadors de les categories 1 i 2 (d’ara endavant, les sales de jocs d’atzar), a petició pròpia de l’interessat, a criteri mèdic o en aplicació d’una resolució judicial o administrativa específica.
+b) Registre d’Operadors de Jocs d’Atzar i de les Persones Vinculades a Operadors de Jocs d’Atzar, com a garantia de l’efectivitat de les prohibicions previstes a la Llei, concretament als articles 18, 41 i 59, en relació amb potencials conflictes d’interessos.
+2. Els registres esmentats tenen la consideració de registres públics, als efectes del que es defineix a la Llei 15/2003, del 18 de desembre, qualificada de protecció de dades personals. Això no obstant, l’accessibilitat als mateixos registres queda restringida a certes dades, les quals es van definint al llarg dels capítols d’aquest Reglament.
+3. Sense perjudici de l’establert a l’apartat primer, el CRAJ pot crear els registres que siguin necessaris per a l’exercici de les seves funcions, d’acord amb la Llei.

@@ -1,0 +1,3 @@
+# Article 23. Accés a les dades del registre
+1. L’accés a les dades del registre és restringit, i solament hi poden accedir les persones que tinguin un interès directe, o els seus representants legals, els membres del CRAJ i/o les autoritats administratives i judicials. L’autorització d’accés pot estar restringida a determinats camps en funció de les competències atorgades al consultant.
+2. El CRAJ estableix un sistema d’accés al registre, per la via telemàtica i de forma restringida i exclusiva, als operadors de les sales de joc del casino i del bingo, degudament protegit davant de tercers no autoritzats.
