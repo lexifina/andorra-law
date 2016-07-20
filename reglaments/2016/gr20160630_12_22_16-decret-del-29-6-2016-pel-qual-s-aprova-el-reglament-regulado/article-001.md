@@ -1,0 +1,3 @@
+## Capítol primer. Disposicions generals
+# Article 1. Objecte
+El Programa de foment de la contractació indefinida en el sector privat (d’ara endavant, “el programa”) té per objecte fomentar la contractació per part de les empreses dels treballadors desocupats inscrits al Servei d’Ocupació en situació de recerca de feina que acreditin una formació o que hagin adquirit experiència professional en llocs de treball concrets, i que formen part dels col·lectius de persones amb dificultats d’inserció al mercat laboral, amb la finalitat que aquests perfils professionals segueixin actius sense necessitat de formació.
