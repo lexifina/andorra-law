@@ -1,0 +1,6 @@
+# Article 4. Treballadors que es poden beneficiar del programa
+Es poden beneficiar de les accions previstes en el programa els treballadors desocupats inscrits en situació de recerca de feina al Servei d’Ocupació que reuneixin els requisits següents:
+a) Ser de nacionalitat andorrana o titulars d’una autorització de residència i treball o de residència per raó de reagrupament familiar.
+b) Constar inscrits al Servei d’Ocupació en situació de recerca de feina durant seixanta dies, consecutius o no, en el període dels dotze mesos anteriors a la intermediació amb l’oferta presentada per al programa.
+c) No haver rebutjat cap oferta de treball adequada proposada pel Servei d’Ocupació en els tres mesos anteriors a la intermediació amb l’oferta presentada pel programa.
+d) Formar part d’un dels següents col·lectius de persones amb dificultats d’inserció al mercat laboral en el moment de la intermediació amb l’oferta de treball presentada per al programa: persones majors de quaranta-cinc anys, persones de divuit a vint-i-cinc anys que cerquen una primera feina, menors emancipats, persones aturades de llarga durada amb més de sis mesos d’inscripció consecutius al Servei d’Ocupació previs a la intermediació, i persones amb una discapacitat.

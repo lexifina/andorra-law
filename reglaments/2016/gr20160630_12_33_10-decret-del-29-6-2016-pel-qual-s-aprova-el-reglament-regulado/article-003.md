@@ -1,0 +1,2 @@
+# Article 3. Oferents d’ocupació que es poden beneficiar del programa
+Es poden beneficiar del programa els oferents d’ocupació següents: l’Administració general, l’Administració de justícia, el Consell General, els comuns, les entitats parapúbliques, les societats públiques i les entitats sense afany de lucre que fan treballs per a la inserció social i laboral de les persones al Principat d’Andorra, prop dels quals els treballadors que es poden acollir al programa han de desenvolupar el treball per contribuir a donar un servei a la col·lectivitat.
