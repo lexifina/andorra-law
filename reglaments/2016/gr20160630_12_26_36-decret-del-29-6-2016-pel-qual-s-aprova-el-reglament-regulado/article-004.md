@@ -1,0 +1,7 @@
+# Article 4. Destinataris del programa
+Poden ser destinataris de les accions previstes en el programa els treballadors desocupats inscrits en situació de recerca de feina al Servei d’Ocupació que reuneixin els requisits següents:
+a) Ser de nacionalitat andorrana o titular d’una autorització de residència i treball o de residència per raó de reagrupament familiar.
+b) Constar inscrits al Servei d’Ocupació en situació de recerca de feina durant vint dies, consecutius o no, en el període dels dotze mesos anteriors a la intermediació amb l’oferta presentada per al programa.
+c) No haver rebutjat cap oferta de treball adequada proposada pel Servei d’Ocupació els darrers tres mesos anterior a la intermediació amb l’oferta presenta pel programa.
+d) Formar part d’un dels col·lectius següents de persones amb dificultats d’inserció al mercat laboral en el moment de la intermediació amb l’oferta de treball presentada per al programa: persones majors de quaranta-cinc anys, persones de divuit a vint-i-cinc anys que cerquen una primera feina i persones aturades de llarga durada amb més de sis mesos d’inscripció consecutius al Servei d’Ocupació previs a la intermediació.
+e) No acreditar més de 150 hores de formació relacionada amb el lloc de treball sol·licitat i/o una experiència professional superior a un any en els darrers cinc anys anteriors a la intermediació amb l’oferta presentada pel programa.
