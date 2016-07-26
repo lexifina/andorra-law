@@ -1,0 +1,9 @@
+Ordinació
+Ordinació del 21-7-2016 reguladora de l’accés de vehicles a la zona de vianants de l’avinguda Meritxell, en el tram comprès entre el carrer de la Unió/carrer del Valira i el carrer Bonaventura Armengol.
+Amb l’objectiu d’apostar decididament per l’embelliment i la rehabilitació d’una de les principals zones comercials de la parròquia, el Comú d’Andorra la Vella ha acordat destinar prioritàriament per a vianants l’avinguda Meritxell, en el tram comprès entre el carrer de la Unió/carrer del Valira i el carrer Bonaventura Armengol.
+Dit acord és fruit d’una consulta realitzada pels cònsols, directament amb els comerciants de l’avinguda, durant els primers cent dies del mandat comunal, que d’una forma majoritària s’han mostrat favorables a la zona destinada a vianants i a l’embelliment de l’avinguda de forma immediata.
+Es tracta d’una mesura que es veurà complementada per la futura construcció de l’edifici The Cloud, impulsat per Andorra Telecom, i que transformarà urbanísticament aquest espai central de la capital d’Andorra, projectant-lo com a centre comercial i de negocis del país, a imatge de les principals capitals mundials.
+Atès que l’embelliment del carrer ha d’anar necessàriament lligat a la construcció de l’edifici The Cloud, s’opta per mantenir un règim transitori flexible quant a l’accés amb vehicle, fins que la nova imatge de l’avinguda Meritxell sigui una realitat.
+Vista la Llei qualificada de delimitació de competències dels Comuns, Capítol II, secció primera, articles 4.11 i 5.1.
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 21 de juliol del 2016, ha aprovat la següent:
+Ordinació reguladora de l’accés de vehicles a la zona de vianants de l’avinguda Meritxell, en el tram comprès entre el carrer de la Unió/carrer del Valira i el carrer Bonaventura Armengol
