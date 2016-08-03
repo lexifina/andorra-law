@@ -1,0 +1,4 @@
+# Article 4. Condicions d’accés
+Amb l’objectiu de garantir la conservació del Fons Biblioteca del Museu Casa d’Areny-Plandolit a llarg termini, únicament es permet l’accés al fons a persones majors d’edat acreditades com a investigadors.
+L’investigador ha d’omplir un formulari on faci constar les dades personals, una descripció del document, i el motiu de la consulta. Aquest formulari s’ha d’acompanyar de l’acreditació corresponent com a investigador i d’una fotocòpia del passaport o del document que acredita la identitat del sol·licitant.
+Es consideren investigadors els membres d’institucions acadèmiques, culturals i de centres d’investigació, així com autors literaris, artístics, editors, bibliotecaris, arxivers i conservadors de museus, doctors, llicenciats, universitaris de segon i tercer cicles i qualsevol altra situació professional que determini el cap de la Biblioteca Nacional d’Andorra.
