@@ -1,0 +1,2 @@
+# Article 9. Eines de consulta
+La Biblioteca Nacional d’Andorra posa a disposició dels seus usuaris un catàleg descriptiu del seu fons, per tal de facilitar la localització de la documentació. Els usuaris poden consultar amb el personal de la Biblioteca qualsevol dubte que sorgeixi en la utilització del catàleg, i demanar assessorament sobre documents que puguin ésser útils en les seves investigacions. El personal de la Biblioteca no està obligat a realitzar recerques particulars als usuaris.
