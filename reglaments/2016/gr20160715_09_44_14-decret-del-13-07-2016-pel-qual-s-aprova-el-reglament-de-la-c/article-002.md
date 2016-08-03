@@ -1,0 +1,2 @@
+# Article 2. Objecte
+Aquest Reglament té per objecte establir les normes d’accés i de consulta que han de seguir els usuaris de la Biblioteca Nacional d’Andorra que vulguin consultar el Fons Biblioteca del Museu Casa d’Areny-Plandolit; la consulta d’aquesta col·lecció bibliogràfica és oberta al públic, d’acord amb el que disposa aquest Reglament i d’acord amb l’article 32, apartats 3 i 4, del capítol quart de la secció tercera de la Llei 9/2003, del 12 de juny, del patrimoni cultural d’Andorra, sobre les funcions de la Biblioteca Nacional d’Andorra.
