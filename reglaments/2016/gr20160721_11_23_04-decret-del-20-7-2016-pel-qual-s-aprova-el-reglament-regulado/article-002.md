@@ -1,0 +1,3 @@
+# Article 2. Naturalesa, objectiu i adscripció
+1. D’acord amb l’article 41 de la Llei 6/2014, es crea la COPEC com un òrgan de caràcter consultiu i assessor del Govern, especialment en l’elaboració i el seguiment del Pla nacional de serveis socials i sociosanitaris (d’ara endavant, “el PNASS”), i també per formular propostes i recomanacions per millorar la prestació dels serveis i les accions, a més de les altres funcions de la mateixa naturalesa que aquest Reglament li atribueix.
+2. La COPEC s’adscriu al ministeri competent en matèria d’afers socials, i rep el suport tècnic i els mitjans necessaris per complir les funcions que té encomanades per l’Àrea de Serveis Sociosanitaris i l’Àrea de Polítiques d’Igualtat, que pertanyen al ministeri esmentat.
