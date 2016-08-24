@@ -1,0 +1,8 @@
+# Article 2. Subjectes obligats
+Són subjectes obligats d’aquest Reglament els inclosos en les normes indicades a continuació:
+a) Reglament (UE) núm. 1071/2013 del Banc Central Europeu, del 24 de setembre del 2013, relatiu al balanç del sector de les institucions financeres monetàries (refós) (BCE/2013/33), DO L 297 de 7.11.2013, p. 1, modificat pel Reglament (UE) núm. 1375/2014 del Banc Central Europeu, del 10 de desembre del 2014, DO L 366 de 20.12.2014, p. 77.
+b) Reglament (UE) núm. 1072/2013 del Banc Central Europeu, del 24 de setembre del 2013, sobre les estadístiques de tipus d’interès que apliquen les institucions financeres monetàries (refós) (BCE/2013/34), DO L 297 de 7.11.2013, p. 51, modificat pel Reglament (UE) núm. 756/2014 del Banc Central Europeu, del 8 de juliol del 2014, DO L 205 del 12.7.2014, p. 14.
+c) Orientació del Banc Central Europeu, del 4 d’abril del 2014, sobre les estadístiques monetàries i financeres (refós) (BCE/2014/15), DO L 340 del 26.11.2014, p. 1, modificat per l’Orientació del Banc Central Europeu, del 6 de novembre del 2014, DO L 93 del 9.4.2015, p. 82.
+d) Orientació del Banc Central Europeu, del 25 de juliol del 2013, sobre les exigències d’informació estadística del Banc Central Europeu en matèria de comptes financers trimestrals (BCE/2013/24) DO L 2 del 1.7.2014, p. 34.
+Article 3. Requisits generals de comunicació d’informació
+Els requisits generals de comunicació d’informació són els que estan establerts en l’annex a aquest Reglament i, en cas de dubte en la seva interpretació, caldrà referir-se a les normatives esmentades a l’article anterior.
