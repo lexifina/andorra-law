@@ -1,0 +1,3 @@
+# Article 1. Objecte i àmbit d’aplicació
+Aquest Reglament té per objecte desenvolupar el que estableix l’article 8.1.c de l’Acord monetari entre el Principat d’Andorra i la Unió Europea en relació amb la tramesa de dades estadístiques simplificades al Banc Central Europeu en el marc dels actes jurídics que s’inclouen en aquest Acord.
+Per donar compliment a la demanda del Banc Central Europeu en el marc de l’Acord monetari, l’INAF serà l’autoritat encarregada de recopilar i transmetre les dades estadístiques simplificades al Banc Central Europeu de forma agregada, com a entitat supervisora del sistema financer andorrà.

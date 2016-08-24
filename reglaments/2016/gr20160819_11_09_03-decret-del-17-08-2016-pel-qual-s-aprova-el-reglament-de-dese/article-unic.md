@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament de desenvolupament del que estableix l’article 8.1.c de l’Acord monetari entre el Principat d’Andorra i la Unió Europea en relació amb la tramesa de dades estadístiques simplificades al Banc Central Europeu en el marc dels actes jurídics que s’inclouen en aquest Acord, que entrarà en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra.
+REGLAMENT DE DESENVOLUPAMENT DEL QUE ESTABLEIX L’ARTICLE 8.1.C DE L’ACORD MONETARI ENTRE EL PRINCIPAT D’ANDORRA I LA UNIÓ EUROPEA EN RELACIÓ AMB LA TRAMESA DE DADES ESTADÍSTIQUES SIMPLIFICADES AL BANC CENTRAL EUROPEU EN EL MARC DELS ACTES JURÍDICS QUE S’INCLOUEN EN AQUEST ACORD
