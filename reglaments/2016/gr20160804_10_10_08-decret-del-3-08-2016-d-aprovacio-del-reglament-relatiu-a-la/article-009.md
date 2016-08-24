@@ -1,0 +1,5 @@
+# Article 9. Ús de l’equipament de subjecció i d’atordiment
+1. Els operadors d’empresa han de vetllar perquè tot l’equipament utilitzat per a la subjecció o l’atordiment dels animals sigui mantingut i verificat, d’acord amb les instruccions dels fabricants, per persones específicament formades amb aquesta finalitat.
+Els operadors d’empresa han de dur registres de manteniment. Han de conservar els dits registres durant almenys un any, i han d’estar a disposició de l’autoritat competent quan se’ls ho demani.
+2. Els operadors d’empresa han de vetllar perquè durant les operacions d’atordiment estigui immediatament disponible, in situ, un equipament auxiliar adequat i perquè s’utilitzi si falla l’equipament d’atordiment utilitzat inicialment. El mètode auxiliar pot diferir del de primer ús.
+3. Els operadors d’empresa han de vetllar perquè no se situï els animals en l’equipament de subjecció, inclosos els instruments de subjecció del cap, fins que la persona encarregada de l’atordiment o dessagnament estigui preparada per atordir o dessagnar els animals al més ràpidament possible.
