@@ -1,0 +1,3 @@
+# Disposició transitòria
+1. Els escorxadors degudament autoritzats i que ja es trobin en funcionament quan entri en vigor aquest Reglament han d’adaptar-se a les disposicions establertes a l’article 14, apartat 1, abans del 8 de desembre del 2019, amb l’excepció que se’n realitzin modificacions en el disseny o s’hi instal·lin nous equipaments que estaran subjectes a les normes establertes en l’annex II.
+2. El personal que desenvolupi tasques de matança d’animals i les operacions que hi són connexes en el moment d’entrada en vigor d’aquest Reglament disposen del termini d’un any per adaptar-se a les disposicions establertes a l’article 18.
