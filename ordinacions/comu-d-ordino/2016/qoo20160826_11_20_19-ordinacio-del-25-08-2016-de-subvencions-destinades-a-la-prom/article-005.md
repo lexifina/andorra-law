@@ -1,0 +1,2 @@
+# Article 5
+El Comú, estudiarà les sol·licituds presentades, en el supòsit que una sol·licitud no reuneixi els requisits indicats en la present ordinació o, si la documentació és incorrecta o incompleta, podrà requerir al sol·licitant perquè esmeni les deficiències en un termini màxim de tretze dies hàbils. En cas que no es completi o rectifiqui en aquest termini el que s’ha requerit, es denegarà la sol·licitud.
