@@ -1,0 +1,2 @@
+# Article 3
+Poden sol·licitar la subvenció regulada en la present ordinació les persones físiques o jurídiques que acreditin haver estat beneficiaries del programa Renova a partir de la data d’aprovació de la present ordinació, en els termes exposats en el Decret pel qual s’aprova la modificació del reglament regulador del programa d’ajuts per a la millora del parc immobiliari nacional, la millora de l’eficiència energètica dels edificis i l’ús de les energies renovables.
