@@ -1,0 +1,2 @@
+# Article 5. Suspensió de les enceses de foc
+En cas que qualsevol dels departaments o cossos esmentats a l’article 3, apartat 4, d’aquest Reglament considerin que les condicions específiques dels dies de l’encesa del foc han de comportar-ne la suspensió, ho han de notificar amb caràcter urgent a la persona interessada, i també ho han de comunicar al comú corresponent i al Departament de Protecció Civil i Gestió d’Emergències.
