@@ -1,0 +1,6 @@
+# Article 3
+El fons de reserva es destina a les necessitats públiques urgents, inesperades i no previstes de la parròquia de Canillo. No es pot utilitzar el fons per a noves activitats comunals, ni tampoc per augmentar o suplir partides pressupostàries contingudes als pressupostos.
+Als efectes d’aquesta ordinació s’entén que una necessitat pública és urgent si, en opinió del Consell de Comú, no pot ser ajornada fins al proper exercici sense perjudicar l’interès públic general de la parròquia.
+Als efectes d’aquesta ordinació s’entén que una necessitat pública és inesperada i no prevista si no s’ha dotat cap partida en el pressupost de l’exercici en curs que pugui ser aplicada a dita necessitat.
+No obstant, la part del fons constituït que superi l’import de les despeses de funcionament liquidades de l’any anterior podrà ser utilitzada, previ acord del Consell de Comú, a través de la seva incorporació, total o parcial, als pressupostos anuals del Comú de Canillo.
+La utilització del fons requereix acord unànime del ple del Consell de Comú, previ informe de la Intervenció, que estableixi al mateix temps la quantia i precisi la destinació de la disposició. Aquest acord es publicarà al Butlletí Oficial del Principat d’Andorra.
