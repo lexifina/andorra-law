@@ -1,0 +1,8 @@
+Reglament
+Reglament del 29-9-2016 de subvencions esportives.
+Exposició de motius
+L’article 80 K) de la Constitució i l’article 4. 12 de la Llei Qualificada de Delimitació de competències dels Comuns de 4 de novembre de 1993 disposen que és competència dels Comuns l’organització i promoció d’activitats esportives dintre de l’àmbit de les respectives parròquies.
+També l’article 28 de la Llei de l’Esport de 30 de juny de 1998 disposa que les corporacions locals en l’àmbit de la parròquia poden fomentar l’esport. Per l’exercici d’aquesta competència és convenient la reglamentació dels supòsits i les condicions en que es poden concedir subvencions esportives per part del Comú, per garantir-ne la seva publicitat i objectivitat, així com la igualtat en el tracte.
+Per establir el règim de concessió de subvencions s’ha de tenir en compte el límit que estableix l’article 7 de la Llei 10/2007, del 17 de maig, qualificada de modificació de la Llei qualificada 11/2003 de modificació de l’article 7 de la Llei qualificada de transferències als comuns, del 27 de juny, segons el qual es podrà destinar com a màxim un 20% de l’import de la transferència a finançar despeses derivades d’activitats esportives, culturals, socials i de lleure. I d’altra banda cal tenir en compte els objectius que fixa la Llei de l’Esport com a llei marc en aquesta matèria, així com la referència que suposa aquesta llei per definir els conceptes emprats en el present reglament.
+El Comú d’Ordino en la sessió de Consell de data 29 de setembre de 2016, va acordar aprovar el següent,
+REGLAMENT DE SUBVENCIONS ESPORTIVES
