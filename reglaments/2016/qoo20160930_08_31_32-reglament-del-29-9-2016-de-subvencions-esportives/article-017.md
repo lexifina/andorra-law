@@ -1,0 +1,2 @@
+# Article 17
+El pagament del 85% de la subvenció s’efectuarà en dues parts en els terminis que discrecionalment fixi el Comú d’Ordino. A més, serà retingut un percentatge del 15% de l’import total de la subvenció concedida, el qual serà abonat desprès de la presentació d’una memòria de les activitats portades a terme, objecte de la subvenció, i el balanç econòmic on quedin reflectides les esmentades activitats. Pel que fa a les associacions esportives, a més, caldrà presentar certificació de les actes de les assemblees generals que s’han fet durant l’any.

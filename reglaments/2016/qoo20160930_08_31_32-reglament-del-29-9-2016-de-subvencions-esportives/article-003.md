@@ -1,0 +1,4 @@
+# Article 3
+Poden demanar les subvencions a programes anuals o programa d’activitat de tot un curs, sempre que tinguin el seu domicili a la parròquia d’Ordino, els subjectes següents:
+- Les associacions esportives, ja siguin clubs, agrupacions esportives o seccions d’acció esportiva, tal com estan definits aquests ens als articles 7 a 10 de la Llei de l’Esport de 30 de juny de 1998, que desenvolupin programes d’iniciació esportiva mitjançant personal tècnic qualificat, que estiguin degudament inscrites al Registre d’Entitats Esportives de Govern, sempre que l’any immediatament anterior a la sol·licitud de la subvenció hagin realitzat activitats socials. Per personal tècnic qualificat s’entén la qualificació que s’estableix al Capítol II del Títol V de la Llei de l’Esport.
+- Les persones físiques en representació particular o d’un grup sense finalitat de lucre.
