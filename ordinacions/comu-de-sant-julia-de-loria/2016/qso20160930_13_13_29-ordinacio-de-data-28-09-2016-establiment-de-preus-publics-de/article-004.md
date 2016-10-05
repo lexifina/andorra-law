@@ -1,0 +1,53 @@
+# Article 4. Estacionament de vehicles a la via pública i aparcaments públics oberts
+Fet generador
+Constitueix el fet generador l’estacionament temporal de vehicles a les vies públiques, en els llocs expressament habilitats o en els aparcaments públics oberts.
+Import
+L’import d’aquest preu públic s’estableix de la manera següent:
+4.1. - Zones regulades
+1.- Zona blava: 1,50 euros/hora
+2.- Zona verda: 0,75 euros/hora
+El pagament d’aquest preu públic s’efectua en el moment de la retirada del corresponent tiquet lliurat pels expenedors.
+4.2. - Aparcaments horitzontals i verticals
+Fet generador
+Constitueix el fet generador l’estacionament temporal de vehicles en els aparcaments verticals i horitzontals de titularitat comunal.
+4.2.1 Aparcaments verticals
+Aparcament de la Germandat i Camp de Perot
+Import
+La base de càlcul del preu públic de l’estacionament en els aparcaments verticals es de 6,20 euros per m2 i mes, quedant com segueix:
+Les tarifes de lloguers i aparcaments queden establertes de la manera següent:
+Boxes | Euros m2 | 6,51 euros
+Plaça categoria BF | Euros mensuals | 139,44 euros
+Plaça oberta (gran) | Euros mensuals | 127,89 euros
+Plaça oberta | Euros mensuals | 69,83 euros
+Règim diürn (de 8,30h a 20,30h) | Euros mensuals | 52,29 euros
+Plaça de motos | Euros mensuals | 29,19 euros
+Règim nocturn | Euros/nit | 7,04 euros
+Aparcament | Euros/hora | 1,58 euros
+Aparcament règim turístic | 1 dia | 18,90 euros
+Aparcament règim turístic | 7 dies | 37,80 euros
+Aparcament règim turístic | 15 dies | 56,70 euros
+Aparcament règim turístic | 1 mes | 113,40 euros
+4.3 Aparcaments horitzontals
+S’estableix un preu públic horari com segueix:
+Aparcament Camp Gran
+Horari | Tarifa
+De les 8 a les 20 hores | 1a hora gratuïta
+0,90 euros/hora
+De les 20 a les 8 hores | 1,00 euro
+Abonament mensual de les 20 a les 8 hores | 25,00 euros
+Aparcament Les Feixes del Rabató
+Horari | Tarifa
+Abonament/24 hores | 38,75 euros/mes
+De les 8 a les 20 hores | 1a hora gratuïta
+0,50 euros/hora
+De les 20 a les 8 hores | 1,00 euro
+Abonament mensual de les 20 a les 8 hores | 25,00 euros
+Tarifa universitària per l’aparcament de les Feixes del Rabató:
+Horari | Tarifa
+De les 8 a les 17 hores | 26 euros/mes
+De dilluns a divendres
+De setembre a juny
+S’aplicarà la tarifa universitària presentant un certificat de la universitat d’Andorra d’horari presencial, comprés entre les 8 i 17 hores en el moment de l’abonament.
+Aparcament del Trillà
+Horari | Tarifa
+Abonament/24 hores | 38,75 euros/mes
