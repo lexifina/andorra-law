@@ -1,0 +1,3 @@
+# Article 10. Registre de la Funció Pública
+Al Registre de la Funció Pública del Comú, dependent de la Junta de Govern, s’inscriuen els llocs de treball, els funcionaris, els agents de l’Administració i el personal de relació especial.
+Les dades d’aquest registre s’han de referir exclusivament a la vida administrativa.
