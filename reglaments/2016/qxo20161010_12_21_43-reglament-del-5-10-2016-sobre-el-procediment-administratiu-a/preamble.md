@@ -1,0 +1,3 @@
+Reglament sobre el Procediment Administratiu aplicable a les sancions d’estacionament i circulació imposades pel Comú d’Escaldes-Engordany
+Reglament del 5-10-2016, sobre el Procediment Administratiu aplicable a les sancions d’estacionament i circulació imposades pel Comú d’Escaldes-Engordany.
+Vista la Llei Qualificada de Delimitació de Competències dels Comuns i el Capítol VIII del Codi de l’Administració, el Comú d’Escaldes-Engordany en la sessió celebrada el dia 5 d’octubre del 2016 ha aprovat el Reglament sobre el Procediment Administratiu aplicable a les sancions d’estacionament i circulació imposades pel Comú, que s’articula com segueix:
