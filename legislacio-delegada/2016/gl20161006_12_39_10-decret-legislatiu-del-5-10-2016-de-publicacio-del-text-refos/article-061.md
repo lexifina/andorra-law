@@ -1,0 +1,2 @@
+# Article 61
+Quan el president del Tribunal de Corts no participa en la formació de sala, n’assegura la presidència el magistrat amb més antiguitat en el càrrec, i així successivament, i si concorren dos magistrats amb la mateixa antiguitat, n’assegura la presidència el magistrat de més edat.
