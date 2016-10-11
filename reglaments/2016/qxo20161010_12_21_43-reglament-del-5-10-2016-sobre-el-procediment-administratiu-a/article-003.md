@@ -1,0 +1,3 @@
+# Article 3
+Transcorregut el termini establert a l’article 2 anterior, l’instructor incorpora a l’expedient les al·legacions i els documents eventualment presentats, o deixa constància de que no s’ha presentat res, i eleva l’expedient a la Junta de Govern del Comú per a la seva resolució.
+Quan la persona expedientada proposa la pràctica de proves, l’instructor practica les que consideri pertinents, denega motivadament les altres, incorpora a l’expedient les proves que hagi practicat i la resolució denegatòria de les altres, i eleva l’expedient a la Junta de Govern del Comú per a la seva resolució.
