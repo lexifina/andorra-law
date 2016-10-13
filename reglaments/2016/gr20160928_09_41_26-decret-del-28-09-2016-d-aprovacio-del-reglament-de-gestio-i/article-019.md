@@ -1,0 +1,2 @@
+# Article 19. Manipulació, deteriorament o tancament indegut d’una anella o d’un sistema de marcatge de captura
+La manipulació, el tancament indegut i el deteriorament d’una anella o d’un sistema de marcatge de captura que permetin obrir-lo un cop tancat, o que no facin visibles les dades que hi han de figurar, comporten la pèrdua del dret de captura de la peça adjudicada, a part d’incórrer en les infraccions tipificades en la Llei 13/2016, del 28 de juliol, de caça.

@@ -1,0 +1,3 @@
+## Capítol segon. Llicències especials de caça no acompanyada de les espècies sotmeses al Pla de caça i procediment d’adjudicació de les captures
+# Article 6. Llicències especials de caça no acompanyada de les espècies sotmeses al Pla de caça
+La llicència especial de caça no acompanyada és el document personal i intransferible la tinença i el port del qual són obligatoris per practicar la caça del cabirol o del mufló. La llicència especial de caça no acompanyada es compon del carnet de caçador i del certificat d’adjudicació de la llicència especial de caça de l’espècie sotmesa al Pla de caça en curs.
