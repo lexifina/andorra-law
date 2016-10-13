@@ -1,0 +1,3 @@
+## Capítol quart. Regulació de les espècies regulables que causen danys importants a les activitats agrícoles, forestals, als hàbitats, o a la fauna o la flora en general
+# Article 14. Regulació de les poblacions de talpes
+Ultra el que disposa el Reglament referent al sacrifici dels animals i els controls especials de la població d’una espècie o bé d’un individu d’aquesta espècie que hagi esdevingut perjudicial, la regulació de les poblacions de talpes que causin danys a les activitats agrícoles pot fer-se mitjançant la captura amb una arma, en tot terreny de caça i durant tot l’any, amb autorització prèvia del Cos de Banders.

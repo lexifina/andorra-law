@@ -1,0 +1,2 @@
+# Article 4. Mesures de seguretat en la modalitat de batuda
+En les batudes de les espècies regulables s‘han de senyalitzar els accessos a la zona de batuda amb rètols que informin que s’està fent la batuda. S’entén per accessos a la zona de batuda les carreteres, les pistes forestals i els camins principals. Els rètols han de tenir les mides mínimes i la informació que es determina en l’annex I d’aquest Reglament.
