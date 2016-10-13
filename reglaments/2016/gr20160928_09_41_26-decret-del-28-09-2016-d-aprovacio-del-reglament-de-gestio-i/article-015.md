@@ -1,0 +1,5 @@
+# Article 15. Formalització de la llicència especial de caça no acompanyada
+1. Els caçadors que han resultat adjudicataris d’una captura estan obligats a satisfer la quantitat corresponent al preu de la llicència especial de caça no acompanyada de l’espècie sotmesa al Pla de caça, dins el termini establert pel ministeri responsable de la caça.
+2. Si aquest import no es fa efectiu dins el termini establert, els caçadors perden el dret de captura. No obstant això, estan obligats a fer efectiu l’import esmentat.
+Aquesta captura és atribuïda al caçador que ha resultat adjudicatari d’una llicència especial de caça de substitució. L’atorgament de les captures ha de seguir estrictament el número d’ordre de la llicència especial de caça de substitució i l’ordre de sorteig de la captura. En el termini de tres (3) dies hàbils després d’haver-ho comunicat al caçador adjudicatari, aquest caçador està obligat a satisfer la quantitat corresponent al preu de la llicència. Si aquest import no es fa efectiu dins el termini establert, el sol·licitant perd el dret a la captura.
+3. Es repeteix el sistema fins que s’atorguin totes les llicències especials de caça del Pla de caça.
