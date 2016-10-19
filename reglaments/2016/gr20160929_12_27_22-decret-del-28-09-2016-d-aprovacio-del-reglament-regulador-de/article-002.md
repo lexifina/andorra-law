@@ -1,0 +1,5 @@
+# Article 2
+1. S’autoritza el pas de tractors amb o sense remolc o semiremolc agrícola (d’ara endavant, “tractors agrícoles”) pel túnel de les Dos Valires (d’ara endavant, “el túnel”) en les condicions que s’especifiquen en l’article 3.
+2. Els tractors han d’indicar la seva presència obligatòriament amb un senyal lluminós intermitent o giratori de color groc auto situat a la part davantera del pla superior del vehicle. S’ha d’afegir un segon llum intermitent quan el senyal descrit anteriorment no sigui visible des de la part posterior del vehicle.
+De conformitat amb l’article 92 del Codi de la circulació, els interessats s’han d’adreçar al departament encarregat dels transports del Govern per sol·licitar l’autorització corresponent per utilitzar aquesta senyalització especial.
+3. Les màquines agrícoles remolcades i altres vehicles especials no autoritzats a circular a velocitats superiors als 40 km/h tenen prohibit el pas pel túnel, exceptuant que disposin d’una autorització expressa emesa per l’Àrea de Mobilitat del Ministeri d’Ordenament Territorial que determina les condicions en què poden circular aquest tipus de vehicles.
