@@ -1,0 +1,19 @@
+# Article 1
+Es modifica l’article 6 del Reglament esmentat, el qual queda redactat com segueix:
+“Article 6. Renovació, modificació i ampliació de l’autorització de gestors privats de residus
+1. Renovació
+El gestor privat de residus ha de renovar l’autorització cada 5 anys. La nova autorització s’ha d’obtenir durant l’any precedent a la data d’expiració de l’autorització vigent i ha de complir la normativa ambiental vigent en el moment de la renovació. El nou període de validesa comença a comptar de la data d’expiració de l’autorització vigent.
+1.1. Si la sol·licitud de renovació es fa abans dels 3 mesos anteriors a la finalització del termini de l’autorització vigent, s’ha de seguir el procediment simplificat següent:
+a. El gestor privat de residus ha de presentar per duplicat una sol·licitud de renovació simplificada i adjuntar-hi una declaració jurada del titular per la qual es posi de manifest que l’activitat de gestió de residus realitzada no s’ha vist modificada respecte a l’autorització vigent i que compleix la legislació vigent en matèria de residus. Per a les renovacions d’entitats d’emmagatzematge i entitats de tractament de residus cal adjuntar, a més a més, un informe elaborat per part d’un organisme de control ambiental que justifiqui que el gestor compleix la normativa ambiental vigent.
+b. El Servei de Tràmits del Govern segella l’entrada d’ambdós sol·licituds, en retorna una al sol·licitant i lliura l’altra al ministeri responsable del medi ambient.
+c. Transcorregut un termini de 10 dies hàbils des de la data d’entrada de la sol·licitud, si el ministeri responsable del medi ambient no ha instat el sol·licitant a esmenar-la o deixar-la sense efecte, es considera que la mateixa sol·licitud segellada pel Servei de Tràmits del Govern complementa l’autorització, i n’amplia la vigència per un període de 5 anys, a partir de la data d’expiració de l’autorització vigent.
+1.2. Si la sol·licitud de renovació es presenta després dels 3 mesos anteriors a la finalització del termini de l’autorització vigent, la renovació del gestor privat de residus es regeix pel procediment definit al punt 1 de l’article 5.
+1.3. La falta de renovació determina la caducitat de l’autorització inicial i la cancel·lació consegüent de la inscripció al Registre de Gestors Privats de Residus.
+2. Ampliació o modificació
+2.1. Les ampliacions i/o modificacions de l’autorització de gestor privat de residus no modifiquen la vigència de l’autorització vigent.
+2.2. Les ampliacions i/o modificacions de l’autorització de gestor privat de residus s’han de tramitar seguint el procediment simplificat següent:
+a. El gestor privat de residus ha de presentar per duplicat una sol·licitud d’ampliació i/o modificació simplificada i adjuntar-hi la documentació relativa a les dades de l’ampliació i/o modificació sol·licitada.
+b. El Servei de Tràmits del Govern segella l’entrada d’ambdós sol·licituds, en retorna una al sol·licitant i lliura l’altra al ministeri responsable del medi ambient.
+c. Transcorregut un termini de 10 dies hàbils des de la data d’entrada de la sol·licitud, si el ministeri responsable del medi ambient no ha instat el sol·licitant a esmenar-la o deixar-la sense efecte, es considera que la mateixa sol·licitud segellada pel Servei de Tràmits del Govern modifica i/o amplia l’autorització, i en conserva la vigència.
+2.3. Per als canvis d’emplaçament de les entitats d’emmagatzematge i de les entitats de tractament, així com per a les ampliacions i/o modificacions que modifiquin substancialment l’autorització de gestor privat de residus en vigor, s’haurà d’obtenir una nova autorització, d’acord amb el procediment definit al punt 1 de l’article 5.
+2.4. Les modificacions que incloguin la baixa de vehicles i/o de codis de residus prenen efecte i s’han d’aplicar immediatament a totes les autoritzacions vigents d’exportació de residus anteriorment atorgades per l’Administració.”
