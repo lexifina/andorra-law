@@ -1,0 +1,7 @@
+# Article 7. Control i condicions higièniques i sanitàries
+1) La gossera i la gatera oficials es troben sotmeses al control del Servei Veterinari de Salut i Protecció dels Animals del Departament d’Agricultura.
+2) S’hi porta un llibre de registre on figuren les dades relatives a les altes i baixes dels animals i totes les intervencions sanitàries.
+3) La gossera i la gatera disposen d’un servei veterinari encarregat de la vigilància de l’estat sanitari dels animals residents i responsable de les actuacions veterinàries que s’hi efectuïn, i d’informar-ne periòdicament el Servei Veterinari de Salut i Protecció dels Animals. En cas de trobar-se en la situació prevista a l’article 25.5 de la Llei 11/2016 de tinença i de protecció d’animals, els requeriments sanitaris seran els establerts en el contracte de gestió corresponent.
+4) La gossera disposa d’unes bones condicions higièniques i sanitàries en concordança amb les necessitats fisiològiques i etològiques dels animals.
+5) S’hi porta el control sanitari mitjançant l’examen físic dels animals, un pla de vacunació i desparasitació adaptat a les condicions de tinença dels animals, així com totes les actuacions sanitàries necessàries.
+6) Sempre que la condició física de l’animal ho permet, es procedeix a l’esterilització quirúrgica dels animals adults residents a les instal·lacions oficials en el termini més breu possible després de la seva data d’ingrés.
