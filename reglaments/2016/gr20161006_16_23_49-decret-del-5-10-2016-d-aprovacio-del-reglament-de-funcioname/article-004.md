@@ -1,0 +1,2 @@
+# Article 4. Servei de Recollida
+Segons l’establert a l’article 25 de la Llei 11/2016 de tinença i de protecció d’animals, el Servei de Recollida s’encarrega de la recollida dels gossos i els gats domèstics abandonats i els transporta a la gossera o la gatera oficials. Aquest Servei, dependent del Departament d’Agricultura, actua en col·laboració amb altres serveis dependents de l’Administració central o comunal seguint els protocols establerts a aquest efecte i segons les competències atribuïdes per la normativa vigent.
