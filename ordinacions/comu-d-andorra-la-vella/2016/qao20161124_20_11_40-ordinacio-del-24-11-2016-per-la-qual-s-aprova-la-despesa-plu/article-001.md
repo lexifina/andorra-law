@@ -1,0 +1,2 @@
+# Article 1
+S’aprova una ordinació de despesa plurianual, per un import de 1.324.882,00€ dels quals 797.335,00€ per a l’exercici 2018 i 527.547,00€ per a l’exercici 2019; per a la licitació de les obres d’urbanització i embelliment dels entorns de l’edifici “The Cloud” referent a l’illa urbana delimitada per l’avinguda Meritxell, carrer Riberaygua, carrer Sant Salvador i carrer de la Borda, d’Andorra la Vella, destinada a la partida pressupostària 50101/607100 (Urbanisme/Vies públiques), atenent el que disposa l’article 77.4 de la Llei de les finances comunals.
