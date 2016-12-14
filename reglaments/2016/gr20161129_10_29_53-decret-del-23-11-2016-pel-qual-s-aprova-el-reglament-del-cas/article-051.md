@@ -1,0 +1,6 @@
+# Article 51. Nomenament dels òrgans de direcció
+1. El nomenament del director de joc, dels restants membres del comitè de direcció i dels subdirectors requereix l’aprovació del CRAJ, la qual s’ha d’atorgar, si escau, en l’autorització d’obertura i funcionament.
+2. L’aprovació a què es refereix l’apartat anterior pot ser revocada d’acord amb el que disposa la Llei 37/2014.
+3. En cas de mort, incapacitat, dimissió o cessament de les persones a què es refereix l’apartat 1 d’aquest article, la societat ho ha de comunicar dins dels cinc dies següents al CRAJ.
+En el cas del director de joc, la societat ha de nomenar transitòriament per assumir les seves funcions, i de manera immediata, un dels subdirectors, si n’hi ha, o un dels membres del comitè de direcció, la qual cosa s’ha de comunicar al CRAJ en el mateix termini abans indicat.
+4. Dins dels trenta dies següents a la mort, incapacitat, dimissió o cessament de les persones a què es refereix l’apartat 1 d’aquest article, la societat ha de proposar al CRAJ la persona que hagi de substituir-la, amb indicació de les seves dades descrites a l’apartat 5 de l’article 49 d’aquest Reglament i adjuntant el contracte professional corresponent.

@@ -1,0 +1,11 @@
+## Títol II. Sales de joc, el seu funcionament, mecanismes de control i els serveis complementaris
+## Capítol primer. Sales de joc
+# Article 20. Condicions de les sales de joc
+1. Al casino de joc, es permet la instal·lació de taules de joc, màquines d’atzar oneroses, així com taules i màquines d’atzar oneroses de tornejos i aquelles altres que quedin habilitades mitjançant reglament.
+2. Les sales a què es refereix l’apartat anterior han de trobar-se al mateix recinte del casino, llevat que el CRAJ, de manera motivada, autoritzi excepcionalment una altra ubicació. La disposició dels locals ha de ser tal que a les sales no sigui normalment visible l’interior des de la via pública o des dels locals de lliure accés al públic.
+3. Els visitants de les sales de joc han d’entrar a l’establiment i sortir-ne per les mateixes portes que els altres clients del casino. Tanmateix, el CRAJ, a proposta de la societat titular de la llicència, pot autoritzar discrecionalment accessos o entrades independents per a les sales que es trobin separades de la sala principal de joc, les quals poden tenir requisits d’admissió diferenciats segons el respectiu reglament intern, prèviament aprovat pel CRAJ, com també per als serveis complementaris del casino o les sales privades, quan la seva naturalesa així ho faci aconsellable.
+4. La construcció i la decoració de la sala de joc han de reunir els requisits de seguretat activa i passiva exigits per la normativa, així com sortides d’emergència suficients per la capacitat previsible del local i mesures de seguretat per tal d’evitar accessos incontrolats des de l’exterior.
+5. El paviment i les parets de les sales han d’estar revestits de material no combustible que afavoreixi la insonorització.
+6. Amb independència de la il·luminació general del local, les taules i les màquines han de disposar d’il·luminació pròpia que elimini les ombres sense produir efectes que puguin enlluernar els jugadors o empleats. Totes les sales de joc han de disposar d’instal·lació d’aire condicionat.
+7. La senyalització, els cartells d’informació general de caràcter fix i els documents d’oferta de serveis han d’ajustar-se a les exigències de la Llei d’ordenació de l’ús de la llengua oficial, del 16-12-1999.
+8. El trasllat i transport del material de jocs del casino ha de ser autoritzat sempre pel CRAJ.
