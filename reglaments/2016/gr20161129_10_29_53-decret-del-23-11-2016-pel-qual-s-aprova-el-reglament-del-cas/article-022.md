@@ -1,0 +1,5 @@
+# Article 22. Admissió
+1. L’entrada a les sales de joc del casino està prohibida a les persones a què es refereixen els articles 68 i 69 de la Llei 37/2014.
+2. El control respecte de les prohibicions a què es refereix aquest article és exercit pels serveis d’admissió del casino. Si el director de joc adverteix la presència a la sala d’alguna persona compresa en les prohibicions esmentades, l’ha d’invitar a abandonar-la immediatament.
+3. Així mateix, s’ha d’impedir l’accés de les persones respecte de les quals es determini la falsedat dels documents d’identificació atesa l’obligació d’identificació que preveu l’article 67 de la Llei del joc vigent, sense perjudici d’altres responsabilitats que es puguin derivar de la falsedat esmentada.
+4. El director de joc del casino o la persona que el substitueixi ha d’impedir l’accés o expulsar del casino les persones amb actituds violentes o que puguin comportar perill o molèsties. Aquestes expulsions s’han de comunicar al CRAJ a l’efecte d’informació.

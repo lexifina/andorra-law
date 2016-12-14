@@ -1,0 +1,4 @@
+# Article 58. Inspectors encarregats de la vigilància
+1. Els únics inspectors que estan qualificats, excepte tots els altres agents de l’Estat, per exercir una supervisió sobre l’explotació dels jocs al casino i control dins i fora de la sala, són els agents designats pel CRAJ.
+2. No es pot prohibir a aquestes persones la lliure entrada a la sala de jocs i qualsevol altre local dependent del casino sota cap pretext. Els representants del casino han de sotmetre’s al seu control i prestar-se a les seves investigacions.
+3. Els inspectors del CRAJ estan autoritzats per assegurar l’estricte compliment de la normativa aplicable, i per centrar les seves investigacions sobre els punts de la gestió de l’establiment o del funcionament dels jocs.
