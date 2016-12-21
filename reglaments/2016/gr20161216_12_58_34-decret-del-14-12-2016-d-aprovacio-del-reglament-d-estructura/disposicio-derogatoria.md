@@ -1,0 +1,2 @@
+# Disposició derogatòria
+Es deroga el Reglament d’estructura i funcionament del Centre Hospitalari Andorrà, de data 4 de gener del 2001, els decrets d’aprovació dels Reglaments de modificació del Reglament d’estructura i funcionament del Centre Hospitalari Andorrà, del 5 de juny del 2013 i del 6 de novembre del 2013, i el Reglament del personal mèdic aprovat pel Consell Directiu del Servei Andorrà d’Atenció Sanitària en data 28 de desembre de 1989, i qualsevol altra disposició reglamentària d’igual o menor rang que s’oposi a aquest reglament.
