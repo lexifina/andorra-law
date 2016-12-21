@@ -1,0 +1,8 @@
+Decret
+Decret del 14-12-2016 de modificació del Decret pel qual es publica la relació de medicaments especialment costosos i d’actes relacionats amb determinats tractaments per als quals la CASS reembossa fins al 100% de les tarifes de responsabilitat.
+Vist el Decret del 16 de novembre del 2011 en el qual es fa pública la relació de medicaments especialment costosos i d’actes relacionats amb determinats tractaments per als quals la CASS reembossa el 100% de les tarifes de responsabilitat;
+Vist l’annex d’aquest Decret en què s’estableix els medicaments per als quals es pren en càrrec el 100% de les tarifes de responsabilitat, així com les condicions de reembossament que fan referència al règim de prescripció i de dispensació, a indicacions concretes o bé a controls determinats;
+Vistes les actualitzacions efectuades en aquest Decret per incorporar nous medicaments o actes especialment costosos, aprovades pels decrets de data 11 de juliol del 2012, 22 de maig del 2013, 14 de gener del 2015, 25 de juny del 2015, 26 d’agost del 2015, 13 de gener del 2016, 6 d’abril del 2016, 20 de juliol del 2016 i 21 de setembre del 2016;
+Atesa la necessitat d’actualitzar de forma periòdica l’annex del Decret en funció dels nous medicaments i de les noves indicacions autoritzades;
+Considerant que es requereix la modificació dels medicaments secukinumab, omalizumab i de la combinació elvitegravir, cobicistat, emtricitabina i tenofovir per incloure o modificar les indicacions existents i les condicions de prescripció dels medicaments;
+El Govern, a proposta del ministre de Salut, en la sessió del 14 de desembre del 2016, aprova aquest Decret amb el contingut següent:
