@@ -1,0 +1,8 @@
+# Article 30. Comitè de Recertificació
+1. Sens perjudici de les funcions pròpies de les direccions que s’estableixen en aquest Reglament, correspon al Comitè de Recertificació avaluar les capacitats professionals dels facultatius del centre en els dos supòsits següents:
+a) Quan el cap de servei demana l’avaluació professional del facultatiu a aquest comitè, i
+b) Quan el facultatiu que ha complert l’edat que es preveu a l’article 21 d’aquest Reglament, i és d’interès tant seu com de la Direcció General que segueixi exercint dintre de la plantilla orgànica del centre. En aquest cas el cap de servei en el qual estigui adscrit el facultatiu emet un informe sobre la capacitat professional del facultatiu i el dirigeix al comitè, el qual avalua aquest informe i les altres proves que considera pertinents.
+2. El Comitè de recertificació està presidit pel director assistencial, i compost per dos membres del Consell de Metges, per dos membres de la Junta Facultativa, i pel cap de Recursos Humans, aquest darrer amb veu i sense vot. No forma part del Comitè de Recertificació el cap de servei al què està afecte el facultatiu.
+Els membres del Consell de Metges i de la Junta Facultativa són renovats cada 2 anys.
+És requisit per poder ser membre d’aquest comitè, com a representants del Consell de Metges i de la Junta Facultativa, un mínim de 3 anys d’exercici professional al centre.
+3. En tot cas, les conclusions del comitè són lliurades a la Direcció General, el qual en donarà trasllat a l’interessat perquè presenti al·legacions si ho creu oportú. En vista de les conclusions del Comitè de Recertificació i de les al·legacions de l’interessat, la Direcció General resoldrà l’expedient.
