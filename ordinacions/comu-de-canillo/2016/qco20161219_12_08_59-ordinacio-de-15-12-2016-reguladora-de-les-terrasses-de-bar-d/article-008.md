@@ -1,0 +1,7 @@
+# Article 8. Instal·lació elèctrica
+Qualsevol instal·lació elèctrica a les terrasses inclosa d’enllumenat haurà de complir la normativa vigent de baixa tensió i les instruccions tècniques complementàries que li siguin d’aplicació.
+La instal·lació elèctrica que dóna suport a la terrassa s’ha de realitzar de manera que quan es tanqui l’establiment permeti deixar totalment aïllada l’alimentació elèctrica, la qual s’ha de desconnectar des del quadre general de l’establiment de forma independent a la resta d’instal·lacions.
+Les escomeses per la instal·lació elèctrica hauran d’ésser subterrànies i a càrrec del titular de la llicència, com també serà al seu càrrec la reparació del paviment que es deteriori, en aquest cas s’utilitzarà el mateix tipus de paviment existent a l’inici.
+Excepcionalment, el Comú pot autoritzar provisionalment escomeses aèries que no puguin en cap cas suposar un perill per als vianants ni per als usuaris de la terrassa, i sempre que no generin un impacte visual negatiu. En aquest cas, la instal·lació haurà d’estar a una alçada mínima de 3 metres de terra.
+La instal·lació s’il·luminarà preferentment amb bombetes de baixa intensitat, procurant que no generi cap impacte a la via pública ni als edificis veïns,i minimitzant la contaminació lumínica a l’entorn.
+No es permetrà la instal·lació de cap element elèctric que pugui suposar un perill o que pugui entorpir el pas de vianants o usuaris de les terrasses, ni cap element aeri que pugui generar un impacte visual negatiu.

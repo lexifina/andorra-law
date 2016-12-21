@@ -1,0 +1,6 @@
+# Article 3. Destinataris
+Poden sol·licitar una llicència de terrassa de bar a la via pública tots els titulars d’establiments del ram de la restauració mitjançant la sol·licitud en model normalitzat presentada al servei de tràmits d’aquest Comú.
+S’entén com a establiments de restauració els compresos als apartats 55.11.10, 55.30.10, 55.40.10, 55.40.20, i 55.40.30 de la classificació d’Activitats Econòmiques d’Andorra ( activitats d’hostaleria, restauració, bar i similars ).
+En cap cas, s’autoritzaran llicencies de terrassa a qui no disposi d’un registre de comerç i a l’ensems no estigui al corrent de les obligacions tributàries. El fet d’obtenir una autorització de llicència no comportarà cap dret pels períodes successius.
+Qualsevol establiment autoritzat que per a qualsevol causa, resti tancat o fora de servei al públic en el termini de més de 30 dies naturals, està obligat a desmuntar la terrassa i a retirar tot el mobiliari, deixant l’espai que ocupava completament lliure. En cas contrari, es procedirà a la retirada de la terrassa per part dels serveis comunals, anant al càrrec del titular de l’establiment les despeses que s’originin per aquestes tasques.
+Així mateix no es retornarà l’import satisfet per la llicència i aquesta restarà revocada.
