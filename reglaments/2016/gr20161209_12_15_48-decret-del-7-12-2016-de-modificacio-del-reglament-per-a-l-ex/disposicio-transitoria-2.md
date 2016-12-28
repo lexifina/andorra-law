@@ -1,0 +1,2 @@
+# Disposició transitòria
+La possibilitat de presentació de sol·licituds de patent per la via telemàtica que preveu l’apartat 1 de l’article 15 de la Llei de patents queda suspesa mentre l’Oficina de Marques i Patents no disposi dels mitjans tècnics que preveu l’apartat 2 de la regla 2 i no hi hagi autoritats de certificació de signatura electrònica reconegudes al Principat d’Andorra. El Govern s’ha de dotar dels mitjans necessaris per permetre la presentació de sol·licituds de patent per la via telemàtica.
