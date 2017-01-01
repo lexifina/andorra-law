@@ -1,0 +1,16 @@
+# ANNEX C - Definició del terme “nacionals” a l’efecte del Conveni
+Per a l’illa de Man, el terme “nacionals” es refereix a totes les persones físiques que tinguin el dret de residència a l’illa de Man i posseeixin la ciutadania britànica, i totes les persones jurídiques, societats de persones (partnerships) i associacions constituïdes de conformitat amb la legislació vigent a l’illa de Man.
+Període d’efecte: 01/03/2014
+Articles concernits: 3
+Declaració d’extensió territorial consignada en una carta del secretari d’Estat d’Afers Exteriors i de la Commonwealth del Regne Unit, de 4 de novembre del 2013, registrada al Secretariat General de l’OCDE el 19 de novembre del 2013 - Or. angl.
+El Govern del Regne Unit de Gran Bretanya i Irlanda del Nord declara que estén la ratificació del Conveni pel Regne Unit, esmenat pel Protocol, al territori de les Illes Verges Britàniques, de les quals el Regne Unit garanteix les relacions internacionals.
+Període d’efecte: 01/03/2014
+Articles concernits: 29
+Reserves consignades en una carta del secretari d’Estat d’Afers Exteriors i de la Commonwealth del Regne Unit, de 4 de novembre del 2013, registrada al Secretariat General de l’OCDE el 19 de novembre del 2013 - Or. angl.
+De conformitat amb la lletra a de l’apartat 1 de l’article 30 del Conveni, el Govern de les Illes Verges Britàniques no prestarà cap forma d’assistència en relació amb els impostos d’altres parts enumerats en els punts i, iii.A, C, D, E, F i G, o iv de la lletra b de l’apartat 1 de l’article 2 del Conveni.
+De conformitat amb la lletra b de l’apartat 1 de l’article 30 del Conveni, el Govern de les Illes Verges Britàniques no prestarà assistència en matèria de recaptació de crèdits tributaris, ni de recaptació de sancions administratives, respecte de la totalitat dels impostos.
+De conformitat amb la lletra c de l’apartat 1 de l’article 30 del Conveni, el Govern des Illes Verges Britàniques no prestarà assistència respecte dels crèdits tributaris ja existents en la data d’entrada en vigor del Conveni per a les Illes Verges Britàniques o, si s’ha fet una reserva en virtut de les lletres a o b de l’apartat 1 de l’article 30, en la data de la retirada de la reserva esmentada en relació amb els impostos de la categoria en qüestió.
+De conformitat amb la lletra f de l’apartat 1 de l’article 30 del Conveni, el Govern de les Illes Verges Britàniques aplicarà l’apartat 7 de l’article 28, exclusivament per a l’assistència administrativa que correspongui als períodes impositus que s’inicien l’1 de gener, o després de l’1 de gener del tercer any anterior a l’any en què el Conveni hagi entrat en vigor per a les Illes Verges Britàniques, o a falta de període impositiu, per a l’assistència administrativa relativa a les obligacions fiscals que es generin l’1 de gener o després de l’1 de gener del tercer any anterior a l’any en què el Conveni hagi entrat en vigor respecte de les Illes Verges Britàniques.
+Període d’efecte: 01/03/2014
+Articles concernits: 30
+Declaració consignada en una carta del secretari d’Estat d’Afers Exteriors i de la Commonwealth del Regne Unit, de 4 de novembre del 2013, registrada al Secretariat General de l’OCDE el 19 de novembre del 2013 - Or. angl.
