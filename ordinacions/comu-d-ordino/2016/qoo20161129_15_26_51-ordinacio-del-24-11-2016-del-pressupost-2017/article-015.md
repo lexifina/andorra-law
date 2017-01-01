@@ -1,0 +1,2 @@
+# Article 15. Retribucions del personal
+D’acord amb el que disposa l’apartat 4 de la disposició addicional sisena de la Llei de la funció pública i la disposició addicional tercera de l’Ordinació de la funció pública del Comú d’Ordino, els augments de tots els conceptes retributius inclosos en l’estructura salarial establerta a l’article 60 de la mateixa ordinació, llevat el complement de millora, serà el resultat d’aplicar la variació de l’IPC interanual, amb un màxim de l’1%, inclosos els honoraris dels membres del Consell de Comú.

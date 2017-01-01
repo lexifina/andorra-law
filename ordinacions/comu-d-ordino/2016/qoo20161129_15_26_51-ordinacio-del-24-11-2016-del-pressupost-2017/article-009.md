@@ -1,0 +1,5 @@
+# Article 9. Despeses plurianuals
+1. Les despeses plurianuals són acordades pel Ple del Consell de Comú.
+El marc pressupostari per al mandat 2016/2019, així com aquest pressupost preveuen l’execució dels següents expedients plurianuals:
+| 2016 | 2017 | 2018 | 2019
+Escoles velles | 200.000 | 952.500 | 952.500 | 0
