@@ -1,0 +1,9 @@
+# Article 5. Calendari i documentació de les reunions
+a) El Comitè s’ha de reunir, com a mínim, dos vegades l’any. No obstant això, el nombre de reunions pot ser major si així ho requereix l’interventor/a general o qualsevol altre membre permanent del mateix Comitè.
+b) El secretari ha de convocar les reunions a través de correu electrònic amb una anticipació mínima de quinze dies respecte de la data prevista.
+c) El secretari ha d’indicar en el correu electrònic de convocatòria:
+- l’agenda inicial dels punts a tractar en la reunió, i
+- el format i el lloc de la reunió prevista, ja que encara que el format habitual de les reunions ha de ser presencial, excepcionalment, poden mantenir-se a través de videoconferència.
+En cas que els membres del Comitè necessitin documentació de suport de cara a la reunió, el secretari ha d’alliberar-la amb una anticipació mínima de cinc dies hàbils a la data prevista amb la finalitat de permetre que la resta de membres la revisin.
+d) Qualsevol membre del Comitè pot sol·licitar al secretari la inclusió de punts a tractar a l’agenda, els quals han de ser comunicats a la totalitat dels membres del Comitè amb una anticipació mínima de deu dies respecte de la data prevista per a la reunió.
+e) El secretari del Comitè ha de preparar l’acta de les reunions i l’ha d’enviar a la resta de membres dins de les tres setmanes següents a la finalització de la reunió. Els membres del Comitè disposen d’una setmana addicional per proposar modificacions de l’acta. Finalitzat aquest termini sense que s’hagin proposat modificacions, o incloent les modificacions proposades i que hagin estat compartides i acceptades pels membres del Comitè, segons el règim de majories exposat en l’article següent, l’acta queda aprovada. Per a la redacció de l’acta i la gestió del Comitè, el secretari pot assistir a les reunions juntament amb un ajudant.
