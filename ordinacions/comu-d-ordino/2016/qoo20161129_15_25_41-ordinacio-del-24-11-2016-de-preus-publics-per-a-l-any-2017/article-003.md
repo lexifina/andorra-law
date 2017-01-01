@@ -1,0 +1,6 @@
+# Article 3. Import dels preus públics
+1. L’import dels preus públics es determina de tal manera que cobreix, com a mínim, el cost del servei que es presta i prenent en consideració el preu de mercat que correspon per l’aprofitament d’aquest servei per part de la persona sol·licitant.
+2. Tanmateix, si en aplicació de la política social d’aquest comú s’aconsella i es justifica, es podran establir preus públics per sota del cost dels serveis prestats.
+3. Les propostes per a l’establiment o la modificació dels imports dels preus públics que s’exigeixin han d’anar acompanyades d’una memòria que motivi i justifiqui la quantia.
+4. Als preus que es detallen en l’Ordinació caldrà afegir en cada cas el percentatge d’Impost General Indirecte que li correspongui d’acord amb la normativa vigent en cada moment.
+5. Si la utilització privativa o l’aprofitament especial del domini públic comunal comporten la destrucció o el deteriorament de tot o part dels seus elements, el Comú pot exigir la consignació d’un dipòsit equivalent al cost estimat de la reconstrucció o de la reparació d’aquells elements, sense perjudici de la liquidació definitiva del cost real de la reconstrucció o de la reparació, que s’abonarà en el moment en que finalitza la utilització privativa o l’aprofitament especial del domini públic comunal.
