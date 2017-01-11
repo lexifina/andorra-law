@@ -1,0 +1,6 @@
+Ordinació
+Ordinació del 22-12-2016 reguladora del procediment sancionador de la parròquia d’Andorra la Vella.
+Exposició de motius
+Aquesta Ordinació té per objecte l›establiment d›un procediment administratiu sancionador general, aplicable als diferents departaments del Comú d’Andorra la Vella sense una regulació específica en matèria sancionadora. S’inspira, com no pot ser d’una altra manera, en els principis de legalitat, seguretat jurídica i defensa de les garanties de l’administrat establerts en la Constitució i en el Codi de l’Administració, amb la finalitat d’assegurar una major eficàcia de les resolucions, tot garantint els drets i interessos dels particulars i l’interès públic. Amb aquesta Ordinació es pretén unificar criteris, reunint les normes del procediment sancionador, amb la finalitat d’aportar una millor garantia dels drets als administrats en el marc de l’aplicació del capítol VIII del Codi de l’Administració, tot dins l’àmbit de les atribucions que pertanyen al Comú d’Andorra la Vella, i d’acord amb els articles de la Llei qualificada de delimitació de competències del 4 de novembre del 1993.
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 22 de desembre del 2016, ha aprovat la següent:
+Ordinació reguladora del procediment sancionador de la parròquia d’Andorra la Vella
