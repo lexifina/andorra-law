@@ -1,0 +1,4 @@
+# Article 29. Combinacions guanyadores
+Es premien les combinacions següents:
+a) Línia: Es forma una línia quan un jugador ha completat els cinc números que integren una de les tres línies horitzontals d’un cartró, superior, central o inferior, sempre que no hagi estat cantada correctament per un altre jugador durant l’extracció de les boles anteriors.
+b) Bingo: S’entén que s’aconsegueix bingo quan un jugador ha completat els quinze números que integren un cartró, sempre que no ho hagi aconseguit correctament un altre jugador durant l’extracció de les boles anteriors.
