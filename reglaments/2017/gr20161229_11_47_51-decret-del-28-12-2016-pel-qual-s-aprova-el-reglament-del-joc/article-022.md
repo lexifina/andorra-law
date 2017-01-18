@@ -1,0 +1,7 @@
+# Article 22. Homologació dels equipaments de jocs d’atzar (llicència de classe J)
+1. S’entén per equipament de joc d’atzar el definit en l’article 4, apartat 2.h), de la Llei, és a dir: tot equipament que permeti el funcionament del joc d’atzar.
+2. Totes les persones jurídiques o físiques que vulguin desenvolupar l’activitat de comercialització, distribució i manteniment d’equipaments de joc d’atzar al Principat d’Andorra han de ser titulars d’una llicència de classe J i estar inscrits al registre d’empreses que a aquest efecte ha de crear el CRAJ.
+3. La inscripció en el registre d’empreses és la que es determina a l’annex I d’aquest Reglament.
+4. No es pot homologar cap equipament de joc d’atzar que utilitzi imatges, missatges o objectes que puguin perjudicar, directament o indirectament, la dignitat de la persona i els drets i llibertats fonamentals, o que incitin a la violència, al racisme o la xenofòbia, activitats delictives o qualsevol forma de discriminació prohibida per la Constitució i les lleis.
+5. El material no homologat que sigui utilitzat en la pràctica de jocs es considera material clandestí, i en queda prohibida la fabricació, la tinença, l’emmagatzematge, la distribució i la comercialització, així com la instal·lació i l’explotació.
+6. El fabricant o distribuïdor és responsable de qualsevol característica o defecte dels equipaments de joc d’atzar que impedeixin el seu correcte funcionament o puguin donar lloc a frau.

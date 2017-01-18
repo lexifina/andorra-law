@@ -1,0 +1,3 @@
+# Article 10. Vigència i renovació de la llicència
+1. La durada inicial de la llicència està determinada en el plec de condicions del concurs públic, i està expressament condicionada a la inversió que l’operador justifiqui que efectua en la seva sol·licitud, de conformitat amb les disposicions de l’article 26 de la Llei. Tanmateix, no pot superar, en cap cas, els deu anys.
+2. La renovació de la llicència s’ha d’instar davant del CRAJ, respectant els formularis establerts i amb una antelació mínima d’un any abans de la data d’expiració de la llicència en curs. El regulador resol motivadament la renovació de l’autorització, la durada de la qual no pot superar el termini màxim de deu anys, o bé la denegació.
