@@ -1,0 +1,8 @@
+# Article 26. Ús i transferència de dades personals
+1. Les dades utilitzades i transferides en l’àmbit d’aquest conveni i de conformitat amb la legislació aplicable, han de ser:
+a) obtingudes per a les finalitats especificades en aquest conveni, i en cap cas poden ser tractades posteriorment de manera incompatible amb aquestes finalitats.
+b) adequades, pertinents i no excessives en relació amb les finalitats per a les quals són recaptades, transferides i seguidament tractades.
+c) exactes i si s’escau actualitzades; s’han de prendre totes les mesures raonables per assegurar que les dades inexactes o incompletes, tenint en compte les finalitats per a les quals són recollides o tractades posteriorment, siguin suprimides o rectificades.
+d) conservades de manera que permetin la identificació de les persones concernides només durant el període necessari per les finalitats per les que han estat recollides o tractades posteriorment; hauran de ser suprimides transcorregut aquell període.
+2. Si una persona, les dades de la qual han estat transferides, sol·licita l’accés, l’Estat contractant requerit haurà d’autoritzar l’accés directe d’aquesta persona a aquestes dades i la seva rectificació, excepte quan la sol·licitud pugui ser rebutjada de conformitat amb la legislació aplicable.
+3. Les dades obtingudes per les autoritats competents dels estats contractants en l’àmbit d’aquest conveni no poden ser transferides a tercers sense l’autorització prèvia de l’Estat contractant requerit i les garanties jurídiques adequades per a la protecció de les dades personals, de conformitat amb la legislació aplicable.

@@ -1,0 +1,4 @@
+## Capítol IV.- Mètodes per eliminar la doble imposició
+# Article 22. Eliminació de la doble imposició
+1. Quan un resident d’un Estat contractant obté una renda que, de conformitat amb les disposicions d’aquest conveni, pot ser taxada en l’altre Estat contractant, el primer Estat contractant permet una deducció de l’impost sobre la renda d’aquest resident en una quantia equivalent a l’import de l’impost pagat en l’altre Estat. Aquesta deducció no excedeix, però, la part de l’impost sobre la renda tal com calculada abans de la deducció que s’atorga, i que s’atribueix a la renda que pot ser imposada en aquell altre Estat.
+2. Quan, de conformitat amb qualsevol disposició d’aquest conveni, les rendes obtingudes per un resident d’un Estat contractant estiguin exemptes d’impostos en aquest Estat, aquest Estat pot, no obstant això, prendre en consideració les rendes exemptes per calcular l’impost sobre la resta de les rendes d’aquest resident.
