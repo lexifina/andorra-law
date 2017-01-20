@@ -1,0 +1,7 @@
+# Article 14. Serveis personals dependents
+1. Sense perjudici del que disposen els articles 15, 17,18, 19 i 20, els sous, salaris i altres remuneracions similars obtinguts per un resident d’un Estat contractant en concepte d’un treball assalariat només són imposables en aquest Estat a no ser que l’ocupació s’exerceixi en l’altre Estat contractant. Si l’ocupació s’exerceix d’aquesta manera, les remuneracions que se’n deriven poden ser imposables en aquest altre Estat.
+2. Malgrat el que disposa l’apartat 1, les remuneracions obtingudes per un resident d’un Estat contractant en concepte d’un treball exercit en l’altre Estat contractant només són imposables en l’Estat esmentat en primer lloc quan:
+a) el perceptor sojorna en l’altre Estat durant un període o períodes que no excedeix en total de 183 dies durant tot el període de dotze mesos que comença o acaba durant l’any fiscal considerat, i
+b) les remuneracions les paga un empresari, o pel compte d’un empresari, que no és resident de l’altre Estat, i
+c) les remuneracions no les suporta un establiment permanent que l’empresari té en l’altre Estat.
+3. Malgrat les disposicions precedents d’aquest article, les remuneracions obtingudes en concepte de treball assalariat realitzat a bord d’una nau o aeronau explotades en trànsit internacional poden ser imposables en l’Estat contractant on es troba situada la seu de direcció efectiva de l’empresa.

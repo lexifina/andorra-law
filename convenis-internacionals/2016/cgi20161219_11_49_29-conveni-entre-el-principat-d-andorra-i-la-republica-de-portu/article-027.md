@@ -1,0 +1,2 @@
+# Article 27. Membres de missions diplomàtiques i d’oficines consulars
+Les disposicions d’aquest conveni no perjudiquen els privilegis fiscals de què gaudeixen els membres de missions diplomàtiques o oficines consulars i els membres de delegacions permanents davant d’organismes internacionals de conformitat amb els principis generals del dret internacional o en virtut de les disposicions d’acords especials.

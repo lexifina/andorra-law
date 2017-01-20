@@ -1,0 +1,7 @@
+## Capítol III.- Imposició de les rendes
+# Article 6. Rendes immobiliàries
+1. Les rendes que un resident d’un Estat contractant obté de béns immobles (incloses les rendes d’explotacions agrícoles o forestals) situats a l’altre Estat contractant poden ser imposables en aquest altre Estat.
+2. L’expressió “béns immobles” té el significat que li atribueix el dret de l’Estat contractant on es troben situats els béns considerats. L’expressió inclou en qualsevol cas els béns accessoris als béns immobles, el bestiar i l’equip utilitzat en les explotacions agrícoles i forestals, els drets als quals s’apliquen les disposicions del dret privat relatiu a la propietat immobiliària, l’usdefruit de béns immobles i els drets a percebre pagaments variables o fixes per l’explotació o la concessió de l’explotació de jaciments minerals, fonts i altres recursos naturals; les naus, vaixells i aeronaus no es consideren béns immobles.
+3. Les disposicions de l’apartat 1 s’apliquen a les rendes procedents de la utilització directa, del lloguer o de qualsevol altra forma d’explotació de béns immobles.
+4. Les disposicions dels apartats 1 i 3 s’apliquen també a les rendes procedents dels béns immobles d’una empresa.
+5. Les disposicions anteriors també s’apliquen a les rendes de béns mobles o de rendes derivades de serveis, que estan vinculades, a l’ús o al dret de gaudi dels béns immobles, i en els dos casos, d’acord amb la legislació fiscal de l’Estat contractant en el qual es troba la propietat, s’assimila a la renda sobre la propietat immoble.
