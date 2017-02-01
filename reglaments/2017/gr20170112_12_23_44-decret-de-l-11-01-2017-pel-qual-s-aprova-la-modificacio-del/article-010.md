@@ -1,0 +1,2 @@
+# Article 10. Persones candidates considerades no aptes o no presentades que no han esgotat les tres convocatòries
+En el moment que el ministeri convoca una nova prova, ho comunica a totes les persones candidates que no han superat o no s’han presentat a la prova i que no han esgotat les tres convocatòries per advertir-les que se’ls inscriu automàticament a la nova convocatòria i que si escau renovin la documentació i la informació de la inscripció.

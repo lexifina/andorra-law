@@ -1,0 +1,7 @@
+# Article 9. Procediment
+1. Una vegada realitzada i corregida la prova, el ministeri responsable en matèria de comerç comunica el resultat als candidats segons el que s’estableix en l’article 6 d’aquest Reglament.
+2. Les persones candidates que han superat la prova i que han acreditat que disposen del nivell requerit de coneixement de català, obtenen la resolució favorable i el dia convingut se’ls lliura el títol o certificat corresponent.
+3. Les persones candidates considerades aptes a la prova i que no hagin acreditat el nivell de català requerit disposen del termini establert en l’article 4.3 d’aquest Reglament per acreditar-lo davant el ministeri competent en matèria de comerç.
+En el termini màxim d’un mes a comptar de l’acreditació del nivell de català, el ministeri responsable del comerç emet la resolució i el títol o certificat corresponent. Fins que no s’acrediti el nivell de català exigit, el ministeri no emet cap títol ni certificat.
+4. Les persones candidates que hagin superat la prova d’aptitud i no acreditin el nivell de català en el termini establert en l’article 4.3 han d’iniciar de nou tot el procés i superar novament la prova d’aptitud.
+5. Les persones candidates que no han superat la prova poden sol·licitar una consulta o revisió d’examen, sempre que sol·licitin una cita prèvia, dins el termini màxim d’un mes des d’aquesta comunicació, sense perjudici de la possibilitat de presentar un recurs administratiu d’acord amb la normativa vigent.
