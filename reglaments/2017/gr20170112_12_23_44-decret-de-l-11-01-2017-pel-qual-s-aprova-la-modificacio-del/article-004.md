@@ -1,0 +1,4 @@
+# Article 4. Contingut de la prova
+1. En compliment del que s’estableix en l’article 4 de la Llei, la prova es fa en l’idioma oficial del Principat d’Andorra, pot ser oral i escrita, i ha d’avaluar com a mínim els coneixements de les matèries següents: particularitats legals i administratives del sector immobiliari del Principat, coneixement d’altres llengües diferents del català, coneixement de les institucions i la geografia del país.
+2. Per avaluar els coneixements en llengua catalana les persones candidates han d’acreditar que estan en possessió del títol oficial de nivell B2 emès pel ministeri competent.
+3. Les persones poden acreditar el nivell de català en el moment de la inscripció o bé dins el termini màxim equivalent a les tres convocatòries a les quals tenen dret amb la inscripció.

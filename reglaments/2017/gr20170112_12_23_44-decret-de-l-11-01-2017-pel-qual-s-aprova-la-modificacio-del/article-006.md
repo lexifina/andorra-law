@@ -1,0 +1,2 @@
+# Article 6. Comunicacions
+Als efectes d’aquest Reglament, per tal de facilitar la gestió i la comunicació entre el ministeri competent en matèria de comerç i les persones candidates, i si no indiquen el contrari, es considera com a mitjà fefaent de la notificació la comunicació a través d’un correu electrònic dirigit a l’adreça electrònica que indiqui la persona sol·licitant en la sol·licitud d’inscripció.

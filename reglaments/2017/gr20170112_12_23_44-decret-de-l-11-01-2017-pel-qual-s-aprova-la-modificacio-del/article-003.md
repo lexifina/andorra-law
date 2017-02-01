@@ -1,0 +1,3 @@
+# Article 3. Avís de convocatòria de la prova
+1. La convocatòria s’efectua mitjançant un avís que es publica al Butlletí Oficial del Principat d’Andorra en què es precisa el dia, l’hora i el lloc en què es farà la prova, els requisits que s’exigeixen per inscriure-s’hi, si alguna de les parts és oral i, a proposta de la comissió avaluadora, la puntuació mínima requerida per ésser considerat apte.
+2. El termini entre la convocatòria i la realització de la prova no pot ser inferior a quatre mesos a fi que els sol·licitants admesos a participar-hi d’acord amb l’article 5 d’aquest Reglament puguin obtenir la informació complementària oportuna per preparar la prova.
