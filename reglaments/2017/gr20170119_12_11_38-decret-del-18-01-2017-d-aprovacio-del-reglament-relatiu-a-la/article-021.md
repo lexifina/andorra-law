@@ -1,0 +1,7 @@
+# Article 21. Etiquetatge de determinades substàncies o productes que causen al·lèrgies o intoleràncies
+1. Sens perjudici de l’establert a l’article 44, les mencions a què es refereix l’article 9, apartat 1, lletra c), han de complir els requisits següents:
+a) S’han d’indicar en la llista d’ingredients d’acord amb les normes establertes en l’article 18, apartat 1, amb una referència clara a la denominació de la substància o el producte segons consta en l’annex II, i
+b) La denominació de la substància o el producte segons consta en l’annex II s’ha de destacar mitjançant una composició tipogràfica que la diferenciï clarament de la resta d’ingredients de la llista, per exemple, mitjançant el tipus de lletra, l’estil o el color de fons.
+Si no hi ha llista d’ingredients, la indicació de les mencions a què es refereix l’article 9, apartat 1, lletra c), ha d’incloure la paraula conté seguida del nom de la substància o el producte segons consta en l’annex II.
+Quan diversos ingredients o coadjuvants tecnològics d’un aliment provinguin d’una única substància o producte que consti en l’annex II, ha d’especificar-se així en l’etiquetatge per a cada ingredient i coadjuvant tecnològic.
+No és necessari indicar les mencions a què es refereix l’article 9, apartat 1, lletra c), en els casos en què la denominació de l’aliment faci referència clarament a la substància o el producte de què es tracti.

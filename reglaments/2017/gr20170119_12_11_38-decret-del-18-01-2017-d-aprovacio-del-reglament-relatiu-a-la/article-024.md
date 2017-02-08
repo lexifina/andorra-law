@@ -1,0 +1,4 @@
+# Article 24. Data de durada mínima, data de caducitat i data de congelació
+1. La data de durada mínima d’un aliment és la data fins a la qual aquest aliment manté les seves propietats específiques sempre que l’aliment es guardi en condicions de conservació adequades.
+2. En el cas d’aliments microbiològicament molt peribles i que, per això, puguin suposar un perill immediat per a la salut humana després d’un curt període de temps, la data de durada mínima s’ha de canviar per la data de caducitat. Després de la seva «data de caducitat», l’aliment no es considera segur d’acord amb el que disposa l’article 9, apartats 2 a 5, del Reglament pel qual s’estableixen els principis, les disposicions i els procediments generals relatius a la seguretat alimentària.
+3. La data apropiada s’ha d’expressar de conformitat amb l’annex X.
