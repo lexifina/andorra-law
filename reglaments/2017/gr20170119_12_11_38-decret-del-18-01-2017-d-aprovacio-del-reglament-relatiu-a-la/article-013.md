@@ -1,0 +1,6 @@
+# Article 13. Presentació de les mencions obligatòries
+1. La informació alimentària obligatòria s’ha d’indicar en un lloc destacat, de manera que sigui fàcilment visible, clarament llegible i, si escau, indeleble. De cap manera no ha d’estar dissimulada, tapada o separada per cap altra indicació o imatge, ni per cap altre material interposat.
+2. Sens perjudici de les disposicions específiques aplicables a aliments concrets, quan constin en l’envàs o en l’etiqueta subjecta a aquest envàs, les mencions obligatòries enumerades en l’article 9, apartat 1, s’han d’imprimir en l’envàs o en l’etiqueta de manera que es garanteixi una clara llegibilitat, en caràcters que utilitzin una mida de lletra en què l’alçària de la x, segons es defineix en l’annex IV, sigui igual o superior a 1,2 mm.
+3. En el cas dels envasos o recipients la superfície més gran dels quals sigui inferior a 80 cm2, la mida de lletra a què es refereix l’apartat 2 ha de ser igual o superior a 0,9 mm (alçària de la x).
+4. Les mencions enumerades en l’article 9, apartat 1, lletres a), e) i k), han de constar en el mateix camp visual.
+5. L’apartat 4 d’aquest article no s’aplica en el cas dels aliments especificats en l’article 16, apartats 1 i 2.

@@ -1,0 +1,5 @@
+# Article 12. Disponibilitat i col·locació de la informació alimentària obligatòria
+1. Per a tots els aliments, la informació alimentària obligatòria ha d’estar disponible i ser fàcilment accessible, de conformitat amb aquest Reglament.
+2. En el cas dels aliments envasats, la informació alimentària obligatòria ha de constar directament en l’envàs o en una etiqueta subjecta a aquest envàs.
+3. Per tal de garantir que, en el cas de determinades mencions obligatòries, els consumidors puguin rebre la informació alimentària obligatòria per altres mitjans més adequats, i sempre que s’asseguri el mateix nivell d’informació que mitjançant el garantit amb l’envàs o l’etiqueta, l’autoritat competent, tenint en compte proves que demostrin la comprensió del consumidor mitjà i l’ús ampli d’aquests mitjans per part dels consumidors, pot proposar establir altres criteris d’acord amb els quals es poden expressar determinades mencions obligatòries d’una manera que no sigui en l’envàs o en l’etiqueta.
+4. En el cas dels aliments no envasats, s’aplica l’article 44.
