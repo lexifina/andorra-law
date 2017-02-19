@@ -1,0 +1,2 @@
+# Article 19
+L’autoritat competent, en donar l’autorització que preveuen els articles 15, 16 i 17 o en accedir a la demanda que preveu l’article 18, pot fixar les condicions que estimi convenients, especialment l’hora, la data i el lloc de l’acte d’instrucció. Així mateix, pot demanar que se li notifiqui, amb una antelació raonable, l’hora, la data i el lloc esmentats; en aquest cas, un representant de l’autoritat esmentada pot ser present a l’acte d’instrucció.
