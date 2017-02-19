@@ -1,0 +1,4 @@
+# Article 28
+Qualsevol estat no representat en la desena sessió de la Conferència de l’Haia de Dret Internacional Privat es pot adherir a aquest Conveni després de la seva entrada en vigor, en virtut del que disposa el primer paràgraf de l’article 27. L’instrument d’adhesió s’ha de dipositar davant el Ministeri d’Afers Exteriors dels Països Baixos.
+El Conveni entrarà en vigor per a aquest estat només si no hi ha oposició per part d’algun estat que hagi ratificat el Conveni abans d’aquest dipòsit, notificada al Ministeri d’Afers Exteriors dels Països Baixos, en el termini de sis mesos a partir de la data en què aquest Ministeri hauria notificat aquesta adhesió.
+Si no hi ha oposició, el Conveni entrarà en vigor per a l’estat adherent el primer dia del mes següent a l’expiració de l’últim dels terminis esmentats en el paràgraf anterior.
