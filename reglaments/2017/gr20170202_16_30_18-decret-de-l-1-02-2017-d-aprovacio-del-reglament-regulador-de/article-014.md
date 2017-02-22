@@ -1,0 +1,3 @@
+# Article 14. Consulta dels exàmens i resolució
+1. Després de la publicació dels resultats obtinguts a la prova, els candidats poden sol·licitar al ministeri encarregat d’interior la consulta del conjunt d’exàmens que constitueixen la prova i, si escau, poden formular al·legacions i sol·licitar-ne la revisió d’acord amb el procediment i el termini que s’estableixin en l’edicte de convocatòria de les proves.
+2. Transcorregut el termini per formular al·legacions, el ministeri encarregat de l’interior dicta la resolució favorable o no favorable a l’atorgament de l’habilitació professional de la traducció o la interpretació jurades de les llengües acreditades. Contra aquesta resolució es pot interposar recurs, d’acord amb les normes del Codi de l’Administració.

@@ -1,0 +1,3 @@
+# Article 5. Convocatòria de la prova
+1. El ministeri encarregat de l’interior, mitjançant un edicte publicat al Butlletí Oficial del Principat d’Andorra, convoca com a mínim una vegada a l’any la prova per obtenir l’habilitació professional de la traducció o la interpretació jurades.
+2. L’edicte determina els requisits, el termini i el lloc de presentació de les sol·licituds, la durada, el lloc, la data i l’hora en què es fan els exàmens, les matèries objecte dels exàmens, el lloc de publicació dels resultats i els procediments per consultar els exàmens. També estableix el preu públic de la tramitació administrativa que correspon, segons prevegi la normativa en vigor.
