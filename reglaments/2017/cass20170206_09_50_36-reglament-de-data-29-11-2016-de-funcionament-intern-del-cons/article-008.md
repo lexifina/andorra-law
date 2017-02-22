@@ -1,0 +1,10 @@
+## Capítol tercer. Drets i deures dels membres del Consell d’Administració
+# Article 8. Deure de Diligència i lleialtat
+1. Els membres del Consell d’Administració han d’exercir el seu càrrec amb la diligència deguda, tenint en compte la naturalesa del càrrec i les funcions atribuïdes a cada un d’ells, així com amb la lleialtat d’un fidel representant, obrant en tot moment de bona fe i en el millor interès de la Caixa Andorrana de Seguretat Social.
+2. Els membres del Consell d’Administració han:
+• D’informar-se diligentment sobre la situació i l’evolució de la Caixa Andorrana de Seguretat Social, així com preparar adequadament les reunions del Consell i de les Comissions delegades a les que pertanyin,
+• Assistir a les reunions del Consell d’Administració i de les Comissions delegades de que formi part i participar en la presa de decisions,
+• Expressar clarament la seva opinió respecte de les propostes sotmeses a debat,
+• Conèixer les obligacions i limitacions que els afectin i complir els deures legalment i reglamentària establerts,
+• Realitzar qualsevol encàrrec específic raonable que li pugui sol·licitar el Consell d’Administració o les seves Comissions delegades.
+3. Els membres del Consell d’Administració han d’adoptar les mesures necessàries per evitar incórrer en situacions en les que els seus interessos puguin entrar en conflicte amb l’interès de la Caixa Andorrana de Seguretat Social. Així mateix, un membre del Consell d’Administració que tingui un conflicte d’interès directe o indirecte amb algun assumpte que es tracti en sessió de Consell, ha abstenir-se de participar en la deliberació i votació del mencionat assumpte. Els membres del Consell d’Administració han de comunicar al Consell, qualsevol conflicte, directe o indirecte, que ells o persones vinculades a ells puguin tenir amb la Caixa Andorrana de Seguretat Social. En tot cas, cap membre del Consell d’Administració pot presentar-se a cap tipus de contractació amb la Caixa Andorrana de Seguretat Social, a través d’un negoci o industria dels quals en sigui titular o a través d’una societat que sigui participada pel mateix.

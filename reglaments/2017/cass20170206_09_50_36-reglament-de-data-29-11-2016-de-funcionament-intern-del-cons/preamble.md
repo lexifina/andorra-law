@@ -1,0 +1,8 @@
+Reglament de funcionament intern del Consell d’administració de la Caixa andorrana de Seguretat Social (CASS)
+Reglament de data 29-11-2016 de funcionament intern del Consell d’administració de la Caixa andorrana de Seguretat Social (CASS)
+Exposició de motius
+L’article 47 q) del text consolidat de la Llei 17/2008 de la Caixa Andorrana de Seguretat Social, preveu com a competència del Consell d’Administració de la Caixa Andorrana de Seguretat Social, l’elaboració d’un reglament intern del seu funcionament.
+Atenent la necessitat sobrevinguda de fixar i precisar certes normes de funcionament del Consell d’Administració de la Caixa Andorrana de Seguretat Social, s’ha considerat escaient fixar-les mitjançant el present Reglament.
+El Reglament estableix en el seu Capítol primer l’objecte del mateix, per establir en el seu capítol segon les normes de convocatòria de les reunions, així com la possibilitat de mantenir reunions sense convocatòria en cas de que tots els membres del Consell d’Administració siguin presents o representats. Fixa igualment les normes que concerneixen les delegacions de vot, les deliberacions, les actes i la seva transcripció al llibre d’actes, així com el lliurament de còpies de les mateixes.
+El Capítol tercer del Reglament tracta del deure de diligència i lleialtat dels Consellers, de les seves facultats d’informació, així com dels assessoraments externs que pot encomanar el Consell d’Administració i de l’obligació de secret dels consellers.
+A proposta del Consell d’Administració de de la Caixa Andorrana de Seguretat Social, en la reunió del 29 de novembre del 2016, s’aprova el Reglament intern de funcionament del Consell d’Administració de la Caixa Andorrana de Seguretat Social.
