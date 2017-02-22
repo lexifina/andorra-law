@@ -1,0 +1,3 @@
+# Article 3. Reunions del Consell d’Administració sense convocatòria i adopció d’acords sense sessió
+1. Pot quedar vàlidament constituïda una sessió del Consell d’Administració quan hi són presents o representats tots els membres del Consell, acceptant per unanimitat la celebració de la reunió i l’ordre del dia.
+2. En les mateixes condicions previstes en l’apartat anterior i de manera excepcional, el Consell d’Administració també pot prendre acords sense sessió. En aquest cas, el vot es pot emetre per correu ordinari o per qualsevol mitjà de telecomunicació electrònica, sempre que la identitat del membre del Consell i la integritat del sentit del seu vot quedin garantides suficientment.
