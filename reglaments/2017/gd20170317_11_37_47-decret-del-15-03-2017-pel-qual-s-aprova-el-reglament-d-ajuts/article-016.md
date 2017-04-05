@@ -1,0 +1,13 @@
+# Article 16. Procediment de tramitació
+1. El procediment de tramitació de la sol·licitud s’ha d’ajustar al que estableix la normativa general en matèria d’instrucció d’expedients administratius, amb les especificacions que es regulen en els apartats següents:
+a) La persona interessada a obtenir l’ajut s’adreça al punt de venda adherit al programa i selecciona qualsevol dels vehicles que compleixin els requisits de l’edicte d’obertura de convocatòria. El punt de venda adherit ha d’omplir, conjuntament amb la persona interessada, la sol·licitud d’ajut i adjuntar-hi la documentació corresponent.
+b) El punt de venda presenta al Servei de Tràmits la sol·licitud oficial, signada per la persona sol·licitant, i també signada i segellada pel punt de venda.
+c) El Servei de Tràmits, amb la comprovació prèvia que la persona sol·licitant no és deutora amb l’Administració, registra la sol·licitud i la tramet amb tota la documentació al departament competent en matèria de transport.
+d) El departament competent en matèria de transport comprova que la sol·licitud compleix els requisits d’aquest Reglament i els de l’edicte d’obertura de convocatòria. Si el departament observa que hi manca informació, dades o documents, requereix a la persona sol·licitant que, en un termini màxim de deu dies hàbils a comptar de l’endemà de rebre la notificació, esmeni el defecte o adjunti els documents preceptius, amb indicació que, si no ho fa, es considera que desisteix de la seva sol·licitud.
+e) El departament competent en matèria de transport proposa al Govern l’import de l’ajut que correspongui atorgar.
+f) El Govern aprova o denega l’atorgament de l’ajut en el termini màxim de dos mesos comptats a partir de la data de presentació de la sol·licitud.
+2. Si la resolució és favorable, la totalitat de l’import de l’ajut es fa disponible directament al punt de venda en el termini màxim de seixanta dies a comptar de la data de publicació de l’atorgament dels ajuts al Butlletí Oficial del Principat d’Andorra.
+3. En cas que la resolució sigui denegada, es notifica a la persona sol·licitant i al punt de venda.
+4. Contra la resolució dictada es pot interposar un recurs administratiu en els termes del Codi de l’Administració.
+5. L’atorgament d’un ajut es regeix per la valoració dels requisits establerts i segons l’ordre d’entrada de les sol·licituds resoltes favorablement, dins del termini previst en l’edicte d’obertura de convocatòria o, si fos abans, fins a l’esgotament de la partida econòmica assignada.
+6. Per a la matriculació del vehicle al qual s’ha atorgat un ajut, el punt de venda ha d’entrar la sol·licitud de matriculació del vehicle en paper al Servei de Tràmits del Govern.
