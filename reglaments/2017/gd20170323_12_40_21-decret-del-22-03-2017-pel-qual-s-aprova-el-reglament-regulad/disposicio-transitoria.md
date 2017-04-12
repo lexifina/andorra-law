@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els establiments autoritzats per a l’explotació del joc del bingo que, a la data d’entrada en vigor d’aquest Reglament, estiguin adaptats a les disposicions del Reglament que regula els criteris que han de complir les sales de joc per a fumadors, el control, la vigilància i la senyalització d’aquestes sales, i els espais on està prohibit fumar, del 26 de setembre del 2012, poden continuar la seva activitat en les condicions imposades per la norma reglamentària esmentada fins a la finalització de l’autorització vigent.
