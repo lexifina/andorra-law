@@ -1,0 +1,2 @@
+# Article 1
+S’aprova una ordinació de despesa plurianual, per un import total de 350.000,00€, dels quals 175.000,00€ per a l’exercici 2018; i 175.000,00€ per a l’exercici 2019, per a la licitació del concurs relatiu al subministrament, en règim de lloguer, amb opció de compra, d’un túnel de llum i de so per a l’enllumenat de Nadal, atenent el que disposa l’article 77.4 de la Llei de les finances comunals.

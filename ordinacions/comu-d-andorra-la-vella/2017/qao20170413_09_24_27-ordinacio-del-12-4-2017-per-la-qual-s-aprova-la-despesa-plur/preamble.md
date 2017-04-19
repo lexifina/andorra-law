@@ -1,0 +1,9 @@
+Ordinació
+Ordinació del 12-4-2017 per la qual s’aprova la despesa plurianual relativa al finançament del subministrament, en règim de lloguer, amb opció de compra, d’un túnel de llum i de so per a l’enllumenat de Nadal.
+Vistes la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei de les finances comunals;
+Atès l’informe emès pel Departament de Serveis Públics i Urbanisme, en relació amb la proposta de concurs per licitar el subministrament, en règim de lloguer, amb opció de compra, d’un túnel de llum i de so per a l’enllumenat de Nadal, per als exercicis 2017, 2018 i 2019, per un import total estimat de 525.000,00€, IGI inclòs (175.000,00€ x 3 anys).
+Atès que, per tal de poder fer front a la licitació derivada del subministrament de referència, només es disposa dels crèdits pressupostaris corresponents a l’exercici 2017 per un import de 175.000,00€ i, per tant, cal aprovar una ordinació de despesa plurianual per als exercicis 2018 i 2019, per un import total de 350.000,00€, no consignada inicialment a l’Ordinació del Pressupost del Comú d’Andorra la Vella per a l’exercici 2017.
+Atès que és preceptiva l’aprovació d’una Ordinació de despesa plurianual, per un import de 350.000€, a favor de la partida pressupostària 50203/607410 (Enllumenat Públic/Xarxa enllumenat de Nadal), per finançar el subministrament esmentat;
+Vist el que preveu l’article 77 de la Llei de les finances comunals, i examinada la corresponent memòria explicativa del subministrament de referència;
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 12 d’abril del 2017, ha aprovat la següent:
+Ordinació per la qual s’aprova la despesa plurianual relativa al finançament del subministrament, en règim de lloguer, amb opció de compra, d’un túnel de llum i de so per a l’enllumenat de Nadal
