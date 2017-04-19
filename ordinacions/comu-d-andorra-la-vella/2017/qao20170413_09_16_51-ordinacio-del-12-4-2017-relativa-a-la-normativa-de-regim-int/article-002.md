@@ -1,0 +1,6 @@
+# Article 2. Finalitat del servei
+1. La finalitat última del servei és vetllar pel bon desenvolupament físic i psíquic dels infants, establint un vincle afectiu i personalitzat amb cadascun d’ells, considerant el joc com a mecanisme dinamitzador i essent fil conductor d’aquest objectiu.
+Aquest servei pretén fonamentar l’educació en el temps de lleure, essent aquesta una necessitat i un dret dels infants, convertir-se en un marc mitjançant el qual es fomenta l’educació en valors, i constituir un espai d’integració social, aprenentatge democràtic i desenvolupament personal.
+2. El Casal d’Infants El Llamp i la Ludoteca de Santa Coloma tenen com objectiu impulsar el respecte, la tolerància, l’autonomia i l’esforç personal, la solidaritat, la igualtat, i el respecte per la natura i per les coses que ens envolten.
+3. La programació d’activitats ludicoeducatives promou la igualtat d’oportunitats per als infants, amb especial atenció per evitar els comportaments i les actituds discriminatòries, tenint en compte els infants amb necessitats educatives especials i donant resposta a les mateixes.
+4. La llengua emprada als espais de lleure és el català, respectant sempre la llengua materna dels infants.
