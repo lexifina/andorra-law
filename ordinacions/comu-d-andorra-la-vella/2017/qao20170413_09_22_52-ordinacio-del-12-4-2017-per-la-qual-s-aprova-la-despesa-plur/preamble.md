@@ -1,0 +1,9 @@
+Ordinació
+Ordinació del 12-4-2017 per la qual s’aprova la despesa plurianual relativa al finançament dels treballs de rehabilitació de la façana del Centre Esportiu dels Serradells.
+Vistes la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei de les finances comunals;
+Atès l’informe emès pel Departament de Serveis Públics i Urbanisme, en relació amb els treballs de rehabilitació de la façana del Centre Esportiu dels Serradells, en el qual es xifra el pressupost estimatiu dels treballs en un import total de 3.800.000€, IGI inclòs i que es preveu que la direcció de l’obra ascendeixi a l’entorn de 54.000€;
+Atès que, per tal de poder fer front a la licitació derivada dels treballs de referència, només es disposa dels crèdits pressupostaris corresponents a l’exercici 2017 per un import de 1.430.000,00€, amb un crèdit plurianual per a l’exercici 2018 de 570.000,00€ i, per tant, cal aprovar una ordinació de despesa plurianual per a l’exercici 2018, per un import total de 1.854.000€ no consignada inicialment a l’Ordinació de Pressupost del Comú d’Andorra la Vella per a l’exercici 2017;
+Atès que és preceptiva l’aprovació d’una Ordinació de despesa plurianual, per un import de 1.854.000€, a favor de la partida pressupostària 80301/612000 (Centre Esportiu dels Serradells/Millora d’edificis), per finançar els treballs esmentats;
+Vist el que preveu l’article 77 de la Llei de les finances comunals, i examinada la corresponent memòria explicativa de l’obra de referència;
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 12 d’abril del 2017, ha aprovat la següent:
+Ordinació per la qual s’aprova la despesa plurianual relativa al finançament dels treballs de rehabilitació de la façana del Centre Esportiu dels Serradells
