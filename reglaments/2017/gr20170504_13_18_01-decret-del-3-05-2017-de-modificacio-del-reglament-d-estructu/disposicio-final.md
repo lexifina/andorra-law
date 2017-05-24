@@ -1,0 +1,4 @@
+# Disposició final
+1. Es considera que durant el termini que ha transcorregut entre la fi del termini previst a la redacció original de la disposició transitòria segona i l’entrada en vigor d’aquest Decret, els metges concernits pels supòsits de fet previstos en aquesta norma han mantingut els mateixos drets i les mateixes obligacions que tenien respecte del Servei Andorrà d’Atenció Sanitària, i en relació amb la seva situació prèvia a l’entrada en vigor del Reglament d’estructura i funcionament del Centre Hospitalari Andorrà del 14 de desembre del 2016.
+2. El termini de 180 dies establerts a la disposició transitòria segona es compta des de l’entrada en vigor del Reglament d’estructura i funcionament del Centre Hospitalari Andorrà aprovat el 14 de desembre del 2016.
+Cosa que es fa pública per a coneixement general.
