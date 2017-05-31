@@ -1,0 +1,6 @@
+# Article 2
+1. En l’exercici de la potestat jurisdiccional els batlles i magistrats són independents respecte a tots els òrgans judicials i el Consell Superior de la Justícia.
+2. Els tribunals no poden corregir la interpretació o aplicació de l’ordenament jurídic feta pels seus inferiors en l’ordre jeràrquic judicial si no és en virtut dels recursos i apel·lacions establerts per la Llei.
+3. Ni els tribunals ni el Consell Superior de la Justícia no poden dictar instruccions, de caràcter general o particular, adreçades als seus inferiors, sobre l’aplicació o interpretació de l’ordenament jurídic que portin a terme en l’exercici de la seva funció jurisdiccional.
+4. Els batlles i els magistrats, quan es considerin amenaçats o pertorbats en la seva independència, poden adreçar-se al Consell Superior de la Justícia, el qual és competent per emetre un acord sobre aquesta qüestió, que ha de comunicar al batlle o al magistrat interessat i al Ministeri Fiscal, als efectes oportuns. El Consell Superior de la Justícia pot, a més, promoure i portar a terme les accions adients de tot tipus per fer cessar aquestes amenaces o pertorbacions.
+D’altra banda, el Ministeri Fiscal promou les accions que corresponguin en defensa de la independència dels batlles i els magistrats.
