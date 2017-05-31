@@ -1,0 +1,2 @@
+# Article 16. Titulació i formació
+Els membres del Cos de Policia adscrits a les unitats de policia judicial han d’haver obtingut el diploma de policia judicial, després de superar les proves i la formació que s’estableixin reglamentàriament. La formació inicial i continuada pot incloure programes i cursos teòrics i pràctics que es poden organitzar amb la col·laboració dels batlles, els tribunals i el Ministeri Fiscal, a través del Consell Superior de la Justícia.

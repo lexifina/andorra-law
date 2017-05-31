@@ -1,0 +1,3 @@
+## Capítol IV. Unitats de policia judicial
+# Article 11. Creació i dependència
+Sense perjudici de les funcions de policia judicial que puguin acomplir els membres del Cos de Policia adscrits a tots els serveis i les estructures funcionals en què s’estructura orgànicament el Cos, es poden crear reglamentàriament unitats de policia judicial a les quals s’adscriguin membres del Cos formats i titulats a aquest efecte. Els membres del Cos esmentats exerceixen el seu comès sota la dependència funcional dels batlles, els tribunals i el Ministeri Fiscal, i sota la dependència orgànica de la Direcció superior i la Direcció del Cos.
