@@ -1,0 +1,3 @@
+## Capítol primer. Disposicions generals
+# Article 1. Objecte
+El Programa de foment de l’ocupació en zones geogràfiques allunyades, d’ara endavant “el programa”, té per objecte fomentar la contractació de les persones desocupades inscrites al Servei d’Ocupació en situació de recerca de feina, per part de les empreses que tinguin els seus centres de treball en zones del Principat d’Andorra allunyades del nucli principal de població, mitjançant un ajut econòmic i una subvenció destinats a les persones que acceptin ofertes de treball d’aquestes empreses i que reuneixin els requisits per acollir-se al prograa, amb l’objectiu de rescabalar les despeses del transport i el temps emprat en el desplaçament.
