@@ -1,0 +1,2 @@
+# Article 12. Vigència
+Les empreses beneficiàries i les persones destinatàries del programa es poden acollir als seus beneficis des del dia que entri en vigor aquest Reglament i fins al 31 de desembre del 2017, sempre que les sol·licituds es presentin abans de l’1 de desembre del 2017, sense perjudici que els pagaments acordats fins al 31 de desembre del 2017 es puguin fer després d’aquesta data, tot plegat fins a l’exhauriment de la partida pressupostària corresponent.
