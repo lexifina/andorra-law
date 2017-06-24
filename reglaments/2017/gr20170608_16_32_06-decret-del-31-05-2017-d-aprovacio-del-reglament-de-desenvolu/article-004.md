@@ -1,0 +1,2 @@
+# Article 4. Contingut de les sol·licituds d’intercanvi d’informació en cas de demandes grupals
+Per demostrar que la informació sol·licitada és previsiblement rellevant per aplicar la legislació fiscal de l’estat requeridor, en cas de demandes grupals, les sol·licituds han de comportar les informacions requerides per les lletres b, c, d, e, f, g i h de l’apartat 1 anterior. Així mateix, també han de comportar les mencions de l’article 5.2 de la Llei 10/2017, d’intercanvi d’informació mitjançant sol·licitud prèvia i d’intercanvi d’informació espontani en matèria fiscal.

@@ -1,0 +1,4 @@
+# Article 7. Capacitat d’obrar i representació
+1. Per a tots els tràmits del procediment d’intercanvi d’informació amb sol·licitud prèvia, per rebre notificacions mitjançant compareixença a les dependències de l’autoritat competent, per interposar recursos o desistir-ne, renunciar a drets, assumir o reconèixer obligacions i per actuar en la resta de supòsits en què sigui necessària la signatura, cal acreditar-ne la representació amb poder mitjançant document públic o privat amb signatura legitimada notarialment o compareixença davant l’òrgan administratiu competent, o amb el model normalitzat aprovat a aquest efecte.
+2. La revocació de la representació no comporta la nul·litat de les actuacions practicades amb el representant abans d’acreditar aquesta circumstància davant l’òrgan que actua.
+3. La renúncia a la representació no té efectes davant l’òrgan que actua fins que no s’acrediti que s’ha comunicat fefaentment al representat.
