@@ -1,0 +1,6 @@
+# Article 24. Acords de la Junta de Govern i recurs
+1. Els acords de la Junta de Govern s’adopten per majoria de vots dels presents.
+2. Per calcular la majoria requerida, únicament es computen els vots a favor o en contra, i s’exclouen per tant les abstencions i els vots nuls.
+3. La Junta de Govern pot prendre acords sense reunió, sempre que tots els seus membres estiguin d’acord a utilitzar aquest sistema. En aquest cas, el vot es pot emetre per qualsevol mitjà de comunicació a distància, a condició que la identitat del membre i el sentit del seu vot quedin garantits suficientment.
+4. Els membres de la Cambra de Saigs poden recórrer contra els acords de la Junta de Govern davant de la mateixa Junta de Govern, en el termini d’un mes a comptar de la notificació de l’acord o del dia en què n’han tingut coneixement. La Junta de Govern disposa d’un termini de quinze dies hàbils per resoldre el recurs formulat; si no hi ha resolució dins del termini esmentat, es considera que s’ha desestimat el recurs.
+5. La resolució expressa o tàcita del recurs a què es refereix l’apartat anterior es pot impugnar davant la Secció Administrativa de la Batllia, en els termes que estableix la Llei de la jurisdicció administrativa i fiscal, del 15 de novembre de 1989.

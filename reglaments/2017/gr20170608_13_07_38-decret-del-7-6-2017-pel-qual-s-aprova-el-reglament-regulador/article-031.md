@@ -1,0 +1,2 @@
+# Article 31. Vacança de càrrecs
+En cas de mort, suspensió, expulsió, jubilació o incapacitat permanent per exercir les funcions, el president és substituït pel vicepresident, que completa el mandat del seu predecessor. Tanmateix, el vicepresident i el secretari tresorer són substituïts per decisió del president, sota reserva de la seva ratificació per part de l’Assemblea General en la sessió més propera.

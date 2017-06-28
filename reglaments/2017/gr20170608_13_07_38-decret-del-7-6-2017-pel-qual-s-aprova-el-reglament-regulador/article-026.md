@@ -1,0 +1,4 @@
+# Article 26. President
+1. El president exerceix la representació oficial de la Cambra de Saigs en les seves relacions amb les administracions públiques i, en general, amb les persones i les entitats públiques i privades, sense perjudici que en casos concrets pugui delegar aquesta representació al vicepresident o al secretari tresorer.
+2. El president rep la comunicació de les reclamacions o les queixes que es puguin formular contra un saig i que s’hagin adreçat al ministeri encarregat de la justícia, i integra l’òrgan disciplinari. Per a aquestes funcions pot fer-se substituir o suplir.
+3. El president presideix les sessions i les reunions de l’Assemblea General i de la Junta de Govern, i exerceix les funcions restants que li deleguin expressament aquests òrgans o que li atribueixi la normativa vigent.
