@@ -1,0 +1,4 @@
+## Capítol tercer. Planificació i participació
+# Article 4. Planificació nacional i comunal
+1. El Govern aprova el Pla nacional de serveis socials i sociosanitaris (d’ara endavant, “el PNASS”), cada quatre anys, i l’ha d’avaluar i actualitzar cada any. El contingut i la forma d’elaboració són els que determina l’article 42 de la Llei 6/2014, i han de comptar amb la participació de la CONBS, la Comissió Nacional de Participació de les Entitats Cíviques en l’àmbit dels serveis socials i sociosanitaris (d’ara endavant, “la COPEC”) i, pel que fa a l’àmbit de la discapacitat, el Consell Nacional de la Discapacitat (Conadis). Del PNASS se’n poden derivar plans sectorials.
+2. A partir del PNASS, els comuns, dins el marc de les seves competències, poden establir en el seu territori programes comunals de serveis socials.

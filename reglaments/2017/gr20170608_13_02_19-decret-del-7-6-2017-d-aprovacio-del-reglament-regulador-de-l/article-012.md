@@ -1,0 +1,3 @@
+# Article 12. Preu públic
+1. El Govern, els comuns i la CASS, en el marc de les seves competències, estableixen el preu públic de les prestacions tècniques i tecnològiques de serveis socials i sociosanitaris, prenent com a referència el cost de la prestació. La persona beneficiària d’una prestació tècnica o tecnològica no gratuïta ha de satisfer el preu públic com a copagament del servei que rep.
+2. En la conformació dels preus públics es distingeixen les despeses corresponents a la sanitat, l’atenció personal a l’autonomia, i la manutenció i l’hostaleria, en els termes establerts a l’article 61, apartat 1, lletra a, de la Llei 6/2014.
