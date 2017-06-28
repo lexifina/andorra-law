@@ -1,0 +1,6 @@
+# Disposició transitòria quarta. Animals de companyia
+Atesos els efectes beneficiosos de la presència d’animals de companyia per a les persones que viuen en centres d’atenció residencial, se’n permet l’entrada i la permanència com a programa experimental, sempre que es compleixin els requisits següents:
+a) Que la persona o entitat titular del centre d’atenció residencial ho autoritzi i ho comuniqui al ministeri als efectes de fer-ne el seguiment corresponent. Al seu torn, el ministeri ho comunicarà al ministeri competent en matèria de salut perquè en faci el seguiment higienico-sanitari corresponent.
+b) Que l’animal de companyia estigui vacunat i desparasitat, i que tingui una higiene rigorosa. Així, en el cas de gossos i gats, han de disposar d’un collaret antipuces, han de ser rentats regularment, i han d’estar educats per a la convivència.
+c) Que la presència de l’animal de companyia no creï tensions anormals per al personal del centre d’atenció residencial i no pertorbi la bona convivència i la tranquil·litat dels residents.
+d) Que l’animal de companyia no es pugui desplaçar per espais legalment prohibits, com ara el menjador, excepte en el cas dels gossos d’assistència personal.
