@@ -1,0 +1,3 @@
+# Disposició transitòria segona
+Els metges que en el moment d’entrada en vigor d’aquest Reglament estiguin convencionats amb la CASS queden acreditats, si bé la seva acreditació queda sotmesa a les causes de revocació recollides a l’article 5 d’aquest Reglament.
+Els metges que en algun moment anterior a l’entrada en vigor d’aquest Reglament han estat convencionats amb la CASS, de forma ininterrompuda un mínim de dos anys consecutius, així com els metges a qui s’ha revocat l’acreditació, en incórrer en algun dels supòsits de l’article 5, exceptuant l’apartat f), poden sol·licitar novament l’acreditació complint els requisits de l’article 3 d’aquest Reglament, salvat els dels apartats a) i b) dels quals queden exempts.

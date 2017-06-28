@@ -1,0 +1,2 @@
+# Disposició addicional primera
+A partir de l’entrada en vigor d’aquest Reglament, els centres o establiments dins del Principat d’Andorra, que com el SAAS, signen conveni amb la CASS, han d’exigir als metges que contracten en règim laboral, els requisits que es detallen a l’article 3 d’aquest Reglament, però aquests metges, no estan sotmesos pròpiament al procediment d’acreditació previst en aquest Reglament.
