@@ -1,0 +1,4 @@
+# Article 5. Sistema integral d’informació
+Per donar compliment al que estableix l’article 45 de la Llei 6/2014, s’estructura un Sistema integral d’informació a l’entorn de dos actuacions:
+a) Observatori social: aquest observatori recull de forma sistemàtica les dades demogràfiques, sociològiques i de recursos, tant des d’un punt de vista transversal com des dels diferents sectors que componen els serveis socials i sociosanitaris. L’Observatori social ha de comptar amb la participació del ministeri i de les entitats cíviques en l’àmbit dels serveis socials i sociosanitaris. Les dades generals de l’Observatori social han de ser públiques.
+b) Sistema integral d’informació de benestar social interministerial: aquest sistema incorpora la informació disponible en els ministeris relacionats amb els afers socials i la seguretat social.

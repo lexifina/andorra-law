@@ -1,0 +1,5 @@
+# Article 3. Competències dels comuns
+1. Els comuns tenen les competències establertes a l’article 34 de la Llei 6/2014 en l’àmbit parroquial corresponent.
+2. Els comuns poden contribuir, mitjançant ajuts econòmics o altres prestacions, que les persones i les famílies que no disposen de prou recursos puguin fer front al preu públic dels serveis que són de la seva competència.
+3. La coordinació i la cooperació del Govern amb els comuns en l’exercici de les competències que cadascun té atribuïdes, pel que fa a la coordinació dels serveis socials, la regulació bàsica dels serveis i l’autorització administrativa, les porta a terme el Govern, amb la participació dels comuns, a través de la Comissió Nacional de Benestar Social (d’ara endavant, “la CONBS”).
+4. Les comissions tècniques comunals de benestar social actuen, d’acord amb els criteris establerts a la CONBS, com a òrgans de programació, col·laboració i coordinació en el territori, en els termes previstos a l’article 37 de la Llei 6/2014.
