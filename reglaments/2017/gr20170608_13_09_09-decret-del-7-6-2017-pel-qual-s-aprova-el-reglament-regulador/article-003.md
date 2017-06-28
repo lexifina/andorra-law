@@ -1,0 +1,2 @@
+# Article 3. Deures i obligacions
+Els deures i les obligacions dels saigs són els que estableixen l’apartat 4 de l’article 2, els apartats 2 i 3 de l’article 5, l’apartat 1 de l’article 6, l’apartat 2 de l’article 7, l’apartat 1 de l’article 14, l’apartat 5 de l’article 15, i els articles 18, 19 i 20 de la Llei 43/2014, així com qualsevol altre deure i obligació que puguin preveure la Llei esmentada, aquest Reglament i la normativa aplicable restant.

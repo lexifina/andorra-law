@@ -1,0 +1,7 @@
+# Article 14. Publicitat
+Els saigs únicament es poden anunciar o fer publicitat dels seus serveis en la forma i les condicions següents:
+a) Només s’autoritza la publicitat personal i la publicitat funcional:
+i) S’entén per publicitat personal la que fa referència exclusivament a la comunicació mitjançant qualsevol suport de les dades professionals dels saigs i/o de les seves funcions privades enumerades per la Llei 43/2014. En aquest sentit, les plaques professionals situades a l’accés dels edificis en els quals es trobin els despatxos professionals dels saigs no poden excedir l’extensió que assenyali la Cambra de Saigs; no es poden instal·lar anuncis ni rètols lluminosos en finestres o balcons en què s’anunciïn els despatxos professionals dels saigs, i tota publicitat sota la forma de propaganda comercial per qualsevol mitjà de difusió resta prohibida.
+ii) S’entén per publicitat funcional la comunicació mitjançant qualsevol suport destinada a la promoció de la funció dels saigs. Aquesta publicitat és competència exclusiva de la Cambra de Saigs.
+b) Qualsevol tipus de publicitat enganyosa, comparativa o que no respecti la legislació vigent resta prohibida.
+c) No té la consideració de publicitat la divulgació d’intervencions professionals en llibres, estudis, revistes i articles de caràcter tècnic, científic o professional, sempre que quedi assegurada la veracitat del que s’ha publicat i el respecte de la normes i els usos que conformen la deontologia de la professió.
