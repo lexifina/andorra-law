@@ -1,0 +1,5 @@
+## Títol V. Del règim de la funció pública dels comuns
+# Article 97. Criteris generals
+Sense perjudici de les normes de la present Llei que els són aplicables directament, els comuns han de regular el règim estatutari de la seva funció pública pròpia.
+Article 98. Normes de la Llei aplicables directament per als comuns
+Són aplicables directament als comuns les normes contingudes en els títols I i III, de la present Llei, així com els articles 25 (principis generals del sistema de selecció), 26 (requisits generals), 30 (bases de la convocatòria), 37 (adquisició de la condició de funcionari), 40 (tipus de situacions), 46 (causes de la pèrdua de la condició de funcionari), 47 (renúncia), 56 (drets generals), 59 (obligacions), 60 (incompatibilitats) i 82 (incompatibilitats en la percepció de les prestacions passives) del títol II, en què les referències a òrgans de l’Administració general, s’entenen substituïdes pels òrgans comunals corresponents. També és aplicable als comuns el contingut de l’apartat 2 de la disposició addicional primera.
