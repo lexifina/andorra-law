@@ -1,0 +1,2 @@
+# Article 19. Actes de l’Assemblea General
+De cada sessió de l’Assemblea General se n’ha d’aixecar una acta, en la qual hi ha de constar la data, el lloc i l’hora de celebració; la identitat dels membres presents i absents; el contingut dels acords adoptats, i el resultat de les votacions. Si algun membre ho demana expressament, s’hi fan constar també les seves manifestacions i el sentit del seu vot.
