@@ -1,0 +1,4 @@
+# Article 6. Procediment d’accés a les prestacions tècniques i tecnològiques
+1. El procediment per accedir a les prestacions tècniques i tecnològiques s’inicia mitjançant una sol·licitud normalitzada que s’adreça al ministeri o al comú corresponent, segons el servei de què es tracti, i a la qual cal adjuntar la documentació exigida amb caràcter general i la documentació específica de la prestació que se sol·licita.
+La resolució de les sol·licituds correspon al ministeri, excepte en el cas de les prestacions tècniques d’atenció diürna relatives al servei de guarderia, al servei de casal de gent gran i al servei d’esplai d’àmbit parroquial, que corresponen als comuns.
+2. També es pot accedir a determinades prestacions tècniques quan així ho decideixi el batlle o el tribunal competent, d’acord amb la normativa vigent.

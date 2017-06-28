@@ -1,0 +1,4 @@
+## Secció quarta. Registre Nacional de Serveis Socials i Sociosanitaris
+# Article 19. Constitució i coordinació
+1. Es constitueix el Registre Nacional de Serveis Socials i Sociosanitaris (d’ara endavant, “el Registre”), que crea l’article 50 de la Llei 6/2014 i que depèn del ministeri. En el Registre s’hi inscriuen d’ofici les persones o entitats autoritzades, els establiments, els centres i els serveis que ofereixen prestacions tècniques, i, si escau, l’acreditació dels establiments, els centres i els serveis esmentats.
+2. El Registre es coordina amb el Registre de Centres, Serveis i Establiments Sanitaris i Sociosanitaris, regulat pel Reglament del Registre de Centres, Serveis i Establiments Sanitaris i Sociosanitaris, de l’11 de desembre del 2013, i que depèn del ministeri competent en matèria de salut, així com amb els altres registres que depenen del ministeri o dels altres ministeris, en l’àmbit del benestar social.

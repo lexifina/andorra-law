@@ -1,0 +1,3 @@
+# Disposició transitòria segona. Autorització administrativa i adaptacions
+1. Les persones i entitats titulars d’establiments, centres i serveis que ofereixin prestacions tècniques a Andorra han de sol·licitar l’autorització administrativa a què fa referència l’article 9 d’aquest Reglament en el termini màxim d’un any des que entri en vigor.
+2. En cas que calgui fer adaptacions dels establiments, centres i serveis, o dels equipaments de què disposin, per adaptar-se a les disposicions de la Llei 6/2014 i d’aquest Reglament, les persones i entitats titulars disposaran de dos anys a aquest efecte a partir de l’entrada en vigor d’aquest Reglament.

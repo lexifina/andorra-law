@@ -1,0 +1,2 @@
+# Article 14. Tancament per sanció administrativa
+D’acord amb l’article 68, apartat 1, lletres b i c de la Llei 6/2014, es pot procedir al tancament temporal o definitiu d’un establiment, centre o servei, o a la suspensió temporal o definitiva de l’autorització per a la prestació de determinats serveis, si s’ha incorregut en alguna de les conductes qualificades com a greus o molt greus a la Llei esmentada.
