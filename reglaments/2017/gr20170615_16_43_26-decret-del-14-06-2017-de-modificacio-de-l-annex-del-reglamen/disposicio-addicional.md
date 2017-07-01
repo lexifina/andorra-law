@@ -1,0 +1,2 @@
+# Disposició addicional
+Les lletres CHA, VU, VUP AIM, AIN, ANN, BOM, BOT, CHB, CHC CHD, CHM, CHP, CHQ, QB3, QB4, LIT, LO, UCI, PCH i UCM del Decret pel qual s’aproven les tarifes de responsabilitat de la Caixa Andorrana de Seguretat Social per a l’any 2012 deixen de ser vàlides per a la seva aplicació per part del Servei Andorrà d’Atenció Sanitària i es mantenen com a tarifa de referència per a altres prestadors.
