@@ -1,0 +1,5 @@
+# Article 6. Rendes immobiliàries
+1. Les rendes que un resident d’un Estat contractant obté de béns immobles (incloses les rendes d’explotacions agrícoles o forestals) situats a l’altre Estat contractant poden ser gravades en aquest altre Estat.
+2. L’expressió “béns immobles” té el significat que li atribueix el dret de l’Estat contractant on es troben situats els béns considerats. L’expressió inclou en qualsevol cas els béns accessoris als béns immobles, el bestiar i l’equip emprat en les explotacions agrícoles i forestals, els drets als quals s’apliquen les disposicions del dret privat relatiu a la propietat immobiliària, l’usdefruit de béns immobles i els drets a percebre pagaments fixos o variables per l’explotació o la concessió de l’explotació de jaciments minerals, fonts i altres recursos naturals; les naus i les aeronaus no es consideren béns immobles.
+3. Les disposicions de l’apartat 1 s’apliquen a les rendes procedents de la utilització directa, del lloguer o la utilització de qualsevol altra forma d’explotació de béns immobles.
+4. Les disposicions dels apartats 1 i 3 també s’apliquen a les rendes procedents dels béns immobles d’una empresa.
