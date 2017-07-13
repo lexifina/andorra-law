@@ -1,0 +1,6 @@
+# Article 21. Eliminació de la doble imposició
+1. En el cas de Malta, la doble imposició s’elimina de la manera següent:
+D’acord amb les disposicions de la legislació de Malta relatives a la possibilitat de deduir de l’impost de Malta els impostos estrangers, quan, de conformitat amb les disposicions d’aquest Conveni, s’incloguin a la declaració a Malta rendes d’origen andorrà, l’impost andorrà sobre aquestes rendes es podrà deduir de l’impost de Malta pagat sobre aquestes rendes.
+2. En el cas d’Andorra, la doble imposició s’elimina de la manera següent:
+(a) Quan un resident d’Andorra obtingui rendes que, d’acord amb les disposicions d’aquest Conveni, puguin ser gravades a Malta, Andorra acordarà la deducció en l’impost sobre la renda d’aquest resident de l’import igual a l’impost abonat a Malta. Aquesta deducció no pot, però, excedir la part de l’impost andorrà, calculat abans de la deducció, corresponent a aquestes rendes obtingudes a Malta;
+(b) Quan un resident d’Andorra obtingui rendes que, d’acord amb les disposicions d’aquest Conveni, estiguin exemptes d’impostos a Andorra, Andorra podrà prendre en consideració les rendes exemptes per calcular l’import de l’impost sobre la resta de les rendes d’aquest resident.

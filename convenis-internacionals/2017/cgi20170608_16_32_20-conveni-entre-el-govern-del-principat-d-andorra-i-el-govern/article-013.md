@@ -1,0 +1,6 @@
+# Article 13. Guanys de capital
+1. Els guanys que un resident d’un Estat contractant obté de l’alienació de béns immobles tal com es defineixen a l’article 6 i situats a l’altre Estat contractant, poden ser gravats en aquest altre Estat.
+2. Els guanys procedents de l’alienació de béns mobles que formen part de l’actiu d’un establiment permanent que una empresa d’un Estat contractant té en l’altre Estat contractant, inclosos els guanys procedents de l’alienació d’aquest establiment permanent (sol o amb el conjunt de l’empresa), poden ser gravats en aquest altre Estat.
+3. Els guanys obtinguts per una empresa d’un Estat contractant procedents de l’alienació de naus o d’aeronaus explotades en trànsit internacional, o procedents de béns mobles destinats a l’explotació d’aquestes naus o aeronaus, són gravables exclusivament en l’Estat contractant on està situada la seu de direcció efectiva de l’empresa.
+4. Els guanys obtinguts per un resident d’un Estat contractant de l’alienació d’accions, el valor de les quals procedeixi en més d’un 50 per cent, directament o indirectament, de béns immobles situats en l’altre Estat contractant poden ser gravades en aquest altre Estat.
+5. Els guanys derivats de l’alienació de qualsevol altre bé diferent dels esmentats en els apartats 1, 2, 3 i 4 només són gravables en l’Estat contractant en què resideix l’alienador.
