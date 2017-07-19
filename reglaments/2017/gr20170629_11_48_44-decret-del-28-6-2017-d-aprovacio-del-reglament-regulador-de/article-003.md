@@ -1,0 +1,13 @@
+# Article 3. Àmbit d’aplicació
+1. Aquest Reglament és aplicable a les operacions i activitats en les quals els treballadors estiguin exposats o siguin susceptibles d’estar exposats a fibres d’amiant o a materials que en continguin, i especialment a:
+a) Treballs de demolició o rehabilitació de construccions on hi hagi amiant o materials que en continguin.
+b) Treballs de desmantellament d’elements, maquinària o utillatge on hi hagi amiant o materials que en continguin.
+c) Treballs i operacions destinats a la retirada d’amiant o de materials que en continguin, d’equips, instal·lacions, estructures o edificis.
+d) Treballs de manteniment dels materials existents en equips, instal·lacions, estructures o edificis que impliquin risc de despreniment de fibres d’amiant per l’existència i proximitat de materials amb amiant.
+e) Emmagatzematge temporal, transport, tractament i destrucció de residus que continguin amiant.
+f) Totes les altres activitats o operacions en què es manipulin materials que continguin amiant, sempre que hi hagi risc d’alliberament de fibres d’amiant a l’ambient de treball.
+2. No obstant això, sempre que es tracti d’exposicions curtes i esporàdiques dels treballadors, que la intensitat d’aquestes exposicions sigui baixa i que els resultats de l’avaluació prevista en l’article 6 indiquin clarament que no se sobrepassarà el valor ambiental d’exposició diària a l’amiant a què es refereix l’article 7.1 en l’àrea de la zona de treball, els articles 4, 22 i 23 no són aplicables quan es treballi en els àmbits següents:
+a) Activitats curtes i discontínues de manteniment durant les quals només es treballi amb materials menys friables, com ara la reparació de les goteres en una coberta de fibrociment aplicant tela asfàltica o poliuretà, la neteja de canalons, el desembús de baixants, la substitució de juntes d’amiant menys friable en vàlvules o conductes, etc.
+b) Encapsulació i segellat de materials en bon estat que continguin amiant, sempre que aquestes operacions no impliquin risc d’alliberament de fibres, com ara el segellat d’un cordó aïllant en una estufa, la protecció amb una camisa metàl·lica d’un tub de sortida de fums de fibrociment, etc.
+c) Vigilància i control de l’aire i en la presa de mostres per detectar la presència d’amiant en un material determinat, en situacions puntuals.
+3. No són aplicables els articles 22 i 23 en les operacions i activitats incloses en el punt 1.e de l’article 3 en què la intensitat de les exposicions sigui baixa i els resultats de l’avaluació prevista en l’article 6 indiquin clarament que no se sobrepassarà el valor ambiental d’exposició diària a l’amiant a què es refereix l’article 7.1 en l’àrea de la zona de treball.
