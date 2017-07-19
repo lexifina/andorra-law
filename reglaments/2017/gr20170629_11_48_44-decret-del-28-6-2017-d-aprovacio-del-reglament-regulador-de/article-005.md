@@ -1,0 +1,6 @@
+# Article 5. Límit d’exposició i prohibicions
+1. Tot i l’ús de proteccions específiques, es prohibeix que els treballadors estiguin exposats a concentracions de fibres d’amiant diàries (VLA-ED) superiors a 25 fibres per centímetre cúbic mesurades com una mitjana ponderada en el temps per un període de 8 hores.
+2. Queda prohibit als menors d’edat qualsevol treball que pugui, directament o indirectament, produir fibres d’amiant, ni que sigui en quantitats inferiors al valor ambiental d’exposició diària a l’amiant a què es refereix l’article 7.1.
+3. Queda prohibida la comercialització i ús de l’amiant com a matèria primera i dels materials que en continguin, per la qual cosa, en endavant, l’amiant només es pot trobar en els materials i productes, la composició dels quals forma part, que van ser fabricats amb anterioritat.
+4. Es prohibeixen les activitats que exposen els treballadors a les fibres d’amiant en l’extracció de l’amiant, la fabricació i la transformació de productes d’amiant o la fabricació i transformació de productes que contenen amiant afegit deliberadament.
+S’exceptuen d’aquesta prohibició el tractament i el rebuig dels productes resultants de la demolició i de la retirada de l’amiant.

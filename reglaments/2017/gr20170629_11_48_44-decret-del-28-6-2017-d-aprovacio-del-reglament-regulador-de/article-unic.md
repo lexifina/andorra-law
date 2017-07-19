@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament regulador de les disposicions mínimes de seguretat i de salut per protegir els treballadors contra els riscos relacionats amb l’exposició a l’amiant durant qualsevol treball que impliqui la manipulació d’amiant o de materials que en continguin, que entrarà en vigor tres mesos després de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament regulador de les disposicions mínimes de seguretat i de salut per protegir els treballadors contra els riscos relacionats amb l’exposició a l’amiant durant qualsevol treball que impliqui la manipulació d’amiant o de materials que en continguin
