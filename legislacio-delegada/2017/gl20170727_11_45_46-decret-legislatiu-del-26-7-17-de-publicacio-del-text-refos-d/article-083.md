@@ -1,0 +1,3 @@
+# Article 83. Incompatibilitats en la percepció de les prestacions passives
+La percepció de prestacions de jubilació, obligatòria o voluntària, a càrrec de l’Administració, és incompatible amb qualsevol altra retribució com a funcionari o agent de l’Administració de caràcter indefinit o eventual, per serveis prestats al sector públic.
+En el cas de prestació de serveis a l’Administració per part de funcionaris i/o agents de l’Administració en el marc d’una relació especial, les prestacions de jubilació voluntària i de jubilació obligatòria a càrrec de l’Administració quedaran en suspens durant la durada de la dita relació especial.
