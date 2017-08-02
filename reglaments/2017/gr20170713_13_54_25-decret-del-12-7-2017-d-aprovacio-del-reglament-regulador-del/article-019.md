@@ -1,0 +1,5 @@
+# Article 19. Requisits econòmics
+1. Per tal d’atorgar el benefici de la defensa i l’assistència tècnica lletrades gratuïtes, les persones que ho sol·licitin han d’acreditar una situació econòmica desfavorable o d’insolvència.
+2. Es considera que concorre una situació econòmica desfavorable o d’insolvència quan la persona sol·licitant no té uns ingressos suficients per fer front a les despeses derivades de la defensa i l’assistència tècnica lletrades, i alhora tampoc no disposa d’un patrimoni suficient a aquest efecte.
+3. També es considera que concorre una situació econòmica desfavorable o d’insolvència quan la persona que sol·licita el benefici de la defensa i l’assistència tècnica lletrades gratuïtes al·lega que pateix violència econòmica. S’entén per violència econòmica el comportament mitjançant el qual l’agressor controla els diners de la víctima, en redueix l’autonomia i n’augmenta la dependència i el sentiment de menyspreu.
+En el cas que estableix el paràgraf anterior, no s’apliquen els articles 20 i 21, sense perjudici del que disposa l’apartat 4 de l’article 27.
