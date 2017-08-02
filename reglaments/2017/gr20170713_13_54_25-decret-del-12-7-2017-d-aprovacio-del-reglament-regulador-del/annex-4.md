@@ -1,0 +1,9 @@
+# Annex 4. Remuneració de la defensa i l’assistència tècnica lletrades mitjançant els torns d’ofici:
+1.
+Processos civils - Ordinaris - Dret de família - Abreujats, laborals i arrendaments urbans - Propietat horitzontal - Jurisdicció voluntària | 550 euros 450 euros 350 euros 200 euros 100 euros
+Processos administratius | 350 euros
+Processos penals: - Delictes majors (judici oral) - Delictes majors (ordenança penal) - Delictes menors (judici oral) - Delictes menors (ordenança penal) - Altres oficis i execucions penals acumulades | 450 euros 150 euros 350 euros 100 euros 150 euros
+2. En cas que la designació de l’advocat tingui lloc per primera vegada en període d’execució de la resolució judicial de què es tracti, o en cas que aquest període d’execució duri més de dos anys, se satisfà un import o un suplement, segons el cas, de 100 euros.
+3. En cas que la defensa i l’assistència tècnica lletrades mitjançant el torn d’ofici revesteixin una complexitat excepcional, amb l’informe previ motivat de la Junta de Govern del Col·legi Oficial d’Advocats d’Andorra, se satisfà un suplement de 300 euros.
+4. En cas que el procés civil o administratiu finalitzi judicialment o extrajudicialment abans que es dicti sentència en la primera instància, o si la designació de l’advocat té lloc un cop s’ha iniciat aquest procés, la remuneració establerta a la taula anterior es redueix proporcionalment, d’acord amb els percentatges següents: 60% per a la fase d’al·legacions; 25% per a la fase de proves i 15% per a la fase de conclusions.
+5. En cas que la defensa i l’assistència tècnica lletrades en el marc d’un procés penal cessi abans que finalitzi aquest procés, la remuneració es redueix proporcionalment d’acord amb el que decideixi la Junta de Govern del Col·legi Oficial d’Advocats d’Andorra.
