@@ -1,0 +1,2 @@
+# Article 6. Llista d’estats participants a què fa referència l’apartat D.5 de la secció VIII de l’annex I de la Llei 19/2016, del 30 de novembre, d’intercanvi automàtic d’informació en matèria fiscal
+En compliment del que disposa l’apartat D.5 de la secció VIII de l’annex I de la Llei 19/2016, del 30 de novembre, d’intercanvi automàtic d’informació en matèria fiscal, es fa pública a l’annex VI d’aquest Reglament la llista d’estats participants.
