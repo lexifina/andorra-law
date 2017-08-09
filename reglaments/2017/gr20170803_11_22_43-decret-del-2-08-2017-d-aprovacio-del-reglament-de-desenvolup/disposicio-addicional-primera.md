@@ -1,0 +1,2 @@
+# Disposició addicional primera. Interpretació conforme als Comentaris de l’OCDE
+Les disposicions contingudes a la Llei 19/2016, del 30 de novembre, d’intercanvi automàtic d’informació en matèria fiscal i en aquest Reglament s’interpreten conformement als Comentaris de l’OCDE a l’estàndard comú de l’OCDE de les normes de comunicació i diligència deguda relatives a la informació sobre comptes financers (Common Reporting Standard).

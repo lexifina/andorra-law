@@ -1,0 +1,3 @@
+# Disposició transitòria única. Terminis per a la primera comunicació automàtica d’informació i per a la presentació de l’informe d’auditoria
+1. Les comunicacions a què fan referència els articles 2 i 3 d’aquest Reglament s’han de presentar per primera vegada en els terminis que estableix la disposició transitòria única de la Llei 19/2016, del 30 de novembre, d’intercanvi automàtic d’informació en matèria fiscal.
+2. L’informe d’una entitat d’auditoria externa a què fa referència l’article 4 d’aquest Reglament s’ha de presentar per primera vegada en el semestre natural posterior als terminis que estableix la disposició transitòria única de la Llei 19/2016, del 30 de novembre, d’intercanvi automàtic d’informació en matèria fiscal.
