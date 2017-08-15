@@ -1,0 +1,2 @@
+# Article 1
+S’aprova una ordinació de crèdit extraordinari i despesa plurianual, per un import de 5.000.000 d’euros; 2.000.000 d’euros dels quals per a l’exercici 2017, 2.000.000 d’euros per a l’exercici 2018 i 1.000.000 d’euros per a l’exercici 2019 per subscriure l’ampliació de capital de la societat ENSISA per import de 5.000.000, destinada a la partida pressupostària 104-611-850000 “Ampliació de capital ENSISA”, atenent el que disposen els articles 71 i 77.4 de la Llei de les finances comunals.
