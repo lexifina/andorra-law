@@ -1,0 +1,5 @@
+# Article 17. Control de la peça o les peces abatudes
+El membre del Cos de Banders que efectua l’acompanyament determina, en presència del caçador, l’edat i el sexe de la peça o les peces abatudes, anota aquestes dades i les característiques de l’animal o animals a les fitxes editades a aquest efecte, incloent-hi el dia, l’hora i el lloc de la captura, i també el nom i els cognoms del caçador. El caçador adjudicatari i el membre del Cos de Banders han de signar la fitxa en prova de conformitat amb les dades que s’hi reflecteixen. El Cos de Banders pot fer una presa de mostres orgàniques de les peces abatudes.
+Article 18. Propietat i transport de la peça o les peces abatudes
+La peça caçada queda com a propietat del caçador, que pot optar per transportar l’animal sencer, sense vísceres, trossejat o, únicament, certes parts de l’animal. Per transportar trossejada la captura de mufló o, únicament, parts d’aquesta captura, el caçador ha d’obtenir l’autorització corresponent del Cos de Banders abans de trossejar la peça.
+Cosa que es fa pública per a coneixement general.
