@@ -1,0 +1,4 @@
+# Article 16. Discriminació
+Són nuls i sense efecte els preceptes reglamentaris, les clàusules de convenis col·lectius, els pactes individuals i les decisions unilaterals de l’empresari que continguin o suposin qualsevol mena de discriminació en l’ocupació o en les condicions de treball, tant si són favorables com si són adverses, per raó de l’adhesió o la no-adhesió a un sindicat, als seus acords o a l’exercici de les activitats sindicals.
+Article 17. Tutela jurisdiccional
+Tota persona treballadora o sindicat que consideri lesionats els seus drets a la llibertat sindical, per actuació de l’empresari, associació patronal, administració pública o qualsevol altra persona, entitat o corporació pública o privada, pot sol·licitar la tutela del dret davant la jurisdicció competent a través del procés de tutela jurisdiccional dels drets fonamentals de la persona.
