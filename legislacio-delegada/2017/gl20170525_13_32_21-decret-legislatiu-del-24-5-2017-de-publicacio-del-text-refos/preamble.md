@@ -1,0 +1,6 @@
+Decret
+Decret legislatiu del 24-5-2017 de publicació del text refós de la Llei 33/2008, del 18 de desembre, qualificada de llibertat sindical.
+Vist l’article 59 de la Constitució andorrana, segons el qual, mitjançant llei, el Consell General pot delegar l’exercici de la funció legislativa en el Govern;
+Vista la delegació legislativa a favor del Govern establerta en la disposició final cinquena de la Llei 2/2017, de 9 de febrer, qualificada de modificació de la Llei 8/2004, del 27 de maig, qualificada del Cos de Policia, segons la qual s’encomana al Govern que publiqui en el Butlletí Oficial del Principat d’Andorra el text consolidat de la Llei 33/2008, del 18 de desembre, qualificada de llibertat sindical, que inclogui les modificacions introduïdes fins al moment en aquesta Llei;
+Vist que en compliment del que preveu la disposició final cinquena de la Llei 2/2017, es refon en aquest Decret legislatiu el contingut de la Llei 33/2008, del 18 de desembre, qualificada de llibertat sindical, amb la modificació que dimana de la Llei 2/2017;
+Ateses les consideracions esmentades, a proposta del ministre d’Afers Socials, Justícia i Interior, el Govern, en la sessió del 24 de maig del 2017, aprova aquest Decret legislatiu amb el contingut següent:
