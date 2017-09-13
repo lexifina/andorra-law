@@ -1,0 +1,6 @@
+Decret
+Decret legislatiu del 6-9-2017 de publicació del text refós de la Llei de navegació aèria, del 9 de novembre del 2000.
+Vist l’article 59 de la Constitució andorrana, segons el qual, mitjançant llei, el Consell General pot delegar l’exercici de la funció legislativa en el Govern;
+Vista la delegació legislativa a favor del Govern establerta en la disposició final novena de la Llei 7/2017, del 20 d’abril, del Cos de Prevenció i Extinció d’Incendis i Salvaments, segons la qual s’encomana al Govern que publiqui al Butlletí Oficial del Principat d’Andorra el text consolidat de la Llei de navegació aèria, del 9 de novembre del 2000, que inclogui les modificacions introduïdes fins al moment en aquesta Llei;
+Vist que en compliment del que preveu la disposició final novena la Llei 7/2017, es refon en aquest Decret legislatiu el contingut de la Llei de navegació aèria, del 9 de novembre del 2000, on s’inclouen les modificacions que dimanen de la Llei 7/2017, del 20 d’abril, del Cos de Prevenció i Extinció d’Incendis i Salvaments;
+Ateses les consideracions esmentades, a proposta del ministre d’Afers Socials, Justícia i Interior, el Govern, en la sessió del 6 de setembre del 2017, aprova aquest Decret legislatiu amb el contingut següent:
