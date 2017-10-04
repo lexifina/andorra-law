@@ -1,0 +1,31 @@
+## Secció quarta. El control de la Junta Electoral i la fiscalització del Tribunal de Comptes
+# Article 49. Estat dels comptes electorals
+1. Des de la data de la convocatòria fins al cinquantè dia natural posterior al dia de la votació, la Junta Electoral vetlla per l’acompliment de la normativa de finançament electoral.
+2. Amb aquesta finalitat podrà reclamar en tot moment de les entitats bancàries l’estat dels comptes electorals, dades d’identificació dels impositors i els extrems que estimi precisos per a l’acompliment de la funció fiscalitzadora.
+3. A més obtindrà dels administradors electorals les informacions comptables que consideri necessàries i aquests hauran de resoldre per escrit les preguntes que la Junta Electoral els plantegi.
+4. Si de les seves investigacions resultessin indicis de conductes constitutives de delictes electorals, la Junta Electoral ho comunicarà al Ministeri Fiscal en el termini d’un mes, sense perjudici del termini de prescripció del delicte.
+5. La Junta Electoral informa al Tribunal de Comptes dels resultats de la seva activitat fiscalitzadora en el termini de dos mesos des de la celebració dels comicis electorals.
+Article 50. Presentació de la comptabilitat electoral
+1. Entre els seixanta i els vuitanta dies naturals següents al dia de la votació, totes les candidatures han de presentar davant el Tribunal de Comptes una comptabilitat detallada i documentada dels seus ingressos i despeses electorals respectius.
+2. La presentació la fan els administradors electorals.
+3. En el mateix termini, les entitats financeres que haguessin concedit crèdits a les candidatures enviaran al Tribunal de Comptes notícia detallada dels mateixos, dins del termini referit en el paràgraf primer del present article. Les persones físiques i jurídiques que hagessin facturat a les candidatures serveis relatius a despeses electorals superiors als 10.000 euros remetran al mateix Tribunal una relació succinta d’aquestes actuacions
+4. Dintre dels sis mesos posteriors a les eleccions, el Tribunal de Comptes emet, en exercici de la seva funció fiscalitzadora, un informe preliminar sobre la regularitat de les comptabilitats electorals, que serà notificat a les candidatures respectives i comunicat al Consell General.
+Per elaborar aquest informe preliminar, el Tribunal de Comptes pot reclamar a les candidatures els aclariments i els documents que estimi pertinents.
+Les candidatures, en el termini de quinze dies, poden formular les al•legacions que creguin convenients.
+El Tribunal emetrà l’informe definitiu de fiscalització en el termini d’un mes. Si observés falta de justificació en les despeses, irregularitats en la comptabilitat o violacions de les restriccions establertes en matèria d’ingressos i despeses electorals, ordenarà la no adjudicació o la reducció de la subvenció estatal a la candidatura.
+Si advertís infraccions de les obligacions de les candidatures i, en el seu cas, dels partits polítics en matèria de finançament, el Tribunal de Comptes iniciarà el procediment que estableix l’article 39.
+Són d’aplicació a les candidatures electorals les infraccions i les sancions previstes als articles 37 i 38, en la mesura que afectin obligacions que els imposi aquesta Llei. Les infraccions previstes a l’apartat f) de l’article 37 s’estenen també a les altres infraccions de les obligacions de les candidatures que preveu aquesta Llei qualificada, i seran sancionades d’acord amb l’apartat 3 de l’article 38.
+Si advertís a més indicis de conductes constitutives de delicte, ho comunicarà al Ministeri Fiscal.
+5. El Tribunal de Comptes remet en el termini de tres dies hàbils l’informe definitiu de fiscalització al Consell General i al Govern. Aquest informe ha d’incloure un exemplar de les comptabilitats electorals corresponents, i s’ha de publicar al Butlletí del Consell General en el termini màxim d’un mes des de la data de recepció de l’informe per part del Consell General.
+6. El Govern, d’acord amb l’informe del Tribunal de Comptes, dins el termini d’un mes a comptar de la data en què el rep, ordena el pagament de les subvencions a les candidatures.
+Si l’informe preliminar de fiscalització del Tribunal de Comptes no adverteix indicis d’irregularitats, i si els partits o les candidatures afectades no fan al·legacions, el Govern ordena, dins del termini d’un mes a comptar de la data que el rep, el pagament de les subvencions a les candidatures, d’acord amb aquest informe preliminar i sense perjudici del que correspongui d’acord amb l’informe definitiu. A aquest efecte, un cop acabat el termini per fer al·legacions, el Tribunal de Comptes fa arribar l’informe preliminar al Govern, juntament amb la certificació que fa constar que les candidatures afectades no han fet al·legacions. Les quantitats rebudes s’ajusten, en el seu cas, a les que corresponguin d’acord amb l’informe definitiu.
+Disposicions transitòries (Llei 19/2014)
+Primera. Inscripció de partits al Registre de partits polítics
+Les formacions polítiques existents al Principat en el moment de l’entrada en vigor d’aquesta Llei -qualsevulla que sigui la seva forma jurídica- disposaran d’un termini d’un any per sol·licitar la inscripció al Registre de partits polítics, després d’haver adaptat, si escau, els seus estatuts a aquesta Llei.
+Mentrestant, i fins que es produeixi, en el seu cas, la seva inscripció o aquesta es denegui definitivament, els hi seran d’aplicació els capítols tercer, quart i cinquè d’aquesta Llei.
+Transcorregut aquest termini sense que s’hagi produït la sol·licitud d’inscripció, el partit polític perdrà la seva denominació i deixarà de ser-ho a efectes d’aquesta Llei.
+En tot cas, a les associacions i, en general, agrupacions de persones, inscrites o no en el Registre d’associacions, que es presentin a les eleccions els hi seran d’aplicació en la mesura que correspongui els capítols segon, tercer, quart i cinquè d’aquesta Llei.
+Segona. Finançament públic
+Les subvencions públiques de representació i electoral que preveuen els articles 32 i 46 s’inclouran en el Pressupost General.
+Tercera. Modalitats i indicacions sobre la comptabilitat dels partits polítics
+El Tribunal de Comptes aprovarà, en el termini de sis mesos a partir de l’entrada en vigor d’aquesta Llei, els models, criteris i indicacions sobre la comptabilitat dels partits polítics que preveu l’article 34.
