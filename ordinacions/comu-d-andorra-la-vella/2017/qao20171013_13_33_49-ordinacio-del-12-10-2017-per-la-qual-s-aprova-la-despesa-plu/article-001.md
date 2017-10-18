@@ -1,0 +1,2 @@
+# Article 1
+S’aprova una Ordinació de despesa plurianual, per un import total de 160.715,00€, dels quals 32.143,00€ per a l’exercici 2018; 32.143,00€ per a l’exercici 2019, 32.143,00€ per a l’exercici 2020, 32.143,00€ per a l’exercici 2021, i 32.143,00€ per a l’exercici 2022, per a l’execució del conveni de col·laboració entre el Govern d’Andorra i els Comuns, relatiu al cofinançament derivat de la concessió del servei de bicicleta elèctrica compartida, atenent el que disposa l’article 77.4 de la Llei 10/2003, del 27 de juny, de les finances comunals.
