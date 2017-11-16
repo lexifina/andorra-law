@@ -1,0 +1,4 @@
+# Article 4. Inscripció
+1. La Universitat d’Andorra publica al Butlletí Oficial del Principat d’Andorra l’obertura de la convocatòria per inscriure’s a la prova d’accés als estudis d’ensenyament superior per a persones més grans de 25 anys, amb una antelació mínima de dos mesos abans de la data de celebració de la prova. S’organitzen, com a màxim, dos convocatòries a l’any dins el calendari acadèmic de la Universitat d’Andorra.
+2. La Universitat d’Andorra gestiona les inscripcions per a la realització de la prova, l’elaboració, la correcció, les sol·licituds de revisió de les proves i la resta de tràmits administratius que pugui generar l’organització de la prova.
+3. En cas de suspendre una convocatòria, el candidat pot inscriure’s a la prova en convocatòries consecutives o no, tantes vegades con vulgui, fins que l’aprovi.

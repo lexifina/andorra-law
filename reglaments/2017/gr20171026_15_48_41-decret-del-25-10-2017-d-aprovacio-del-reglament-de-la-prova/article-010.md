@@ -1,0 +1,4 @@
+# Article 10. Efectes i validesa
+El Govern d’Andorra expedeix un certificat a nom de la persona interessada que inclou la nota final obtinguda a la prova i, en cas que l’hagi superat, especifica els drets que atorga. Aquest certificat no és una titulació acadèmica.
+La superació de la prova dona dret a accedir a estudis d’ensenyament superior, preferentment als estudis cap als quals s’orienta la part específica, de qualsevol institució d’ensenyament superior reconeguda al Principat, en un període de sis anys a partir de la data que consta al certificat.
+La superació de la prova d’accés per a majors de 25 anys dona dret a accedir a llocs de treball del sector públic andorrà que tinguin com a requisit estar en possessió del títol de batxillerat, en un període de sis anys a partir de la data que consta al certificat.
