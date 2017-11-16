@@ -1,0 +1,3 @@
+# Article 9. Mesures específiques per fer la prova
+Els candidats que tinguin necessitats específiques i requereixin alguna adaptació de la prova per a persones més grans de 25 anys, l’han de sol·licitar a la Universitat d’Andorra en el moment d’inscriure-s’hi.
+La Universitat d’Andorra atén les sol·licituds d’adaptació de les proves per a candidats amb necessitats específiques i, si escau, implementa les mesures d’adaptació que cal seguir en el desenvolupament de les proves, ajustant-se al que estableix el Decret regulador de la Comissió de mesures específiques per a les proves oficials del ministeri encarregat de l’educació, publicat al BOPA núm. 4, any 25, del 23 de gener del 2013.
