@@ -1,0 +1,2 @@
+# Article 1r
+S’aprova una transferència de crèdit per destinar la quantitat de 150.000 € a la partida pressupostària 501-1610000-61731, Conservació clavegueres, procedent de les partides 801-9202000-64050, Aplicacions informàtiques (50.000 €), 301-1331000-60381 Equipaments d’aparcaments (80.000 €), 502-1620004-60773 Punts verds (10.000 €) i 502-1710000-61750 Conservació àrees verdes i parcs (10.000 €).
