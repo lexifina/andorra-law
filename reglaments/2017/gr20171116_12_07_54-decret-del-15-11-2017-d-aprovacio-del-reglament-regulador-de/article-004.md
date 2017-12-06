@@ -1,0 +1,2 @@
+# Article 4. Principis d’actuació
+El SAD es regeix pels principis rectors establerts a l’article 3 de la Llei 6/2014. Especialment s’han de tenir en compte els principis de corresponsabilitat, societat activa i solidària, participació, prevenció, subsidiarietat, atenció centrada en la persona, globalitat i inclusió, perspectiva de gènere, caràcter contractual de les prestacions, i coordinació i optimització de recursos.

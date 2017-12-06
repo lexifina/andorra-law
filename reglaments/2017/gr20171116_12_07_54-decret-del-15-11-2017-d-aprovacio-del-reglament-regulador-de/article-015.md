@@ -1,0 +1,18 @@
+## Capítol quart. Procediments
+# Article 15. Procediment inicial
+El procés ordinari per accedir al SAD és el següent:
+a) Inici: el procés ordinari comença de qualsevol de les maneres següents:
+- Primer contacte o derivació: la persona o, si ella no pot, la família, el tutor o el representant legal es posa en contacte amb l’Àrea de Serveis Sociosanitaris per exposar el cas i demanar informació. També pot ser derivada a l’Àrea de Serveis Sociosanitaris des de l’Àrea d’Atenció a les Persones i les Famílies del ministeri, a un servei d’atenció primària de salut, a l’Hospital Nostra Senyora de Meritxell, a un centre de dia, a un casal de gent gran o a un altre servei o professional sociosanitari. Així mateix, pot ser derivada des dels equips interdisciplinaris de valoració, orientació i assessorament establerts a l’article 22 de la Llei 6/2014, que col·laboren amb la UVAD i la Coansd.
+- Sol·licitud formal: la persona o, si escau, la família, el tutor o el representant legal presenta la sol·licitud a través del Servei de Tràmits.
+b) Informació i valoració a domicili: un cop rebuda la demanda per qualsevol dels conductes esmentats a la lletra a anterior, la UVAD es trasllada al domicili de la persona per informar-la sobre el SAD. En cas que sigui susceptible de ser usuària del SAD i si la persona ho accepta, es valora la seva situació per tal de determinar el GDA, i també es valora l’entorn per detectar les necessitats que té la persona per tal de poder romandre al domicili. Com a resultat d’aquestes actuacions, la UVAD pot:
+- Proposar a la persona que presenti la sol·licitud formal corresponent a través del Servei de Tràmits, si no ho ha fet abans.
+- En cas que es consideri que la persona no pot accedir al SAD, se la informa d’altres possibles actuacions i serveis que podrien ser adequats a la seva situació.
+c) Proposta de PIAD: la Coansd elabora una proposta de PIAD tenint en compte els elements següents:
+- La valoració de la persona, de l’entorn familiar i de l’estat de l’habitatge.
+- El caràcter garantit o de concurrència del servei segons el seu GDA.
+- Les possibilitats d’oferir el SAD.
+- Quan els aspectes de salut siguin rellevants per a la prestació del SAD, la Coansd ho fa saber al professional de la infermeria del servei d’atenció primària de salut que correspongui.
+d) Presentació de la proposta de PIAD a la persona sol·licitant: la UVAD presenta la proposta elaborada per la Coansd a la persona sol·licitant perquè la prengui en consideració i l’accepti. En cas que no l’accepti n’ha d’exposar els motius, que són estudiats novament per la Coansd, la qual pot ratificar la proposta inicial o elaborar una nova proposta.
+e) Resolució: la proposta acceptada per la persona sol·licitant o la proposta de la Coansd, un cop revisada en cas de discrepància, es presenta al ministre competent en matèria d’afers socials, o a la persona en qui hagi delegat aquesta funció, perquè resolgui la sol·licitud. La resolució es notifica a la persona sol·licitant i se la informa dels recursos que pot interposar en cas de desacord.
+f) Inici del SAD: la resolució es tramet a la UGES per tal de concretar el servei i fer la presentació del treballador familiar a la persona usuària. Així mateix, abans d’iniciar el servei se signen els acords i els contractes escaients. Si així s’ha establert en el corresponent PIAD, la UGES estableix els vincles de coordinació amb el servei d’atenció primària de salut que correspongui.
+g) Seguiment: la UGES ha de fer el seguiment dels casos amb la col·laboració de la UVAD. Periòdicament s’han de revisar els serveis en el si de la Coansd.
