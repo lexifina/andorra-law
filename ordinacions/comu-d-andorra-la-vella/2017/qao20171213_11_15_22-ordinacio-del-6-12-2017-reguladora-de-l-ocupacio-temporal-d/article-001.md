@@ -1,0 +1,5 @@
+# Article 1. Objecte de l’ordinació i règim jurídic
+L’Ordinació té per objecte definir les zones comercials de la parròquia on es poden atorgar llicències d’ocupació temporal per a finalitat promocional excepcional, per a la presentació de nous productes o amb motiu de la inauguració de nous establiments comercials, així com determinar els criteris i les modalitats d’obtenció de les llicències.
+L’Ordinació no regula la instal·lació de terrasses de restaurants i de bars, que es regeix per la seva pròpia normativa parroquial.
+Les llicències que s’atorguen en base a aquesta Ordinació permeten una ocupació i utilització privativa d’un bé de domini públic amb caràcter temporal, prevista a l’article 103 del Codi de l’Administració, i que el Comú pot revocar en tot moment sense dret a indemnització per l’ocupant.
+L’atorgament de les llicències d’ocupació temporal dels espais públics s’efectua prenent en compte la necessitat d’harmonització dels usos, activitats i estètica de la zona concernida, i romanent supeditat, en qualsevol cas, a l’interès públic.
