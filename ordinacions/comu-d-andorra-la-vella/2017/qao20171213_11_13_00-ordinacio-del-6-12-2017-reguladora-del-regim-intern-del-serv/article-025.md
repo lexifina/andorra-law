@@ -1,0 +1,5 @@
+# Article 25. Sistemes de compensació
+No són d’aplicació als agents del Servei de Circulació comunal els sistemes de compensació establerts normativament per al cos general del Comú, llevat dels supòsits previstos expressament en aquesta Ordinació.
+Els agents de circulació tenen dret a la prima per nupcialitat i parelles de fet, i a la prima per naixement i adopció establertes en el sistema de compensació del cos general del Comú.
+Les hores extraordinàries treballades pels agents de circulació que excedeixin, per causes excepcionals degudament justificades, la jornada habitual fixada, es compensen d’acord amb el mateix sistema de compensació establert per al cos general del Comú.
+Els agents de circulació que treballin durant els dies festius establerts en l’edicte comunal de festes de la parròquia que es publiqui per a l’any en curs tenen dret a ser compensats en els mateixos termes en què s’estableixi en el Decret del Govern pel qual s’aprova el calendari laboral de l’any en curs per al ram d’activitats relacionades amb el turisme.
