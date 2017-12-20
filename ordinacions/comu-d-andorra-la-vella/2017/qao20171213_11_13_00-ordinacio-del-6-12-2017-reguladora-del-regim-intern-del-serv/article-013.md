@@ -1,0 +1,2 @@
+# Article 13. Funcions del comandament de servei
+Les funcions del comandament de servei són exercides per un agent amb grau d’oficial, sotsoficial o caporal, i, en la seva absència, pel càrrec jeràrquic immediatament inferior que designi el cap del Servei. El comandament de servei és el responsable de la direcció i coordinació de les activitats i intervencions del Servei de Circulació, segons allò establert pel cap del Servei.

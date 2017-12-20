@@ -1,0 +1,8 @@
+# Article 23. Segona activitat
+La Junta de Govern acorda l’atorgament de la situació de segona activitat, amb les peculiaritats que estableix la Llei que regula els agents de circulació comunals, en els casos següents:
+a) Quan un dictamen mèdic emès per un metge forense, i confirmat per un facultatiu adscrit a la Caixa Andorrana de Seguretat Social, determini que un agent es troba en una situació que impedeix llur capacitat per complir el servei ordinari.
+b) Quan un agent de circulació es trobi en estat de gestació, acreditat mèdicament.
+No s’atorguen situacions de segona activitat per motius d’edat.
+El Comú pot requerir en qualsevol moment que la persona declarada en situació de segona activitat que se sotmeti a un examen mèdic per tal d’asseverar que les circumstàncies que van donar lloc a la referida declaració es mantenen.
+La Junta de Govern pot establir, segons necessitats del servei, que l’atorgament d’una segona activitat a un agent de circulació comporti una reducció de jornada, amb el corresponent ajust salarial, sempre que es mantingui la proporcionalitat en les retribucions bàsiques i el grau de la persona afectada amb anterioritat a la declaració de segona activitat. L’agent declarat en situació de segona activitat es regeix per les disposicions d’aquesta Ordinació i per la Llei dels que regula els agents de circulació comunals, sempre que desenvolupi les seves tasques dins del Servei de Circulació.
+En cas que, a causa de l’atorgament de la situació de segona activitat, la persona deixi d’exercir com a agent de circulació i passi a desenvolupar les seves tasques fora del Servei de Circulació, deixa de percebre el complement específic i s’incorpora dins el cos general del Comú a tots els efectes.

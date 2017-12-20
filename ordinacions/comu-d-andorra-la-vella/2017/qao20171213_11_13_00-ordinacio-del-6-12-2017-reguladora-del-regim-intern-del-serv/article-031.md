@@ -1,0 +1,4 @@
+# Article 31. Temps de descans
+1. Dins l’horari de servei es distribueix el temps de descans de manera que no representi un obstacle o un perjudici per al desenvolupament normal del servei en el seu conjunt. Com a norma general, corresponen vint minuts de descans per cada quatre hores efectives de treball a la via pública.
+2. El descans s’ha de realitzar preferentment a la zona on es faci servei, excepte en aquells casos en què no es pugui fer així, en què es pot realitzar en el lloc més proper, encara que aquest pertanyi a una altra zona, amb l’autorització prèvia del seu comandament immediat. En qualsevol cas, el descans que s’efectuï de forma simultània entre diversos agents fora de les dependències comunals es realitzarà en grups de dos agents com a màxim.
+3. Tot agent de circulació ha de comunicar la situació d’inici del temps de descans i de finalització d’aquest.
