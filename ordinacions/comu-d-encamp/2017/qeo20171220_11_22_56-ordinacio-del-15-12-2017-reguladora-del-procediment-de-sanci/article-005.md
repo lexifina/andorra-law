@@ -1,0 +1,4 @@
+# Article 5
+Transcorregut el termini establert a l’article 2 de la present Ordinació, sense que la persona interessada hagi presentat al·legacions sobre la o les declaracions d’infraccions que li hagin estat notificades, es considerarà resolt l’expedient, confirmada i notificada la proposta de sanció, sense necessitat de dictar resolució expressa. En aquest cas, la persona interessada disposa d’un nou termini d’un mes per fer efectiu l’import davant el Comú.
+Transcorregut aquest nou termini sense que s’hagi fet efectiu l’import corresponent, es procedirà per via executiva.
+Contra la resolució adoptada sobre l’expedient i de conformitat amb el que estableix l’article 124 del Codi de l’Administració, es pot interposar recurs administratiu davant de la Junta de Govern del Comú d’Encamp en el termini d’un mes a partir del termini sense haver fet al·legacions.
