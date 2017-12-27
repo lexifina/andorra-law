@@ -1,0 +1,3 @@
+# Article 10
+Es modifica l’apartat 4 de l’article 8 del Reglament de l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries, del 17 de gener del 2007, que entrarà en vigor l’endemà de ser publicat aquest Decret al Butlletí Oficial del Principat d’Andorra, i que queda redactat de la manera següent:
+“4. Si concorren alguna de les exempcions previstes a l’article 4, excepte l’establerta a l’apartat 10 de la Llei de l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries, el fedatari públic ha de verificar el compliment dels requisits que s’estableixen per a l’exempció de l’impost i donar-ne fe.”

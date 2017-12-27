@@ -1,0 +1,4 @@
+# Article 9
+Es modifica l’apartat 3 de l’article 6 del Reglament de l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries, del 17 de gener del 2007, que entrarà en vigor l’endemà de ser publicat aquest Decret al Butlletí Oficial del Principat d’Andorra, i que queda redactat de la manera següent:
+“3. En ambdós casos anteriors, l’Administració n’ha de procedir a la comprovació i ha d’emetre un certificat del valor d’adquisició actualitzat que ha d’incloure l’import de les inversions i millores realitzades, d’acord amb el que preveu l’apartat 4 de l’article 8 de la Llei de l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries. En el cas de les promocions immobiliàries, s’ha d’emetre un certificat per cada entitat construïda.
+No obstant això, no és necessari obtenir aquest certificat quan es tracti de transmissions de béns immobles realitzades a partir dels deu anys de propietat d’aquests béns.”
