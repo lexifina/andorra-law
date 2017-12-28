@@ -1,0 +1,3 @@
+# Article Catorzè. Retribucions del Personal
+Per a l’exercici 2018, es preveu un increment salarial vinculat a l’augment de l’índex de preus de consum (IPC), sobre el salari base dels funcionaris, agents de l’administració i personal eventual, així com sobre el salari dels directors, personal de relació especial i indemnitats de funció.
+L’aplicació del sistema de gestió i avaluació de l’acompliment al personal del Comú d’Escaldes-Engordany, queda totalment suspès, tant pel que fa a la seva gestió com a la retribució, tal i com s’estableixi en article 7 i segons la disposició addicional quarta de la Llei 2/2012, del 15 de març, de mesures de contenció de la despesa pública en matèria de personal.

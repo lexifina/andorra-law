@@ -1,0 +1,3 @@
+# Article Novè. Contractes menors
+S’entén per contractes menors els que tenen un import igual o inferior a 7.500,00 €. En els contractes menors, la tramitació de l’expedient solament exigeix la incorporació de la factura a la liquidació.
+En aquests contractes la factura corresponent ha de substituir el document contractual i l’acta de conformitat del subministrament, recepció dels treballs tècnics i serveis i altres segons correspongui.
