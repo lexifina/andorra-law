@@ -1,0 +1,17 @@
+## Capítol vuitè. Normes per a les provisions de l’assegurança de malaltia
+# Article 21. Provisió de l’assegurança de malaltia
+Quan en l’assegurança de malaltia, incloses les cobertures d’assistència sanitària, s’utilitzin bases tècniques, aquesta provisió, que haurà de representar el valor de les obligacions de l’assegurador per raó de tals assegurances a la data de tancament de l’exercici net de les del prenedor, es calcularà utilitzant la tècnica anàloga a la de l’assegurança de vida.
+## Capítol novè. Normes per a les provisions de primes pendents de cobrament
+Article 22. Provisió per a primes pendents de cobrament
+La provisió per a primes pendents de cobrament és una provisió no tècnica a constituir per a insolvències per primes pendents de cobrament.
+Es calcularà separadament per a cada ram o risc en què l’eventual pèrdua derivada de l’impagament de la prima no sigui recuperable en funció d’altres drets econòmics reconeguts a favor del prenedor i estarà constituïda per la part de les primes de tarifa meritades en l’exercici que, previsiblement i d’acord amb l’experiència d’anys anteriors de la mateixa entitat, no seran cobrades.
+La quantia de la provisió es determinarà minorant les primes que hagin de ser considerades en l’import de les comissions imputades a resultats i de la provisió per a primes no consumides constituïda sobre aquestes, tenint en compte, si escau, la incidència de la reassegurança.
+El càlcul de la provisió per a primes pendents de cobrament es realitzarà al tancament de l’exercici a partir de la informació disponible sobre la situació dels rebuts de primes pendents de cobrament al tancament de l’exercici, d’acord amb els següents criteris:
+a) Primes amb antiguitat igual o superior a sis mesos no reclamades judicialment: hauran de ser objecte de provisió pel seu import íntegre.
+b) Primes amb antiguitat igual o superior a tres mesos i inferior a sis mesos, no reclamades judicialment: es proveiran aplicant un coeficient del 50 per 100.
+c) Primes amb antiguitat inferior a tres mesos, no reclamades judicialment: es proveiran en funció del coeficient mitjà d’anul·lacions registrat en les primes que es trobaven en aquesta situació en els tres últims exercicis, conferint a la sèrie històrica la major homogeneïtat possible.
+En el cas que l’entitat no disposi de suficient informació per al càlcul del coeficient mitjà d’anul·lacions per tractar-se de noves modalitats, s’ha d’estimar aquest en el 25 per 100 de les primes de tarifa pendents de cobrament.
+No obstant això, es pot calcular individualment la provisió en aquells rebuts que, per les seves especials característiques, mereixin ser objecte d’un tractament diferenciat.
+d) Primes reclamades judicialment: es proveiran individualment en funció de les circumstàncies de cada cas.
+En cas de fraccionament de primes, es considera que la situació a aquests efectes de totes les fraccions de primes, emeses o no, és la de la fracció impagada més antiga. En els casos de primes procedents de coassegurança i reassegurança acceptada, les entitats podran ampliar en tres mesos els terminis ressenyats en les lletres anteriors.
+En cas de fraccions de primes el rebut de les quals està pendent d’emetre, corresponents a contractes en els quals s’ha pactat amb el prenedor el pagament fraccionat i en què a la data de càlcul de la provisió no s’hagi produït l’impagament de cap de les fraccions anteriors, s’utilitzarà com a coeficient d’anul·lació a efectes de càlcul de la provisió per a primes pendents, el coeficient mitjà de l’exercici de l’entitat.

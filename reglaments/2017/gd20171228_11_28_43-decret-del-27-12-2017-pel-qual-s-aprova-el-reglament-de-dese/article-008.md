@@ -1,0 +1,6 @@
+# Article 8. Taules de mortalitat, de supervivència, d’invalidesa i de morbiditat
+Les taules de mortalitat, de supervivència, d’invalidesa i de morbiditat han de complir els requisits següents:
+a) Estar basades en experiència nacional o estrangera, ajustada a tractaments estadisticoactuarials generalment acceptats.
+b) La mortalitat, supervivència, invalidesa i morbiditat reflectides a les taules hauran de trobar-se dins dels intervals de confiança generalment admesos per l’experiència andorrana. En cas que continguin probabilitats diferents per a cada sexe, s’hauran de justificar estadísticament, sense que en cap cas puguin incorporar l’efecte del risc per embaràs i part.
+c) Quan s’utilitzin taules basades en l’experiència pròpia del col·lectiu assegurat, la informació estadística en la qual es basin ha de complir els requisits d’homogeneïtat i representativitat del risc, incloent-hi informació suficient que permeti una inferència estadística i indicant la mida de la mostra, el seu mètode d’obtenció i el període a què es refereix.
+No obstant l’anterior, en el càlcul de la provisió es podran utilitzar taules més prudents que, sense complir algun dels requisits anteriors, tinguin un marge de seguretat superior al que resulta d’aquests.
