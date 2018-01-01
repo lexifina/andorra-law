@@ -1,0 +1,11 @@
+# Article 21. Accés a la jurisdicció
+Disposició addicional primera. Revisió normativa (Llei 22/2018)
+Disposició addicional segona. Informació que han de lliurar els comuns (Llei 22/2018)
+Disposició addicional tercera. Habilitacions al Govern (Llei 22/2017)
+Disposició addicional quarta. Aplicació de les Normes internacionals de comptabilitat del sector públic per part dels comuns (Llei 18/2017)
+Disposició transitòria primera. Paràmetres de repartiment dels exercicis 2018 i 2019 (Llei 20/2018)
+Disposició transitòria segona. Normativa aplicable (Llei 18/2017)
+Disposició derogatòria (Llei 18/2017)
+Disposició derogatòria (Llei 22/2018)Disposició final (Llei 18/2017)
+Disposició final primera. Text consolidat de la Llei qualificada de transferències als comuns (Llei 22/2018)
+Disposició final segona. Entrada en vigor (Llei 22/2018)
