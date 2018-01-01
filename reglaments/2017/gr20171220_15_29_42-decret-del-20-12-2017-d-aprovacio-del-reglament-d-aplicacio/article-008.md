@@ -1,0 +1,5 @@
+## Capítol tercer. Declaració d’equivalència de règims de supervisió estrangers
+# Article 8. Sol·licitud de la declaració d’equivalència
+1. El procediment de declaració d’equivalència d’un règim de supervisió estranger en matèria d’assegurances i reassegurances s’incoa a petició d’una entitat asseguradora o reasseguradora domiciliada fora del Principat d’Andorra.
+2. La sol·licitud pot presentar-se de manera conjunta amb la sol·licitud d’autorització d’una delegació regulada en aquest capítol o en un moment posterior mitjançant un expedient independent.
+3. Mitjançant la sol·licitud s’ha de demanar a l’Autoritat Supervisora d’Assegurances i Reassegurances que dicti una resolució en què declari que en l’estat d’origen de l’entitat sol·licitant, o de la societat matriu del seu grup, hi ha en vigor un règim prudencial de supervisió en matèria de solvència, la qualitat i l’eficiència del qual resulta almenys equivalent al que hi ha establert al Principat d’Andorra, amb la qual cosa s’accepta com a suficient i satisfactori el règim prudencial de supervisió aplicat a l’estat d’origen respectiu.

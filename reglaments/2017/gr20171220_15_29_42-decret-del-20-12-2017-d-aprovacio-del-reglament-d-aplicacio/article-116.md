@@ -1,0 +1,2 @@
+# Article 116. Càlcul del capital de solvència del grup
+Per a tot el que no estigui previst en aquest Reglament, són d’aplicació a aquest capítol les normes contingudes en els capítols I, II i III del títol II del Reglament delegat (UE) 2015/35 de la Comissió de 10 d’octubre de 2014, pel qual es completa la Directiva 2009/138/CE del Parlament Europeu i del Consell, sobre l’accés a l’activitat d’assegurança i de reassegurança i el seu exercici, al càlcul i règim de solvència del grup.

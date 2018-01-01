@@ -1,0 +1,5 @@
+# Article 86. Normes sobre documentació. Disposicions generals
+1. Les entitats asseguradores i reasseguradores han de justificar documentalment l’estructura i els detalls de funcionament del seu model intern.
+2. La documentació de l’estructura i els detalls de funcionament del model intern ha de ser suficient per garantir que un tercer independent degudament informat pugui comprendre l’estructura i els detalls de funcionament del model intern.
+3. En el cas d’un model intern parcial, la documentació a la qual es refereixen els apartats anteriors d’aquest article, ha d’incloure, a més, la documentació que demostra l’adequació de la tècnica d’integració utilitzada per integrar el model intern parcial en la fórmula estàndard.
+4. La documentació a la qual es refereixen els apartats anteriors ha d’estar adequadament estructurada i completa, ha de ser detallada i s’ha de mantenir actualitzada. Així mateix, ha de ser possible reproduir els resultats del model intern utilitzant la documentació del model esmentat i totes les dades que s’hi introdueixin.

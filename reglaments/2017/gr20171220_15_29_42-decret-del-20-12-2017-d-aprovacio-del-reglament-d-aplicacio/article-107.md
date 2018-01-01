@@ -1,0 +1,3 @@
+## Capítol onzè. Supervisió de grups d’entitats asseguradores i reasseguradores inclosos dins l’àmbit subjectiu d’aplicació de la Llei d’ordenació i supervisió d’assegurances i reassegurances
+# Article 107. Estructura del grup
+Les entitats asseguradores i reasseguradores integrants dels grups inclosos dins de l’àmbit subjectiu d’aplicació de la Llei d’ordenació i supervisió d’assegurances i reassegurances, han de publicar a les seves pàgines web amb una periodicitat anual, l’estructura jurídica i l’estructura de governança i organitzativa, inclosa una descripció de totes les filials, les societats vinculades materials i les sucursals significatives que pertanyin al grup.

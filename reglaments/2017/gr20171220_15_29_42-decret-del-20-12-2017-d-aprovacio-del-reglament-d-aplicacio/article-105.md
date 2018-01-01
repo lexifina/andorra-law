@@ -1,0 +1,8 @@
+## Secció tercera. Cessions de cartera i modificacions estructurals
+# Article 105. Cessions de cartera
+1. A la sol·licitud d’autorització prèvia de cessió de cartera, s’ha d’adjuntar la documentació següent:
+a) El certificat dels acords adoptats pels òrgans socials competents de les entitats participants en què s’aprovi el conveni de cessió i, si s’escau, la dissolució de la cedent o cedents, o la modificació de l’objecte social.
+b) El conveni de cessió de cartera subscrit pels representants de les entitats participants, en el qual s’ha d’especificar: 1) l’inventari detallat d’elements patrimonials d’actiu i passiu que se cedeixen; 2) la data de presa d’efecte de la cessió; 3) el preu de la cessió; i 4) la clàusula que condiciona l’efecte a l’autorització administrativa prèvia.
+c) Els balanços de situació i els comptes de pèrdues i guanys de les entitats participants, tancats dins dels sis mesos anteriors a la data d’adopció de l’acord de cessió de cartera pels òrgans socials competents, juntament amb un informe sobre les modificacions patrimonials significatives que hagin pogut tenir lloc amb posterioritat i amb l’adjunció, així mateix, dels informes emesos pels auditors de comptes de les entitats.
+d) L’estimació de l’estat de solvència que inclogui el capital de solvència obligatori i el capital mínim obligatori de l’entitat cessionària per al cas que es porti a efecte la cessió, així com de l’entitat cedent en el supòsit que continuï la seva activitat asseguradora.
+2. La cessió de cartera s’ha de formalitzar en escriptura pública, en la qual s’han d’incloure el conveni de cessió i els balanços de situació i comptes de pèrdues i guanys de les entitats participants.

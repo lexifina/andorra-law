@@ -1,0 +1,4 @@
+# Article 76. Mòdul de risc d’incompliment de la contrapart del capital obligatori bàsic
+1. El mòdul de risc d’incompliment de la contrapart ha d’incloure els contractes destinats a mitigar riscos, com ara els contractes de reassegurança, de titulització i de derivats, així com els crèdits sobre intermediaris i altres riscos de crèdit no inclosos en el submòdul de risc de diferencial.
+2. El mòdul ha de tenir degudament en compte les garanties o altres fiances que tingui l’entitat asseguradora o reasseguradora o pel seu compte i els riscos associats a aquestes garanties i fiances.
+3. El mòdul de risc d’incompliment de la contrapart ha de reflectir, per a cada contrapart, l’exposició global de l’entitat asseguradora o reasseguradora davant d’aquesta contrapart, sigui quina sigui la naturalesa jurídica de les seves obligacions contractuals respecte a aquesta entitat.

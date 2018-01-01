@@ -1,0 +1,4 @@
+## Capítol tercer. Normes sobre provisions tècniques
+# Article 22. Reconeixement i baixa en els comptes de les obligacions d’assegurança i reassegurança
+A l’efecte de calcular la millor estimació i el marge del risc de les provisions tècniques, les entitats asseguradores i reasseguradores han de reconèixer una obligació d’assegurança o reassegurança en la primera de les dates següents: la data en què l’entitat s’adhereixi al contracte que generi l’obligació o la data en què comenci la cobertura d’assegurança o reassegurança. Les entitats asseguradores i reasseguradores només reconeixen les obligacions compreses dins dels límits del contracte.
+Les entitats asseguradores i reasseguradores només poden donar de baixa en els comptes una obligació d’assegurança o reassegurança quan aquesta s’extingeixi, se satisfaci, es cancel·li o expiri.
