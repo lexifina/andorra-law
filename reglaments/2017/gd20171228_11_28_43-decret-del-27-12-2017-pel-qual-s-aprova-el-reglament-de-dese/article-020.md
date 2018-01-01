@@ -1,0 +1,3 @@
+## Capítol setè. Normes per a les provisions de l’assegurança de decessos
+# Article 20. Provisió de l’assegurança de decessos
+Les entitats que operin en el ram de decessos constituiran la provisió de l’assegurança de decessos tenint en compte el plantejament actuarial de l’operació, si bé el tipus d’interès tècnic a utilitzar serà l’establert en les bases tècniques, sempre que la rendibilitat real dels actius afectats, calculada segons l’apartat 4 de l’article 7, sigui major que el tipus d’interès indicat en les bases tècniques. En cas que sigui inferior, el tipus d’interès utilitzat per al càlcul de la provisió de decessos serà el tipus d’interès igual a la rendibilitat realment obtinguda.
