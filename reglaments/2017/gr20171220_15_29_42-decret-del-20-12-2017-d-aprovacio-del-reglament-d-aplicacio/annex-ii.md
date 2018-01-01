@@ -1,0 +1,9 @@
+# Annex II. del Reglament d’aplicació de la Llei 12/2017: normes tècniques d’execució (ITS, en les seves sigles en anglès), aprovades juntament i en la mateixa data d’aprovació del present Reglament
+Denominació completa | Data d’elaboració | Data d’entrada en vigor a la UE
+Reglament delegat (UE) 2016/467 de la Comissió, de 30 de setembre de 2015, pel qual es modifica el Reglament delegat (UE) 2015/35 en relació amb el càlcul del capital reglamentari obligatori per a diverses categories d’actius mantinguts per les empreses d’assegurances i reassegurances | 30 de setembre de 2015 | 2 d’abril de 2016
+Reglament d’execució (UE) 2016/1868 de la Comissió, de 20 d’octubre de 2016, pel qual es modifica i corregeix el Reglament d’execució (UE) 2015/450, pel qual s’estableixen normes tècniques d’execució en relació amb les plantilles per a la presentació d’informació a les autoritats de supervisió d’acord amb la Directiva 2009/138/CE del Parlament Europeu i del Consell | 20 d’octubre de 2016 | 10 de novembre de 2016
+Reglament d’execució (UE) 2016/1800 de la Comissió, d’11 d’octubre de 2016, pel qual s’estableixen normes tècniques d’execució en relació amb l’assignació de les avaluacions de crèdit de les agències de qualificació externes a una escala objectiva de graus de qualitat creditícia, de conformitat amb la Directiva 2009/138/CE del Parlament Europeu i del Consell | 11 d’octubre de 2016 | 1 de novembre de 2016
+Reglament d’execució (UE) 2015/2452 de la Comissió, de 2 de desembre de 2015, pel qual s’estableixen normes tècniques d’execució relatives als procediments, formats i plantilles de l’informe sobre la situació financera i de solvència, de conformitat amb la Directiva 2009/138/CE del Parlament Europeu i del Consell | 2 de desembre de 2015 | 20 de gener de 2016
+Formula article 38.pdf
+Formula article 42.pdf
+Formula article 47.pdf

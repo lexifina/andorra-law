@@ -1,0 +1,2 @@
+# Article 119. Supervisió del sistema de govern del grup
+Amb relació a la supervisió del sistema de govern del grup, són aplicables el capítol VI del títol II del Reglament delegat (UE) 2015/35 de la Comissió, de 10 d’octubre de 2014, pel qual es completa la Directiva 2009/138/CE del Parlament Europeu i del Consell, sobre l’accés a l’activitat d’assegurança i de reassegurança i el seu exercici al càlcul i règim de solvència de grup, a excepció de l’article 374 del Reglament esmentat.

@@ -1,0 +1,2 @@
+# Disposició transitòria primera. Informació pública sobre la situació financera i de solvència
+En els tres primers exercicis en què les entitats hagin de fer públic l’informe anual sobre la situació financera i de solvència que regula l’article 33.2.a) de la Llei d’ordenació i supervisió d’assegurances i reassegurances, les entitats disposen d’un termini de nou mesos a comptar des del final de l’exercici al qual es refereixin.

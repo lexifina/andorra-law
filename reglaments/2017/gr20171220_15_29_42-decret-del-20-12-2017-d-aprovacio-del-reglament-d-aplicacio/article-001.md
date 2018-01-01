@@ -1,0 +1,6 @@
+## Títol I. Accés a l’activitat asseguradora i reasseguradora
+## Capítol primer. Autorització d’entitats asseguradores i reasseguradores
+# Article 1. Sol·licitud d’autorització
+1. La sol·licitud d’autorització d’accés a l’activitat asseguradora i reasseguradora s’ha de presentar a l’Autoritat Supervisora d’Assegurances i Reassegurances i ha de tenir el contingut i ha d’anar acompanyada de la documentació que estableixen els articles següents.
+2. En tot el que no disposa la Llei d’ordenació i supervisió d’assegurances i reassegurances o aquest Reglament, és d’aplicació el que disposa en matèria de procediment administratiu el text refós del Codi de l’Administració aprovat pel Decret de 15 de juliol de 2015.
+3. En cas de sol·licitar-se la modificació dels termes de l’autorització atorgada, són d’aplicació les regles d’aquest capítol amb les adaptacions que pertoquin en funció del contingut de la modificació sol·licitada. En particular, en cas de sol·licitar-se l’ampliació de l’autorització, cal complir els requisits en matèria de fons propis bàsics admissibles per a cobrir el capital mínim obligatori i el capital de solvència obligatori exigibles en relació amb els rams per als quals se sol·liciti l’ampliació.

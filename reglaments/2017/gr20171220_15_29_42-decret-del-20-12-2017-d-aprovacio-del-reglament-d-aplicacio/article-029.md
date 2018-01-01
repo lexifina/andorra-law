@@ -1,0 +1,2 @@
+# Article 29. Fiabilitat de la informació
+La informació només es considera fiable als efectes de l’article 40 de la Llei 12/2017 quan les entitats asseguradores i reasseguradores disposin de proves que acreditin la fiabilitat de la informació, tenint en compte la coherència i l’objectivitat d’aquesta informació, la fiabilitat de la font d’informació i la transparència de com s’ha generat i tractat.

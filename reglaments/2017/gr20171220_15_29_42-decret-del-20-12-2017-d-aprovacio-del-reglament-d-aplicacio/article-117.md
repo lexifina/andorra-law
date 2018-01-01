@@ -1,0 +1,20 @@
+# Article 117. Informació sobre la situació financera i de solvència a nivell de grup
+1. Sense perjudici de l’elaboració dels informes sobre la situació financera i de solvència per part de les diferents entitats que conformen els diferents grups subjectes al control de l’Autoritat Supervisora d’Assegurances i Reassegurances, d’acord amb el que disposa la Llei 12/2017 i aquest Reglament, la matriu de cada un d’aquests grups, ha de presentar un informe sobre la situació financera i de solvència de tot el grup, el qual ha d’incloure els elements següents:
+a) Pel que fa a l’activitat i els resultats del grup:
+1r. Una descripció de l’estructura jurídica i de l’estructura de governança i organitzativa del grup, amb descripció de totes les filials i entitats vinculades.
+2n. Informació qualitativa i quantitativa sobre les operacions rellevants en el si del grup.
+b) Pel que fa al sistema de governança del grup:
+1r. Una descripció de com s’implementen coherentment els sistemes de control intern i de gestió de riscos, així com els procediments d’informació a totes les entitats incloses en l’àmbit de la supervisió de grup.
+2n. Informació sobre qualsevol acord d’externalització intragrup.
+c) Pel que fa al perfil de risc, ha d’incloure informació qualitativa i quantitativa sobre qualsevol concentració de risc significativa del grup d’acord amb els criteris que fixa l’article 376 del Reglament delegat (UE) 2015/35 de la Comissió, de 10 d’octubre de 2014, pel qual es completa la Directiva 2009/138/CE del Parlament Europeu i del Consell, sobre l’accés a l’activitat d’assegurança i de reassegurança i el seu exercici (Solvència II).
+d) Pel que fa a la valoració del grup als efectes de solvència, quan les bases, els mètodes i les principals hipòtesis utilitzades en el grup per a la valoració als efectes de solvència dels actius, provisions tècniques i altres passius del grup difereixin significativament dels que utilitzi qualsevol de les seves filials per a la valoració dels seus actius, provisions tècniques i altres passius als efectes de solvència, una explicació quantitativa i qualitativa de qualsevol diferència significativa.
+e) Pel que fa a la gestió del capital del grup:
+1r. S’ha d’especificar si s’utilitza el mètode 1 o el mètode 2 per calcular la solvència de grup.
+2n. Informació qualitativa i quantitativa sobre qualsevol restricció significativa pel que fa a la fungibilitat i transferibilitat dels fons propis admissibles per cobrir el capital de solvència obligatori de grup.
+f) Quan s’utilitzi el mètode 1 per calcular la solvència de grup, l’import del capital de solvència obligatori del grup consolidat indicant per separat els elements de l’article 336 del Reglament delegat (UE) 2015/35 de la Comissió, de 10 d’octubre de 2014, pel qual es completa la Directiva 2009/138/CE del Parlament Europeu i del Consell sobre l’accés a l’activitat d’assegurança i de reassegurança i el seu exercici (Solvència II).
+g) Informació qualitativa i quantitativa sobre els efectes de diversificació del grup.
+h) Quan sigui procedent, una descripció de les entitats incloses en l’àmbit d’aplicació de qualsevol model intern utilitzat per calcular el capital de solvència obligatori del grup.
+i) Descripció de les principals diferències, si n’hi ha, entre qualsevol model intern utilitzat per a una entitat individual i qualsevol model intern utilitzat per calcular el capital de solvència obligatori de grup.
+2. L’informe anual a què fa referència aquest article s’ha d’elaborar en català, i també en les diferents llengües oficials dels estats en què es trobin domiciliades les entitats del grup.
+3. L’entitat matriu del grup ha de presentar l’informe sobre la situació financera i de solvència de grup en un termini màxim de vint setmanes a comptar des del tancament de l’exercici.
+4. L’entitat matriu del grup pot sol·licitar a l’Autoritat Supervisora d’Assegurances i Reassegurances la dispensa de la publicació de l’informe sobre la situació financera i de solvència de tot el grup quan s’escaiguin les circumstàncies recollides en l’article 33.3 de la Llei 12/2017.

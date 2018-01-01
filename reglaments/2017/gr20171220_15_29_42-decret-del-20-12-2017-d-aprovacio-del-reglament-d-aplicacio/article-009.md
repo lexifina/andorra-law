@@ -1,0 +1,4 @@
+# Article 9. Instrucció i resolució de l’expedient de declaració d’equivalència
+1. L’entitat sol·licitant ha d’acompanyar la sol·licitud amb tots els mitjans de prova que consideri convenients per a la resolució de l’expedient.
+2. L’Autoritat Supervisora d’Assegurances i Reassegurances pot requerir d’ofici a l’entitat sol·licitant l’aportació de les proves addicionals que es considerin pertinents i adequades a les finalitats indicades.
+3. La resolució de declaració d’equivalència, en cas d’estimar-se la sol·licitud, ha de contenir la disposició expressa que els seus efectes beneficien la resta d’entitats asseguradores o reasseguradores l’estat d’origen de les quals sigui el mateix que el de l’entitat sol·licitant, i també totes les entitats asseguradores o reasseguradores integrades en un grup la societat matriu de les quals tingui aquest mateix estat d’origen.

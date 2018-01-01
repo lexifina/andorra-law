@@ -1,0 +1,2 @@
+# Article 96. Autorització de la concentració
+En el supòsit que una entitat asseguradora o reasseguradora sol·liciti la concentració de funcions d’acord amb el que disposa l’article 44.4 de la Llei 12/2017, l’Autoritat Supervisora d’Assegurances i Reassegurances ha de valorar el volum, l’escala i la complexitat de les activitats desenvolupades per l’entitat asseguradora o reasseguradora per decidir sobre l’autorització de la concentració esmentada i, en cap cas, no pot concedir l’autorització si no queda suficientment acreditada l’eficàcia de les funcions concentrades.

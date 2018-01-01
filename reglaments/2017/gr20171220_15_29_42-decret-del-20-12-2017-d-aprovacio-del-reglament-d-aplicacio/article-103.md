@@ -1,0 +1,2 @@
+# Article 103. Primes de tarifa
+La prima de tarifa està integrada per la prima pura o de risc, pel recàrrec de seguretat, si s’escau, i pels recàrrecs necessaris per compensar l’entitat de les despeses d’administració i d’adquisició, incloses entre aquestes últimes les de manteniment del negoci, així com pel possible marge o recàrrec de benefici o excedent. Les despeses de gestió dels sinistres s’han d’incloure en tot cas en la prima pura.
