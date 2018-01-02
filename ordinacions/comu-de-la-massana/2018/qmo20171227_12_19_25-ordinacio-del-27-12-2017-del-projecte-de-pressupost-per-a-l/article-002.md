@@ -1,0 +1,5 @@
+# Article 2. Estat d’ingressos i despeses
+1. En l’estat de despeses del Comú es concedeixen crèdits per fer front a les despeses corrents per un import total de 8.505.570,00 Euros, crèdits per fer front a les despeses de capital per un import d’2.503.511,00 Euros, i crèdit per fer front a les despeses d’operacions financeres per un import de 2.267.181,00 Euros.
+El pressupost de despeses del Comú es finança amb els drets econòmics que es preveuen liquidar durant l’exercici, especificats en l’estat d’ingressos, estimats en un total de 13.276.262,00 Euros.
+2. En el pressupost de societat E.M.A.P, S.A.U. es concedeixen crèdits per atendre la totalitat de les seves obligacions per un total de 21.251.506,00 Euros. Els recursos previstos durant l’exercici es xifren en 24.634.535,00 Euros.
+3. En el pressupost de societat Vallnord, S.A. es concedeixen crèdits per atendre la totalitat de les seves obligacions per un total de 1.564.495,00 Euros. Els recursos previstos durant l’exercici es xifren en 1.700.000,00 Euros.
