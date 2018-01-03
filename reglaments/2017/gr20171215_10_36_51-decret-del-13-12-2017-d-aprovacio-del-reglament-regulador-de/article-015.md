@@ -1,0 +1,2 @@
+# Article 15. Extinció de la llicència
+L’extinció de la llicència es produeix amb el cessament de l’activitat professional desenvolupada pel seu titular, que és preceptiu comunicar davant del CRAJ dins el termini de cinc dies, a comptar del darrer dia d’exercici de l’activitat. Aquesta comunicació implicarà la cancel·lació de la inscripció al Registre d’Empreses o Subministradors d’Equipaments de Jocs d’Atzar i al Registre de Persones Vinculades a Operadors de Jocs d’Atzar.
