@@ -1,0 +1,3 @@
+# Article 5
+Finalitat
+La finalitat de les àrees, les unitats, els grups, les seccions i els subgrups en què s’estructura orgànicament el Cos de Policia consisteix a garantir l’acompliment adequat i altament especialitzat de la missió i les funcions que tenen encomanades el Cos i els seus membres, i que estableixen els apartats 1 i 2 de l’article 3 i els articles 7, 8, 9 i 10 de la Llei 8/2004, del 27 de maig, qualificada del Cos de Policia, d’ara endavant “la Llei 8/2004”, tal com han estat modificats per la Llei 2/2017, del 9 de febrer, qualificada de modificació de la Llei 8/2004, del 27 de maig, qualificada del Cos de Policia, d’ara endavant “la Llei 2/2017”.
