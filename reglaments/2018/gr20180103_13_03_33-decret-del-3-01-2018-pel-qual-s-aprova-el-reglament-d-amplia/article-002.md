@@ -1,0 +1,6 @@
+# Article 2. Normativa aplicable
+L’ampliació de la quota especial que és objecte d’aquest Reglament i la concessió de les autoritzacions que es poden lliurar en el marc d’aquesta quota especial ampliada es regeixen per les disposicions del Decret del 18-10-2017 pel qual s’aprova el Reglament de quota especial de les autoritzacions d’immigració temporals i de treball temporal de fronterer per a les activitats de la temporada d’hivern 2017-2018 en el sector de les agències de viatges, en allò que els siguin aplicables.
+Article 3. Nombre d’autoritzacions
+1. El nombre total d’autoritzacions d’immigració temporals que es poden lliurar és de 25 i el nombre total d’autoritzacions de treball temporal de fronterer que es poden lliurar és de 5, la qual cosa representa el nombre global de 30 autoritzacions. Tanmateix, es pot concedir a l’empresa sol·licitant l’autorització d’immigració que demana, malgrat que el nombre total del tipus d’autorització de què es tracti s’hagi esgotat, si encara no s’ha esgotat el nombre global d’autoritzacions fixat en aquest apartat.
+2. Dins el nombre global d’autoritzacions fixat a l’apartat anterior, es pot concedir un nombre màxim de 15 autoritzacions a nacionals d’estats que no siguin membres de la Unió Europea o de l’Espai Econòmic Europeu.
+Cosa que es fa pública per a coneixement general.
