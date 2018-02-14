@@ -1,0 +1,2 @@
+# Article 14
+Aquest Conveni entrarà en vigor tres mesos després de la data de dipòsit del tercer instrument de ratificació, d’acceptació o d’adhesió, únicament per als estats que hagin dipositat els instruments de ratificació, d’acceptació o d’adhesió en aquesta data o anteriorment. El Conveni entrarà en vigor per als altres estats tres mesos després del dipòsit de l’instrument de ratificació, d’acceptació o d’adhesió.
