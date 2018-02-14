@@ -1,0 +1,2 @@
+# Article 7
+Els estats part d’aquest Conveni hauran d’indicar, en informes periòdics que hauran de presentar a la Conferència General de l’Organització de les Nacions Unides per a l’Educació, la Ciència i la Cultura, en les dates i en la forma com la Conferència determini, les disposicions legislatives i reglamentàries i les altres mesures que hagin adoptat per aplicar aquest Conveni, incloses les mesures adoptades per formular i desenvolupar la política nacional definida a l’article 4, així com els resultats obtinguts i els obstacles sorgits durant la seva aplicació.

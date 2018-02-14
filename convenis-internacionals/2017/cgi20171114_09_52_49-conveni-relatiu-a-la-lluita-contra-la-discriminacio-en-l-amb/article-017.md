@@ -1,0 +1,2 @@
+# Article 17
+El director general de l’Organització de les Nacions Unides per a l’Educació, la Ciència i la Cultura informarà els estats membres de l’Organització, els estats no membres esmentats a l’article 13, així com l’Organització de les Nacions Unides, del dipòsit de tots els instruments de ratificació, d’acceptació o d’adhesió mencionats als articles 12 i 13, i de les notificacions i les denúncies previstes als articles 15 i 16 respectivament.

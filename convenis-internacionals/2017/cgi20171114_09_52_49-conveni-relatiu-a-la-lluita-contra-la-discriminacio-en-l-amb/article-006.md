@@ -1,0 +1,2 @@
+# Article 6
+En aplicació d’aquest Conveni, els estats part es comprometen a prestar la màxima atenció a les recomanacions que la Conferència General de l’Organització de les Nacions Unides per a l’Educació, la Ciència i la Cultura adopti per definir les mesures a prendre per lluitar contra els diversos aspectes de la discriminació en l’àmbit de l’ensenyament i d’assegurar la igualtat d’oportunitats i de tracte.
