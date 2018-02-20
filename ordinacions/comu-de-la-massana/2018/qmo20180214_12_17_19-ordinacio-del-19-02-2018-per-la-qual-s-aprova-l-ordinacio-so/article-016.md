@@ -1,0 +1,4 @@
+# Art. 16. Pagament domiciliat
+a) Tots els abonats han de presentar al Comú una autorització establerta per l’entitat bancària escollida per ells, per permetre a aquesta entitat carregar al compte de l’abonat, i sense avís previ, les quantitats degudes i estipulades en els rebuts presentats pel Comú, d’acord amb la periodicitat prevista per Ordinació.
+Els rebuts han de ser pagats en presentar-se al domicili de l’entitat bancària, encara que sigui procedent formular-hi reclamació.
+b) Amb independència de l’aplicació de les mesures necessàries per al cobrament dels rebuts impagats, el retorn impagat de més d’un rebut, consecutiu o altern, en un termini de dotze (12) mesos, comporta la immediata reducció del servei d’aigua. En cas de reiteració es procedeix a la suspensió del servei després d’haver-ne informat l’interessat.
