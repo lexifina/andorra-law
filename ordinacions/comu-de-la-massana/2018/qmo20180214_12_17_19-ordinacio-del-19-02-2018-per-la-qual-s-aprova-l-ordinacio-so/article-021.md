@@ -1,0 +1,4 @@
+# Art. 21. Venda d’immobles
+En el cas de venda o cessió perpètua, per qualsevol títol, de l’immoble on s’efectua el subministrament, o de traspàs del seu fons del comerç, el titular de l’abonament n’ha d’informar immediatament el Comú, a través del Servei d’Aigües, als efectes que es procedeixi a donar de baixa l’abonament i a cessar el subministrament, o que es procedeixi al canvi de titular de l’abonament en el cas que la baixa i l’alta de l’abonament s’efectuïn de forma correlativa entre antic titular i nou titular de l’abonament.
+En tot cas, mentre no es doni de baixa el servei, el titular de l’abonament és el responsable de fer front a totes les obligacions i càrregues derivades del subministrament d’aigua, en particular, de pagar tots els subministraments que es vagin efectuant a l’immoble.
+Aquesta obligació s’entendrà que és solidària amb tot aquell que faci ús de l’embrancament sense haver subscrit cap abonament.

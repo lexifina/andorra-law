@@ -1,0 +1,3 @@
+# Art. 20. Abonaments permanents i abonaments temporals
+L’abonament permanent comença a partir del dia que es posa en servei l’embrancament i expira el 31 de desembre del mateix any. Queda automàticament renovat per terminis anyals successius, mentre l’abonat o els seus drethavents no el donin de baixa.
+L’abonament temporal es concedeix a títol de precari i és revocable de forma immediata. Aquest abonament té per finalitat atendre necessitats especials (treballs, fires, exposicions, etc.). El servei cessa per simple demanda escrita del seu titular adreçada al Servei d’Aigües del Comú, per transcurs del termini de concessió o per simple decisió del Comú.

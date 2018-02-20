@@ -1,0 +1,3 @@
+# Art. 51. Graduació de les sancions i reparació del perjudici.
+Per graduar les sancions es pren en consideració la gravetat dels fets, l’existència d’intencionalitat o de reiteració, la importància econòmica dels fets constitutius d’infracció, la quantia del benefici il·lícit, la naturalesa dels perjudicis causat, especialment si provoquen problemes sanitaris, les circumstàncies eventuals que poden agreujar o atenuar la responsabilitat i el grau de culpabilitat dels infractors.
+La imposició de la sanció és independent dels perjudicis de qualsevol naturalesa que s’hagin pogut provocar i que seran objecte de quantificació i d’indemnització separadament.

@@ -1,0 +1,5 @@
+# Art. 24. Expropiació de l’immoble subministrat
+En cas que l’immoble subministrat sigui objecte d’un expedient d’expropiació forçosa, el titular de l’abonament està obligat a fer front als càrrecs que derivin de l’abonament fins que el Jutge de l’Expropiació no faci remesa de la possessió de l’immoble a l’òrgan expropiant.
+Correspon al titular de l’abonament comunicar al Comú, i acreditar degudament, la data del traspàs de la possessió. Altrament, segueix essent responsable dels pagaments derivats de l’abonament fins que s’acrediti davant el Comú el lliurament de la possessió de l’immoble a l’expropiant.
+En assabentar-se de l’inici d’un procediment d’expropiació, el Comú pot requerir al titular de l’abonament de constituir una provisió o garantia suficient, per tot el termini que pugui durar el procediment d’expropiació fins a l’efectiu lliurament de la possessió de l’immoble a l’expropiant, als efectes que quedi garantit el pagament dels càrrecs derivats de l’abonament.
+L’incompliment d’aquestes formalitats justifica la rescissió de l’abonament i la supressió del servei.

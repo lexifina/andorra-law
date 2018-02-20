@@ -1,0 +1,4 @@
+# Art. 18. Domicili i representació
+Tot avís de pagament, comunicacions o avisos, són considerats com a tramesos a l’abonat sempre que hagin estat enviats a l’adreça que figura en l’imprès d’abonament, o aquella altra que hagi estat comunicada per escrit al Comú de La Massana.
+Quan l’abonat no tingui residència efectiva al Principat haurà de designar una persona, física o jurídica, amb residència a Andorra, perquè el representi davant el Comú en relació amb les obligacions derivades de l’abonament del servei d’aigua. Els empleats i representants del Comú en general, i del Servei d’Aigües en particular, s’hi poden adreçar tant per fer les verificacions, com per enviar-li les comunicacions corresponents, o per efectuar les reclamacions necessàries.
+El representant dels abonats no residents al Principat respon solidàriament amb aquest del pagament dels subministraments d’aigua i de les restants càrregues derivades de la prestació del servei.
