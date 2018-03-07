@@ -1,0 +1,8 @@
+# Article 2. Definicions
+A efecte d’aquest Reglament, es considera:
+1. Brot: l’aparició de dos o més casos de legionel·losi, en una àrea geogràfica determinada i en un període de temps determinat, que presenten sospites fonamentades de poder-se haver produït per la seva exposició a un focus o origen comú.
+2. Centre sensible: establiment en què es presten serveis assistencials i de suport a persones particularment vulnerables a contraure legionel·losi. Es consideren establiments sensibles, entre d’altres, els centres hospitalaris i altres centres on es duen a terme serveis assistencials sanitaris, els centres on es duen a terme serveis assistencials sociosanitaris i els centres que presten serveis residencials destinats a la gent gran o a altres persones que, per raons diverses, poden presentar una situació d’especial vulnerabilitat en trobar-se en un estat d’immunodepressió.
+3. Instal·lació de risc: equipament que utilitza aigua en el seu funcionament i produeix aerosols.
+4. Punt terminal: tot punt d’una xarxa d’aigua freda o aigua calenta sanitària, accessible al públic, que pugui produir aerosols d’aigua, principalment les dutxes i les banyeres d’hidromassatge amb aigua d’un sol ús.
+5. Centre de formació: associació, entitat o empresa dedicada a elaborar i impartir programes de formació del personal que ha de dur a terme determinades activitats en el marc del control i la prevenció de la legionel·losi, i que estan degudament autoritzats i registrats per exercir al territori nacional segons el que estableix aquest Reglament.
+6. Autoritat sanitària competent: el ministeri encarregat de la salut.

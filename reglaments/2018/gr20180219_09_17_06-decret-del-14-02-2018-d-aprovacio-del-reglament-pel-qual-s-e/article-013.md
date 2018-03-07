@@ -1,0 +1,10 @@
+# Article 13. Procediment d’autorització dels centres formadors
+1. Per obtenir l’autorització per exercir com a centre formador cal presentar una sol·licitud per mitjà del formulari respectiu del Servei de Tràmits, adjuntant-hi la documentació següent:
+a) Certificat de reconeixement del títol acadèmic oficial d’estudis d’ensenyament superior expedit per l’autoritat educativa competent en matèria de reconeixement de titulacions, de la persona que exerceix la direcció tècnica del centre i el seu currículum.
+b) Certificat de reconeixement del títol acadèmic oficial d’estudis d’ensenyament superior expedit per l’autoritat educativa competent en matèria de reconeixement de titulacions, del personal docent del centre i el seu currículum.
+c) Memòria descriptiva dels programes de formació que han d’incorporar els continguts generals i específics, teòrics i pràctics, amb indicació de les hores assignades a la durada de cada mòdul formatiu, la metodologia utilitzada per impartir-los i el sistema d’avaluació respectius.
+d) Model de certificació que el centre ha d’emetre a cada persona que s’hi inscrigui, per acreditar-ne la realització i el correcte nivell d’assoliment dels coneixement impartits
+2. La sol·licitud amb la documentació adjunta compon l’expedient.
+3. En cas que no s’hagi presentat la sol·licitud i/o la documentació necessària o que els òrgans competents considerin que la documentació aportada no és suficient o correcta, s’insta el sol·licitant perquè, en el termini d’un mes, aporti la documentació complementària que se li pugui requerir. Transcorregut aquest termini, si no es presenta aquest complement de documentació, s’arxiva l’expedient.
+4. Un cop valorada la documentació aportada, s’emet l’informe tècnic en sentit favorable o desfavorable respecte a la sol·licitud presentada i l’expedient es resol quan l’autoritat sanitària competent atorga o denega l’autorització corresponent.
+5. L’atorgament de l’autorització comporta la inscripció, d’ofici, en el registre de centres formadors.
