@@ -1,0 +1,2 @@
+# Article 17. Actualització del Registre
+Qualsevol modificació que afecti la titularitat administrativa del centre formador, la seva direcció tècnica i el personal docent s’ha de comunicar a l’autoritat sanitària competent perquè sigui autoritzada seguint el mateix procediment previst per a l’autorització inicial i es puguin dur a terme les anotacions d’actualització de les dades registrals corresponents.

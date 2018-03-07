@@ -1,0 +1,2 @@
+# Article 28. Deure de col·laboració
+Les persones físiques o jurídiques, públiques o privades, que siguin titulars de les instal·lacions que són objecte de les actuacions oficials de vigilància i control dels agents de l’autoritat sanitària competent segons el que s’estableix en aquest Reglament, estan obligades a col·laborar i a prestar tota classe de facilitats per al correcte desenvolupament de les seves funcions.

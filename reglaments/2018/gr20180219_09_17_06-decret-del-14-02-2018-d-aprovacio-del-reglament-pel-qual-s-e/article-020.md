@@ -1,0 +1,3 @@
+# Article 20. Control de la formació
+1. Els programes de formació impartits pels centres de formació poden ser objecte d’avaluació pels agents de l’autoritat sanitària competent a fi de comprovar que s’adeqüen a les persones a les quals van dirigits i, en general, que s’adapten als requisits establerts en aquest Reglament.
+2. A aquest efecte, els centres formadors han de tenir a disposició dels agents de l’autoritat sanitària competent tota la documentació referent als programes de formació que es puguin impartir, així com la que acrediti l’assistència i l’aprofitament dels cursos de les persones que s’hi hagin inscrit.
