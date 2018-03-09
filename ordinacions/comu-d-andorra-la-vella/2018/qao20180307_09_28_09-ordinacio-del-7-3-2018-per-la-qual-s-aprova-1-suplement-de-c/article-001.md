@@ -1,0 +1,2 @@
+# Article 1
+S’aprova un suplement de crèdit per un import de 3.386.800€ a la partida pressupostària 50101/607100 (Urbanisme/Vies públiques) per poder finançar les despeses derivades de la proposta d’adjudicació del contracte d’obra de la remodelació i embelliment de la primera fase de l’avinguda Meritxell dins del projecte “Remodelació i embelliment de les avingudes Meritxell i Carlemany”, i de la licitació del Tram IIb: carrer Bisbe Príncep Iglesias-carrer les Canals.
