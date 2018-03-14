@@ -1,0 +1,12 @@
+# Article 9. Requisits especials per als establiments de venda d’animals, residències, centres de cria d’animals i activitats d’ensinistrament o afins.
+1. Els establiments de venda d’animals i els centres de cria d’animals han de complir els requisits de funcionament següents:
+a) Vendre els animals desparasitats, sense símptomes aparents de patologies psíquiques o físiques i sense que pateixin, ni els animals que es venen ni els seus progenitors, malalties hereditàries diagnosticables. A més, els animals s’han de vendre identificats en les condicions establertes per la normativa vigent en matèria d’identificació.
+b) Disposar d’un servei veterinari propi o d’un assessorament veterinari exterior, que ha de constar en el llibre de registre.
+c) Mantenir els animals en un lloc adequat dins l’establiment i no exhibir-los als aparadors de les botigues. Aquests animals han de ser allotjats, abeurats i alimentats correctament.
+d) Formalitzar un document de compra i venda dels animals adquirits al centre de cria d’animals domèstics en el qual ha de constar el número del certificat de declaració de les cadellades al registre corresponent, segons estableix l’article 4.5 de la Llei 11/2016, del 28 de juny, de tinença i de protecció d’animals.
+2. D’altra banda, l’actuació d’aquests centres s’ha d’ajustar als requeriments següents:
+a) Per a qualsevol transacció d’animals per mitjà de revistes de reclam, publicacions assimilables i altres sistemes de difusió, s’ha d’incloure a l’anunci el número de registre del nucli zoològic del centre venedor o donant.
+b) Els cadells importats o criats per ser venuts com a animals de companyia no poden ser separats de la mare abans del moment de deslletament recomanat per a cada espècie.
+3. Per al conjunt dels establiments considerats en aquest article cal endemés:
+a) Justificar que els responsables de l’empresa i el personal que hi treballa i que es troba en contacte amb els animals disposa de formació suficient. A efectes d’aquest Reglament es considera formació suficient el títol de nivell post-obligatori o superior en disciplines vinculades amb la salut, la tinença o el comportament dels animals.
+b) També es considera formació suficient una formació continuada mínima de 100 hores en disciplines relacionades amb la tinença i el comportament dels animals sempre que a la data d’inici de l’activitat professional s’hagi finalitzat la formació.
