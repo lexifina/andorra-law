@@ -1,0 +1,5 @@
+# Article 57. Contracte de manteniment de les instal·lacions i dels aparells
+Els usuaris de les instal·lacions i els aparells, segons ho determinin les ITC que els siguin aplicables, han de disposar del contracte de manteniment, que ha de ser efectuat per les empreses instal·ladores.
+Cap empresa subministradora o distribuïdora no pot subscriure un contracte de subministrament sense disposar de la documentació que justifiqui que es disposa d’un contracte de manteniment i d’una assegurança per a tota la instal·lació quan l’ITC corresponent ho exigeixi.
+El contracte de manteniment en cap cas no pot preveure condicions especials que disminueixin els drets dels abonats i els usuaris.
+En cas que un instal·lador hagi de realitzar qualsevol tipus de reparació, manteniment o modificació en una instal·lació que presenti incompliments de la normativa, està obligat a fer una llista de totes les deficiències i l’ha de comunicar a l’usuari de la instal·lació, que ha de signar acusant recepció del document, o bé s’ha d’enviar per correu certificat amb avís de recepció en el cas que es negui a signar-ho.

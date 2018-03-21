@@ -1,0 +1,3 @@
+# Article 43. Contracte de subministrament de gas
+1. Tot subministrament de gas queda condicionat a la formalització d’un contracte de subministrament entre l’empresa subministradora o distribuïdora i l’usuari. En cas que un usuari vulgui rescindir el contracte, ho ha de notificar a l’empresa subministradora o distribuïdora amb un mes d’antelació mitjançant els formularis previstos per la mateixa empresa subministradora.
+2. No és obligatori en el cas del subministrament a instal·lacions compostes per un únic envàs de butà de contingut inferior a 15 kg connectat a un sol aparell de gas, que han de complir l’establert a l’article 6 de la Instrucció tècnica complementària 3 – Instal·lacions de centre d’emmagatzematge i distribució d’envasos de GLP adjuntada a l’annex 3.

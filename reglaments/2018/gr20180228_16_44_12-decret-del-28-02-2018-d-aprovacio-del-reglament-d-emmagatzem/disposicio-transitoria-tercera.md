@@ -1,0 +1,2 @@
+# Disposició transitòria tercera
+Els professionals que acreditin una experiència en el sector del gas de com a mínim cinc anys i que no disposin del carnet d’instal·lador de gas, tenen un període màxim de dotze mesos per obtenir el carnet professional superant l’examen específic però sense acreditar la formació mínima exigible. Tanmateix, quan el seu carnet caduqui, han de renovar-lo seguint les prescripcions legalment exigibles.

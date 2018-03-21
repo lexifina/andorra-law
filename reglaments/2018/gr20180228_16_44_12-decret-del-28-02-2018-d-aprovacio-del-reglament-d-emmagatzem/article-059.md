@@ -1,0 +1,2 @@
+# Article 59. Manteniment de les instal·lacions corresponents a les empreses subministradores
+La conservació i el manteniment de les instal·lacions que pertanyen a les empreses subministradores el poden fer el personal tècnic propi sota la seva responsabilitat, sempre que l’empresa subministradora compleixi els requisits fixats per les empreses instal·ladores a l’article 9, a excepció del tècnic amb carnet d’instal·lador de gas, que ha de reemplaçar-se per un tècnic que acrediti que disposa dels coneixements determinats en la ITC 9.

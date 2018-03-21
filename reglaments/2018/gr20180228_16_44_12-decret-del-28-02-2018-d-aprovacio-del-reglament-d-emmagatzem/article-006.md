@@ -1,0 +1,4 @@
+# Article 6. Instruccions tècniques complementàries
+Aquest Reglament prescriu el compliment de les instruccions tècniques complementàries (ITC) que es troben en els annexos d’aquest Reglament, amb la prelació prevista en la legislació vigent en matèria de seguretat industrial a fi de poder facilitar l’adaptació a l’estat de la tècnica en cada moment.
+S’entén que es compleixen les condicions reglamentàries quan la instal·lació, l’aparell, l’equip o el component, en el moment d’executar-lo o de posar-lo en funcionament, estigui en conformitat amb el que prescriu l’edició més recent de la directiva europea i de les normes tècniques d’obligat compliment.
+El departament competent ha d’actualitzar les normes tècniques a mesura que l’estat de l’art evolucioni i esdevingui norma internacional CEI i/o EN.
