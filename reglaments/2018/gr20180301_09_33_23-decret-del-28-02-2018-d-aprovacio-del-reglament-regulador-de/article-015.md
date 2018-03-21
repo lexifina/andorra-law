@@ -1,0 +1,5 @@
+# Article 15. Finalització del servei
+1. La finalització del servei de l’STF es produeix per resolució de l’autoritat judicial competent, d’ofici o a proposta de l’equip tècnic, per les causes següents:
+a) L’acabament del termini que estableix la resolució judicial per la qual s’acorda la mesura. En aquest supòsit, l’STF ha d’emetre un informe final del cas.
+b) Qualsevol de les causes de suspensió establertes a l’article 14, apartat 2, d’aquest Reglament, apreciades degudament per l’autoritat judicial competent.
+2. Informe final i pròrroga: una vegada ha transcorregut el període d’utilització del servei que estableix la resolució judicial, l’equip tècnic de l’STF ha d’elaborar un informe final perquè l’autoritat judicial competent decideixi la finalització del servei o, si ho considera oportú, estableixi una pròrroga. La resolució judicial que fixa la pròrroga de les visites ha d’establir un nou període d’utilització de l’STF i, així mateix, ha d’indicar la modalitat de les visites i les característiques amb què s’han de desenvolupar.
