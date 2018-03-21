@@ -1,0 +1,5 @@
+# Article 27. Posada en servei d’instal·lacions
+La posada en servei de les instal·lacions només es pot efectuar si es compleixen les condicions establertes en cada ITC, segons el tipus d’instal·lació. En el cas d’instal·lacions col·lectives, tot i que poden englobar-se en un únic projecte, s’ha de lliurar un joc de butlletins per a cada derivació individual.
+El registre de la documentació relativa a les instal·lacions de gas per part del departament competent no en suposa la conformitat tècnica per part del dit departament.
+Per poder ser servit en gas, l’usuari ha de lliurar el butlletí de la instal·lació de gas degudament registrat al departament competent a l’empresa distribuïdora o subministradora. En cap cas les empreses distribuïdores o subministradores no poden servir a les instal·lacions sense el butlletí corresponent i degudament registrat al departament competent.
+El departament competent pot utilitzar un sistema de gestió telemàtica dels butlletins de gas. El seu ús ha de ser obligatori per a tots els actors. En tot cas, les comunicacions, els registres o les declaracions s’han de fer mitjançant les eines facilitades pel departament competent.

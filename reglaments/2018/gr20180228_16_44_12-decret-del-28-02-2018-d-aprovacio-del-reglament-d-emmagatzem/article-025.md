@@ -1,0 +1,10 @@
+# Article 25. Projecte de les instal·lacions amb dipòsit
+Els projectes de les instal·lacions de gas amb dipòsit han de contenir, com a mínim, els apartats següents:
+- Memòria. Hi ha de constar l’objecte del projecte, la situació i l’emplaçament de la instal·lació, el titular, la justificació de les necessitats presents i futures, els coeficients de simultaneïtat a aplicar i la seva justificació, la pressió màxima de servei de la xarxa, i la protecció contra la corrosió.
+- Càlcul del dipòsit i justificació del tipus de dipòsit escollit, tenint en compte la seguretat, el consum a màxima demanda, i considerant les previsions raonables de creixement de la demanda. Cal tenir en compte la vaporització i l’autonomia mínima exigible d’acord amb la llei que reguli l’ordenació de gasos combustibles vigent.
+- Càlcul de la xarxa de distribució. S’ha de justificar la secció elegida i la pèrdua de càrrega per tram i acumulada, que ha de ser inferior a la màxima prevista en la memòria. Cal fer el càlcul de la secció de la paret del tubs en funció de la pressió màxima de servei prevista i del coeficient de seguretat aplicable, el càlcul de pèrdues de càrrega màximes admissibles, i el càlcul de la protecció contra la corrosió de la xarxa i dels seus accessoris.
+- Plànols. Han d’incloure la situació i l’emplaçament del dipòsit amb les distàncies respecte a altres instal·lacions, així com tots els aspectes de la memòria.
+- Explotació i funcionament de la instal·lació.
+- Pla de manteniment i revisió de la instal·lació.
+- Documentació relativa a la seguretat, plans d’emergència i plans d’evacuació, si escau.
+El compliment de les exigències reglamentàries en el projecte de les instal·lacions de gas, en la seva realització o en el seu manteniment, sens perjudici del control per part del Govern, queda provat amb la presentació de la documentació al departament competent que en cada cas es determina en les respectives ITC i que són d’obligat compliment segons les disposicions d’aquest Reglament.

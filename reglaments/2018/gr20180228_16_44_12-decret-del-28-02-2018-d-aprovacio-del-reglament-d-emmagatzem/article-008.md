@@ -1,0 +1,5 @@
+# Article 8. Carnet professional
+La persona que vol efectuar instal·lacions de gas, manteniment, modificacions o ampliacions de les mateixes instal·lacions; manteniment o reparació d’aparells que consumeixen gas ha de disposar del carnet d’instal·lador corresponent, segons les prescripcions i els requeriments teòrics i pràctics detallats en l’ITC 9 (annex 9) i d’acord amb les prescripcions determinades en la reglamentació que desenvolupi aquest tipus de carnets.
+El carnet d’instal·lador és personal i intransferible, vinculat sempre a una empresa instal·ladora autoritzada.
+El titular del carnet ha de notificar al departament competent el canvi d’empresa en un termini de quinze dies hàbils des de la data en què s’ha produït la baixa.
+En cas que es vulgui efectuar instal·lacions de GNL, fer-ne modificacions o ampliacions, o es vulgui efectuar l’activitat d’empresa subministradora de GNL, s’ha d’acreditar, a més de disposar del carnet d’instal·lador de gas, que es disposa dels coneixements suficients en criogènia per poder assumir aquestes activitats.

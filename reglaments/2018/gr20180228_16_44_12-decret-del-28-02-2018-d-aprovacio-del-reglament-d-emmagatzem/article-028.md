@@ -1,0 +1,5 @@
+# Article 28. Control de les instal·lacions
+El departament competent pot efectuar, directament o a través d’una empresa d’inspecció i control autoritzada, les inspeccions a les instal·lacions que estimi necessàries; les despeses corresponents són a càrrec de l’usuari.
+El resultat de les inspeccions s’ha de comunicar al departament competent en cas que siguin positives. En el cas que la inspecció sigui desfavorable l’empresa d’inspecció i control ho ha de comunicar a l’usuari de la instal·lació, esmentant els terminis de reparació per cada deficiència. Passat el termini, si les deficiències no han estat esmenades, l’empresa d’inspecció i control ha de lliurar a l’administració un certificat desfavorable on cal detallar les deficiències detectades, els terminis donats i els resultats finals passats els terminis.
+Aquestes inspeccions es poden efectuar durant els treballs d’instal·lació o una vegada finalitzats.
+Els certificats, informes, o qualsevol altre document emès per una empresa d’inspecció i control han d’anar signats pel tècnic que ha realitzat la inspecció i pel director tècnic que correspongui.

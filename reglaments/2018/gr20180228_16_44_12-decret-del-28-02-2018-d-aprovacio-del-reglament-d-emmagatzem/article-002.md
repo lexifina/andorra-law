@@ -1,0 +1,2 @@
+# Article 2. Àmbit d’aplicació
+Les prescripcions que emanen d’aquest Reglament s’apliquen amb caràcter general a totes les noves instal·lacions i en les existents en què s’efectuïn reformes, modificacions o ampliacions incloses en el seu camp general d’aplicació, i amb caràcter específic amb l’aplicació de les Instruccions Tècniques Complementàries (ITC) que es troben en els annexos d’aquest Reglament.

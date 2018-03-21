@@ -1,0 +1,3 @@
+# Article 14. Transport d’envasos mòbils en vehicles particulars
+Només les empreses subministradores i distribuïdores poden transportar i subministrar gas liquat, ja sigui a granel o en envasos mòbils, amb els vehicles que pertanyin a la mateixa empresa degudament autoritzats per al transport d’aquests productes.
+No obstant, en el cas d’un únic envàs de capacitat màxima de 15 kg de gas butà i destinat al consum domèstic propi, el transport d’aquest envàs es pot fer dins del territori nacional amb qualsevol tipus de vehicle sempre que el trajecte que s’efectuï sigui exclusiu i directe per portar un envàs buit des del punt de consum al punt de venda i l’envàs ple des del punt de venda fins al punt de consum.
