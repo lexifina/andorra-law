@@ -1,0 +1,3 @@
+# Article 6. Convocatòries i quòrum
+1. La convocatòria, amb expressió de l’ordre del dia, l’ha d’acordar el president del Consell Andorrà d’Estadística, i el secretari l’ha de notificar amb una antelació mínima de vuit dies naturals a la data de la celebració de la sessió ordinària i vint-i-quatre hores abans en el cas de la sessió extraordinària. La convocatòria ha d’incloure la previsió d’una segona convocatòria de la sessió.
+2. El quòrum per constituir de manera vàlida el Consell Andorrà d’Estadística és la majoria dels seus membres, sempre que entre ells hi figurin el president i el secretari. En segona convocatòria n’hi ha prou amb la presència de la tercera part dels seus membres, sempre que entre ells hi figurin el president i el secretari.
