@@ -1,0 +1,4 @@
+# Article 4. Organització interna
+1. El Consell Andorrà d’Estadística es reuneix en sessió ordinària almenys un cop l’any i en sessió extraordinària sempre que el convoqui el president, per iniciativa pròpia o a sol·licitud de les dos terceres parts dels seus membres.
+2. El Consell Andorrà d’Estadística, sempre que ho estimi necessari per dur a terme el seu objecte, pot constituir grups o comissions de treball, de caràcter temporal o permanent, per a l’estudi de matèries específiques i d’acord amb els termes que especifica l’article 10 d’aquest Reglament.
+3. D’acord amb el que estableix la disposició addicional segona, apartat sisè, de la Llei 28/2017, del 30 de novembre, del Pla d’estadística 2018-2021, els membres del Consell Andorrà d’Estadística han de guardar reserva sobre les informacions confidencials de les quals hagin tingut coneixement a través dels treballs del Consell.
