@@ -1,0 +1,3 @@
+## Capítol tercer. Tràmits, control, taxes i infraccions
+# Article 13. Tràmits
+Els tràmits es sol·liciten a Govern d’acord amb les modalitats previstes pel Servei de tràmits. Pel que fa a les sol·licituds amb finalitat primordialment comercial que compleixin els requisits establerts en els articles 7, 8, 10, 11 i 15, el Departament emet el certificat corresponent en el termini de 3 dies hàbils des de la data de recepció de la sol·licitud. En cas que els Servei de Tràmits ofereixi la possibilitat de realitzar els tràmits mitjançant un servei d’extranet, aquest s’adreçarà a empreses establertes legalment al Principat d’Andorra.
