@@ -1,0 +1,3 @@
+# Article 28. Requisits i acompanyament del tir nocturn
+1. L’operació del tir nocturn s’ha de fer mitjançant l’ús d’una arma llarga ratllada o d’una escopeta de caça menor. La munició autoritzada per efectuar el tir nocturn amb escopeta de caça menor és el cartutx bala (un únic projectil).
+2. En funció de cada cas, el Cos de Banders ha de determinar si és o no necessari l’acompanyament durant el tir nocturn. Aquest acompanyament té la missió de vetllar sobre el terreny pel compliment estricte del que s’hagi definit en l’autorització. En el transcurs del tir nocturn, el caçador ha de complir les indicacions que li faci el Cos de Banders.
