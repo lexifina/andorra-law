@@ -1,0 +1,4 @@
+# Article 6. Immunitat de jurisdicció penal
+En cas que un familiar dependent gaudeixi d’immunitat de jurisdicció penal a l’Estat receptor, de conformitat amb la Convenció de Viena sobre relacions diplomàtiques o qualsevol altre instrument internacional aplicable:
+a) L’Estat acreditant ha de renunciar a la immunitat del familiar dependent en qüestió davant la jurisdicció penal de l’Estat receptor respecte de qualsevol acte o omissió en relació amb la seva feina, excepte en casos extraordinaris en què l’Estat acreditant consideri que aquesta renúncia és contrària als seus interessos.
+b) La renúncia a la immunitat de jurisdicció penal no s’entén com a extensible a l’execució de la sentència, per a la qual cosa cal una renúncia específica. En aquests casos, l’Estat acreditant ha d’estudiar detingudament la renúncia a aquesta última immunitat.

@@ -1,0 +1,6 @@
+# Article 4. Sol·licitud d’autorització
+1. La sol·licitud d’autorització per a l’exercici d’una activitat professional remunerada l’ha de fer la missió diplomàtica respectiva mitjançant una nota verbal adreçada al Ministeri d’Afers Exteriors que escaigui.
+2. Aquesta sol·licitud ha d’acreditar la relació familiar de l’interessat amb l’agent diplomàtic o consular, l’empleat administratiu o el tècnic del qual és dependent, i ha de contenir la informació sobre l’activitat professional remunerada que desitja exercir.
+3. Una vegada que s’hagi comprovat que la persona per a la qual se sol·licita l’autorització es troba dins de les categories definides en aquest Acord, el Ministeri d’Afers Exteriors de l’Estat receptor ha d’informar promptament i oficialment l’Ambaixada de l’Estat acreditant que el familiar dependent ha estat autoritzat a treballar.
+4. L’autorització per exercir una activitat professional remunerada no eximeix el beneficiari de complir els requisits legals i d’un altre caràcter, relatius a les característiques personals, professionals, així com a altres qualificacions per exercir aquesta activitat professional remunerada.
+5. El beneficiari no pot exercir una activitat professional remunerada diferent de la que va ser autoritzada. Qualsevol canvi d’activitat professional remunerada requereix la presentació d’una nova sol·licitud d’autorització.
