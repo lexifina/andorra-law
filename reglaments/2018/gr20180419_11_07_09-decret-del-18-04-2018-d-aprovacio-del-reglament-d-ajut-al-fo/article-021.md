@@ -1,0 +1,7 @@
+# Article 21. Deures i obligacions dels beneficiaris de l’ajut
+Els beneficiaris d’un ajut en el marc d’aquest Reglament tenen les obligacions i deures següents:
+a. Respondre a les demandes d’informació del Departament d’Agricultura en el marc de les tasques de control i seguiment.
+b. Acreditar prèviament a la liquidació per part del Govern de l’import corresponent a l’ajut que no tenen cap deute amb l’Administració pública o que n’estan exonerats, mitjançant els documents pertinents.
+c. Autoritzar l’Administració a verificar les dades consignades en les sol·licituds presentades i en la documentació que s’hi incorpori, i a sol·licitar la informació rellevant tant dels registres de la mateixa Administració com dels de les administracions comunals i del notariat i les companyies d’assegurances per verificar qualsevol concepte que es prengui en consideració per adjudicar els ajuts, sense perjudici del que estableix la Llei 15/2003, del 18 de desembre, qualificada de protecció de dades personals.
+d. Comunicar al Departament d’Agricultura qualsevol modificació en els termes de l’ajut concedit. Les modificacions, degudament motivades, han de ser acceptades pel mateix Departament, i es poden tenir en consideració per a l’import dels ajuts atorgats.
+e. Comunicar al Departament d’Agricultura l’obtenció de qualsevol altre ajut atorgat per altres entitats públiques o privades i per a la mateixa finalitat.
