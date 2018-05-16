@@ -1,0 +1,3 @@
+# Article 8. Supòsit especial
+1. En el cas que un client major de 16 anys no disposi de document d’identitat o no el vulgui presentar, l’allotjament turístic, exceptuant els refugis de muntanya i les bordes de muntanya, ho ha de notificar, per escrit o verbalment, al Departament de Policia, en un termini màxim de 24 hores a comptar de l’arribada del client o, en tot cas, abans que aquest client abandoni l’allotjament.
+2. En tots els casos, la notificació s’ha d’enviar per correu electrònic a l’adreça policia@policia.ad, o bé s’ha de fer verbalment al telèfon 872 000 o per fax al número 872 001.
