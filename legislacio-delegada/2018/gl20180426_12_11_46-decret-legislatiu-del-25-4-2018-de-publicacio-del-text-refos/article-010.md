@@ -1,0 +1,3 @@
+# Article 10. Període de prova
+Una vegada contestada la demanda o la reconvenció en el seu cas, el batlle obrirà el judici a prova pel termini de vint-i-cinc dies, que es distribuiran com segueix els primers deu dies per proposar la prova i els quinze dies restants per a practicar-la.
+Si el batlle entengués que alguna de les proves proposades és impertinent, la refusarà. Contra aquest acord no hi cap recurs i només podrà formular-se la protesta de la part afectada a fi de que pugui ésser tinguda en compte, en cas d’apel·lació, pel tribunal corresponent. El batlle quan estimi insuficient la prova pericial proposada, podrà designar d’ofici un pèrit idoni sense possibilitat de recurs contra aquesta decisió.

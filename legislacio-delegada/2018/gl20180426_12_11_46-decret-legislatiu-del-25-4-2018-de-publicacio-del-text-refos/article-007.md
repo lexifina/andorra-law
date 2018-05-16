@@ -1,0 +1,2 @@
+# Article 7. Incompareixença del demandat
+Si una vegada fet l’emplaçament del demandat amb la corresponent citació, aquest no compareix dins el termini que se li fixà, podrà ésser declarat en rebel·lia a instància de l’agent i donant-se per contestada la demanda seguirà el judici el seu curs corresponent. Si durant el curs del judici compareix el demandat serà estimat com a part, sense retrotreure’s el procediment i continuarà el curs del procés en l’estat en què es trobi.
