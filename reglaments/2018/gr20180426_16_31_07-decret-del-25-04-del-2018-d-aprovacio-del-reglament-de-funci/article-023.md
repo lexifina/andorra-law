@@ -1,0 +1,3 @@
+# Article 23. Disposicions particulars referents als habitatges explotats en qualitat d’apartaments moblats per a vacances en el moment de l’entrada en vigor d’aquest Reglament
+D’acord amb la disposició transitòria tercera de la Llei 16/2017, tots els apartaments moblats per a vacances (AMV) registrats en el moment de l’entrada en vigor d’aquest Reglament disposen d’un termini d’un any a partir d’aquesta data per sol·licitar-ne la inscripció en el Registre d’HUT.
+Un cop vençut el termini esmentat, es donaran de baixa automàticament tots els apartaments moblats per a vacances (AMV) registrats, per la qual cosa tots els que no hagin obtingut el número de registre d’HUT dins del termini no podran desenvolupar l’activitat d’allotjament turístic.

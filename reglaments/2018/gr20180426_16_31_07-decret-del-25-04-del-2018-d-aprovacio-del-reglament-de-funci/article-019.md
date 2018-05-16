@@ -1,0 +1,7 @@
+# Article 19. Procediment d’inspecció d’un HUT relativa a l’obtenció del número de registre
+La Unitat d’Inspecció d’Allotjaments Turístics efectua una inspecció per verificar la veracitat de la declaració feta per la persona sol·licitant pel que fa al compliment dels requisits tècnics i d’equipaments mínims detallats en els annexos 1 i 2. Si aquesta inspecció és conforme s’inscriu l’HUT al Registre.
+En cas de detectar mancances que impedeixin l’alta de l’HUT al Registre, la Unitat d’Inspecció atorga un període de temps no superior a un mes a partir de la data de comunicació del resultat de la inspecció per esmenar aquestes mancances, i efectua una segona inspecció.
+Si en aquesta segona inspecció encara es detecten mancances que impedeixen l’alta de l’HUT al Registre, i conseqüentment el resultat de la inspecció és desfavorable, es resol desfavorablement la sol·licitud d’inscripció al Registre d’HUT.
+Si, per contra, es constata que s’han esmenat aquestes mancances i compleix tots els requisits necessaris per assolir la consideració d’HUT, es procedeix a la inscripció al Registre.
+A fi de verificar que es mantenen els requisits corresponents a l’assoliment de la consideració d’HUT, la Unitat d’Inspecció d’Allotjaments Turístics té potestat per efectuar les inspeccions i els controls que cregui necessaris, amb la periodicitat que estimi oportuna.
+Les inspeccions i els controls els pot fer la mateixa Unitat d’Inspecció d’Allotjaments Turístics o bé delegar-los a un organisme privat acreditat a aquest efecte.
