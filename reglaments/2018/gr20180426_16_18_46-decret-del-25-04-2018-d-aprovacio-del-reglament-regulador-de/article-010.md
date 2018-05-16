@@ -1,0 +1,13 @@
+## Capítol segon. Procediment per a la sol·licitud de categoria d’un HUT
+# Article 10. Procediment de classificació
+Per poder sol·licitar la categoria, un HUT ha d’haver obtingut prèviament el número de registre d’HUT corresponent.
+El propietari de l’HUT ha de presentar una sol·licitud al Servei de Tràmits del Comú de la parròquia on es troba l’HUT, indicant la categoria que sol·licita i declarant sota la seva entera i exclusiva responsabilitat que l’HUT per al qual demana la classificació compleix tots els requisits legals i reglamentaris necessaris per obtenir la classificació sol·licitada.
+La Unitat d’Inspecció d’Allotjaments Turístics fa una inspecció per verificar la veracitat del compliment dels punts necessaris per optar a la categoria sol·licitada i, si el resultat d’aquesta inspecció és conforme, el ministeri competent en matèria de turisme li atorga la categoria corresponent.
+En cas de detectar mancances que impedeixen assolir la categoria sol·licitada, la Unitat d’Inspecció d’Allotjaments Turístics atorga un període de temps no superior a un mes per esmenar aquestes mancances i efectua una segona inspecció.
+Si en aquesta segona inspecció encara es detecten mancances pel que fa al compliment dels punts necessaris per optar a la categoria sol·licitada, la Unitat d’Inspecció d’Allotjaments Turístics resol desfavorablement la sol·licitud.
+Si, per contra, a la finalització d’aquesta segona inspecció, la Unitat d’Inspecció d’Allotjaments Turístics detecta que s’han esmenat aquestes mancances i que compleix tots els requisits necessaris per assolir la categoria sol·licitada, el ministeri competent en matèria de turisme li atorga la categoria corresponent.
+A fi de verificar que es mantenen els requisits corresponents a l’assoliment de la categoria, la Unitat d’Inspecció d’Allotjaments Turístics té la potestat per efectuar les inspeccions i els controls que cregui necessaris, amb la periodicitat que estimi oportuna.
+Les inspeccions i els controls els pot fer la mateixa Unitat d’Inspecció d’Allotjaments Turístics o bé delegar-los a un organisme privat acreditat a aquest efecte.
+Article 11. Vies de recurs en cas de disconformitat amb el resultat d’una inspecció
+En cas de disconformitat amb el resultat d’una inspecció, el titular de l’HUT pot interposar recurs en el termini i en la forma que s’estableixen al Codi de l’Administració.
+Tot això sense perjudici de la possibilitat que el ministeri competent en matèria de turisme, en vista de la gravetat o la reiteració de les deficiències o l’incompliment del Reglament, incoï un procediment sancionador o fins i tot denunciï els fets prop de les autoritats judicials competents.
