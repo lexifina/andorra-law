@@ -1,0 +1,9 @@
+Decret d’aprovació del reglament de funcionament del registre d’habitatges d’ús turístic (HUT) i d’empreses de gestió d’habitatges d’ús turístic (EGHUT)
+Decret del 25-04-del 2018 d’aprovació del reglament de funcionament del registre d’habitatges d’ús turístic (HUT) i d’empreses de gestió d’habitatges d’ús turístic (EGHUT).
+Exposició de motius
+Vista la Llei 16/2017, del 13 de juliol, general de l’allotjament turístic;
+L’article 40 de la secció tercera, del capítol tercer de la Llei 16/2017, del 13 de juliol, general de l’allotjament turístic determina que el ministeri competent en matèria de turisme és el responsable de la creació i la gestió del Registre d’Habitatges d’Ús Turístic i d’Empreses de Gestió d’Habitatges d’Ús Turístic, i que els habitatges d’ús turístic (d’ara endavant, HUT) i les empreses de gestió d’habitatges d’ús turístic (d’ara endavant, EGHUT), han d’estar inscrits obligatòriament en el registre corresponent.
+El mateix article determina la definició, el marc legal i l’àmbit d’aplicació d’aquests registres. El Registre centralitza totes les sol·licituds, els expedients i les dades que es refereixen als HUT, a les EGHUT i al seu parc immobiliari. La finalitat d’aquest Registre és identificar els HUT autoritzats i les seves característiques, així com les EGHUT autoritzades, i determinar la composició del parc immobiliari.
+La Llei 16/2017, en la disposició final primera, faculta el Govern per desenvolupar, en el termini màxim d’un any a comptar que entri en vigor, el Reglament de funcionament del Registre d’HUT i d’EGHUT.
+Aquest reglament està estructurat en 2 capítols, una disposició addicional i una disposició derogatòria per tal d’ordenar millor els seus preceptes, i fer-lo, en general, més entenedor.
+A proposta del ministre de Turisme, el Govern, en la sessió del dia 25 d’abril del 2018, decreta:
