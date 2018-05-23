@@ -1,0 +1,2 @@
+# Article 10. Vigència
+Les persones destinatàries del programa es poden acollir als seus beneficis des del dia que entri en vigor aquest Reglament fins al 31 de desembre del 2018, sempre que les sol·licituds es presentin abans de l’1 de desembre del 2018, sense perjudici que els pagaments acordats fins al 31 de desembre del 2018 es puguin fer després d’aquesta data, tot plegat fins a exhaurir la partida pressupostària corresponent.
