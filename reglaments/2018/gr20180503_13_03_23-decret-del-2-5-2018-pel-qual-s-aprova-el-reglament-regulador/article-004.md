@@ -1,0 +1,6 @@
+# Article 4. Destinataris del programa
+Poden ser persones destinatàries de les accions previstes en el programa els joves treballadors que reuneixin els requisits següents:
+a) Ser de nacionalitat andorrana o titular d’una autorització de residència i treball o de residència per raó de reagrupament familiar.
+b) Constar inscrit al Servei d’Ocupació en situació de recerca de feina, i estar adherit a l’itinerari d’orientació per a joves actius de 16 a 21 anys.
+c) Acreditar, mitjançant el certificat corresponent, haver superat satisfactòriament l’itinerari formatiu previst per a l’edició en curs del Programa de foment de l’ocupabilitat destinat als joves de 16 a 21 anys, o d’algun altre programa públic que fomenti la millora de l’ocupabilitat dels joves de 16 a 21 anys, o disposar d’un informe favorable per part de l’àrea competent en matèria dels joves tutelats i extutelats del departament encarregat dels afers socials.
+d) Signar, conjuntament amb els pares o tutors legals en el supòsit de ser menors d’edat, el compromís d’inserció activa, mitjançant el qual el jove treballador es compromet a participar de forma efectiva en les accions d’informació, orientació, formació i capacitació pràctica adreçades a augmentar la seva ocupabilitat.
