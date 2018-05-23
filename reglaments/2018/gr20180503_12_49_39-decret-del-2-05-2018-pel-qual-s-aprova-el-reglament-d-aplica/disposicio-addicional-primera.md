@@ -1,0 +1,3 @@
+# Disposició addicional primera. Llicència per operar amb substàncies estupefaents i psicotròpiques, substàncies explosives i màquines d’atzar
+1. A l’efecte de l’aplicació d’aquesta normativa tenen la consideració de llicència per operar amb les mercaderies sensibles previstes a l’article 1, apartat 2, lletra d de la Llei 2/2018, del 22 de març, de control de les mercaderies sensibles, les autoritzacions lliurades per l’Administració d’acord amb la normativa específica aplicable en cada cas.
+2. Els llibres registre dels operadors en aquestes mercaderies sensibles corresponen als registres establerts per la normativa vigent en cada matèria.
