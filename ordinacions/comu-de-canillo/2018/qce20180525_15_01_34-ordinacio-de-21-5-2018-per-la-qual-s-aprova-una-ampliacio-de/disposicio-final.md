@@ -1,0 +1,8 @@
+# Disposició final
+Aquesta Ordinació entra en vigor el mateix dia de ser publicada al Butlletí Oficial de Principat d’Andorra.
+Canillo, 21 de maig de 2018
+P.O. del Comú
+La Secretària general
+Núria López i Sellés
+Cònsol major
+Josep Mandicó Calvó
