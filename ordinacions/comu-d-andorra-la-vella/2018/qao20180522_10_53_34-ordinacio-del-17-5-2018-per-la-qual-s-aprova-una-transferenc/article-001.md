@@ -1,0 +1,2 @@
+# Article 1
+S’aprova una transferència de crèdit de despesa de capital per un import de 40.000€ a la partida pressupostària 80301/603000 (Centre Esportiu dels Serradells/Instal·lacions tècniques), per poder adjudicar el concurs nacional relatiu al subministrament i la instal·lació d’una planta eficient, amb base filtrant de perlita, per al tractament de l’aigua de la piscina olímpica del Centre Esportiu dels Serradells.
