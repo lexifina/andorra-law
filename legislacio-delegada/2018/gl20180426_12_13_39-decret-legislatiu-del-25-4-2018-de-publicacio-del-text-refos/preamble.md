@@ -1,0 +1,8 @@
+Decret
+Decret legislatiu del 25-4-2018 de publicació del text refós de la Llei 43/2014, del 18 de desembre, del saig.
+Vist l’article 59 de la Constitució andorrana, segons el qual, mitjançant una llei, el Consell General pot delegar l’exercici de la funció legislativa en el Govern;
+Vista la delegació legislativa a favor del Govern establerta en la disposició final tercera de la Llei 8/2017, del 20 d’abril, de modificació de la Llei 43/2014, del 18 de desembre, del saig, i de la Llei 45/2014, del 18 de desembre, de modificació del Codi de l’Administració, del 29 de març de 1989, segons la qual s’encomana al Govern que publiqui al Butlletí Oficial del Principat d’Andorra el text consolidat de la Llei 43/2014, del 18 de desembre, del saig, que inclogui les modificacions introduïdes fins ara en aquesta norma legal;
+Vist que, en compliment del que preveu la disposició final tercera de la Llei 8/2017, es refon en aquest Decret legislatiu el contingut de la Llei 43/2014, on s’inclouen les modificacions que dimanen de la Llei 8/2017;
+Vist que, d’altra banda, es reprenen de forma ordenada les disposicions transitòries, derogatòria i finals de la Llei 43/2014, i les disposicions finals de la Llei 8/2017 i, al mateix temps, per tal de garantir la claredat en la consulta d’aquest Decret legislatiu i preservar la seguretat jurídica, es fa constar per a cadascuna d’aquestes disposicions de quina de les dos lleis esmentades porta causa;
+Ateses les consideracions esmentades, a proposta del ministre d’Afers Socials, Justícia i Interior, el Govern, en la sessió del 25 d’abril del 2018, aprova aquest Decret legislatiu amb el contingut següent:
+Decret
