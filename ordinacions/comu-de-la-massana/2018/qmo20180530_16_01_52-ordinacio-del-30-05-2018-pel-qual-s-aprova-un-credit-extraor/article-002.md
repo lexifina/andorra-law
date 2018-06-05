@@ -1,0 +1,1 @@
+# Article2n. Aquest crèdit extraordinari es finançarà mitjançant l’increment de recaptació d’ingressos respecte als previstos de l’impost sobre els rendiments arrendataris 200/9320000/11500 amb un import de 8.507,14 Euros
