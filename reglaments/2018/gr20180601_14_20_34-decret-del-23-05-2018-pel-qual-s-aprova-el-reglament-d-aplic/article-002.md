@@ -1,0 +1,3 @@
+# Article 2. Persones políticament exposades
+1. Als efectes del que disposa la lletra h de l’apartat 6 de l’article 3 de la Llei, tenen la consideració de membres dels òrgans administratius, de gestió o de supervisió d’entitats parapúbliques, organismes autònoms i d’empreses de propietat estatal, els membres de l’òrgan d’administració, els membres de la direcció general o altres càrrecs equivalents.
+2. Als efectes del que disposa l’apartat 8 de l’article 3 de la Llei, la notorietat requerida als efectes de la consideració de persones reconegudes com a afins s’entén existent quan la relació amb la persona afí sigui de coneixement públic o el subjecte obligat conegui o hagi de conèixer l’existència d’aquesta relació.
