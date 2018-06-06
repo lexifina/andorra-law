@@ -1,0 +1,6 @@
+# Disposició derogatòria única (Llei 6/2014, parcialment modificada per la Llei 1/2018)
+1. Queden derogades expressament les disposicions següents:
+a) L’article 20 de la Llei de garantia dels drets de les persones amb discapacitat, del 17 d’octubre del 2002, que regula la pensió de solidaritat i les disposicions d’aquesta Llei del capítol sisè, relatiu al règim d’infraccions i sancions pel que fa als serveis socials i sociosanitaris.
+b) L’article 29 de la Llei 31/2008, de 18 de desembre, de mesures de reactivació econòmica, que crea la pensió de solidaritat per a gent gran, així com l’article 22 de la Llei 93/2010, del 16 de desembre.
+c) Els articles 10 a 14 de la Llei de guarderies infantils, de l’11 de maig de 1995, referents a les infraccions i les sancions. Així mateix, els articles 5 a 8 de la Llei esmentada, relatius al procediment i als controls i la inspecció de les guarderies infantils, s’han d’adequar al que estableix aquesta Llei.
+2. Amb caràcter general, es deroguen totes les normes de rang igual o inferior en tot el que s’oposin a aquesta Llei. No obstant això, queden en vigor els reglaments anteriors sempre que no s’oposin a aquesta Llei i fins que el Govern els modifiqui o els substitueixi.
