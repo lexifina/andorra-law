@@ -1,0 +1,5 @@
+# Article 4. Àmbit d’aplicació
+1. Aquesta Llei és aplicable als andorrans residents efectivament a Andorra i als estrangers amb residència legal que compleixin els requisits que estableix aquesta Llei.
+2. Als efectes d’aquesta Llei tenen la consideració de persones amb discapacitat les persones que es defineixen a l’article 2, apartat 1, lletra b), i el grau de menyscabament de les quals sigui superior al 33% d’acord amb els criteris de valoració de les capacitats i els altres factors que configuren les situacions de discapacitat que es fixen per la via reglamentària.
+3. En la determinació dels titulars dels drets dels estrangers s’ha de tenir en compte el que disposin els tractats i acords internacionals vigents, així com el principi de reciprocitat.
+4. Els andorrans residents a l’estranger tindran dret a percebre les prestacions econòmiques previstes en aquesta Llei, sempre que no disposin de mesures de protecció equiparables en el país de residència, en la forma i d’acord amb els requisits establerts per via reglamentària.
