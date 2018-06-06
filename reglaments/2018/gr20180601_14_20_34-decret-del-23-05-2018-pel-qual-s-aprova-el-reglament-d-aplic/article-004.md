@@ -1,0 +1,5 @@
+# Article 4. Categoria del risc del client
+1. Els subjectes obligats categoritzen el risc del client adequadament, atenent la naturalesa i grandària del seu negoci i el tipus de riscs de blanqueig i finançament del terrorisme al qual està exposat. Els subjectes obligats categoritzen el risc en alt, mitjà o reduït o de qualsevol altra manera que identifiqui adequadament les diferents categories de risc.
+2. Atenent la informació obtinguda en l’aplicació de les mesures de diligència deguda, els subjectes obligats elaboren un perfil de risc del client. Aquest perfil determina el nivell i el tipus de mesures de seguiment continu i dona suport a les decisions relatives a les relacions de negoci.
+3. La presència de factors de risc aïllats no determina que la relació de negocis sigui de risc superior al mitjà. El subjecte obligat ha de justificar-ho degudament.
+4. En el cas dels subjectes obligats financers, els perfils de risc de clients es poden elaborar de manera individual o de forma conjunta quan els clients presentin característiques homogènies, com, per exemple, clients amb ingressos similars o que efectuïn el mateix tipus d’operacions financeres.
