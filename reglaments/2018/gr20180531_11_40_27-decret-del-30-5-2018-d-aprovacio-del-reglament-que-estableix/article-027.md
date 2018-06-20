@@ -1,0 +1,4 @@
+# Article 27. Emissió dels duplicats dels documents d’identificació permanents únics per a èquids importats al Principat d’Andorra
+No obstant les disposicions de l’apartat 2 de l’article 26, si el document d’identificació permanent únic original perdut va ser emès per un organisme emissor segons la lletra a de l’article 13, d’un altre país, el dit organisme pot emetre un nou document d’identificació, sempre que aquest document:
+a) Sigui enviat per l’organisme emissor segons la lletra a de l’article 13 a l’organisme emissor segons l’apartat 2 de l’article 26 que el marca com a duplicat del document d’identificació permanent únic, classifica l’animal de conformitat amb la lletra c de l’apartat 2 de l’article 26, i introdueix la informació a la base de dades de conformitat amb l’apartat 3 de l’article 26;
+b) Sigui enviat al posseïdor o al propietari per l’organisme emissor o l’autoritat competent del país d’origen.

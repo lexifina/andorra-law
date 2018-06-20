@@ -1,0 +1,8 @@
+# Article 18. Registre del codi del transponedor en el document d’identificació permanent únic
+1. Quan el transponedor sigui implantat de conformitat amb l’article 17, l’organisme emissor introdueix la informació següent al document d’identificació permanent únic:
+a) En el punt 5 de la part A de la secció I, almenys els quinze últims dígits del codi transmès pel transponedor i mostrat pel lector posteriorment a la implantació i, quan escaigui:
+i) Una etiqueta autoadhesiva amb un codi de barres, sempre que a continuació se segelli la pàgina, o
+ii) Una còpia fotogràfica del codi de barres mencionat en la qual figurin, com a mínim, els quinze últims dígits del codi transmès pel transponedor;
+b) En els punts 12 o 13 de la ressenya gràfica de la part B de la secció I, depenent del costat en el qual s’hagi implantat el transponedor, el lloc d’implantació del transponedor en l’animal equí i de la seva posterior lectura;
+c) En el punt 11 de la part A de la secció I, la firma del veterinari oficial que hagi dut a terme la identificació emplenant el punt 3 de la part A i la ressenya gràfica de la part B de la secció I i que hagi llegit el codi mostrat pel transponedor posteriorment a la seva implantació, o de la persona que reprodueixi aquesta informació per expedir el document d’identificació de conformitat amb les normes de l’organisme emissor.
+2. No obstant les disposicions de l’apartat 1, lletra a, d’aquest article, quan un animal equí estigui marcat amb un transponedor prèviament implantat que no compleixi les normes ISO mencionades a l’incís i de la lletra c de l’apartat 3 de l’article 2, s’ha d’indicar el nom del fabricant o el sistema de lectura al punt 5 de la part A de la secció I del document d’identificació.
