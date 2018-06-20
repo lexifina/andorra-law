@@ -1,0 +1,13 @@
+# Article 26. Emissió dels duplicats dels documents d’identificació permanents únics
+1. L’organisme emissor segons l’apartat 1 de l’article 5 emet un duplicat del document d’identificació permanent únic quan:
+a) El document d’identificació permanent únic original s’hagi perdut i pugui determinar-se la identitat de l’animal, en particular el codi transmès pel transponedor o pel mètode alternatiu de verificació de la identitat de conformitat amb l’article 19, o
+b) L’animal no hagi estat identificat dins dels terminis assenyalats a l’article 12 o l’article 13, sempre que estigui disponible la informació referida al cobriment i la mare biològica o, en cas de transferència d’embrions, la dida, estiguin identificades de conformitat amb aquest Reglament, o
+c) L’autoritat competent tingui proves que determinades dades identificatives contingudes en el document d’identificació permanent únic existent no es corresponguin amb l’animal equí en qüestió i no siguin aplicables les disposicions de la lletra a de l’apartat 2 de l’article 12.
+2. En els casos descrits a l’apartat 1, l’organisme emissor segons l’apartat 1 de l’article 5, a instància del posseïdor o a petició de l’autoritat competent, ha de fer el següent:
+a) Aplicar a l’animal, si escau, un transponedor de conformitat amb l’article 17 o un mètode de verificació de la identitat autoritzat de conformitat amb l’article 19;
+b) Emetre un duplicat del document d’identificació permanent únic clarament marcat com a tal (“duplicat del document d’identificació”) amb una referència al número permanent únic registrat a la base de dades de l’organisme emissor que:
+i) Va dur a terme la primera identificació de l’animal i va emetre el document d’identificació original perdut, o
+ii) Emet el duplicat del document d’identificació per a un animal segons la lletra b de l’apartat 1;
+c) Classificar l’animal equí a la part II de la secció II del duplicat del document d’identificació com a animal no destinat al sacrifici per al consum humà.
+3. Les dades del duplicat del document d’identificació permanent únic emès de conformitat amb l’apartat 2 han d’introduir-se a la base de dades fent referència al número permanent únic segons l’article 34, i ser transmeses a la base de dades central de conformitat amb l’article 35.
+4. Quan el document d’identificació permanent únic perdut s’hagi emès de conformitat amb l’apartat 1 de l’article 9 per un organisme emissor segons l’apartat 1 de l’article 5, que ja no existeixi, el duplicat del document d’identificació permanent únic ha de ser emès de conformitat amb l’apartat 2 d’aquest article per un organisme emissor segons l’apartat 1 de l’article 5 ubicat al Principat d’Andorra.

@@ -1,0 +1,5 @@
+# Article 28. Suspensió de l’estatus d’equí destinat al sacrifici per al consum humà
+1. No obstant les disposicions de la lletra c de l’apartat 2 de l’article 26, i l’article 27, l’autoritat competent pot decidir suspendre l’estatus d’“animal destinat al sacrifici per al consum humà” d’un animal equí durant un període de sis mesos quan:
+a) El posseïdor pugui demostrar satisfactòriament en els trenta dies següents a la data declarada de pèrdua del document d’identificació que l’estatus d’“animal destinat al sacrifici per al consum humà” de l’animal equí no s’ha vist compromès per cap tractament mèdic;
+b) La sol·licitud d’identificació s’hagi efectuat de conformitat amb les disposicions en matèria d’identificació i registre d’animals de pura raça establertes en normes específiques durant el primer any de vida, però després que hagi expirat el període màxim autoritzat.
+2. En el cas descrit a l’apartat 1, l’autoritat competent ha d’introduir la data de començament del període de suspensió de sis mesos a la primera columna de la part III de la secció II del duplicat del document d’identificació permanent únic i omplir la tercera columna d’aquest document.

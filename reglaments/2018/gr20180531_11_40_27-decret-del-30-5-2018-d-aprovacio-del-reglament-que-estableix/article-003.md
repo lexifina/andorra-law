@@ -1,0 +1,5 @@
+# Article 3. Principis generals i obligació d’identificació dels èquids
+1. Els èquids que es trobin permanentment al Principat d’Andorra han de ser identificats de conformitat amb aquest Reglament.
+2. Quan el posseïdor no sigui el propietari o un dels propietaris de l’animal equí, actua de conformitat amb aquest Reglament en nom i amb l’acord del propietari.
+3. L’autoritat competent i els organismes emissors segons l’apartat 1 de l’article 5 poden exigir que sigui el propietari qui presenti a l’organisme emissor la sol·licitud per obtenir un document d’identificació permanent únic d’acord amb l’article 11 o per modificar les dades identificatives d’un document d’identificació permanent únic ja existent de conformitat amb l’article 24.
+4. L’autoritat competent ha de vetllar perquè els posseïdors d’animals equins i els organismes emissors compleixin les obligacions que se’ls imposa en aquest Reglament, mitjançant controls oficials de conformitat amb el Reglament relatiu als controls oficials efectuats per garantir el compliment de la legislació alimentària i la normativa sobre la salut i el benestar dels animals, aprovat pel Decret del 2-12-2009.
