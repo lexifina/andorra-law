@@ -1,0 +1,3 @@
+# Article 2. Concepte
+1. L’avaluació o control extern s’ha d’efectuar sota la forma d’una auditoria en els termes d’aquest Reglament i tenint en compte la informació rebuda dels treballadors i/o delegats de prevenció i de l’empresari.
+2. L’auditoria és el procés d’actuació conjunt de recursos humans, tècnics i econòmics que busquen l’avaluació sistemàtica, documentada, periòdica, objectiva i independent per valorar l’eficàcia, l’efectivitat i la fiabilitat del sistema de gestió, i per identificar les mancances d’aquest sistema que poden donar lloc a incompliments de la normativa vigent en matèria de seguretat i salut en el treball.

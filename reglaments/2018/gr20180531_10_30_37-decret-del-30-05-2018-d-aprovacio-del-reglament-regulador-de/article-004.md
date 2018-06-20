@@ -1,0 +1,6 @@
+# Article 4. Requisits
+1. L’auditoria l’ha d’efectuar una empresa degudament autoritzada a aquest efecte, en els termes d’aquest Reglament.
+2. Les empreses auditores, així com els tècnics auditors, no poden mantenir amb l’empresa auditada cap mena de vinculació comercial, financera o de qualsevol altre tipus, distinta de les funcions pròpies de l’actuació com a auditores, que pugui afectar la seva independència o influir en el resultat de les seves activitats.
+3. Als efectes de la incompatibilitat establerta en l’apartat 2 anterior, s’estableix aquesta incompatibilitat per un període comprès dins els cinc anys anteriors i posteriors als de l’auditoria efectuada.
+4. En cas que sigui necessari, l’empresa auditora pot demanar l’assessorament tècnic d’altres empreses i/o experts aliens, que queden subjectes a la incompatibilitat establerta en l’apartat 2 anterior en tot allò que tingui relació amb la seguretat i la salut en el treball en el si de l’empresa auditada i mentre aquestes empreses i/o experts conservin la condició d’aliens a l’empresa auditada.
+5. L’empresa auditada ha de notificar al Departament de Treball, mitjançant un certificat expedit per l’empresa auditora, que ha complert l’obligació legal d’auditar el servei de prevenció propi.
