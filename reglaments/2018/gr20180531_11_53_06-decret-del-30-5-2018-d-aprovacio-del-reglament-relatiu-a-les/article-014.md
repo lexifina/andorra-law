@@ -1,0 +1,2 @@
+# Article 14. Condicions per al sacrifici dels èquids d’abastament importats
+En arribar a destí, els èquids d’abastament han de ser conduïts a l’escorxador, ja sigui directament, ja sigui després de romandre en un centre d’agrupament, considerat en l’article 6, i d’acord amb els requisits de benestar animal, han de ser sacrificats en un termini que s’ha de fixar tenint en compte les disposicions dels articles 4 i 5.

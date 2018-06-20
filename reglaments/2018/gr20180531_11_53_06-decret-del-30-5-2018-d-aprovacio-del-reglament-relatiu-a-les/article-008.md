@@ -1,0 +1,2 @@
+# Article 8. Normes d’aplicació per al control a l’estat d’origen i per al control a l’estat de destí
+Pel que fa al control a l’estat d’origen, a l’organització i al seguiment del control a l’estat de destí i a les mesures de salvaguarda que calgui adoptar, s’apliquen les disposicions establertes al títol III del Reglament d’aplicació de la Decisió 2/1999 del Comitè Mixt Andorra-CE, pel qual es regulen els intercanvis, les importacions i les exportacions d’animals vius i productes d’origen animal destinats al consum humà, del 7 de juny del 2000.
