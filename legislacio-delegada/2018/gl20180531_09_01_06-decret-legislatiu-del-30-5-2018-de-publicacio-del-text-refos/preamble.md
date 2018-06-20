@@ -1,0 +1,6 @@
+Decret
+Decret legislatiu del 30-5-2018 de publicació del text refós de la Llei 35/2008, del 18 de desembre, del Codi de relacions laborals.
+Vist l’article 59 de la Constitució andorrana, segons el qual, mitjançant una llei, el Consell General pot delegar l’exercici de la funció legislativa en el Govern;
+Vista la delegació legislativa a favor del Govern establerta en la disposició final catorzena de la Llei 27/2017, del 30 de novembre, de mesures urgents per a l’aplicació del Conveni relatiu als drets de les persones amb discapacitat, fet a Nova York el 13 de desembre del 2006, segons la qual s’encarrega al Govern que publiqui al Butlletí Oficial del Principat d’Andorra el text refós de la Llei 35/2008, del 18 de desembre, del Codi de relacions laborals que inclogui les modificacions introduïdes fins llavors en aquesta Llei;
+Vist que, en compliment del que preveu la disposició final catorzena de la Llei 27/2017, es refon en aquest Decret legislatiu el contingut de la Llei 35/2008, del 18 de desembre, del Codi de relacions laborals, en què s’inclouen les modificacions que dimanen de la Llei 26/2014, del 30 d’octubre, de patents, i de la Llei 27/2017 esmentada;
+A proposta del ministre d’Afers Socials, Justícia i Interior, el Govern, en la sessió del 30 de maig del 2018, aprova aquest Decret legislatiu amb el contingut següent:
