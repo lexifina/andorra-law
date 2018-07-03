@@ -1,0 +1,4 @@
+# Article 1. Objecte i àmbit d’aplicació
+1. Aquest reglament té per objecte regular les característiques tècniques i estètiques addicionals que han de reunir el mobiliari i els elements de les terrasses que es pretenguin instal·lar en l’espai públic de l’avinguda Meritxell i de la plaça de la Rotonda, de conformitat amb les zones delimitades segons l’annex 1.
+2. Així mateix també regula, amb caràcter genèric, les característiques tècniques i estètiques que han de regir en les terrasses ubicades en els espais de titularitat privada, amb accés des de l’avinguda Meritxell i incidència pública, les quals seran objecte d’un projecte i tractament específic segons la seva casuística.
+3. Aquest Reglament desplega i concreta l’Ordinació reguladora de la instal·lació de terrasses annexes als establiments del sector d’hostaleria, o amb l’Ordinació concordant que estigui en vigor, que s’aplica amb caràcter general a tots els establiments de la parròquia.

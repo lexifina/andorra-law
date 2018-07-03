@@ -1,0 +1,2 @@
+# Article 6. Incompliment dels criteris establerts
+D’acord amb el previst a l’article 4 de l’Ordinació reguladora de la instal·lació de terrasses annexes als establiments del sector d’hostaleria, del 19 de desembre de 2012, les llicències de les terrasses que resultin incompatibles amb la referida Ordinació, amb l’ordinació concordant que estigui en vigor, o amb aquest reglament són revocades pel comú.
