@@ -1,0 +1,5 @@
+# Article 4. Incoació
+1. El procediment s’inicia mitjançant la formulació de la denúncia corresponent, a través de la qual es constata la presumpta infracció i es procedeix a la seva notificació.
+2. Si la presumpta acció infractora no ha estat constatada per part dels agents, inspectors o altre personal del Comú facultat als efectes, la incoació del procediment s’efectuarà a posteriori per part de l’autoritat competent que hagi tingut coneixement dels fets.
+3. La persona que comet presumptament una infracció flagrant està obligada a identificar-se davant dels agents, inspectors o altre personal del Comú facultat als efectes quan aquests li ho requereixin.
+En el cas que la persona presumptament infractora no s’identifiqui de forma voluntària en el moment de cursar la denúncia, l’agent, inspector o altre personal del Comú facultat als efectes podrà requerir l’assistència del Servei de Policia amb aquesta finalitat. En aquest supòsit, la persona presumptament infractora no podrà beneficiar-se en cap cas de la reducció del 50% de la sanció prevista per al procediment abreujat.
