@@ -1,0 +1,2 @@
+# Article 4. Règim de reunions de la CDGD
+La Comissió es reuneix almenys una vegada al trimestre per tal d’avançar en la implementació efectiva de l’MGEDE a tota l’organització. A cada reunió elabora una acta que recull els acords presos, dels quals es fa un seguiment amb vista que es compleixin en les trobades successives. Correspon al president convocar la reunió amb un mínim de quinze dies d’antelació.
