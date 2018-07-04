@@ -1,0 +1,9 @@
+Ordinació
+Ordinació del 28-6-2018 per la qual s’aprova la despesa plurianual relativa al finançament de la licitació del concurs per adjudicar les obres d’embelliment urbà i de desguàs de les aigües pluvials del sector de Santa Coloma, actuació A2, fase 3.
+Vistes la Llei qualificada de delimitació de competències dels comuns, del 4 de novembre del 1993, títol II, capítol 2, article 5.1, i la Llei 10/2003, de les finances comunals;
+Atès l’informe emès pel Departament de Serveis Públics i Urbanisme, en relació amb la proposta de concurs per licitar les obres d’embelliment urbà i de desguàs de les aigües pluvials del sector de Santa Coloma, actuació A2, fase 3, per als exercicis 2018 i 2019, per un import total estimat de 1.700.000€, IGI inclòs (350.000€ any 2018 i 1.350.000€ any 2019).
+Atès que, per tal de poder fer front a la licitació derivada de les obres de referència, només es disposa del crèdit pressupostari corresponent a l’exercici 2018 per un import de 350.000€ i, per tant, cal aprovar una ordinació de despesa plurianual per a l’exercici 2019, per un import de 1.350.000€, no consignada inicialment a l’Ordinació del Pressupost del Comú d’Andorra la Vella per a l’exercici 2018.
+Atès que és preceptiva l’aprovació d’una Ordinació de despesa plurianual, per un import de 1.350.000€, a favor de la partida pressupostària 50101/607100 (Urbanisme/Vies públiques), per finançar les obres esmentades;
+Vist el que preveu l’article 77 de la Llei 10/2003, de les finances comunals, i examinada la corresponent memòria explicativa de les obres de referència;
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 28 de juny del 2018, ha aprovat la següent:
+Ordinació per la qual s’aprova la despesa plurianual relativa al finançament de les obres d’embelliment urbà i de desguàs de les aigües pluvials del sector de Santa Coloma, actuació A2, fase 3
