@@ -1,0 +1,6 @@
+# Article 16. Mesures de protecció en funció de les influències externes
+1. Les principals influències externes que cal considerar en les instal·lacions a l’exterior i en les instal·lacions en aparcaments o estacionaments públics, privats o en via pública són la penetració de cossos sòlids estranys, la penetració d’aigua, la corrosió, la resistència als raigs ultraviolats i el dany mecànic.
+2. Competència de les persones que utilitzen l’equip.
+El projectista ha de prestar una atenció especial a les influències externes existents en l’emplaçament en el qual s’ubiqui la instal·lació a fi d’analitzar la necessitat de triar característiques superiors o addicionals a les que es prescriuen en aquest apartat.
+Per a això s’han de tenir en compte les prescripcions que s’inclouen en l’annex II Instal·lacions interiors del RIEBT.
+Els graus de protecció contra la penetració de cossos sòlids i accés a parts perilloses, contra la penetració de l’aigua i contra impactes mecànics de les estacions de càrrega es poden obtindre mitjançant la utilització d’envolupants múltiples que proporcionin el grau de protecció requerit per al conjunt dels embolcalls completament muntats. En aquest cas, a la documentació del fabricant de la estació de càrrega hi ha d’estar perfectament definit el mètode per a l’obtenció dels diferents graus de protecció IP i IK.
