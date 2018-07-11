@@ -1,0 +1,6 @@
+# Article 17. Rescissió
+1. L’usuari de serveis de pagament pot rescindir el contracte marc en qualsevol moment, tret que les parts hagin acordat un termini de preavís. Aquest termini de preavís no pot excedir un mes.
+2. La rescissió d’un contracte marc que s’hagi celebrat per a un període superior a 12 mesos o indefinit és gratuïta per a l’usuari de serveis de pagament si s’efectua transcorreguts 12 mesos. En la resta de casos, les despeses derivades de la rescissió han de ser apropiades i en consonància amb els costos.
+3. Si així s’acorda en el contracte marc, el proveïdor de serveis de pagament pot rescindir un contracte marc celebrat per a un període indefinit amb un preavís mínim de dos mesos, tal com s’estableix a l’article 13, apartat 1.
+4. De les despeses que es cobrin periòdicament pels serveis de pagament, l’usuari de serveis de pagament només ha d’abonar la part proporcional deguda fins a la rescissió del contracte. Quan les despeses s’hagin pagat per anticipat, s’han de reemborsar de forma proporcional.
+5. Les disposicions d’aquest article s’entenen sense perjudici de les lleis i reglaments que tractin sobre els drets de les parts a sol·licitar que el contracte marc sigui declarat nul.

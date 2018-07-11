@@ -1,0 +1,6 @@
+# Article 37. Irrevocabilitat d’una ordre de pagament
+1. L’usuari de serveis de pagament no pot revocar una ordre de pagament un cop rebuda pel proveïdor de serveis de pagament, llevat que s’especifiqui una altra cosa en aquest article.
+2. Quan l’operació de pagament sigui iniciada pel beneficiari o a través d’ell, l’ordenant no pot revocar l’ordre de pagament un cop hagi estat transmesa al beneficiari l’ordre de pagament o el seu consentiment per a executar l’operació de pagament.
+3. No obstant, en cas de domiciliació i sense perjudici dels drets a reemborsament, l’ordenant pot revocar l’ordre de pagament, com a molt tard al final del dia hàbil anterior al dia acordat per al càrrec dels fons al compte.
+4. En el cas indicat a l’article 35, apartat 2, l’usuari de serveis de pagament pot revocar una ordre de pagament, com a molt tard al final del dia hàbil anterior al dia acordat.
+5. Una vegada transcorreguts els terminis especificats als apartats 1 a 4, l’ordre de pagament només es pot revocar si s’acorda entre l’usuari de serveis de pagament i el seu proveïdor de serveis de pagament. En el cas indicat als apartats 2 i 3, també es necessita el consentiment del beneficiari. Si així s’acorda en el contracte marc, el proveïdor de serveis de pagament pot cobrar despeses per la revocació.

@@ -1,0 +1,9 @@
+# Article 19. Informació per a l’ordenant relativa a cada operació de pagament
+1. Una vegada l’import d’una operació de pagament concreta s’hagi carregat al compte de l’ordenant o, quan l’ordenant no utilitzi un compte de pagament, després de rebre l’ordre de pagament, el proveïdor de serveis de pagament de l’ordenant ha de facilitar a l’ordenant, sense endarreriment injustificat, tal com s’estableix a l’article 13, apartat 1, la informació següent:
+a) Una referència que permeti a l’ordenant identificar cada operació de pagament i, si escau, la informació relativa al beneficiari.
+b) L’import de l’operació de pagament en la divisa en què s’hagi carregat al compte de pagament de l’ordenant o en la divisa utilitzada per a l’ordre de pagament.
+c) L’import de qualsevol despesa de l’operació de pagament i, si escau, el desglossament corresponent d’aquestes despeses o els interessos que hagi de pagar l’ordenant.
+d) Si escau, el tipus de canvi utilitzat en l’operació de pagament pel proveïdor de serveis de pagament de l’ordenant i l’import de l’operació de pagament després d’aquesta conversió de divisa.
+e) La data de valor del càrrec o la data de recepció de l’ordre de pagament.
+2. Els contractes marc poden incloure una clàusula que estableixi que la informació referida a l’apartat 1 s’hagi de proporcionar o posar a disposició periòdicament, com a mínim una vegada al mes, i d’una manera acordada entre les parts, sempre que permeti a l’ordenant emmagatzemar la informació i reproduir-la sense canvis.
+3. A més a més, el proveïdor de serveis de pagament ha de proporcionar la informació referida a l’apartat 2 de manera gratuïta, periòdicament, com a mínim, una vegada al mes i d’una manera acordada per les parts sempre que permeti a l’ordenant conservar la informació i reproduir-la sense canvis.
