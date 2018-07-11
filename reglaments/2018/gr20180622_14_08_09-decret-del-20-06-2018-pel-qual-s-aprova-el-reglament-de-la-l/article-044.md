@@ -1,0 +1,5 @@
+## Subsecció 3. Responsabilitat
+# Article 44. Identificadors únics incorrectes
+1. En cas d’execució d’una ordre de pagament d’acord amb l’identificador únic, es considera que l’ordre de pagament s’ha executat correctament respecte al beneficiari especificat en l’identificador únic.
+2. Si l’identificador únic proporcionat per l’usuari de serveis de pagament és incorrecte, el proveïdor de serveis de pagament no és responsable, conforme a l’article 45, de la no execució o de l’execució defectuosa de l’operació de pagament. No obstant, el proveïdor de serveis de pagament de l’ordenant ha de fer els esforços raonables per recuperar els fons de l’operació de pagament. Si així s’acorda al contracte marc, el proveïdor de serveis de pagament pot cobrar a l’usuari de serveis de pagament per la recuperació dels fons.
+3. Si l’usuari de serveis de pagament proporciona informació addicional a la requerida als articles 9, apartat 1, lletra a) o 14, apartat 2, lletra b), el proveïdor de serveis de pagament només és responsable de l’execució de les operacions de pagament d’acord amb l’identificador únic facilitat per l’usuari de serveis de pagament.

@@ -1,0 +1,2 @@
+# Article 42. Efectiu dipositat en un compte de pagament
+Quan un consumidor ingressi efectiu en un compte de pagament obert amb un proveïdor de serveis de pagament en la divisa d’aquest compte de pagament, el proveïdor de serveis de pagament ha de garantir que l’import estigui disponible i tingui data de valor immediatament després del moment de recepció dels fons. Quan l’usuari de serveis de pagament no sigui un consumidor, l’import ha d’estar disponible i amb data de valor del mateix dia, i com a molt tard el dia hàbil següent al de la recepció dels fons.

@@ -1,0 +1,2 @@
+# Article 18. Informació prèvia a l’execució de cada operació de pagament
+Abans de l’execució de cada operació de pagament en virtut d’un contracte marc iniciada per l’ordenant, el proveïdor de serveis de pagament ha de facilitar, si ho sol·licita l’ordenant per a aquesta operació concreta, informació explícita sobre el termini màxim d’execució i les despeses que ha d’abonar l’ordenant i, si escau, un desglossament dels imports corresponents a les despeses.
