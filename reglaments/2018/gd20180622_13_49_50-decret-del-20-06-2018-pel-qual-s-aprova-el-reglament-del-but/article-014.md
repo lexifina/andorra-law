@@ -1,0 +1,4 @@
+# Article 14. Obtenció de còpies del Butlletí Oficial del Principat d’Andorra
+1. Tothom té la possibilitat de descarregar en format digital i d’imprimir en suport paper còpies de les edicions del BOPA, accedint a la seu electrònica en què es publica.
+2. Les descàrregues dels documents en format digital del Butlletí Oficial del Principat d’Andorra tenen el caràcter de còpies autèntiques quan incorporen la signatura electrònica del Butlletí Oficial del Principat d’Andorra, que en garanteix l’autenticitat i integritat.
+3. A excepció dels supòsits previstos a l’article 4.2 de la Llei 25/2014, del 30 d’octubre, del Butlletí Oficial del Principat d’Andorra, les còpies en paper del Butlletí Oficial del Principat d’Andorra no tenen caràcter oficial; se n’ha de contrastar l’autenticitat mitjançant l’accés a la seu electrònica del BOPA.

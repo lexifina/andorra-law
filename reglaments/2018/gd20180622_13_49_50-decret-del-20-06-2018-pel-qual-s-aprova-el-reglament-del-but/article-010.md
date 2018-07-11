@@ -1,0 +1,2 @@
+# Article 10. Data de tancament de l’edició
+L’edició ordinària del Butlletí Oficial del Principat d’Andorra es tanca a les 12 h dels dilluns, excepte els festius, en què es tanca a les 12 h del primer dia hàbil anterior. Els documents rebuts després d’aquesta hora es publiquen a l’edició següent, a menys que l’autoritat o l’organisme del qual emanen demani la publicació d’una edició extraordinària, i satisfaci la taxa corresponent.
