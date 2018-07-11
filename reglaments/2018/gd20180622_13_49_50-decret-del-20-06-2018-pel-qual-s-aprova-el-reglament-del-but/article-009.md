@@ -1,0 +1,7 @@
+# Article 9. Procediment per a la publicació dels documents
+1. La publicació de documents al Butlletí Oficial del Principat d’Andorra s’ordena a través de l’espai “Publica al BOPA” de la seu electrònica del BOPA. Aquest és un espai d’accés restringit, destinat exclusivament als òrgans que publiquen documents al BOPA.
+2. Per tenir accés a l’espai esmentat cal sol·licitar la inscripció al Butlletí Oficial del Principat d’Andorra. Només poden sol·licitar la inscripció a aquest espai les persones facultades per ordenar la publicació de documents.
+3. Els documents destinats a la publicació s’han de remetre signats amb la signatura electrònica, d’acord amb les especificacions tècniques que figuren en la normativa referent als serveis de confiança electrònica, amb la finalitat de garantir l’adequat nivell d’interoperabilitat.
+4. L’autenticitat i la integritat dels documents tramesos per a publicació ha d’estar garantida mitjançant la signatura electrònica qualificada de la persona que està facultada per ordenar-ne la publicació.
+5. Els serveis del BOPA reben el text signat electrònicament i maqueten el document per a la seva publicació.
+6. Quan, a causa d’incidències tècniques greus, no sigui possible la tramesa per mitjans telemàtics, s’accepta la tramesa del document en suport paper, que ha d’anar signat per la persona amb facultat d’ordenar la publicació, i acompanyat del document en format digital, en un suport adequat.
