@@ -1,0 +1,9 @@
+# Article únic
+S’ordena la publicació al Butlletí Oficial del Principat d’Andorra del text refós de la Llei general d’ordenació del territori i urbanisme, del 29 de desembre del 2000, modificada per la Llei 7/2003, del 23 de maig, de modificació puntual i urgent de la Llei general d’ordenació del territori i urbanisme; per la Llei 08/2006, del 21 de juny, de modificació de la Llei general d’ordenació del territori i urbanisme; per la Llei 06/2011, del 28 de juliol, de modificació de la Llei general d’ordenació del territori i urbanisme; per la Llei 16/2012, del 31 de juliol, de modificació de la Llei general d’ordenació del territori i urbanisme; per la Llei 15/2014, del 24 de juliol, de modificació de la Llei 9/2003 del patrimoni cultural d’Andorra, i per la Llei 7/2018, del 17 de maig, de modificació de la Llei general d’ordenació del territori i urbanisme.
+Disposició final
+Aquest decret entra en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Cosa que es fa pública per a coneixement general.
+Andorra la Vella, 20 de juny del 2018
+Antoni Martí Petit
+Cap de Govern
+Text refós de la Llei general d’ordenació del territori i urbanisme, del 29 de desembre del 2000, modificada per la Llei 7/2003, del 23 de maig, de modificació puntual i urgent de la Llei general d’ordenació del territori i urbanisme; per la Llei 08/2006, del 21 de juny, de modificació de la Llei general d’ordenació del territori i urbanisme; per la Llei 06/2011, del 28 de juliol, de modificació de la Llei general d’ordenació del territori i urbanisme; per la Llei 16/2012, del 31 de juliol, de modificació de la Llei general d’ordenació del territori i urbanisme; per la Llei 15/2014, del 24 de juliol, de modificació de la Llei 9/2003 del patrimoni cultural d’Andorra, i per la Llei 7/2018, del 17 de maig, de modificació de la Llei general d’ordenació del territori i urbanisme.

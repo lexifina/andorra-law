@@ -1,0 +1,3 @@
+# Article 77. Catàleg comunal d’edificis, espais o elements d’interès històric, monumental, cultural o ambiental
+1. A l’efecte d’adoptar les mesures de protecció pertinents, els plans d’ordenació i urbanisme parroquial han de contenir la relació dels edificis, els espais i els elements d’interès històric, monumental, cultural, natural i ambiental i els itineraris d’interès de la parròquia.
+2. El béns immobles d’interès cultural són protegits d’acord amb el que estableix la llei del patrimoni cultural d’Andorra. En el cas que un comú inclogui en la relació continguda al pla d’ordenació i urbanisme parroquial altres béns que els d’interès cultural, el mateix comú definirà el grau de protecció que han de merèixer.
