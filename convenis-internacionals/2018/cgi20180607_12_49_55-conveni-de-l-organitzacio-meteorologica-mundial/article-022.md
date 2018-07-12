@@ -1,0 +1,3 @@
+# Article 22
+a) El secretari general és responsable davant el President de l’Organització del treball tècnic i administratiu del Secretariat;
+b) En l’acompliment dels seus deures, el secretari general i el personal no sol·licitaran ni rebran instruccions de cap autoritat externa a l’Organització. S’abstindran de tota acció incompatible amb la seva qualitat de funcionaris internacionals. Per la seva banda, cada membre de l’Organització respectarà el caràcter exclusivament internacional de les responsabilitats del secretari general i del personal, i no intentarà influir-los en l’acompliment de les seves responsabilitats encomanades per l’Organització.
