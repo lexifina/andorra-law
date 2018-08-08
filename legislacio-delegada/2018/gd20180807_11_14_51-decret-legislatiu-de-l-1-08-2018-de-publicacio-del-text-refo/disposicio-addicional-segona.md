@@ -1,0 +1,1 @@
+# Disposició addicional segona. (derogada)
