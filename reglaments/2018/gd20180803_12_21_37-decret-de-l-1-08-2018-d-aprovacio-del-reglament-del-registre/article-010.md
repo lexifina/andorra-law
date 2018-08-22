@@ -1,0 +1,4 @@
+# Article 10. Rectificació de les dades
+1. El membre del Cos de Prevenció i Extinció d’Incendis i Salvaments pot adreçar un escrit a la Direcció del Cos esmentat, o a la unitat orgànica expressament delegada a aquest efecte per la Direcció, per demanar la rectificació de dades que consideri errònies o no ajustades a la realitat.
+2. La sol·licitud de rectificació de dades ha d’anar sempre acompanyada de la documentació que acredita la pretensió del membre del Cos de Prevenció i Extinció d’Incendis i Salvaments.
+3. La Direcció del Cos de Prevenció i Extinció d’Incendis i Salvaments, o la unitat orgànica expressament delegada a aquest efecte per la Direcció, ha de donar resposta a la persona interessada en el termini màxim d’un mes a comptar del moment en què rebi la sol·licitud de la persona interessada i, si escau, donar les instruccions oportunes per rectificar aquestes dades al Registre.
