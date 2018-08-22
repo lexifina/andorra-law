@@ -1,0 +1,3 @@
+# Article 7. Informe
+1. En cas que en la sessió que correspongui s’hagi tractat sobre l’emissió d’algun dels informes previstos a la lletra a de l’article 2 d’aquest Reglament, la Comissió de Mediació ha d’emetre l’informe corresponent, en relació amb cadascuna de les qüestions tractades, en el termini màxim de vuit dies hàbils a comptar de la data de la celebració de la sessió que correspongui. L’informe és redactat pel secretari i signat pel president.
+2. A continuació, l’informe és tramès al ministeri competent en matèria de justícia o al responsable del Registre de Mediadors, segons escaigui.
