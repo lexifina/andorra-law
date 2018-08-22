@@ -1,0 +1,4 @@
+# Article 1. Definició de la Mútua
+1. La Mútua dels Empleats de l’Administració General i de l’Administració de Justícia (la Mútua) és un sistema de previsió social obligatori i de solidaritat que garanteix una prestació econòmica complementària de la cobertura econòmica salarial establerta per l’organisme encarregat de la seguretat social, la CASS, en cas que l’empleat es trobi en una situació d’incapacitat temporal, maternitat, paternitat o risc durant l’embaràs reconeguda per la mateixa CASS.
+2. Les situacions d’incapacitat temporal, maternitat, paternitat i risc durant l’embaràs es troben definides a la normativa reguladora de la seguretat social.
+3. El Govern assumeix el complement de la CASS corresponent als accidents laborals i a les malalties professionals, en els termes i les condicions que s’estableixen a les disposicions d’aquest Reglament.
