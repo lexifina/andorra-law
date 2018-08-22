@@ -1,0 +1,4 @@
+# Article 24. Formulació de l’informe d’inspecció
+1. L’informe d’inspecció s’adreça a l’autoritat responsable en matèria social i sociosanitària, que el tramet al servei social o sociosanitari inspeccionat amb la indicació que, si ho estima oportú, pot fer qualsevol observació o comentari que consideri adient sobre el contingut de l’informe, o bé aportar qualsevol tipus de document o prova complementària.
+2. El SISS analitza els nous elements de prova presentats i elabora l’informe final, que integra la informació aportada pel servei social o sociosanitari inspeccionat i en què es pronuncia al respecte.
+3. L’informe final d’inspecció és tramès per l’autoritat responsable en matèria social i sociosanitària al servei social o sociosanitari inspeccionat com a mitjà de notificació de les decisions adoptades en relació amb les mesures correctives a efectuar.

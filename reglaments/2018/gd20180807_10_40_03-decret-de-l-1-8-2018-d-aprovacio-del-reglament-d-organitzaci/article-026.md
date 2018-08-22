@@ -1,0 +1,5 @@
+## Capítol quart. Mesures correctives i mesures cautelars
+# Article 26. Mesures correctives
+1. D’acord amb els preceptes establerts en aquest Reglament i sense perjudici de les infraccions i les sancions establertes a la Llei 6/2014, l’autoritat responsable en matèria social i sociosanitària requereix al servei social i sociosanitari inspeccionat la correcció de les deficiències constatades pel SISS, en un termini raonable i adaptat a l’objectiu a assolir.
+2. La implantació de les mesures correctives és objecte de seguiment per part del SISS, que informa l’autoritat responsable en matèria social i sociosanitària de l’assoliment dels objectius fixats i li proposen qualsevol mesura d’acompanyament que en permeti l’acompliment.
+3. En cas que durant el seguiment es constati que no s’han efectuat les millores requerides, el SISS informa al respecte l’autoritat responsable en matèria social i sociosanitària i li proposa les mesures administratives establertes a la Llei 6/2014, inclosa la incoació eventual d’un expedient sancionador.

@@ -1,0 +1,2 @@
+# Article 2. Àmbit d’actuació
+La funció inspectora comprèn les actuacions de control, investigació, comprovació, informe, assessorament, orientació i, en general, totes les altres actuacions que assegurin el compliment de la normativa aplicable i de les guies de bona pràctica en matèria de serveis socials i sociosanitaris reconegudes internacionalment, dels requisits i els estàndards de qualitat, i del respecte dels drets de les persones usuàries dels serveis socials i sociosanitaris.
