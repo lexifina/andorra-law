@@ -1,0 +1,5 @@
+# Article 25. Diligències
+1. La diligència és el document que s’estén en el transcurs de l’actuació inspectora per fer constar qualsevol fet, circumstància o manifestació que tingui rellevància per a la inspecció però que no és objecte d’acta o d’informe. Així, es recullen en diligències les compareixences a les convocatòries efectuades en el transcurs d’una actuació inspectora.
+2. La diligència és signada pel personal inspector actuant i per la persona concernida per les actuacions, té naturalesa de document públic, constitueix la prova dels fets que en motiven la formalització i se n’ha d’entregar una còpia a aquesta persona, en el mateix acte, a l’efecte de notificació.
+3. En el supòsit que la persona davant de la qual s’empleni la diligència es negui a signar-la o a rebre’n una còpia, es fa constar aquest fet en la mateixa diligència i s’expressen els motius adduïts.
+4. Quan per raó de la naturalesa de les actuacions recollides a la diligència no es requereixi la presència de cap persona, la diligència és signada únicament pel personal inspector actuant.

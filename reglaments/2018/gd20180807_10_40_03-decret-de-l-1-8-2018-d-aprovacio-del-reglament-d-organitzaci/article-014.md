@@ -1,0 +1,8 @@
+# Article 14. Deures del personal inspector
+En l’exercici de les seves funcions, el personal inspector té els deures següents:
+a) Identificar-se amb un document oficial, que ha d’exhibir-se en l’exercici de les funcions inspectores i que ha de contenir les dades d’identificació de l’inspector, així com el seu caràcter d’agent de l’autoritat. Les persones inspeccionades tenen el dret d’exigir l’exhibició del document d’identificació en les visites d’inspecció.
+b) Respectar el sigil professional i la confidencialitat de les dades que conegui en l’exercici de les seves funcions, així com sobre els informes, l’origen de les comunicacions i les denúncies, en la mesura que hi hagi un risc per als usuaris del servei objecte de la comunicació o la denúncia, o els antecedents dels quals hagi tingut coneixement per raó del seu càrrec.
+c) Observar el màxim respecte i consideració envers les persones inspeccionades i les persones usuàries dels serveis socials i sociosanitaris, i informar-les dels seus drets i deures, amb la finalitat de facilitar el seu adequat exercici i compliment.
+d) En la mesura que sigui possible, procurar no pertorbar el funcionament dels serveis socials i sociosanitaris inspeccionats.
+e) Portar a terme el perfeccionament i l’actualització professionals.
+f) Ser completament independent de la persona inspeccionada i, en concret, no tenir una relació de parentiu de consanguinitat fins al quart grau o d’afinitat fins al segon grau, ni una relació d’amistat o enemistat manifesta amb la persona inspeccionada. En cas de donar-se algun dels supòsits esmentats, l’inspector s’ha d’abstenir d’actuar per motius d’incompatibilitat.

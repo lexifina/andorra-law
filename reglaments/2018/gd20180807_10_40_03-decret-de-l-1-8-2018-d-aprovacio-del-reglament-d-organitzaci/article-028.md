@@ -1,0 +1,6 @@
+# Article 28. Administrador provisional
+1. L’administrador provisional és triat entre els professionals que disposen de competències i experiència reconeguda en la gestió de serveis socials i sociosanitaris.
+2. En el decurs dels cinc anys precedents a la seva designació, l’administrador provisional no ha d’haver mantingut cap vincle personal o professional amb el servei social o sociosanitari concernit, ni tenir-hi cap altre interès.
+3. En cas que l’autoritat responsable en matèria social i sociosanitària hagi previst que l’actuació de l’administrador provisional sigui remunerada, aquesta remuneració és a càrrec del servei social o sociosanitari per al qual ha estat designat.
+4. Per a la seva actuació professional, l’administrador provisional ha de disposar d’una assegurança que cobreixi les conseqüències financeres de la seva intervenció, que també és a càrrec del servei social o sociosanitari concernit.
+5. Els termes exactes de la intervenció de l’administrador provisional s’han de precisar en el document de designació i l’administrador, per acomplir la seva missió, ha de poder disposar si escau dels poders necessaris per administrar el servei social o sociosanitari, així com del conjunt del personal, dels locals i dels seus fons econòmics.
