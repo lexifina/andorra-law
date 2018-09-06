@@ -1,0 +1,6 @@
+# Article 7. Actualització de la informació inscrita al Registre de Fundacions
+1. Les fundacions comuniquen al Registre els canvis de beneficiaris efectius dins del termini de tres dies hàbils des de la data d’atorgament de l’escriptura pública de l’acord o del negoci que dona lloc al canvi.
+2. Quan el canvi de beneficiaris efectius es produeixi per acords o negocis que no requereixin l’atorgament d’escriptura pública a Andorra, les fundacions comuniquen aquest fet al Registre dins del termini de dos mesos des de la data de l’acord o del negoci que dona lloc al canvi.
+3. La comunicació a què fa referència aquest article s’efectua mitjançant el formulari que s’inclou en aquest Reglament com a annex 3, que s’acompanya amb un escrit signat per una persona amb el poder suficient per actuar en nom de la fundació a aquests efectes.
+El notari que, si és el cas, intervingui mitjançant l’atorgament d’escriptura pública o mitjançant l’acta de protocol·lització del document privat de l’acord o del negoci que dona lloc al canvi, pot trametre l’annex 3 mitjançant el mandat d’una persona amb el poder suficient per actuar en nom de la fundació a aquests efectes.
+4. El Registre manté actualitzada la informació dels beneficiaris efectius practicant els assentaments corresponents dins del termini de dos mesos des de la data de recepció de la informació.
