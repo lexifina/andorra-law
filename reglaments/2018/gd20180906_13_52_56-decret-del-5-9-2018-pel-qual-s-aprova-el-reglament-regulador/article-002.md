@@ -1,0 +1,6 @@
+## Capítol segon. Subministrament i actualització de la informació dels beneficiaris efectius al Registre de Societats Mercantils
+# Article 2. Subministrament de la informació al Registre de Societats Mercantils
+1. Les societats i sucursals andorranes d’entitats estrangeres subministren al Registre de Societats Mercantils les dades dels beneficiaris efectius previstes a l’apartat 2 de l’article 21 bis de la Llei 20/2007, del 18 d’octubre, de societats anònimes i de responsabilitat limitada, mitjançant el formulari que s’inclou en aquest Reglament com a annex 1, dins del termini de quinze dies hàbils des de la data d’atorgament de l’escriptura pública de constitució.
+L’annex 1 s’acompanya amb un escrit signat pels membres de l’òrgan d’administració que consten a l’escriptura de constitució.
+El notari que autoritza l’escriptura pública de constitució i la tramet al Registre en compliment de la legislació aplicable pot trametre també l’annex 1 mitjançant el mandat dels membres de l’òrgan d’administració que consten en la dita escriptura pública.
+2. El Registre practica l’assentament corresponent per tal d’inscriure-hi la informació relativa als beneficiaris efectius dins del termini de quinze dies naturals des de la recepció de la informació.

@@ -1,0 +1,3 @@
+# Disposició transitòria única. Subministrament de la informació dels beneficiaris efectius per les entitats jurídiques
+Les societats, associacions i fundacions subministren la informació relativa als seus beneficiaris efectius mitjançant els formularis que s’inclouen en aquest Reglament com a annexos 1, 2 o 3, segons correspongui, fins al 31 de desembre del 2018.
+Les societats, associacions i fundacions que a la data d’entrada en vigor d’aquest Reglament hagin proporcionat la informació del llibre registre dels beneficiaris efectius al registre corresponent, han de valorar si la informació proporcionada abasta la informació requerida pels annexos 1, 2 o 3, i, en cas negatiu, han de presentar l’annex que correspongui abans del 31 de desembre del 2018.
