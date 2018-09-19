@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. Aquest reglament és d’aplicació a tot el personal al servei de la Caixa Andorrana de Seguretat Social, a excepció del Director General.
+2. No obstant el que estableix l’apartat precedent, les disposicions relatives a horaris, jornada de treball i festius, no s’apliquen al personal que realitza treballs de manteniment, de neteja o de consergeria, ni al que ha de garantir torns de guàrdia o jornades especials d’acord amb el seu contracte de treball; determinades disposicions d’aquest reglament s’apliquen únicament al personal amb contracte laboral indefinit, i alguns dels drets que deriven de la seva aplicació no tenen igual plasmació en totes les àrees de treball de la Caixa Andorrana de Seguretat Social.

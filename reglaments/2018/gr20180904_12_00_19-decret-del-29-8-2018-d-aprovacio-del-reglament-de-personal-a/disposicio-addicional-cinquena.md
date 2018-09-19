@@ -1,0 +1,2 @@
+# Disposició addicional cinquena.- Personal per a funcions amb baixa dedicació horària
+Previ expedient que en justifiqui la necessitat, el Consell d’Administració pot acordar la contractació de personal tècnic qualificat per a l’exercici de funcions de control o altres que requereixin una dedicació inferior a 80 hores mensuals. El règim d’aquest personal s’estableix en el seu contracte de treball i, per excepció de l’article 2, no li és d’aplicació aquest reglament.
