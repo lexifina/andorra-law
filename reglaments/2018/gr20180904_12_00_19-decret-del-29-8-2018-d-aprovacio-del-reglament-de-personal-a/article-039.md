@@ -1,0 +1,3 @@
+## Capítol vuitè.- Seguretat i salut laboral
+# Article 39.Seguretat i salut laboral
+D’acord amb la normativa vigent en la matèria, la CASS promou la millora de les condicions de treball del seu personal, dirigida a prevenir, evitar o disminuir la possibilitat de danys derivats del treball i garanteix al seu personal i amb el seu consentiment, la vigilància periòdica de l’estat de salut, com a mesura preventiva per evitar riscos laborals. La vigilància és obligatòria i s’ha de fer amb respecte total a la intimitat de les persones, quan es tracti de verificar si l’estat de salut d’un treballador pot constituir un risc per a ell mateix, per als companys o per a altres persones relacionades amb la CASS.

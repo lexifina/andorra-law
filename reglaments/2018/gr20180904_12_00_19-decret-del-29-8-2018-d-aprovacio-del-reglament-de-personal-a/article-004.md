@@ -1,0 +1,7 @@
+# Article 4. Registre de personal
+1. Tot el personal al servei de la Caixa Andorrana de Seguretat Social ha de figurar inscrit en el seu Registre de personal, que depèn de la Direcció competent en matèria de recursos humans.
+2. El Registre de Personal de la Caixa Andorrana de Seguretat Social, serveix per a mantenir, documentar, custodiar i actualitzar les dades, físiques i digitals, referides als llocs de treball i a la vida laboral dels empleats de la CASS com ara contractes, currículums actualitzats, acreditació de formacions, certificats, promocions i altra informació relativa a la vida laboral.
+3. La gestió del Registre de Personal s’ha de fer de forma respectuosa amb el dret a la intimitat familiar i a la pròpia imatge, que proclama l’article 14 de la Constitució i d’acord amb la normativa sobre protecció de dades personals aplicable a les entitats públiques.
+4. Els responsables de la custòdia dels expedients personals i del Registre tenen deure de reserva total sobre les dades que coneguin per raó de les funcions que tenen encomanades.
+5. El titular de l’expedient personal té dret d’accés i a l’obtenció de certificacions sobre tota la informació existent al seu nom en el Registre de personal; gaudeix igualment dels drets de rectificació, supressió i oposició en els termes previstos per la Llei qualificada de protecció de dades personals per als fitxers de naturalesa pública.
+6. Correspón a la direcció general adoptar les mesures necessàries per assegurar la protecció i el caràcter reservat de les dades del Registre de Personal de la CASS.

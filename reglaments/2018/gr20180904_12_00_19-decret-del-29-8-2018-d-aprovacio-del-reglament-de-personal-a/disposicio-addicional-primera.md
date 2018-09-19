@@ -1,0 +1,4 @@
+# Disposició addicional primera.- Integració en grups funcionals i nivells
+Els empleats de la Caixa Andorrana de la Seguretat Social s’integren en les ocupacions professionals tipus i en els grups funcionals i nivells de classificació professionals corresponents, en funció dels llocs de treball que els corresponen en el moment d’entrada en vigor d’aquest reglament.
+El Consell d’Administració de la Caixa Andorrana de la Seguretat Social, a proposta de la Direcció General, ha d’aprovar la relació de llocs de treball d’acord amb el sistema de classificació previst per aquest decret en el termini de dotze mesos a comptar de l’entrada en vigor d’aquest decret. La classificació que correspon a cada empleat, i la nova estructura salarial, ha de ser-li notificada personalment, deixant-ne constància escrita.
+La descripció del lloc de treball ha de tenir en compte les tasques que realitza el personal actualment al servei de la CASS

@@ -1,0 +1,4 @@
+# Article 27. Provisió de places dels llocs de treball de comandament intermedi
+Les places dels llocs de treball de comandament intermedi són proveïdes per acord del Consell d’Administració, a proposta de la Direcció General, de qualsevol de les dues formes següents:
+a) Entre els empleats de caràcter fix de la CASS que acreditin la formació i els coneixements adequats als requeriments del lloc de treball i almenys dos anys de servei a la CASS. En aquest supòsit, el Consell d’Administració pot admetre, previ informe motivat de la Direcció, que l’experiència acreditada al servei de la CASS i/o les formacions internes realitzades supleixin la titulació acadèmica requerida per a la plaça.
+b) Per nomenament d’una persona externa a la CASS, convocant el procediment selectiu d’ingrés corresponent. La persona contractada en aquest supòsit ha d’acreditar la formació l’experiència laboral i els coneixements adequats als requeriments del lloc de treball.

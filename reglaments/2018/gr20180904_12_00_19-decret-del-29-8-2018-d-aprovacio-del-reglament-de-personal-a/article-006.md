@@ -1,0 +1,3 @@
+# Article 6. Participació del personal
+1. Els delegats de personal de la CASS han de ser consultats sobre els projectes de reglaments interns de personal, del Manual funcional de llocs de treball i del Manual del sistema de gestió de l’acompliment, amb caràcter previ a l’aprovació d’aquests textos pel Consell d’Administració, i poden emetre un informe sobre els projectes que els siguin consultats en el termini d’un mes
+2. Així mateix, els delegats de personal, per iniciativa pròpia, poden adreçar a la Direcció general propostes de mesures adreçades a millorar el funcionament administratiu de la CASS i les condicions de treball del seu personal. La Direcció ha d’examinar i respondre aquestes propostes.

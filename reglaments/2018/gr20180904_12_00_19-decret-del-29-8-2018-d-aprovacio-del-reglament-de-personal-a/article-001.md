@@ -1,0 +1,6 @@
+## Capítol primer. Disposicions generals
+# Article 1. Règim jurídic
+1. La relació de treball del personal de la Caixa Andorrana de Seguretat Social es regeix, amb caràcter principal, pel Codi de relacions laborals i per la resta de la normativa laboral.
+2. Aquest reglament de personal desenvolupa i complementa la normativa laboral per al personal de la Caixa Andorrana de Seguretat Social, i estableix els principals sistemes de gestió dels seus recursos humans.
+3. Dins del marc normatiu esmentat als apartats precedents, el Consell d’Administració de la Caixa Andorrana de Seguretat Social té la facultat d’aprovar els reglaments interns d’organitza- ció i de funcionament, i la Direcció General aprova les instruccions de servei que consideri convenients per organitzar el treball del seu personal.
+4. Els reglaments interns que aprovi el Consell d’Administració de la Caixa Andorrana de Seguretat Social han de respectar els drets adquirits pel personal de la CASS amb contracte anterior a la data de la seva entrada en vigor, especialment en matèria de flexibilitat horària, vacances, permisos i excedències. Les eventuals modificacions d’aquest reglament donaran lloc a una prèvia concertació amb el personal i es decidiràn de conformitat amb els principis fixats en el Codi de relacions laborals.

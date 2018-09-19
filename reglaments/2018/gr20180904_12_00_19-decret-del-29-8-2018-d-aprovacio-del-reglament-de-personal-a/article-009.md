@@ -1,0 +1,3 @@
+# Article 9. Conflicte d’interessos
+1. Els treballadors de la Caixa Andorrana de Seguretat Social que realitzin, fora de l’horari laboral, altres activitats professionals, ho han de notificar per escrit a la Direcció General, perquè verifiqui que no entren en conflicte d’interès amb les funcions desenvolupades a la CASS i que no atempten contra la bona imatge d’aquest organisme. La Direcció General pot imposar determinades condicions per fer compatibles ambdues activitats.
+2. En el contracte de treball, la CASS pot exigir la dedicació exclusiva, amb la prohibició que l’empleat treballi per a una altra empresa o autònomament. Aquesta clàusula s’ha d’ajustar al que preveu la legislació laboral.

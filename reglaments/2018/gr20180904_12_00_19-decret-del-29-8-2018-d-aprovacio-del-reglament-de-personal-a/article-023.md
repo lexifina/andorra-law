@@ -1,0 +1,2 @@
+# Article 23. Acollida dels nous empleats
+Per facilitar la integració del personal nou que s’incorpori a la CASS pel procediment selectiu d’ingrés, s’efectua un procés d’acollida formalitzat, coordinat entre el departament al que s’incorpora l’empleat i l’àmbit de recursos humans. En aquest procediment, s’informa la persona que ingressa dels principals aspectes organitzatius i de gestió de la CASS i se li assigna un tutor que monitoritza la seva acollida.
