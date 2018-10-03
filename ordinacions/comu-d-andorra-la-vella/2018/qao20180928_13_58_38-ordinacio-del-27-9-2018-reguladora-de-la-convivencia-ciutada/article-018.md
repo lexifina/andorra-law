@@ -1,0 +1,2 @@
+# Article 18. Aparcament de bicicletes
+Les bicicletes han d’emprar les instal·lacions específicament dissenyades per al seu aparcament. Resta específicament prohibit lligar-les a arbres, semàfors, bancs, papereres o davant de zones on hi hagi reserva de càrrega i descàrrega en horari dedicat a l’activitat, l’estacionament per a persones amb discapacitat, zones d’estacionament prohibit, parades de transport públic, passos per a vianants i en elements adossats a les façanes.

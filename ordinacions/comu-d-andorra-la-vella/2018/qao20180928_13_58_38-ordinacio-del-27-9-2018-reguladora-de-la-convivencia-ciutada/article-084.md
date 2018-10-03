@@ -1,0 +1,5 @@
+# Article 84. El manteniment dels espais públics
+1. Els animals han d’efectuar, amb caràcter preferent, les seves deposicions i orinar en els llocs expressament habilitats o, en el seu defecte, en els embornals de la xarxa de clavegueres i en la part inferior de la vorada de les voreres.
+En qualsevol cas, el propietari i/o posseïdor de l’animal ha d’adoptar totes les mesures que es trobin al seu abast, amb la finalitat d’evitar que l’animal embruti les vies i els espais públics, procedint de forma immediata a diluir l’orina de l’animal amb aigua i a retirar les matèries fecals, netejant la part de la via o el mobiliari públic que en resulti afectat si fos necessari.
+2. A efectes de complir amb les obligacions contingudes en l’apartat precedent, els propietaris i posseïdors d’animals de companyia que transitin per la via pública han d’anar equipats d’una ampolla d’aigua per diluir l’orina de l’animal i d’una bossa per recollir els excrements.
+3. En cap cas es poden utilitzar productes químics com el sofre o lleixiu per complir amb el deure de neteja previst a l’apartat 1, i només es poden utilitzar aquells productes comercials no tòxics preparats a tal efecte.

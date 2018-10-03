@@ -1,0 +1,5 @@
+# Article 21. Circulació de vianants per vies ciclistes
+Els vianants poden transitar per les vies ciclistes que no siguin d’ús exclusiu per a bicicletes, d’acord amb el següent:
+1. En el supòsit de circulació de vianants per vies ciclistes d’ús prioritari per a bicicletes, els vianants han de respectar en tot cas la preferència de les bicicletes i han de seguir les normes mínimes de seguretat i prudència a l’hora de creuar, canviar de direcció i de transitar-hi en general.
+2. En el cas de circulació de bicicletes per vies d’ús prioritari per a vianants, aquestes han de respectar en tot cas la preferència dels vianants i han de seguir les normes mínimes de seguretat i prudència a l’hora de creuar, canviar de direcció i de transitar-hi en general.
+3. Quan es tracti d’una via ciclista d’ús exclusiu per a bicicletes, els vianants poden creuar-la sempre que no interrompin el pas de bicicletes, però no la poden ocupar ni caminar-hi. Quan la via ciclista estigui situada a la calçada, els vianants han de creuar pels llocs senyalitzats.

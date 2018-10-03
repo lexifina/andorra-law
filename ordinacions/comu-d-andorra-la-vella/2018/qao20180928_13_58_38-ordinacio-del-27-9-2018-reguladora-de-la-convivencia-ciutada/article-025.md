@@ -1,0 +1,2 @@
+# Article 25. Prohibicions i limitacions
+La prohibició de circulació i estacionament en les zones de prioritat de vianants pot establir-se amb caràcter permanent, o fent referència a unes determinades hores del dia, o a uns determinats dies i podrà afectar a totes o només a algunes de les zones establertes. En el mateix sentit també es pot limitar la circulació o estacionament de vehicles per dimensió o tipus de vehicle.

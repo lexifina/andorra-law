@@ -1,0 +1,5 @@
+# Article 37. Responsabilitat i obligacions dels particulars
+1. La neteja dels espais privats correspon als particulars.
+2. És obligació del propietari i/o de la persona que ocupa en qualsevol qualitat el terreny, el local, el comerç, l’edifici o la finca en general, la neteja de voreres i paviments que hi confronten, com també la neteja i conservació de les connexions de les finques particulars a la xarxa general de clavegueram.
+3. En cas de copropietat dels elements assenyalats, s’estableix la responsabilitat solidària de neteja. Aquesta responsabilitat sorgeix sigui quin sigui el seu títol dominical o de possessió, o el règim de propietat o possessió amb què s’ostenti.
+4. Les persones indicades a l’apartat anterior procediran diàriament a netejar i escombrar el sector de voravia corresponent, obra o solar respectiu. La neteja amb aigua no es podrà realitzar en casos de baixes temperatures que puguin provocar capes de glaç a la calçada i/o voravia. No es poden emprar productes químics que puguin afectar la salut dels vianants o el medi ambient.
