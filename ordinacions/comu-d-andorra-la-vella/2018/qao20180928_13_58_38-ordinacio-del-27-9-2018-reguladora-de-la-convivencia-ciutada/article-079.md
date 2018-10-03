@@ -1,0 +1,4 @@
+# Article 79. Construcció, manteniment i treballs d’adequació
+1. El propietari i l’hortolà d’una parcel·la queden obligats solidàriament a conservar la parcel·la i les seves construccions accessòries en òptimes condicions, tant si es desenvolupa o no activitat agrícola.
+2. En cas de necessitat de realitzar treballs de restauració o d’adequació dels coberts, el propietari o hortolà de la parcel·la els haurà de realitzar sota el seu càrrec, i haurà d’enretirar el material de l‘enderroc seguint els criteris ambientals relacionats amb el triatge de residus.
+3. El Comú es reserva el dret d’inspeccionar periòdicament els coberts d’horticultura per assegurar el compliment de les previsions contingudes en aquesta Ordinació, i obligar el propietari o hortolà solidàriament a realitzar el manteniment i l’adequació pertinent en cas de detectar irregularitats.

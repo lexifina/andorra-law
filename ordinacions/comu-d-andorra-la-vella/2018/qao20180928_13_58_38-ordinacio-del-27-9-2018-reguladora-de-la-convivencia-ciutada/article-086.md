@@ -1,0 +1,4 @@
+# Article 86. Persones responsables
+1. Són responsables de les infraccions tipificades en aquesta Ordinació i de les corresponents sancions tots aquells que han participat en la comissió del fet infractor per qualsevol títol, siguin persones físiques o jurídiques. En aquest sentit, les persones que han estat requerides estan obligades a identificar-se i a permetre la correcta execució del control o constat d’infracció que puguin efectuar els agents de circulació, agents de medi ambient, inspectors comunals, o qualsevol altre representant comunal amb competències atribuïdes, mostrant la documentació preceptiva.
+2. Quan els fets infractors han estat ocasionats per un menor d’edat, responen solidàriament els seus pares, tutors o representants legals o de fet, d’acord amb l’ordre establert.
+3. Quan els fets infractors han estat ocasionats per un animal, respon el titular registral d’aquests.

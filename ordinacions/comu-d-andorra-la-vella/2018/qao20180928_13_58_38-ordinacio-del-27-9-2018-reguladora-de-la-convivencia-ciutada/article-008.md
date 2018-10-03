@@ -1,0 +1,4 @@
+# Article 8. Abandonament de vehicles a la via pública
+1. Es consideren vehicles abandonats, als efectes de la seva retirada de la via pública per part del corresponent servei comunal, aquells que romanguin més de 15 dies immobilitzats en un mateix lloc de manera ininterrompuda.
+2. Els vehicles considerats abandonats es traslladen a un recinte condicionat a tal efecte pel Comú, tot comunicant aquesta circumstància al seu titular o, si el propietari és desconegut, publicant dita circumstància per via edictal, als efectes de què, en el termini improrrogable d’un mes a comptar de la data de la notificació, els seus propietaris, degudament identificats, puguin adreçar-se a les oficines del Comú per a retirar-los, previ pagament de la sanció i del preu públic establert per raó del seu transport i pupil·latge.
+3. Transcorregut aquest termini, sense que els propietaris hagin retirat els vehicles, el Comú els considerarà abandonats i procedirà al seu desballestament.
