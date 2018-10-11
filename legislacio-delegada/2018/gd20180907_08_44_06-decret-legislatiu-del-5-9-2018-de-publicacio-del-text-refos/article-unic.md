@@ -1,0 +1,11 @@
+# Article únic
+S’ordena la publicació al Butlletí Oficial del Principat d’Andorra del text refós de la Llei 20/2007, del 18 d’octubre, de societats anònimes i de responsabilitat limitada, modificada per Llei 4/2008, del 15 de maig, de modificació de la Llei 20/2007, del 18 d’octubre, de societats anònimes i de responsabilitat limitada, la Llei 93/2010, del 16 de desembre, de mesures de promoció de l’activitat econòmica i social, i de racionalització i d’optimització dels recursos de l’Administració, la Llei 10/2012, del 21 de juny, d’inversió estrangera al Principat d’Andorra, la Llei 28/2013, del 19 de desembre, de modificació de la Llei 20/2007, del 18 d’octubre, de societats anònimes i de responsabilitat limitada, modificada per la Llei 4/2008, del 15 de maig, i per la Llei 93/2010, del 16 de desembre, la Llei 5/2015, del 15 de gener, de societats cooperatives d’Andorra, la Llei 3/2017, del 9 de febrer, del pressupost per a l’exercici del 2017, la Llei 14/2017, del 22 de juny, de prevenció i lluita contra el blanqueig de diners o valors i el finançament del terrorisme, la Llei 17/2017, del 20 d’octubre, de règim fiscal de les operacions de reorganització empresarial i de modificació de la Llei 95/2010, del 29 de desembre, de l’impost sobre societats; de la Llei 5/2014, del 24 d’abril, de l’impost sobre la renda de les persones físiques; de la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari; de la Llei 20/2007, del 18 d’octubre, de societats anònimes i de responsabilitat limitada, i de la Llei 21/2006, del 14 de desembre, de l’impost sobre les plusvàlues en les transmissions patrimonials immobiliàries, i de la Llei 16/2018, del 26 de juliol, de suport a l’activitat empresarial i al foment de l’emprenedoria.
+Disposició derogatòria
+Es deroga el Decret legislatiu del 26 de febrer del 2014 de publicació del text refós de la Llei 20/2007, del 18 d’octubre, de societats anònimes i de responsabilitat limitada.
+Disposició final única
+Aquest Decret entra en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Cosa que es fa pública per coneixement general.
+Andorra la Vella, 5 de setembre del 2018
+Antoni Martí Petit
+Cap de Govern
+Llei 20/2007, del 18 d’octubre, de societats anònimes i de responsabilitat limitada
