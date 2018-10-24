@@ -1,0 +1,11 @@
+# Article 33. Instal·lació de subministrament a motors tèrmics
+1. Les instal·lacions de subministrament a motors tèrmics són les que estan destinades a subministrar carburants o combustibles a motors tèrmics fixos.
+2. El subministrament de combustible es pot efectuar ja sigui per gravetat, ja sigui amb una bomba elèctrica amb recirculació automàtica.
+3. La instal·lació elèctrica s’ha d’efectuar d’acord amb la reglamentació específica vigent.
+4. Els materials utilitzats en la construcció dels equips han de ser resistents a la corrosió d’acord amb el que s’estableix en aquest Reglament.
+5. De manera opcional es poden instal·lar equips de control de subministrament, que poden ser mecànics o electrònics, adequats per a l’ús al qual es destinen i per a l’emplaçament on estiguin situats. La funció d’aquests equips és controlar el combustible subministrat a cada motor, així com gestionar la seva posada en funcionament i la parada de la instal·lació.
+6. Si el dipòsit d’emmagatzematge de combustible se subministra de forma automàtica des d’un altre dipòsit mitjançant un sistema de bomba elèctrica, el dipòsit receptor ha de disposar d’una vàlvula o una clau que eviti un ompliment superior al 80% de la capacitat que té. Aquest dispositiu ha de complir la norma EN13616. Alternativament, es pot instal·lar un sistema de doble nivell que asseguri que, en cas que el sistema normal de control d’ompliment falli, es tanqui automàticament una vàlvula de tall que eviti que el dipòsit s’ompli massa.
+7. A sota d’aquest dipòsit cal col·locar una safata de capacitat igual o superior a la del dipòsit d’emmagatzematge, llevat que aquest dipòsit sigui de doble paret.
+8. Aquestes instal·lacions estan prohibides a l’interior d’edificis destinats a altres usos que no siguin industrials quan es vulguin emmagatzemar productes de la classe B.
+9. Per a productes de les classes C i D, el recinte on estiguin ubicats a l’interior d’un edifici ha de disposar d’una ventilació adequada segons s’estableix en aquest Reglament. A efectes del perill d’incendi, aquests recintes es consideren un local tècnic amb un risc mitjà.
+10. Si els equips estan situats a l’exterior, poden cobrir-se amb una teulada lleugera i es poden tancar amb una xarxa metàl·lica oberta.

@@ -1,0 +1,5 @@
+## Capítol segon. Regulació general dels dipòsits d’hidrocarburs
+# Article 5. Dipòsits
+1. Tots els dipòsits han de ser obligatòriament de doble paret, del mateix material o d’un de diferent, d’acord amb les normes EN 12285-1, EN 12285-2 i EN 13341, d’acord amb la Llei competent en seguretat i qualitat industrial. Està totalment prohibit instal·lar dipòsits de capa simple.
+2. Els dipòsits han de disposar sempre d’un sistema de detecció de fuites. Aquest sistema ha de ser conforme a la norma EN 13160, i el detector i els seus accessoris han de ser accessibles per facilitar-ne el control. En cas que funcioni elèctricament, la connexió ha de ser directa a la xarxa i de manera permanent.
+3. Tot dipòsit ha de disposar d’un sistema o un element, contrastat pel seu fabricant, que permeti mesurar la quantitat real de producte que s’emmagatzema en un moment determinat sense perjudici que es pugui disposar d’altres sistemes que permetin la mesura a distància o en temps real. Sempre que sigui tècnicament possible, aquest dispositiu s’ha de situar al costat de la boca de càrrega.

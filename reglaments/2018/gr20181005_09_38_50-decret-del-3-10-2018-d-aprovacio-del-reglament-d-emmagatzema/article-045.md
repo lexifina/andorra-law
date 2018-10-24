@@ -1,0 +1,9 @@
+# Article 45. Condicions particulars de les canonades
+1. En cap cas no es poden instal·lar dins dels edificis canalitzacions que continguin o hagin de contenir productes de la classe B.
+2. El traçat de les canonades que van des del mesurador a l’assortidor pot efectuar-se, amb equips i procediments adequats, per sobre la marquesina.
+3. Els aparells assortidors o de subministrament poden tenir allunyat el mesurador volumètric de l’assortidor que incorpora el dispositiu del lliurament del producte. Estan units entre ells per una canonada rígida.
+4. Qualsevol tub ha de tenir un pendent continu de com a mínim un 1% cap al dipòsit, de manera que no es pugui formar cap retenció de líquid en un lloc inaccessible.
+5. Els tubs que circulin soterrats han de ser de doble capa, amb un sistema de detecció de fuites. Cal fer un estudi per tal de preveure tants detectors de fuites com siguin necessaris i estudiar la ubicació perquè siguin com més efectius millor.
+6. Les canonades soterrades han d’estar disposades a sobre d’un llit de material granular exempt d’arestes o d’elements agressius, d’un gruix no inferior a 10 cm. Per sobre s’ha de disposar una capa de 20 cm de gruix del mateix material, de manera que els tubs quedin totalment protegits.
+7. Abans de soterrar les canonades, se sotmeten a una prova de resistència i estanquitat de 2 bar de pressió relativa durant una hora. En les canonades d’impulsió, en les instal·lacions amb bombes de pressió, la prova s’ha de fer a una pressió no inferior a 1,5 vegades la pressió màxima de treball de la bomba durant una hora. Durant la prova de resistència i estanquitat s’ha de comprovar la manca de fuita en les unions, les soldadures i les juntes mitjançant l’aplicació de productes especials destinats a aquesta finalitat.
+8. Abans de soterrar les canonades s’ha de controlar que les proteccions mecàniques tenen continuïtat i no s’aprecien defectes visuals.

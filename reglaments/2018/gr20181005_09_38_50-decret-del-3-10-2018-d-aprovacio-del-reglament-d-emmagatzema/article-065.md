@@ -1,0 +1,5 @@
+# Article 65. Exempcions en instal·lacions existents
+1. Quan una instal·lació existent no es pugui adaptar a les normes d’aquest Reglament, l’instal·lador o el tècnic competent ha d’informar el titular de la instal·lació dels elements que no es poden adaptar a la reglamentació amb els eventuals inconvenients. També haurà d’informar de les eventuals campanyes d’ajuda o finançament que pugui oferir l’Administració al respecte.
+2. El titular pot demanar al departament competent una exempció del compliment del Reglament en aquells punts en què sigui necessari, seguint el procediment previst en aquest Reglament per a les modificacions importants, adjuntant a l’estudi d’alternatives i de les diferents possibilitats tècniques i energètiques disponibles, a més a més, la documentació següent:
+- Els arguments i elements que demostren la impossibilitat total i absoluta de complir el Reglament, detallant els elements de la instal·lació afectats.
+- La proposta de solucions alternatives, que han de proporcionar com a mínim les mateixes condicions de seguretat que resultin d’aplicar el Reglament.
