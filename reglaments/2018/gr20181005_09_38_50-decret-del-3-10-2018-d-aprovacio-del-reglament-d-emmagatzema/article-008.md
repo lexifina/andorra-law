@@ -1,0 +1,7 @@
+# Article 8. Emmagatzematge en dipòsits soterrats
+1. L’emplaçament respecte dels fonaments dels edificis i dels suports es du a terme, segons el criteri del tècnic redactor del projecte, de tal manera que les càrregues no es transmetin al dipòsit.
+2. Els dipòsits s’han de col·locar i llastrar, si escau, de manera que puguin suportar amb seguretat les accions que en un moment determinat es puguin originar en el terreny circumdant, especialment per als efectes d’immersió. En aquest cas es considera que és segur quan el coeficient de seguretat és igual o superior a 3.
+3. Es limita la capacitat d’emmagatzematge a l’interior d’edificacions a 30 m3 per a líquids de la classe B i a 100 m3 per als de les classes C i D. En casos degudament justificats, el ministeri encarregat de la seguretat industrial pot autoritzar capacitats més grans.
+4. La implantació del dipòsit l’ha d’efectuar l’empresa instal·ladora i, en cas que sigui preceptiu un projecte, sota la supervisió de la direcció facultativa. En cap cas no s’ha de tapar sense que la direcció facultativa o el tècnic, en cas de no ser necessari un projecte, hagi comprovat la implantació correcta del dipòsit i de les canonades.
+5. La distància de qualsevol punt del dipòsit al límit de propietat ha de ser com a mínim de 0,5 m.
+6. A excepció de les zones comunes del garatge o el pàrquing, el pas d’home no pot trobar-se en cap local on es prevegi la presència de persones.

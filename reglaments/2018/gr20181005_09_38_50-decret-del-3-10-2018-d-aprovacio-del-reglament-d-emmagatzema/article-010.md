@@ -1,0 +1,5 @@
+# Article 10. Emmagatzematge en dipòsits en fossa
+1. Les instal·lacions en fossa poden ser de dos tipus: en fossa tancada (buit soterrat o habitació soterrada) o en fossa mig tancada.
+2. Les instal·lacions en fossa tancada (buit soterrat o habitació soterrada) es consideren, quant a dimensions i disseny, instal·lacions de superfície, descrites a l’article relatiu a l’emmagatzematge en dipòsits de superfície d’aquest Reglament. La coberta de la fossa pot estar a un nivell diferent del terreny circumdant.
+3. Les instal·lacions en fossa mig tancada són aquelles que disposen d’una ventilació entre la coberta i la fossa. La distància mínima entre la coberta i l’acabament superior dels paraments laterals de la fossa ha de ser de 50 centímetres com a mínim. El disseny ha de preveure que no pugui entrar l’aigua de pluja a l’interior de la fossa. Aquest tipus d’instal·lació es considera, a tots els efectes, com una instal·lació en fossa tancada.
+4. La fossa ha de ser estanca, entre altres raons per evitar l’entrada d’aigües subterrànies.

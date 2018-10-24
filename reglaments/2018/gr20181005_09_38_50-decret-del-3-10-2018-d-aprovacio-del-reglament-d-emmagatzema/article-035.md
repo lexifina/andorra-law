@@ -1,0 +1,4 @@
+# Article 35. Classificació dels emplaçaments elèctrics
+La classificació dels emplaçaments s’ha de fer segons el que preveu la normativa aplicable vigent en matèria d’instal·lacions elèctriques de baixa tensió. Aquesta classificació s’ha de fer tenint en compte el següent:
+a. La classe d’emplaçament. S’ha de determinar en funció del tipus de producte existent. Les instal·lacions per al subministrament a vehicles es consideren emplaçaments de la classe 1 pel fet que hi pot haver gasos, vapors o boires en quantitat suficient per produir atmosferes explosives o inflamables. La classificació d’emplaçaments perillosos s’ha de fer segons la norma EN 60079-10.
+b. Cada una de les zones i la seva extensió. Les zones es classifiquen en zona 0, zona 1 i zona 2, que queden definides en la normativa aplicable en matèria d’instal·lacions elèctriques de baixa tensió vigent.

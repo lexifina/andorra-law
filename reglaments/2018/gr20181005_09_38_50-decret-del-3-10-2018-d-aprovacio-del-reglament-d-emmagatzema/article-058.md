@@ -1,0 +1,3 @@
+# Article 58. Posada en servei de les instal·lacions noves que no han requerit projecte
+1. L’instal·lador ha de vetllar perquè s’efectuïn tots els controls i totes les comprovacions necessàries abans de la posada en servei de la instal·lació
+2. Un cop finalitzats els treballs i les comprovacions pertinents, el titular ha de sol·licitar la placa d’identificació de la instal·lació descrita anteriorment al departament competent, segons les modalitats i eines facilitades, que ha d’anar acompanyada de la fitxa justificativa de l’instal·lador que ha executat els treballs amb el contingut mínim que s’estableix a l’annex 4, de les actes de les proves de les diferents parts de la instal·lació, quan siguin preceptives, i d’un certificat de l’assegurança de la instal·lació.
