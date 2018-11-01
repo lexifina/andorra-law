@@ -1,0 +1,6 @@
+## TÍTOL I.- Finalitat i àmbit d’aplicació.
+# Article 1.
+1. La present ordinació té per objecte la regulació del trànsit, circulació, estacionament i seguretat viària sobre les vies urbanes, sobre les carreteres secundàries, camins comunals, circuits de muntanya i sobre qualsevol espai obert a la lliure circulació de persones, animals i vehicles dins del terme de la Parròquia.
+2. Les disposicions d’aquesta Ordinació conformen els drets i els deures dels vianants, dels conductors de vehicles, tant de servei públic com particular, dels titulars de vehicles, de les activitats de transport, així com dels usuaris de les reserves d’estacionament i dels titulars de llicències de gual.
+3. Quan les circumstàncies ho requereixin, els serveis competents poden adoptar mesures especials de regulació del trànsit amb la prohibició o restricció de la circulació de vehicles, canalització de les entrades i sortides de les zones habitades i reordenació de l’estacionament, fent compatible l’aplicació de les mesures adoptades amb una equitativa distribució entre els usuaris.
+Quan les mesures anteriors afectin vials compresos en la xarxa bàsica de vials es tindrà en compte les mesures previstes a la Llei 7/2005, de 21 de febrer, de designació de carreteres i normativa complementària.

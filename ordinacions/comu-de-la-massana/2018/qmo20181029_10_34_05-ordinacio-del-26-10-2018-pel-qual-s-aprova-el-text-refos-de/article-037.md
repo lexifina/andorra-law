@@ -1,0 +1,9 @@
+## TÍTOL VII.- Normes de procediment.
+## CAPÍTOL Únic.- Disposicions generals.
+# Article 37.
+1. Les normes de procediment relatives a la imposició de sancions d’estacionament i de circulació imposades pels agents de circulació del Comú queden regulades mitjançant reglament.
+2. Actuarà com a òrgan instructor dels procediments sancionadors el personal adscrit al Servei de Circulació del Comú, el qual s’encarregarà de recepcionar els constats d’infracció establerts pels agents i les al·legacions presentades pels afectats; impulsar el procés en totes les seves fases i practicar les proves que consideri necessàries per a l’aclariment dels fets.
+3. Les persones no residents al Principat que siguin objecte d’un constat d’infracció han de constituir un dipòsit equivalent a l’import de la multa que els pugui ésser imposada. Si no ho poden fer se’ls permet que aportin una caució o aval suficient emès per una entitat bancària del Principat o per persona solvent a criteri de l’agent. En cas contrari, l’agent de circulació procedirà a la immobilització del vehicle i s’actuarà en els termes previstos a l’article 28.4 de la present Ordinació.
+4. El Reglament de procediment sancionador podrà establir reduccions en el pagament de l’import de les sancions en determinats supòsits.
+## DISPOSICIONS FINALS.
+Primera.- Queden derogats el Reglament de procediment per a les sancions d’estacionament i circulació imposades pel Comú de La Massana de 4 de desembre de 1996, en aquelles parts que quedin modificades per la present Ordinació; l’apartat III “Abandó de vehicles a la via pública de l’Ordinació de Neteja i Higiene Pública, el Reglament regulador del servei d’estacionament limitat de vehicles a la via pública (zona blava) de 13 de març de 2008, i el Reglament relatiu a les sancions d’estacionament i circulació imposades pel Comú de La Massana de 4 de desembre de 1996.
