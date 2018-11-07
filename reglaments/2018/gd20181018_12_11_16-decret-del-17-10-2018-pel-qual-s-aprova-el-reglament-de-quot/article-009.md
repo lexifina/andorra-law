@@ -1,0 +1,6 @@
+# Article 9. Termini de presentació de sol·licituds i vigència de les autoritzacions
+1. El termini de presentació de les sol·licituds d’autoritzacions al Servei d’Immigració a l’empara d’aquest Reglament s’inicia a partir de la seva entrada en vigor i finalitza el 29 de març del 2019.
+2. Les autoritzacions lliurades a l’empara d’aquest Reglament són vigents a partir de la seva entrada en vigor i fins al 30 d’abril del 2019.
+Article 10. Condicions per al canvi de lloc de treball
+Les autoritzacions concedides a l’empara d’aquest Reglament permeten al titular canviar de lloc de treball durant el període de vigència de l’autorització, sempre que es tracti d’exercir una de les activitats laborals definides a l’article 2 i que es respecti el requisit salarial segons disposa l’article 5.
+Cosa que es fa pública per a coneixement general.
