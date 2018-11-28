@@ -1,0 +1,2 @@
+# Article 52. Circumstàncies excepcionals i imprevisibles
+La responsabilitat establerta en virtut de les seccions segona i tercera no s’aplica en cas que concorrin circumstàncies excepcionals i imprevisibles, fora del control de la part que invoca acollir-se a aquestes circumstàncies, les conseqüències de les quals haurien estat inevitables malgrat tots els esforços en sentit contrari, o quan a un proveïdor de serveis de pagament se li apliquin altres obligacions legals establertes per la normativa vigent.

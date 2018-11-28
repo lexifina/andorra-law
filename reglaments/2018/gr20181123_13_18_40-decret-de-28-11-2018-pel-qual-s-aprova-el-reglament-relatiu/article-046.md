@@ -1,0 +1,4 @@
+# Article 46. Data de valor i disponibilitat de fons
+1. La data de valor de l’abonament al compte de pagament del beneficiari no pot ser posterior al dia hàbil en què l’import de l’operació de pagament s’hagi abonat en el compte del proveïdor de serveis de pagament del beneficiari.
+2. El proveïdor de serveis de pagament del beneficiari ha de garantir que l’import de l’operació de pagament estigui a disposició del beneficiari, immediatament després que s’aboni aquest import al compte del proveïdor de serveis de pagament del beneficiari si, per part del proveïdor de serveis de pagament del beneficiari, no hi ha conversió de divisa. L’obligació imposada en aquest apartat és aplicable també als pagaments efectuats en l’àmbit intern d’un proveïdor de serveis de pagament.
+3. La data de valor del càrrec al compte de pagament de l’ordenant no pot ser anterior al moment exacte en què l’import de l’operació de pagament es carregui al compte de pagament.

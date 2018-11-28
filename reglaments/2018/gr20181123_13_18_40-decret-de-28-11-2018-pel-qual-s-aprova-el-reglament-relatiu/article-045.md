@@ -1,0 +1,2 @@
+# Article 45. Efectiu ingressat en un compte de pagament
+Quan un consumidor ingressi efectiu en un compte de pagament obert en un proveïdor de serveis de pagament en la divisa en la qual estigui denominat aquest compte, el proveïdor de serveis de pagament ha de garantir que l’import estigui disponible i tingui data de valor immediatament després del moment de recepció dels fons. Quan l’usuari de serveis de pagament no sigui un consumidor, l’import ha d’estar disponible i amb data de valor del mateix dia com a molt tard el dia hàbil següent al de la recepció dels fons.
