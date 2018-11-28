@@ -1,0 +1,3 @@
+# Article 51. Dret a reemborsament
+1. Quan la responsabilitat d’un proveïdor de serveis de pagament en virtut dels articles 33 i 48 sigui atribuïble a un altre proveïdor de serveis de pagament o a un intermediari, aquest proveïdor de serveis de pagament o l’intermediari ha d’indemnitzar el primer proveïdor de serveis de pagament per les possibles pèrdues ocasionades o pels imports pagats en virtut dels articles 33 i 48. Pertoca indemnitzar en cas que algun dels proveïdors de serveis de pagament no faci ús de l’autenticació reforçada de clients.
+2. Els proveïdors de serveis de pagament i els intermediaris poden acordar indemnitzacions econòmiques suplementàries a les previstes a l’apartat 1.

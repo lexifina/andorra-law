@@ -1,0 +1,8 @@
+## Títol II. Règim jurídic dels serveis de pagament
+## Capítol primer. Transparència de les condicions i els requisits d’informació
+## Secció primera. Àmbit d’aplicació de la transparència de les condicions i els requisits d’informació
+# Article 3. Àmbit d’aplicació de la transparència de les condicions i els requisits d’informació
+1. Aquest capítol s’aplica a les operacions de pagament únic, els contractes marc i les operacions de pagament cobertes per aquests contractes que es desenvolupin en euros dins del Principat d’Andorra. Quan l’usuari de serveis de pagament no és un consumidor o una microempresa, les parts poden acordar excloure’n l’aplicació, totalment o parcialment.
+2. Aquest capítol no és aplicable a les persones que únicament prestin el servei d’informació sobre comptes, a excepció dels articles 8 i 15.
+3. Aquest capítol també s’aplica quan l’operació estigui denominada en una divisa distinta de l’euro i el proveïdor de serveis de pagament de l’ordenant i del beneficiari o el proveïdor únic de serveis de pagament estiguin situats a Andorra, respecte de la part de l’operació que es desenvolupi a Andorra, a excepció de la lletra b de l’apartat 1 de l’article 8, la lletra e de l’apartat 2 de l’article 15 i la lletra a de l’article 19.
+4. Aquest capítol també és aplicable quan l’operació estigui denominada en euros o en una divisa distinta de l’euro i només el proveïdor de serveis de pagament de l’ordenant o del beneficiari estigui situat a Andorra, respecte de la part de l’operació que es desenvolupi a Andorra, a excepció de la lletra b de l’apartat 1 de l’article 8, la lletra e de l’apartat 2 de l’article 15 i la lletra g de l’apartat 5 de l’article 15.
