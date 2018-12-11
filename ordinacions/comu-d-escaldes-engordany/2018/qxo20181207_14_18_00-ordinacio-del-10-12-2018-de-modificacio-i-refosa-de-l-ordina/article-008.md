@@ -1,0 +1,2 @@
+# Article 8. Obtenció d’una autorització excepcional
+Per a l’obtenció d’una autorització excepcional, els conductors dels vehicles definits en el supòsit a) de l’article núm. 3 anterior, han d’acreditar al Servei de Circulació, segons el cas, el títol pel qual ocupen una unitat immobiliària radicada a la zona de vianants o l’autorització d’exercici d’una activitat comercial o d’una professió lliberal a la mateixa zona.

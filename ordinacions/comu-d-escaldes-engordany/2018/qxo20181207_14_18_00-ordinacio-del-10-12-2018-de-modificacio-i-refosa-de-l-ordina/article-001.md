@@ -1,0 +1,4 @@
+# Article 1. Àmbit d’aplicació i objecte
+L’àmbit d’aplicació d’aquesta Ordinació és tot l’espai públic conegut com a Vivand, i compost d’una banda per tota la zona reservada per a vianants que comprèn el tram de l’avinguda Carlemany entre el carrer de la Unió / carrer del Valira i l’avinguda de les Escoles / carrer del Picó, i, d’altra banda, pels carrers travessers que li donen accés.
+L’objecte d’aquesta Ordinació és la regulació de les condicions d’accés de vehicles rodats a Vivand.
+A efectes d’aquesta Ordinació, es consideren com a vehicles rodats tots aquells aparells guiats, o no, per l’ésser humà, dotats, o no, de mitjans de propulsió mecànica propis i independents de l’exterior, que permeten fer desplaçaments d’un lloc a un altre. S’hi inclouen entre altres tots els vehicles d’una, dues o quatre rodes així com els patins i monopatins. Se n’exclouen els vehicles rodats unipersonals específicament adaptats per a persones amb mobilitat reduïda.
