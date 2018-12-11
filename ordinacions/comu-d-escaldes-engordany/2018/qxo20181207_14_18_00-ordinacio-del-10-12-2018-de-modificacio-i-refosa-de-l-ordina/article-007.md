@@ -1,0 +1,2 @@
+# Article 7. Obtenció de l’autorització d’accés permanent
+Per a la inscripció al sistema de control d’accés automàtic de matrícules dels vehicles autoritzats i l’obtenció de l’autorització d’accés permanent, els conductors dels vehicles definits en el supòsit b) de l’article núm. 3 anterior, han d’acreditar al Servei de Circulació, el títol pel qual ocupen una plaça d’aparcament radicada a la zona de vianants.
