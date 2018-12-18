@@ -1,0 +1,4 @@
+# Article 2. Àmbit d’aplicació
+1. L’àmbit d’aplicació d’aquesta Ordinació se circumscriu als espais públics de la parròquia d’Andorra la Vella que el Comú consideri que han de disposar de zones d’estacionament amb limitació horària. La distribució d’aquestes zones s’estableix amb l’objectiu de fer més eficient l’aprofitament de l’ús de la via pública i garantir una distribució equitativa dels estacionaments en zones d’alta demanda d’aparcament.
+2. L’establiment de les zones concretes d’estacionament amb limitació horària dins la parròquia, així com el nombre de places, els horaris i les tarifes són competència de la Junta de Govern del Comú.
+3. Les zones de la via pública destinades a estacionament amb limitació horària han d’estar degudament senyalitzades perquè siguin clarament identificables.
