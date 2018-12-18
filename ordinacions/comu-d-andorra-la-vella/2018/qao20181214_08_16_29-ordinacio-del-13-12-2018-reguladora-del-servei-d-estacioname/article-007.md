@@ -1,0 +1,2 @@
+# Article 7. Anul·lació de sancions
+Pel que fa a les infraccions a), b), c), les denúncies poden ser cancel·lades sense donar lloc a sanció, adquirint un tiquet d’anul·lació de la denúncia per un preu de 10 euros, dins de l’hora següent al temps màxim d’estacionament concedit pel títol habilitant adquirit o des de la interposició de la denúncia en cas de no disposar d’aquest títol, i dipositant el referit tiquet d’anul·lació a la bústia de la màquina o lliurant-lo a un agent o personal habilitat pel control d’estacionament.
