@@ -1,0 +1,4 @@
+# Article 6. Renovació del carnet de caçador
+1. El titular que vulgui renovar el seu carnet ha de presentar una sol·licitud de renovació juntament amb el carnet que s’ha de renovar. La vigència és de deu temporades suplementàries a partir de la data de caducitat del carnet renovat. En el cas dels titulars menors de vint anys, aquest termini es redueix a cinc temporades.
+2. En cas de pèrdua o robatori del carnet, el titular ha de presentar una sol·licitud de renovació al Servei de Tràmits del Govern acompanyada de la denúncia de pèrdua o robatori presentada al Servei de Policia. La vigència del carnet duplicat és la mateixa que la del carnet anterior.
+3. En cas de deteriorament del carnet, el titular ha de presentar una sol·licitud de renovació al Servei de Tràmits del Govern acompanyada del carnet deteriorat. La vigència del carnet duplicat és la mateixa que la del carnet anterior.

@@ -1,0 +1,8 @@
+## Capítol segon. Carnet de caçador
+# Article 3. Requisits per a l’obtenció del carnet de caçador
+1. Els requisits per a l’obtenció del carnet són els que es regulen per a l’obtenció de les llicències de caça en la normativa vigent.
+2. Quan se sol·licita una llicència de caça o carnet de caçador per primera vegada o després d’haver estat inhabilitat per una infracció de la Llei de caça o per resolució judicial, el sol·licitant ha de superar l’avaluació per a l’obtenció del carnet de caçador, establerta en el capítol tercer, sense perjudici dels supòsits dels apartats establerts en aquest article.
+3. En el supòsit que el sol·licitant justifiqui que és titular d’una llicència de caça estrangera d’una antiguitat mínima de cinc anys i obtinguda amb un sistema establert de proves, i que el país o regió d’origen de la llicència estrangera convalidi la llicència de caça d’Andorra, s’expedirà el carnet de caçador.
+4. Els sol·licitants titulars d’una llicència de caça estrangera amb una antiguitat mínima de cinc anys poden sol·licitar la inscripció en el sorteig d’una llicència de caça acompanyada i participar en un pla de caça acompanyada. En aquest cas no es lliura el carnet de caçador que es substitueix pel lliurament del certificat d’adjudicació.
+5. En el supòsit que el sol·licitant sigui titular d’una llicència de caça estrangera, però que no es compleixin els requisits dels apartats anteriors, el sol·licitant ha de superar l’avaluació per a l’obtenció del carnet de caçador, establerta en el capítol tercer.
+6. En cas que el sol·licitant estigui inhabilitat per una infracció administrativa de la Llei de caça o per resolució judicial, no podrà obtenir el carnet de caçador ni la llicència de caça acompanyada.
