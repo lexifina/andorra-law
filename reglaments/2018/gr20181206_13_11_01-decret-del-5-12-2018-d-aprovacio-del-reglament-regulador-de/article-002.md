@@ -1,0 +1,2 @@
+# Article 2. Definició
+D’acord amb aquest Reglament s’entén per manipulació manual de càrregues qualsevol operació de transport o subjecció d’una càrrega superior a 3 kg per part d’un o diversos treballadors, com l’aixecament, la col·locació, l’empenta, la tracció o el desplaçament, que per les seves característiques o condicions ergonòmiques desfavorables comporti riscos, en particular dorsolumbars, per als treballadors.
