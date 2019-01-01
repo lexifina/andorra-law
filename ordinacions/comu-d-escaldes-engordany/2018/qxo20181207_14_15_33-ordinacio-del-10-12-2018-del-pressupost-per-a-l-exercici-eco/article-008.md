@@ -1,0 +1,4 @@
+# Article Vuitè. Contractes de subministrament
+No es poden desagregar els subministraments que, sent de la mateixa naturalesa, s’adquireixen en el mateix mes de cada exercici pressupostari.
+Els contractes de subministrament no poden tenir un termini de vigència superior a dos anys.
+Excepcionalment, els contractes de subministrament relatius a l’equipament tècnic i a la vestimenta, la uniformitat de la qual hagi estat declarada necessària, es podran renovar per un període de dos anys.
