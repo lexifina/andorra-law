@@ -1,0 +1,316 @@
+# Article 9. Preus públics per a la prestació de serveis de tipus no administratiu
+9.1 Escoles bressol
+Fet generador: constitueix el fet generador del preu públic la prestació del servei de l’Escola Bressol.
+Import: l’import d’aquest preu públic s’estableix de la manera següent:
+Preus mensuals Escoles Bressol
+• Règim de tot el dia: 348,00 €
+• Règim de mig dia, matí: 210,00 €
+• Règim de mig dia, tarda: 162,00 €
+• Dissabte matí: 40,00 €
+El pagament d’aquests preus públics és mensual i es merita el primer dia de cada mes.
+El pagament de la quota resultant s’efectua per càrrec domiciliat al compte que el beneficiari designi en una entitat bancària legalment autoritzada a Andorra.
+9.2 Servei de restauració Llar de Jubilats
+• Preu menú: 5,75 €
+• Preu menú ecològic: 8,90 €
+9.3 Activitats esportives i de lleure.
+9.3.1 piscines Comunals
+S’estableixen els següents preus públics per a la utilització de les instal·lacions de les Piscines Comunals.
+ENTRADA PISCINA | Preu fixat |
+De 0 a 5 anys gratuït | 0,00 € |
+Entrada adult piscina | 5,00 € |
+Abonament 10 entrades piscina | 45,00 € | * Caducitat 12 mesos
+* Les persones < 18 anys i els > 60 anys gaudiran d’un 50% de descompte |
+ENTRADA PISCINA + GIMNÀS | Preu fixat |
+Entrada individual piscina + gimnàs | 12,50 € |
+* 50% descompte abonats centres esportius comunals |
+* Les persones < 18 anys i els > 60 anys gaudiran d’un 50% de descompte |
+ABONAMENTS MENSUALS | Adult | Matrícula | Parella (Mateix compte) | Matrícula
+Abonament aquàtic | 15,00 € | 15,00 € | 27,00 € | 27,00 €
+Abonament aquàtic + gimnàs | 21,50 € | 21,50 € | 38,70 € | 38,70 €
+Abonament aquàtic + fitness | 43,50 € | 43,50 € | 78,30 € | 78,30 €
+Abonament complet (Aigua+gimnàs + Fitness) | 49,35 € | 49,35 € | 88,83 € | 88,83 €
+* Les persones < 18 anys i els > 60 anys gaudiran d’un 50% de descompte
+* L’abonament complet gaudirà d’un 10% de descompte
+| Parella amb 1 o més fills | Matrícula | Monoparental amb 1 o més fills | Matrícula
+Abonament aquàtic familiar | 33,75 € | 33,75 € | 20,25 € | 20,25 €
+* Les persones < 18 anys i els > 60 anys gaudiran d’un 50% de descompte
+CLASSES DIRIGIDES FITNESS | Abonat
+1 Sessió de fitness | 5,00 €
+ALTRES | Preu fixat
+Lloguer carrer piscina / hora | 20,00 €
+Lloguer mensual armariet vestidor | 6,00 €
+Polsera d’accés | 5,00 €
+Targeta d’accés | 3,00 €
+VENDA DE MATERIAL | Preu fixat
+Casquet de bany | 2,50 €
+Ulleres de natació infant | 4,13 €
+Ulleres de natació adult | 4,50 €
+9.3.2. Activitats Aquàtiques
+S’estableixen els següents preus públics per a les activitats aquàtiques de les piscines comunals durant els cursos escolars 2018 - 2019 i 2019 – 2020.
+NATACIÓ | Preu fixat |
+Escola de natació infantil (1-4 anys) - Preu trimestre | 63,50 € |
+* 1 Sessió setmana | |
+Escola natació (5-16 anys) - Preu trimestre | 127,00 € |
+* 2 Sessions setmana | |
+| Abonat | No abonat
+Curset de natació adult (12 sessions) | 72,00 € | 140,00 €
+*Mínim 3 pax | |
+9.3.3 Activitats per a infants i Gent Gran.
+S’estableixen els següents preus públics per a les activitats esportives dels Esports d’Estiu, Espai lleure per a les vacances escolars, Esports de Neu i de Pasqua i Cursets intensius durant el curs escolar 2019 – 2020:
+Esports d’estiu
+a) Infants:
+• 1 setmana amb dinar inclòs (5 dies)*: 72,00 €
+Pels nens de més de 10 anys:
+• 1 setmana-(5 dies)* 41,00 €
+• 1 setmana matí o tarda -(5 dies)* 26,00 €
+• Dinar-(5 dies) 31,00 €
+• Ludoteca (de 18h. 30mn. a 20h): 5,00 €/setmana
+* A partir de la 5ª setmana s’aplica un preu setmanal de 33,00 € o de 64,00 € en el cas de dinar inclòs.
+b) Gent Gran:
+• 1 torn (3 dies)*: 10,00 €
+Espai Lleure
+• Preu: 10,25 € per dia
+• Ludoteca (de 18h. 30mn a 20h30mn): 1,00 € per dia
+• Suplement horari: 2,55 € per dia
+• Dinar: 6,20 € per dia
+El preu setmanal es calcula en funció dels dies laborables
+Esports de Neu
+• Setmana de neu (5 dies): 90,00 € (dinar inclòs)
+• Ludoteca (de 18h. 30mn. a 20h) 5,00 €/setmana
+Esports de Pasqua
+• 1 setmana (4 dies): 72,00 € (dinar inclòs)
+• Ludoteca (de 18h. 30mn. a 20h) 4,00 €/setmana
+Cursets intensius
+• 1 setmana amb dinar inclòs (5 dies) 95,00 € (dinar inclòs)
+• Ludoteca (de 18h. 30mn. a 20h) 5,00 €/setmana
+• 1 setmana matí o tarda (5 dies) 40,00 €/setmana
+9.3.4.- Excursions guiades, sortides i Itineraris temàtics.-
+Per a les excursions guiades programades per a l’estiu 2019, s’aplicaran els següents preus públics en funció de l’activitat:
+Activitat | Adult | Infant
+Sortida temàtica 1/2 dia | 23,00 € | 11,50 €
+Sortida temàtica llargs | 35,00 € | 17,50 €
+Via ferrata | 33,00 € |
+Escalada | 33,00 € |
+Itinerari temàtic | 3,00 € | 3,00 €
+Sortides d’educació ambiental per grups
+| Preu persona ½ dia | Preu persona 1 dia
+De 6 a 12 persones | 13,50 € | 19,00 €
+Preu grup | 195,00 € | 270,00 €
+9.3.5 Espai de Lleure.
+Per a les inscripcions a l’Espai de Lleure durant el curs escolar 2019 – 2020, s’aplicaran els següents preus públics:
+• De dilluns a divendres: 78,10 € mensuals
+• Dissabtes (mig dia): 29,10 € mensuals
+• 1 Dissabte (mig dia): 9,00 € dia
+9.3.6 Tallers.
+Per a les inscripcions als Tallers durant el curs 2019 – 2020, s’aplicaran els següents preus públics:
+a) Adults:
+• Tallers d’art
+2 h setmana 121,30 € trimestre
+2,5h setmana 151,65 € trimestre
+• Line dance
+1h setmana 52,60 € trimestre
+1,5 h setmana 78,90 € trimestre
+• Balls de saló
+1,5 h setmana 80,90 € trimestre
+• Aeròbic i claqué
+1 h setmana 40,45 € trimestre
+2 h setmana 77,90 € trimestre
+• Tèxtil
+1,5 h setmana 76,85 € trimestre
+3 h setmana 141,55 € trimestre
+4,5 h setmana 210,30 € trimestre
+6 h setmana 274,00 € trimestre
+2h setmana Patchwork 120,00 € trimestre
+• Vidre
+1,5 h setmana 118,30 € trimestre
+3 h setmana 232,55 € trimestre
+4,5 h setmana 314,40 € trimestre
+Utilització forn vidre 62,70 € fornada
+b) Infants
+• Expressió Plàstica 1 h setmana 46,50 € trimestre
+1,5h setmana 63,70 € trimestre
+• Dansa 1 h setmana 66,75 € trimestre
+• Trenant fils i colors 2 dissabtes al mes 57,65 € trimestre
+Altres tallers:
+Adults:
+• Taller tipus 1 20,00 € / sessió
+• Taller tipus 2 35,00 € / sessió
+• Taller tipus 3 40,00 € / sessió
+• Monogràfics 10,00 €
+Infants:
+• Tallers vacances escolars i dissabtes 3,00 € / dia
+• Dissabtes de cuina 10,00 €
+c) Gent gran:
+• Tallers de tipus 1 10,00 € trimestre
+• Tallers de tipus 2 15,00 € trimestre
+9.3.7 Rocòdrom, Escola d’escalada, Escola de tennis, Altres escoles esportives, serveis complementaris i lloguer d’instal·lacions esportives.
+S’aplicaran els següents preus públics pels conceptes:
+a) Rocòdrom:
+ENTRADES INDIVIDUALS ROCODROM | PREU FIXAT
+Entrada dia joves (menors de 18 anys, Gent Gran +60 anys) | 4,50€
+Entrada dia adult | 9,00 €
+10 Entrades dia joves (menors de 18 anys, Gent Gran + 60 anys) | 40,50 €
+10 Entrades dia adult | 81,00 €
+ABONAMENTS ROCODROM | PREU FIXAT | MATRICULA
+Abonament mensual joves (menors de 18 anys, Gent Gran +60 anys) | 11,00 € | 11,00 €
+Abonament mensual adult | 22,00 € | 22,00 €
+LLOGUER INSTAL·LACIONS ROCODROM | PREU FIXAT
+Matí de 10H a 13H | 75,00 €
+Migdia de 13H a 15H | 50,00 €
+Tarda de 15H a 17H | 50,00 €
+Dia sencer ( de 10H a 22H - dissabtes i festius) | 270,00 €
+Pèrdua targeta accés | 3,00 €
+b) Escola d’escalada durant el curs 2019 – 2020:
+• 1 sessió per setmana 90mn 72,00 € trimestre
+• 1 sessió per setmana 60mn 48,00 € trimestre
+c) Escola de tennis durant el curs 2019 – 2020
+• 1 sessió per setmana 92,00 € trimestre
+• 2 sessió per setmana 127,00 € trimestre
+Inscripcions als torneigs de tennis:
+- Adults:
+• Simples: 10,00 €
+• Dobles: 6,00 €
+50 % de descompte als menors de 18 anys
+- Base (de 8 a 16 anys):
+• Simples 6,00 €
+• Dobles 3,00 €
+Inscripció gratuïta pels infants i joves de l’Escola de Tennis
+d) Altres escoles esportives durant el curs 2019 – 2020:
+• 1 sessió per setmana 72,00 € trimestre
+• 2 sessió per setmana 127,00 € trimestre
+e) classes particulars
+CLASSES PARTICULARS Natació - Tennis - Fitness- Escalada | Preu fixat
+Classe particular 1 hora (1 - 2 pax ) | 32,00 €
+Talonari 10 classes 1 hora (1 - 2 pax ) | 288,00 €
+Classe particular 1 hora (3 - 4 pax ) | 42,00 €
+Talonari 10 classes particular 1 hora (3 - 4 pax ) | 378,00 €
+f) servei monitor esportiu
+SERVEI MONITOR | Preu fixat Hora
+Monitor esportiu ( Escoles, clubs,. ) | 18,00 €
+g) Instal·lacions Prat del Roure
+• Pista de tennis 1h 12,00 €
+• Pista de tennis GAEE 1h 6,00 €
+• Suplement llum artificial 3,00 €
+• Pista de tennis (Abonament 10 h) 96,00 €
+• Camp de futbol gespa artificial 33,00 €
+(una sessió 1 h)
+• Camp de futbol gespa artificial 264,00 €
+(Abonament 10 sessions 1h)
+h) Pavelló Prat Gran:
+• Mitja pista 1 h. 19,00 €
+• Pista sencera 1 h. 37,00 €
+• Abonament pista sencera (10 h) 296,00 €
+• Pavelló 1 dia 415,00 €
+• Pavelló ½ dia 210,00 €
+• Sala de judo 1h 12,00 €
+• Sala arts marcials 1h 12,00 €
+i) Sala Polivalent del centre esportiu i socio cultural del Prat del Roure:
+• Lloguer sala ½ dia 420,25 €
+• Lloguer sala ½ dia festiu 531,95 €
+• Lloguer sala 1 dia 839,45 €
+• Lloguer sala 1 dia festiu 951,20 €
+• Lloguer sala ½ dia (amb equips) 728,25 €
+• Lloguer sala ½ dia festiu (amb equips) 839,95 €
+• Lloguer sala 1 dia (amb equips) 1.455,50 €
+• Lloguer sala 1 dia festiu (amb equips) 1.567,20 €
+• Lloguer vestíbul 1dia 168,10 €
+• Lloguer vestíbul 1dia festiu 279,80 €
+j) Accessoris
+• Placa protector pista 1,00 €
+• Protector pista 420,00 €
+• Cadires (preu unitat) 0,40 €
+• Taules (Preu unitat) 1,85 €
+• Mòduls (3 x 1) 4,00 €
+• Faristol 5,70 €
+• Equip sono (1 hora) 10,00 €
+• Neveres (unitat) 26,00 €
+• Tatami (Taekwondo – Karate) 76,00 €
+• Tatami (Judo) 153,00 €
+• Pantalla per projeccions 16,00 €
+• Hora diürna personal Comú 16,00 €
+• Hora nocturna personal Comú 18,00 €
+• Escenari (160 m2) 389,00 €
+• Escenari (80-90 m2) 207,00 €
+• Placa escenari (2m2) 5,70 €
+9.3.8 Altres sales i equipaments accessoris
+• Sala d’Espai d’Art:
+• Lloguer sala 1 h 20,00 €
+• Lloguer sala ½ dia 60,00 €
+• Lloguer sala 1 dia 110,00 €
+• Sala d’Actes (Casa Comuna) i CIAM
+• Lloguer sala ½ dia 75,00 €
+• Lloguer sala ½ dia festiu 125,00 €
+• Lloguer sala 1 dia 140,00 €
+• Lloguer sala 1 dia festiu 230,00 €
+• Equip i tècnic ½ dia 60,00 €
+• Equip i tècnic 1 dia 110,00 €
+• Sala de Dansa
+• Lloguer sala 1 h 20,00 €
+• Lloguer sala ½ dia 60,00 €
+• Lloguer sala 1 dia 110,00 €
+• Lloguer sala 1 dia festiu 200,00 €
+• Sales -4 i -3 i Sala de reunions de Fiter i Rossell
+• Lloguer sala 1 h 12,00 €
+• Sala Cuina llar de jubilats
+• Lloguer 1 h 20,00 €
+9.3.9 Escola de música:
+Per a les inscripcions a l’Escola de música s’aplicaran els següents preus públics per a l’any escolar 2019 – 2020:
+Classes col·lectives
+Infants | Preu mensual
+Classes infants introducció | 35,40 €
+Classes iniciació guitarra infants | 55,60 €
+Classes iniciació piano infants | 55,60 €
+Classes andante guitarra | 60,65 €
+Classes andante guitarra 2n any – 1pers. | 80,90 €
+Classes andante guitarra 2n any – 2pers. | 70,75 €
+Classes andante piano | 80,90 €
+Classes allegreto i vivace guitarra | 60,65 €
+Classes allegreto i vivace guitarra 2n any – 1pers. | 80,90 €
+Classes allegreto i vivace guitarra 2n any – 2pers. | 70,75 €
+Classes allegreto i vivace piano | 80,90 €
+Adults | Preu mensual
+Adagio | 80,90 €
+Classes particulars
+| Preu
+Classe 1 hora | 60,65 €
+9.4. Venda de contenidors per a la recollida de escombraries i per a la recollida selectiva
+S’estableixen els següents preus públics per a la venda de contenidors:
+• Recollida d’envasos
+Capacitats | Preus
+120 litres | 118,00 €
+240 litres | 141,00 €
+330 litres | 170,00 €
+660 litres | 234,00 €
+1100 litres | 367,00 €
+• Recollida de escombraries
+Capacitats | Preus
+120 Litres | 95,00 €
+240 Litres | 114,00 €
+330 Litres | 146,00 €
+660 Litres | 313,00 €
+• Recollida del vidre
+Capacitats | Preus
+120 Litres | 118,00 €
+240 Litres | 141,00 €
+360 Litres | 170,00 €
+660 Litres | 275,00 €
+• Recollida de paper
+Capacitats | Preus
+360 Litres | 171,00 €
+1100 Litres | 366,00 €
+9.5 Venda de Llibres i altres productes.
+• Escaldes-Engordany 65,00 €
+• Més que un plat de sopa 10,00 €
+• Guia camins d’Escaldes-Engordany 4,95 €
+• Guia camins d’Andorra 4,95 €
+• Mapa del circuit d’orientació d’Engolasters 0,99 €
+• Paquet 3 Mapes del circuit d’orientació d’Engolasters 1,98 €
+• Venda agenda de les escoles Bressol 6,70€
+• Pack imans 4,78€
+• Xapes 1,91€
+• Tasses 7,66€
+• Llibreta petita 2,87€
+• Llibreta gran 4,78€
+9.6 Retirada de vehicles de la via pública pels serveis de les grues comunals.
+D’acord amb l’article 37 del Codi de la Circulació, el servei de retirada de vehicles de la via pública s’estableix a 60 €, en concepte de despeses generades per la disposició i ús de mitjans de transport del vehicle, encara que aquest no es porti a terme per compareixença del conductor.
+El pagament d’aquestes despeses s’efectua en el mateix moment de la restitució del vehicle.
