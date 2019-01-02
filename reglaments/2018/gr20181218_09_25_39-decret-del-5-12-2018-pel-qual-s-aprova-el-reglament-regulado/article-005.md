@@ -1,0 +1,2 @@
+# Article 5. Dispensa de la garantia per a l’ajornament o el fraccionament del pagament dels deutes
+L’Administració general pot dispensar totalment o parcialment d’aportar la garantia a la persona obligada al pagament en cas que les sol·licituds d’ajornament o fraccionament es corresponguin a deutes que de forma conjunta no excedeixin la quantitat de 12.000 euros, tant si és en període de pagament voluntari com en període d’execució forçosa.
