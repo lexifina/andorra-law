@@ -1,0 +1,6 @@
+# Article 9. Constitució
+1. El Comitè Tècnic quedarà vàlidament constituït amb l’assistència, personal o mitjançant representació, de la totalitat dels seus membres.
+2. La reunió serà presidida pel President del Comitè Tècnic. En cas de malaltia o impossibilitat del President, presidirà la sessió el membre de més antiguitat al Comitè Tècnic d’entre els membres del Govern d’Andorra i de l’AFA i, en cas de tenir la mateixa antiguitat, el de més edat.
+3. Actuarà com a Secretari de la reunió el Secretari del Comitè Tècnic. En el supòsit de vacant, malaltia, impossibilitat o absència del Secretari, actuarà com a tal la persona que el Comitè Tècnic designi a aquest efecte.
+5. Els membres del Comitè Tècnic representants del Govern d’Andorra o de l’AFA podran nomenar els seus propis substituts. Els substituts dels experts independents hauran de comptar amb el vistiplau de l’Autoritat que representen. En tots els casos, qualsevol substitució d’un membre del Comitè Tècnic haurà de ser informada a la resta de membres del Comitè Tècnic el més aviat possible per qualsevol mitjà que en permeti la recepció.
+6. L’assistència al Comitè Tècnic pot ser presencial o utilitzant mitjans electrònics o telemàtics de comunicació a distància, una vegada verificada i garantida la identitat del membre.
