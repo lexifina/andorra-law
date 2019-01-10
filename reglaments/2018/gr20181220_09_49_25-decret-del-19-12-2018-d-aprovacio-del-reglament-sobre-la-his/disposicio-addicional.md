@@ -1,0 +1,2 @@
+# Disposició addicional
+Els documents clínics que s’hagin generat anteriorment a l’entrada en vigor d’aquest Reglament es podran continuar conservant en el seu estat actual, sense perjudici de la possibilitat d’adaptar-los totalment o parcialment a les característiques i els requisits continguts en aquest Decret amb la finalitat d’aconseguir una interoperabilitat més gran del sistema de salut que faciliti la presa de decisions al llarg dels processos assistencials.
