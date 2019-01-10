@@ -1,0 +1,6 @@
+# Article 23. Comunicació i cessió de les dades
+1. Les dades contingudes a la història Clínica només poden ser comunicades o cedides en els supòsits següents:
+a) Quan el tractament o la comunicació sigui a càrrec d’entitats de naturalesa pública o entre entitats de naturalesa pública, i sigui necessari per al compliment de les seves funcions i finalitats legítimes respectant la legislació vigent en matèria sanitària i de protecció de dades personals.
+b) Quan sigui necessari per preservar l’interès vital de l’usuari del sistema sanitari.
+2. Sense perjudici d’allò que s’ha disposat anteriorment, si un pacient és degudament informat pel professional sanitari de la necessitat de sol·licitar l’opinió o la interconsulta amb un altre professional sanitari, s’ha de considerar atorgada l’autorització corresponent per al trasllat de la informació clínica escaient a aquest tercer professional sanitari com a garantia de continuïtat en el tractament.
+3. A les companyies d’assegurances privades únicament se’ls podran facilitar les dades de la història clínica imprescindibles a l’efecte de reembossar les despeses. Qualsevol altra informació clínica sol·licitada per la companyia asseguradora requerirà el consentiment exprés de l’usuari.

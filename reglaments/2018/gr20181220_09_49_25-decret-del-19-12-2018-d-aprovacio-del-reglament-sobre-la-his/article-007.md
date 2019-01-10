@@ -1,0 +1,7 @@
+# Article 7. Obligacions dels professionals sanitaris amb accés a la història clínica
+Els professionals sanitaris amb accés a la història clínica han de complir les obligacions següents:
+1. Accedir a la història clínica només pels motius considerats legítims.
+2. Formalitzar la història clínica en els aspectes relacionats amb l’assistència als usuaris i en altres aspectes referents a les comunicacions obligatòries que puguin establir les autoritats competents. La formalització de la història clínica s’ha d’efectuar tenint en compte el que està establert en l’article 10.
+3. Bolcar a la història clínica les dades, la informació i la documentació clínica que consideri, a criteri seu, oportuna i rellevant, i que pugui facilitar l’usuari del sistema sanitari en relació amb la seva assistència sanitària.
+4. Tractar de forma confidencial i segura totes les dades de la història clínica i guardar el secret professional de conformitat amb la normativa vigent i amb les normes deontològiques establertes per al seu col·lectiu professional.
+5. En relació amb l’HCC, cal formalitzar-la com a mínim en els aspectes relacionats amb l’assistència als usuaris del sistema sanitari públic i en altres aspectes referents a les comunicacions obligatòries que puguin establir les autoritats competents seguint el que s’estableix en l’article 10. També s’hi ha d’incloure aquella documentació clínica rellevant generada per l’assistència sanitària prestada fora d’Andorra que sigui lliurada a aquest efecte pels usuaris del sistema sanitari públic.
