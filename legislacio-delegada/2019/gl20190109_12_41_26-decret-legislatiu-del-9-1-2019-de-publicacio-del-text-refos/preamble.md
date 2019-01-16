@@ -1,0 +1,8 @@
+Decret
+Decret legislatiu del 9-1-2019 de publicació del text refós de la Llei 90/2010, del 16 de desembre, del voluntariat d’Andorra.
+Vist l’article 59 de la Constitució andorrana, segons el qual, mitjançant una llei, el Consell General pot delegar l’exercici de la funció legislativa en el Govern;
+Vista la delegació legislativa a favor del Govern establerta en la disposició final sisena de la Llei 3/2018, del 22 de març, de mediació, segons la qual s’encomana al Govern que publiqui al Butlletí Oficial del Principat d’Andorra el text consolidat de la Llei 90/2010, del 16 de desembre, del voluntariat d’Andorra, que inclogui les modificacions introduïdes fins a l’actualitat en aquesta norma legal;
+Vist que, en compliment del que preveu la disposició final sisena de la Llei 3/2018, es refon en aquest Decret legislatiu el contingut de la Llei 90/2010, on s’inclouen les modificacions que dimanen de la Llei 6/2014 i de Llei 3/2018;
+Vist que, d’altra banda, es reprenen de forma ordenada les disposicions addicionals, transitòries, derogatòria i finals de la Llei 90/2010; les disposicions addicional sisena i final tercera de la Llei 6/2014, i les disposicions derogatòria i finals primera, sisena i setena de la Llei 3/2018, i al mateix temps, per tal de garantir la claredat en la consulta d’aquest Decret legislatiu i preservar la seguretat jurídica, es fa constar per a cadascuna d’aquestes disposicions de quina de les lleis esmentades porta causa;
+Ateses les consideracions esmentades, a proposta del ministre d’Afers Socials, Justícia i Interior, el Govern, en la sessió del 9 de gener del 2019, aprova aquest Decret legislatiu amb el contingut següent:
+Decret
