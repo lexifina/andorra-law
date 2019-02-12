@@ -1,0 +1,2 @@
+# Disposició final segona (Llei 14/2016)
+Aquesta Llei qualificada entrarà en vigor l’endemà de la seva publicació al Butlletí Oficial del Principat d’Andorra.
