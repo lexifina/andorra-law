@@ -1,0 +1,3 @@
+## Secció segona. Criteris personals
+# Article 43. Seguretat i ordre públic
+La persona que sol·licita una autorització d’immigració no pot representar un risc per a la seguretat de l’Estat, de les persones o dels béns, ni per a l’ordre públic, i ha d’acreditar que no té antecedents penals arran de la comissió d’infraccions doloses, ni al Principat d’Andorra, ni als països on hagi residit amb anterioritat. No obstant això, queden dispensades d’aquesta acreditació les persones beneficiàries de l’autorització de sojorn o de sojorn i treball en règim de protecció temporal i transitòria a l’empara de la Llei de protecció temporal i transitòria per raons humanitàries.
