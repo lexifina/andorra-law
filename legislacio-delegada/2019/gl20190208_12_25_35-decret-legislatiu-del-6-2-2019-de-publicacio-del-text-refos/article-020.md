@@ -1,0 +1,2 @@
+# Article 20. Notificació i rectificació d’operacions de pagament no autoritzades o executades incorrectament
+Les disposicions de desenvolupament corresponents especificaran els termes en els quals un usuari del servei de pagament pot obtenir rectificació per part del proveïdor del servei de pagament o del proveïdor de serveis de pagament gestor de compte d’una operació de pagament no autoritzada o executada incorrectament.

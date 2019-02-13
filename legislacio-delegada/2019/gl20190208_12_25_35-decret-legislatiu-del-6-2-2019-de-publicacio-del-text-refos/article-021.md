@@ -1,0 +1,6 @@
+# Article 21. Principis de responsabilitat del proveïdor dels serveis de pagament per operacions no autoritzades
+1. Reglamentàriament s’establiran els termes en els quals:
+a) Els proveïdors dels serveis de pagament o, si s’escau, els proveïdors de serveis d’iniciació de pagaments, dins dels seus respectius àmbits de competència, són responsables davant dels usuaris dels serveis de pagament per les operacions no autoritzades;
+b) Els usuaris dels serveis de pagament han de tenir dret al reemborsament dels imports de les operacions no autoritzades sense perjudici de la compensació addicional que es pugui acordar en els contractes amb proveïdors de serveis de pagament o als quals l’usuari pugui tenir dret per llei;
+c) Quan l’usuari dels serveis de pagament negui haver autoritzat una operació o al·legui que aquesta s’executà incorrectament, la càrrega de la prova de l’autenticació recau en el proveïdor del servei de pagament o, si l’operació s’inicia a través d’un proveïdor de serveis d’iniciació de pagaments, la prova de l’autenticació correspon a aquest últim. En aquest sentit, l’ús registrat d’un instrument de pagament no constitueix per si mateix una prova suficient d’autorització ni del fet que l’ordenant va actuar de forma fraudulenta, intencionadament o per negligència greu.
+2. Reglamentàriament s’establiran els termes del dret a reemborsament.

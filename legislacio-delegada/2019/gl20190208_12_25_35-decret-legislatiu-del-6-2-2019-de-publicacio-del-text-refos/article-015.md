@@ -1,0 +1,13 @@
+# Article 15. Confirmació de la disponibilitat de fons
+1. Un proveïdor de serveis de pagament gestor de compte, prèvia sol·licitud d’un proveïdor de serveis de pagament que emeti instruments de pagament basats en targetes, ha de confirmar immediatament la disponibilitat de fons en el compte de pagament de l’ordenant per a l’execució d’una operació de pagament basada en una targeta, sempre que es compleixin les condicions següents:
+a) El compte de pagament de l’ordenant sigui accessible en línia en el moment de la sol·licitud;
+b) L’ordenant hagi prestat el seu consentiment exprés al proveïdor de serveis de pagament gestor de compte perquè respongui a les sol·licituds de determinats proveïdors de serveis de pagament de facilitar confirmació que l’import corresponent a una operació de pagament basada en una targeta determinada està disponible al compte de pagament de l’ordenant;
+c) El consentiment a què fa referència la lletra b) ha de donar-se abans que es realitzi la primera sol·licitud de confirmació.
+2. El proveïdor de serveis de pagament pot sol·licitar la confirmació a què fa referència l’apartat 1 quan es compleixin les condicions següents:
+a) L’ordenant hagi donat consentiment exprés al proveïdor de serveis de pagament que sol·liciti aquesta confirmació;
+b) L’ordenant hagi iniciat l’operació de pagament basada en una targeta per l’import en qüestió utilitzant un instrument de pagament basat en targeta emès pel proveïdor de serveis de pagament;
+c) El proveïdor de serveis de pagament s’autentiqui davant el proveïdor de serveis de pagament gestor de compte abans de cada sol·licitud de confirmació, i es comuniqui de manera segura amb el proveïdor de serveis de pagament gestor de compte, de conformitat amb la lletra d) de l’apartat 1 de l’article 30.
+3. Sense perjudici de l’aplicació de la normativa aplicable sobre protecció de dades, la confirmació a què fa referència l’apartat 1 consisteix únicament en una simple resposta de «sí» o «no» i no en un extracte del saldo de compte. Aquesta resposta no es pot conservar ni utilitzar per a finalitats diferents de l’execució de l’operació de pagament amb targeta.
+4. La confirmació a què fa referència l’apartat 1 no permet al proveïdor de serveis de pagament gestor de compte bloquejar fons en el compte de pagament de l’ordenant.
+5. L’ordenant pot sol·licitar al proveïdor de serveis de pagament gestor de compte que li comuniqui la identificació del proveïdor de serveis de pagament i la resposta facilitada.
+6. El present article no s’aplica a les operacions de pagament iniciades mitjançant instruments de pagament basats en targetes en els quals s’emmagatzemi diner electrònic.
