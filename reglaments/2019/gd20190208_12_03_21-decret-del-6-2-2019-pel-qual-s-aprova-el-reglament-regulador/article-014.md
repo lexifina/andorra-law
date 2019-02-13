@@ -1,0 +1,2 @@
+# Article 14. Comunicació de la condició de prestador de serveis a fideïcomisos o trusts i instruments jurídics anàlegs
+Les persones obligades comuniquen la seva condició a les entitats financeres i altres subjectes obligats a aplicar mesures de diligència deguda per a la prevenció i lluita contra el blanqueig de diners o valors i el finançament del terrorisme, quan estableixen una relació de negocis o duen a terme una transacció ocasional amb independència del seu import.
