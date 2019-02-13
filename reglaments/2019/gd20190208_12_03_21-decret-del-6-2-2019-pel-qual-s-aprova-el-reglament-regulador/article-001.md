@@ -1,0 +1,6 @@
+## Capítol primer. Disposicions generals
+# Article 1. Àmbit d’aplicació
+1. Aquest Reglament regula el registre de persones que operen al Principat d’Andorra i gestionen relacions o acords fiduciaris de qualsevol tipus, fideïcomisos o trusts, fundacions públiques o privades estrangeres o qualsevol altre vehicle anàleg, estiguin o no subjectes al dret andorrà, en els termes que estableix l’apartat 6 de l’article 68 de la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari.
+El registre s’anomena “Registre de Prestadors de Serveis a Fideïcomisos i Instruments Jurídics Anàlegs”.
+2. Tenen la consideració d’instruments jurídics anàlegs als fideïcomisos o trusts, a efectes d’aquest Reglament, les relacions o els acords fiduciaris de qualsevol tipus, altres vehicles anàlegs i les estructures jurídiques similars a què es refereix l’article 3 de la Llei 14/2017, del 22 de juny, de prevenció i lluita contra el blanqueig de diners o valors i el finançament del terrorisme.
+3. Les disposicions d’aquest Reglament no són aplicables a les persones que gestionen fundacions constituïdes d’acord amb la legislació andorrana, que es regeixen per la seva legislació específica i, en particular, pel Reglament regulador de l’enregistrament i l’accés a la informació relativa als beneficiaris efectius en els registres d’entitats jurídiques.

@@ -1,0 +1,5 @@
+# Article 3. Persones obligades a inscripció i subministrament d’informació al Registre
+1. Les obligacions d’inscripció i subministrament d’informació que regula aquest Reglament són aplicables a qualsevol persona, resident o no, que dugui a terme l’activitat de gestió a què es refereix l’article 1, sigui professional o no.
+Als efectes d’aquest Reglament, aquestes persones són anomenades persones obligades.
+2. Tenen la consideració de prestadors de serveis que operen al Principat d’Andorra, a efectes d’aquest Reglament, els prestadors de serveis residents al Principat d’Andorra en tot cas i els no-residents quan estableixen relacions de negoci o adquireixen actius immobiliaris al territori andorrà en nom de fideïcomisos o trusts i instruments jurídics anàlegs.
+3. Les persones obligades que operen al Principat d’Andorra i no tenen la condició de residents estan obligades a designar un representant que sigui resident al Principat d’Andorra per tal de complir les seves obligacions legals i atendre els possibles requeriments d’informació de les autoritats competents.
