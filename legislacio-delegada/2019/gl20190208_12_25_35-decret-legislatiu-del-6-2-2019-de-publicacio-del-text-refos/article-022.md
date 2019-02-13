@@ -1,0 +1,2 @@
+# Article 22. Principis de responsabilitat de l’usuari dels serveis de pagament en cas d’operacions no autoritzades
+En els termes establerts per les normes de desenvolupament i sense perjudici del que disposa l’article anterior, l’usuari només és responsable de fins un màxim de 50 euros per les pèrdues derivades d’operacions no autoritzades resultants de l’ús d’un instrument de pagament extraviat o robat o de l’apropiació indeguda d’un instrument de pagament, excepte en cas d’actuació fraudulenta o negligent, segons el cas o per incompliment de les seves obligacions.

@@ -1,0 +1,5 @@
+## TÍTOL III. TRANSPARÈNCIA DE LES CONDICIONS I ELS REQUISITS D’INFORMACIÓ, I DRETS I OBLIGACIONS EN RELACIÓ AMB LA PRESTACIÓ I UTILITZACIÓ DE SERVEIS DE PAGAMENT
+# Article 11. Àmbit d’aplicació sobre els serveis de pagament
+1. Sense perjudici del que es disposa a l’apartat 1 de l’article 2, els serveis de pagament dins del Principat d’Andorra es regeixen per aquest títol i les seves normes de desenvolupament. Aquest títol s’aplica independentment de si el proveïdor dels serveis de pagament és una entitat de pagament o qualsevol altra de les entitats que prestin serveis de pagament en virtut de l’apartat 1 de l’article 4.
+2. Fins a l’abast permès per les normes, les parts d’una operació de pagament poden acordar que les disposicions d’aquest títol en matèria de transparència i requisits d’informació no s’apliquin ni totalment ni parcialment quan l’usuari del servei de pagament no sigui un consumidor o una microempresa.
+3. Les disposicions d’aquest títol s’apliquen sense perjudici d’altres disposicions legals, en especial les disposicions relatives a la protecció dels consumidors.
