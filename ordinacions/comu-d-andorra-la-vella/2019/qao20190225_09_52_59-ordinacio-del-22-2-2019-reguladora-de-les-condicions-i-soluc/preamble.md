@@ -1,0 +1,10 @@
+Ordinació
+Ordinació del 22-2-2019 reguladora de les condicions i solucions alternatives en què les llicències urbanístiques podran acollir-se al règim excepcional establert en el Reglament de construcció sobre exigència de places d’aparcament.
+Vista la Llei qualificada de delimitació de competències dels Comuns, del 4 de novembre del 1993, i les seves successives modificacions;
+Vista la Llei general d’ordenació del territori i urbanisme (LGOTU), del 29 de desembre del 2000, i les seves posteriors modificacions recollides en el text refós publicat el 27 de juny del 2018;
+Vist el Reglament de Construcció, del 3 d’octubre del 2012, en especial els articles 29 i 30;
+Vista la primera revisió del Pla d’Ordenació i Urbanisme Parroquial d’Andorra la Vella (POUPAV), del 12 d’octubre del 2017, i en especial l’article 29 de les Ordinacions reguladores;
+Vist que, d’acord amb l’article 29.2 del Reglament de construcció, en cas que els edificis de nova construcció no puguin encabir les places d’aparcament establertes normativament en el propi solar o edifici, es permet satisfer l’exigència d’aparcament d’acord amb les exigències d’aparcament establertes per ampliacions i canvi d’ús en edificis existents, regulades a l’article 30 del referit Reglament;
+Vist que l’article 30.2 del Reglament de construcció habilita el Comú perquè, mitjançant una ordinació específica, reguli els motius que impossibiliten la ubicació de places d’aparcament en el mateix solar de l’edifici, així com les condicions i solucions alternatives per satisfer l’exigència de places d’aparcament, i també els criteris de valoració de les aportacions i compensacions relatives a l’exigència d’aparcament en els edificis de nova planta, i en ampliacions i canvis d’ús d’edificis existents;
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 22 de febrer del 2019, ha aprovat la següent:
+Ordinació del 22-2-2019 reguladora de les condicions i solucions alternatives en què les llicències urbanístiques podran acollir-se al règim excepcional establert en el Reglament de construcció sobre exigència de places d’aparcament
