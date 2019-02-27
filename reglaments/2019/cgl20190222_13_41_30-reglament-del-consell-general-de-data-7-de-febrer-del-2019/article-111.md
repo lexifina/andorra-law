@@ -1,0 +1,2 @@
+# Article 111
+El debat de totalitat del projecte de Llei del Pressupost General podrà tenir lloc en el Ple abans de la finalització del termini d’esmenes a l’articulat i de l’eventual tramitació en Comissió. En el referit debat quedaran fixades la previsió d’ingressos i la despesa global màxima. Els torns seran de trenta minuts per grup parlamentari i de nou minuts pels consellers generals no adscrits.

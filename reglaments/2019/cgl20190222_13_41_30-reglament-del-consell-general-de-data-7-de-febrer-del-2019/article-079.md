@@ -1,0 +1,3 @@
+## Capítol cinquè. Dels terminis
+# Article 79
+El còmput dels terminis no establerts en la Constitució i regulats per aquest Reglament es computaran amb els dies hàbils compresos en els períodes ordinaris de sessions, llevat que l’afer en qüestió hagi estat inclòs en l’ordre del dia d’una sessió extraordinària. La Sindicatura ha de fixar els dies que s’han d’habilitar perquè hi hagi temps de complir els tràmits que permetin dur a terme la referida sessió. Els terminis indicats en mesos, es computaran de data a data. De manera excepcional, la Sindicatura podrà habilitar com a hàbils a efectes determinats els dies dels períodes entre sessions, per raons d’urgència.

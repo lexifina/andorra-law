@@ -1,0 +1,3 @@
+# Article 4
+1. Els Consellers Generals tenen el dret i el deure d’assistir a totes les sessions del Consell General i de les comissions en què estiguin integrats, i el dret d’emetre el vot en el Ple i en les comissions de què formin part. Poden fer ús de la paraula, segons les disposicions d’aquest Reglament, després d’haver-la demanat al Síndic General i d’haver-los estat concedida.
+2. Els Consellers Generals tenen el dret i el deure de pertànyer a una comissió. Poden assistir, amb veu però sense vot, a les sessions d’aquelles comissions de les quals no formen part. Poden fer ús de la paraula, segons les disposicions d’aquest Reglament, després d’haver-la demanat al President de la Comissió.

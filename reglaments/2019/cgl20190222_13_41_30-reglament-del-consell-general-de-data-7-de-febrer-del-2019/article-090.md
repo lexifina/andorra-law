@@ -1,0 +1,2 @@
+# Article 90
+El Butlletí del Consell General publicarà tots els projectes i proposicions de llei, les esmenes ordenades pel Ponent i l’informe de les Comissions legislatives amb les esmenes i vots particulars que hagin de debatre’s en el Ple, els acords de les Comissions i del Ple, les propostes de resolució, les preguntes i les respostes, les comunicacions i els acords que el Govern trameti al Consell General, i qualsevol altre text o document que exigeixi aquest Reglament o que ordeni el Síndic General, atès el seu interès en la tramitació parlamentària.
