@@ -1,0 +1,7 @@
+## Capítol quart. Dels Grups Parlamentaris i de la Junta de Presidents
+## Secció primera. Dels Grups Parlamentaris
+# Article 24
+1. Durant els primers cinc dies hàbils després de la constitució del Consell General, un mínim de tres Consellers Generals poden constituir un Grup Parlamentari, mitjançant una declaració signada pels seus membres amb indicació del nom del Grup Parlamentari, que serà traslladada al Síndic General. Esgotat aquest termini no és possible la creació de nous grups parlamentaris durant la legislatura.
+2. Cada Conseller General només pot formar part d’un Grup Parlamentari.
+3. Els Consellers Generals que en el termini establert en l’apartat 1 no hagin quedat integrats en cap Grup Parlamentari poden incorporar-se a un d’ells, prèvia acceptació del seu President, durant els sis primers dies de cada període de sessions, amb igualtat de drets i deures que els Consellers Generals que l’haguessin constituït.
+4. Els Consellers Generals que no es trobin incorporats a cap Grup Parlamentari són Consellers Generals no adscrits. Quan hi hagi més de dos Consellers Generals que no estiguessin incorporats a un Grup Parlamentari, tots els qui es trobin en la mateixa situació quedaran incorporats a un Grup Mixt. La participació del Grup Mixt en les activitats del Consell General és anàloga a la dels altres Grups Parlamentaris, sense prejudici de les especificitats que es recullen en la present secció.

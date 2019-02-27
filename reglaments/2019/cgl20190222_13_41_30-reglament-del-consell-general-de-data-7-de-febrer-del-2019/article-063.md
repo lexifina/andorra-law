@@ -1,0 +1,3 @@
+# Article 63
+1. Si el present Reglament no disposa altrament, en cada debat hi haurà un torn a favor i un torn en contra. El dret a consumir un torn en contra es manté si s’ha realitzat el torn a favor, encara que la proposta hagi estat retirada.
+2. La durada de les intervencions dels grups parlamentaris i del Govern no pot sobrepassar els deu minuts. La durada de les intervencions dels consellers generals no adscrits no pot sobrepassar els tres minuts. Les intervencions del Grup Mixt tenen la mateixa durada que les corresponents als altres grups parlamentaris i el temps es distribueix entre els seus membres de forma proporcional a la importància numèrica de les forces polítiques que l’integren, sense perjudici que el seu reglament intern pugui determinar altrament.

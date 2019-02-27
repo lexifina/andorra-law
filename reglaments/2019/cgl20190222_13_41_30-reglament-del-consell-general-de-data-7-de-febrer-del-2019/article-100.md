@@ -1,0 +1,3 @@
+# Article 100
+1. Els acords de la Comissió constitueixen l’informe, que serà signat pel President de la Comissió i el Vice-president per ser presentat al Ple pel Ponent. Els Consellers Generals i els Grups Parlamentaris, dins de les quaranta-vuit hores següents a la finalització dels treballs de la Comissió, hi podran reservar les esmenes que hagin presentat i formular vots particulars per al Ple mitjançant un escrit adreçat al Síndic General.
+2. El Síndic General ordenarà la publicació immediata en el Butlletí del Consell General de l’informe, els vots particulars, les esmenes i, en el seu cas, de la sol·licitud del Govern prevista a l’art. 62 de la Constitució.

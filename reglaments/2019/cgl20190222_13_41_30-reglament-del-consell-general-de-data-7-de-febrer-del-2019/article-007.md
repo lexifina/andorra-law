@@ -1,0 +1,2 @@
+# Article 7
+Els Consellers Generals tenen l’obligació d’observar la cortesia deguda i de respectar les normes d’ordre i de disciplina establertes en aquest Reglament. El seu acompliment és garantit pel Síndic General, que cridarà a l’ordre al conseller general que no s’hi atengués. Tenen també l’obligació de guardar secret sobre les actuacions o resolucions que tinguin aquest caràcter, d’acord amb la Constitució i aquest Reglament.

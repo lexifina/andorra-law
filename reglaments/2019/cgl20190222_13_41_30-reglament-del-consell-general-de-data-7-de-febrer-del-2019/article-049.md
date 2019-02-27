@@ -1,0 +1,6 @@
+# Article 49
+Les Comissions, a través del Síndic General poden:
+a) demanar al Govern i a qualsevol altra autoritat o funcionari públic la informació i documentació que considerin necessària per a la realització de llur tasca, que els haurà d’ésser facilitada, d’acord amb les previsions de l’article 5 del present Reglament.
+b) requerir la presència davant seu dels membres del Govern, de les autoritats electes, dels funcionaris públics que en depenguin perquè informin d’aquelles qüestions que corresponen als temes que estan tractant d’acord amb l’article 47. Se n’exceptuen els membres del Poder Judicial i del Tribunal Constitucional.
+c) D’acord amb la llei, podran reclamar també la presència de qualsevol ciutadà. No obstant, aquesta presència no podrà ser reclamada quan les persones estiguin sotmeses a un procediment jurisdiccional vinculat directament amb la qüestió objecte per la qual ha estat reclamada la seva presència o es tracti de persones privades de llibertat.
+Les compareixences d’autoritats, funcionaris o altres persones, relatives a matèries declarades per llei secretes o confidencials, només es duran a terme davant la comissió si, prèviament, se n’ha declarat el caràcter secret de la mateixa.
