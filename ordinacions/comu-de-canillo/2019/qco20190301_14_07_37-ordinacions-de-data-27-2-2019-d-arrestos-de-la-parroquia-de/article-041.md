@@ -1,0 +1,2 @@
+# Article 41
+Els bestiars que faran entrades en les herbes reservades a les colles comunes pagaran de ban 6 € per cap, si és bestiar gros, i 0,60 € si és bestiar menut. Si és herba rebatuda en pagaran la meitat. En les herbes reservades a les colles comunes, els primers 10 dies de péixer-hi, si es fa algun ban s’aplicarà el ban a l’herba neta, i en les mateixes condicions quedarà el cortó del Siscaró i bosc que es diu, serà herba neta fins als primers 10 dies d’entrada de la vacada.

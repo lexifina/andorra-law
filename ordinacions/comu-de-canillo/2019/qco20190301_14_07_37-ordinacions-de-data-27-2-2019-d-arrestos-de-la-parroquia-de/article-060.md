@@ -1,0 +1,4 @@
+# Article 60
+El propietari de bestiar gros que peixi als cortons i no el tingui empadronat al Padral del Govern d’Andorra com a bestiar de la parròquia de Canillo haurà de pagar un preu anyal de 50 € per cap.
+Per poder portar bestiar forà, ja sigui gros o vedells, a la colla comuna (“vacada”) s’haurà de sol·licitar prèviament autorització al Comú aportant certificat del Departament d’Agricultura del Govern d’Andorra i registre d’entrada a la Duana Andorrana on hi haurà de figurar la quantitat de bestiar que es vol portar, certificat de control del Bander del dia de la descàrrega. El preu anyal a pagar serà de 50 € per cap de bestiar, tant gros com petit.
+A la colla comuna (vacada), únicament s’acceptaran les races o espècies següents: Bruna, Xerolés, Llimosina i Blonde d’Aquitaine. Qualsevol altre raça no serà acceptada.

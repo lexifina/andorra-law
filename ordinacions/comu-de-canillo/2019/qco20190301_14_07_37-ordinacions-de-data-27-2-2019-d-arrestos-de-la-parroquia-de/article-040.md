@@ -1,0 +1,2 @@
+# Article 40
+El bestiar menut inscrit al padral del Govern d’Andorra com a bestiar de la parròquia de Canillo pagarà 0,20 € per cap, i el bestiar gros inscrit al padral del Govern d’Andorra com a bestiar de la parròquia de Canillo pagarà 0,50 € per cap, tant el propi com el forà. El propietari del bestiar ha de portar obligatòriament, cada any, una còpia de la inscripció del seu bestiar prop del Govern d’Andorra.
