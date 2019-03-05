@@ -1,0 +1,9 @@
+# Article 54
+En tots els cortons arrendats es permetrà, prèvia autorització escrita i signada de l’arrendatari, deixar entrar bestiar gros, tant propi de la parròquia com forà. Es considerarà bestiar propi de la parròquia solament aquell que figura inscrit al Padral del Govern d’Andorra com a bestiar de la parròquia de Canillo.
+Serà obligatori, juntament amb l’autorització de l’arrendatari, presentar prop del Comú un certificat del Govern d’Andorra (Departament d’Agricultura) que justifiqui que el bestiar que es vol fer anar al cortó o cortons és propi de la parròquia de Canillo. La resta del bestiar serà considerat forà o foraster.
+El bestiar propi de la parròquia de Canillo haurà de pagar 5 € per cap de bestiar i per cortó, en concepte de complement d’arrendament.
+El bestiar forà haurà de pagar 50 € per cap de bestiar i per cortó.
+Aquests cobraments, en el seu cas, recauran íntegrament en el Comú de Canillo.
+Aquest bestiar ve obligat a pagar la guarda i herba igual que els que segueixen la colla comuna, tenint en compte que les de l’arrendatari del cortó han d’ésser considerades com les altres, amb l’obligació de denunciar el bestiar a l’arrendatari o, del contrari se’l podrà bandejar.
+L’arrendatari podrà denunciar al Comú qualsevol diferència existent entre l’autorització i la realitat. En aquest cas, el Comú, en un termini de 48 hores, haurà d’efectuar les pertinents comprovacions i, si és el cas, tramitar el pertinent expedient sancionador.
+En cas de frau, la sanció a imposar serà de 300 € per cap de bestiar.
