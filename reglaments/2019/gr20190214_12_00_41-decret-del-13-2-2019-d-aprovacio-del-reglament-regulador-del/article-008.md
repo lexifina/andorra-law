@@ -1,0 +1,3 @@
+# Article 8. Determinació de les pràctiques jurídiques
+1. Un cop hagin superat les proves, les persones que vulguin obtenir el certificat d’aptitud per a l’exercici de la professió d’advocat han de seguir una formació pràctica d’entre un i tres mesos, segons l’experiència que hagin acreditat en l’exercici de la professió d’advocat o en l’exercici d’altres professions jurídiques.
+2. El tribunal avaluador a què fa referència l’article 6 d’aquest Reglament determina el període i el contingut concret de la formació d’acord amb paràmetres objectius i equitatius, i ho comunica a la persona concernida juntament amb la puntuació obtinguda a les proves.
