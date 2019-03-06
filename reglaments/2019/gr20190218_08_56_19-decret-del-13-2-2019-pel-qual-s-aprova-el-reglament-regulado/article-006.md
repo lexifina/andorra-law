@@ -1,0 +1,3 @@
+# Article 6. Contingut del programa
+1. El programa pretén fomentar la inclusió social i laboral mitjançant la contractació temporal durant un període d’entre dos mesos i sis mesos de les persones desocupades inscrites al Servei d’Ocupació en situació de recerca de feina que formin part d’un dels col·lectius de persones amb dificultats d’inclusió al mercat laboral, i que siguin seleccionades en reunir els requisits de les ofertes d’ocupació presentades al Servei d’Ocupació, mitjançant un incentiu econòmic de què es beneficien els oferents d’ocupació.
+2. El programa pot tenir un component formatiu en funció de les necessitats específiques de cada persona contractada, segons determini el Servei d’Ocupació, amb l’objectiu d’incrementar el seu grau d’ocupabilitat.
