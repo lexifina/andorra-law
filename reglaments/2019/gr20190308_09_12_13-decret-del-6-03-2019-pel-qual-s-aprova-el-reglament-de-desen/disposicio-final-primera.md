@@ -1,0 +1,2 @@
+# Disposició final primera. Desenvolupament de Reglament relatiu a l’adopció de normes tècniques de la Unió Europea aplicables en matèria de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+Es faculta el Ministeri de Finances per a la redacció, adaptació o actualització, segons escaigui, dels reglaments necessaris per l’adopció de normes tècniques de regulació i d’execució de la Unió Europea aplicables en matèria de solvència, liquiditat supervisió prudencial d’entitats bancàries i empreses d’inversió.

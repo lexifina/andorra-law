@@ -1,0 +1,27 @@
+## Secció tercera. Capital de nivell 2
+# Article 41. Instruments de capital de nivell 2
+Tal com disposa la lletra b de l’apartat 2 de l’article 35 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, els instruments de capital i préstecs subordinats es consideren instruments de capital de nivell 2 si compleixen els requisits següents:
+a) Que els instruments hagin estat emesos o els préstecs subordinats hagin estat concedits, segons correspongui, i hagin estat plenament desemborsats;
+b) Que els instruments no hagin estat adquirits o els préstecs subordinats no hagin estat concedits, segons escaigui, per cap de les empreses següents:
+i) L’entitat o les seves filials;
+ii) Una empresa en la qual l’entitat tingui una participació, en forma de propietat directa o mitjançant vincle de control, del 20% o més dels drets de vot o del capital.
+c) Que l’adquisició dels instruments o la concessió dels préstecs subordinats, segons correspongui, no hagi estat finançada directament o indirectament per l’entitat;
+d) Que el crèdit sobre l’import del principal dels instruments, en virtut de les disposicions que regulin els instruments, o el crèdit sobre l’import del principal dels préstecs subordinats en virtut de les disposicions que regulin els préstecs subordinats, segons correspongui, estigui totalment subordinat als crèdits de tots els creditors no subordinats;
+e) Que els instruments o els préstecs subordinats, segons correspongui, no estiguin avalats o coberts per una garantia que millori la prelació del crèdit per cap de les empreses següents:
+i) L’entitat o les seves filials;
+ii) L’empresa matriu de l’entitat o les seves filials;
+iii) La societat financera de cartera matriu o les seves filials;
+iv) La societat mixta de cartera o les seves filials;
+v) La societat financera mixta de cartera o les seves filials;
+vi) Qualsevol empresa que mantingui vincles estrets amb les empreses o societats a què es refereixen els incisos i a v;
+f) Que els instruments o els préstecs subordinats, segons correspongui, no estiguin subjectes a cap acord que elevi la prelació dels crèdits derivats dels instruments o els préstecs subordinats, respectivament;
+g) Que els instruments o els préstecs subordinats, segons correspongui, tinguin un venciment inicial d’almenys cinc anys;
+h) Que les disposicions que regulen els instruments o els préstecs subordinats, segons correspongui, no prevegin incentius que portin l’entitat a recomprar o reemborsar, segons escaigui, el seu import del principal abans del seu venciment;
+i) Que, si els instruments o els préstecs subordinats, segons correspongui, inclouen una o més opcions de compra o opcions de recompra ràpida, l’exercici d’aquestes opcions depengui exclusivament de la voluntat de l’emissor o del deutor, segons correspongui;
+j) Que els instruments o els préstecs subordinats, segons correspongui, puguin ser reemborsats o recomprats o recomprats anticipadament només si es compleixen les condicions establertes en els incisos iv i iv bis de l’apartat 2 de l’article 20 de la Llei 8/2013, del 9 de maig, sobre els requisits organitzatius i les condicions de funcionament de les entitats operatives del sistema financer, la protecció de l’inversor, l’abús de mercat i els acords de garantia financera, i en cap cas abans que transcorrin cinc anys des de la data d’emissió o concessió, segons correspongui, excepte quan es compleixen les condicions establertes en l’apartat 3 de l’article 41 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió;
+k) Que les disposicions que regulen els instruments o els préstecs subordinats, segons correspongui, no indiquin explícitament o implícitament que els instruments o els préstecs subordinats, segons correspongui, seran o podran ser amortitzats, inclús anticipadament, recomprats o retornat el principal anticipadament (reducció de nominal), segons correspongui, per l’entitat excepte en cas d’insolvència o liquidació de la mateixa entitat, i que l’entitat no ho indiqui de cap altra manera;
+l) Que les disposicions que regulen els instruments o els préstecs subordinats no facultin el titular per accelerar els pagaments futurs previstos d’interessos o del principal, excepte en cas d’insolvència o liquidació de l’entitat;
+m) Que el nivell dels pagaments per interessos o dividends, segons escaigui, adequats pels instruments o els préstecs subordinats, segons escaigui, no es modifiqui en funció de la qualitat creditícia de l’entitat, o la seva empresa matriu;
+n) Quan els instruments no siguin emesos directament per una entitat, o quan els préstecs subordinats no siguin atorgats directament a una entitat, segons escaigui, s’han de complir les dos condicions següents:
+i) Que els instruments siguin emesos o els préstecs subordinats siguin atorgats, segons escaigui, per un ens inclòs en la consolidació d’acord amb la secció segona i la secció tercera del capítol primer del títol III de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, i la secció segona del capítol segon del títol I d’aquest Reglament,
+ii) Que els ingressos estiguin a disposició immediata de l’entitat, sense límits i de manera que es compleixin les condicions establertes en aquest apartat.

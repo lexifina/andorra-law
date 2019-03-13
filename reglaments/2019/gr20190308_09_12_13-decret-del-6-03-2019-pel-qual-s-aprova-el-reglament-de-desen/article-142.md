@@ -1,0 +1,2 @@
+# Article 142. Càlcul de les exposicions ponderades per risc en el cas de cobertura parcial i divisió en trams
+Quan l’entitat transfereix part del risc d’un préstec en un o més trams, s’han d’aplicar les normes establertes en la secció quarta. Les entitats poden considerar que els llindars significatius per sota dels quals no s’efectuen pagaments en cas de pèrdua són equivalents a les posicions de primera pèrdua conservades i donen lloc a la transferència del risc per trams.

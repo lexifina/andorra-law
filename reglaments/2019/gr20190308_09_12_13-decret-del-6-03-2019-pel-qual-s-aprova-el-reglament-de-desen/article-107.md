@@ -1,0 +1,3 @@
+# Article 107. Elements en moneda nacional i en divises
+Quan una avaluació creditícia es refereixi a un element denominat en la moneda nacional del deutor, no s’ha d’utilitzar per determinar la ponderació de risc d’una altra exposició enfront del mateix deutor denominada en moneda estrangera.
+En el supòsit que una exposició sorgeixi de la participació d’una entitat en un préstec atorgat per un banc multilateral de desenvolupament que tingui la condició de creditor preferent reconeguda en el mercat, l’avaluació creditícia relativa a l’element denominat en la moneda nacional del deutor pot utilitzar-se a l’efecte de ponderació de risc.

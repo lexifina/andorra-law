@@ -1,0 +1,4 @@
+# Article 200. Ús combinat de diferents mètodes
+1. Tal com s’estableix a l’apartat 3 de l’article 72 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats poden aplicar una combinació de mètodes sempre que estiguin autoritzades per l’AFA. L’AFA ha de concedir l’autorització si es compleixen els requisits que preveu l’apartat 2, segons el cas.
+2. Una entitat pot sol·licitar autorització a l’AFA per utilitzar una combinació del mètode de l’indicador bàsic i del mètode estàndard únicament en circumstàncies excepcionals, com la recent adquisició d’un nou negoci que pot requerir un període transitori per a l’aplicació del mètode estàndard.
+L’AFA només pot concedir l’autorització quan l’entitat s’ha compromès a aplicar el mètode estàndard seguint un calendari presentat a l’AFA i aprovat per aquesta última.

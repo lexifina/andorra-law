@@ -1,0 +1,19 @@
+# Article 68. Fixació dels percentatges dels coixins anticíclics per a exposicions ubicades al Principat d’Andorra
+1. L’AFA ha de calcular cada trimestre una pauta de coixí que ha de prendre com a referència per fixar el percentatge del coixí anticíclic relatiu a les exposicions ubicades al Principat d’Andorra.
+Aquesta pauta de coixí ha de ser un paràmetre de referència consistent en un percentatge de coixí anticíclic i s’ha de calcular i publicar d’acord amb els criteris i el procediment que determini l’AFA. En tot cas, ha de reflectir de manera transparent el cicle creditici i els riscos derivats de tot creixement excessiu del crèdit al Principat d’Andorra, i ha de tenir degudament en compte les particularitats de l’economia andorrana. Així mateix, s’ha de basar en la desviació de la ràtio de crèdit respecte del producte interior brut de la seva tendència de llarg termini, tenint en compte, entre d’altres:
+a) Un indicador del creixement dels volums de crèdit al Principat d’Andorra i, en particular, un indicador que reflecteix els canvis en la ràtio de crèdit atorgats al Principat en relació amb el PIB;
+b) Les orientacions vigents emeses per organismes internacionals encarregats de la supervisió de riscos sistèmics.
+2. L’AFA ha d’avaluar i fixar el percentatge adequat del coixí anticíclic per a les exposicions creditícies al Principat d’Andorra amb caràcter trimestral i, en fer-ho, ha de tenir en compte els elements següents:
+a) La pauta de coixí de capital anticíclic calculada de conformitat amb l’apartat 1.
+b) Les orientacions i recomanacions vigents emeses per organismes internacionals encarregats de la supervisió de riscos sistèmics.
+c) Qualssevulles altres variables que l’AFA consideri pertinents per afrontar els riscos sistèmics cíclics.
+3. Quan l’AFA fixi per primera vegada un percentatge de coixí anticíclic superior a zero, o quan, posteriorment, incrementi el percentatge de coixí anticíclic vigent, ha de decidir així mateix la data a partir de la qual les entitats han d’aplicar aquest coixí incrementat a efectes del càlcul del seu respectiu coixí de capital anticíclic específic. Aquesta data no pot ser posterior en més de dotze mesos a la data en què s’anunciï la fixació d’un coixí incrementat de conformitat amb l’apartat 5. Si la data és posterior en menys de dotze mesos a la data en què s’anunciï la fixació d’un coixí incrementat, aquest termini abreujat d’aplicació ha de justificar-se sobre la base de circumstàncies excepcionals.
+4. Si l’AFA redueix el percentatge del coixí anticíclic vigent, amb independència que passi o no a ser nul, ha de determinar així mateix un període indicatiu durant el qual no es preveu cap augment del coixí anticíclic. No obstant això, aquest període indicatiu no és vinculant per a la fixació d’un nou coixí anticíclic per part de l’AFA.
+5. L’AFA ha d’anunciar la fixació trimestral del percentatge del coixí anticíclic publicant-ho a la seva pàgina web, acompanyada de la informació següent:
+a) El percentatge de coixí anticíclic aplicable;
+b) La ràtio de crèdits sobre producte interior brut pertinent i la seva desviació respecte a la tendència a llarg termini;
+c) La pauta de coixí calculada de conformitat amb l’apartat 1;
+d) Una justificació d’aquest percentatge de coixí;
+e) En cas que s’incrementi el percentatge del coixí, la data a partir de la qual les entitats han d’aplicar aquest percentatge incrementat a efectes del càlcul del seu respectiu coixí de capital anticíclic específic;
+f) Si la data a què es refereix la lletra e és posterior en menys de dotze mesos a la data de l’anunci previst en aquest apartat, una referència a les circumstàncies excepcionals que justifiquen aquest termini abreujat d’aplicació;
+g) En cas que es disminueixi el percentatge del coixí, el període indicatiu durant el qual no es preveu cap augment d’aquest percentatge, juntament amb una justificació d’aquest període.

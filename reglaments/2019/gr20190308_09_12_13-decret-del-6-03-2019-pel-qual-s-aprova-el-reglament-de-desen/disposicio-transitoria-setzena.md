@@ -1,0 +1,2 @@
+# Disposició transitòria setzena. Àmbit d’aplicació relatiu a les operacions amb derivats amb fons de pensions
+Pel que fa als contractes de derivats extraborsaris que redueixen de manera objectivament mesurable els riscs d’inversió directament relacionats amb la solvència financera dels sistemes de plans de pensions de jubilació, les entitats no han de calcular els requisits de fons propis per riscs CVA, tal com es disposa en la lletra c de l’apartat 4 de l’article 249 d’aquest Reglament.

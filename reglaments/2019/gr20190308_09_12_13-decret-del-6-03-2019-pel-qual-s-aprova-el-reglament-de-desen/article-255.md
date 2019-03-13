@@ -1,0 +1,2 @@
+# Article 255. Definició d’exposició
+Tal com disposa la lletra a de l’apartat 3 de l’article 78 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, es considera exposició qualsevol actiu o element fora de balanç previst a la secció segona del capítol tercer del títol III d’aquest Reglament, sense aplicació de ponderacions de risc ni graus de risc.

@@ -1,0 +1,5 @@
+# Article 161. Tractament de les posicions de titulització en un tram de segona pèrdua o millor en un programa ABCP
+Amb subjecció a la disponibilitat d’un tractament més favorable per a les línies de liquiditat no qualificades d’acord amb l’article 162, una entitat pot aplicar a les posicions de titulització que compleixen les condicions que a continuació s’indiquen una ponderació de risc que sigui la més gran de 100% o la ponderació de risc més elevada que s’aplicaria a qualsevol de les exposicions titulitzades, de conformitat amb la secció segona, una entitat que manté les exposicions:
+a) La posició de titulització de les quals es manté en un tram que està econòmicament en una posició de segona pèrdua o millor en la titulització i el tram de primera pèrdua proporcioni una millora creditícia significativa al tram de segona pèrdua;
+b) La qualitat de la posició de titulització de les quals sigui equivalent a un nivell de qualitat 3 d’acord amb el mètode estàndard, o superior;
+c) La posició de titulització de les quals sigui mantinguda per una entitat que no manté una posició en el tram de primera pèrdua.

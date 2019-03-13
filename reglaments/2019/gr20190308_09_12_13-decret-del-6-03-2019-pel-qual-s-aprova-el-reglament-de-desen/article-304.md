@@ -1,0 +1,12 @@
+# Article 304. Fons propis
+1. Als efectes de l’incís iii de la lletra e de l’apartat 1 de l’article 89 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han de fer pública la informació següent sobre els seus fons propis:
+a) Una conciliació completa dels elements del capital de nivell 1 ordinari, dels elements del capital de nivell 1 addicional, dels elements del capital de nivell 2 i dels filtres i deduccions aplicats als fons propis de l’entitat de conformitat amb els articles 29, 30, 33, 36 i 42 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, i el balanç en els estats financers auditats de l’entitat;
+b) Una descripció de les principals característiques dels instruments de capital de nivell 1 ordinari, de capital de nivell 1 addicional i de capital de nivell 2 emesos per l’entitat;
+c) La totalitat dels termes i condicions aplicables a cadascun dels instruments de capital de nivell 1 ordinari, capital de nivell 1 addicional i capital de nivell 2;
+d) La indicació, per separat, de la naturalesa i la quantia de:
+i) Cada filtre prudencial aplicat de conformitat amb l’article 29 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió,
+ii) Cada deducció efectuada de conformitat amb els articles 30, 33 i 36 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió,
+iii) Els elements no deduïts de conformitat amb els articles 33, 36 i 42 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, així com els articles 30 i 31 d’aquest Reglament;
+e) Una descripció de totes les restriccions aplicades al càlcul dels fons propis, de conformitat amb aquest Reglament, i els instruments, filtres prudencials i deduccions a què aquestes restriccions s’apliquen;
+f) Quan les entitats divulguin ràtios de capital calculades a partir d’elements dels fons propis determinats sobre una base diferent de la que estableix aquest Reglament, una explicació exhaustiva de la base de càlcul d’aquestes ràtios de capital.
+2. El ministeri encarregat de les finances pot elaborar el reglament tècnic d’implementació, a fi d’especificar les plantilles uniformes que s’han d’utilitzar per a la comunicació prevista en les lletres a, b, d i e de l’apartat 1.

@@ -1,0 +1,7 @@
+# Disposició transitòria cinquena. Exempció de la deducció de les participacions en el capital d’empreses d’assegurances en els elements del capital de nivell 1 ordinari
+1. No obstant el que disposa l’apartat 1 de l’article 32, durant el període comprès entre el 24 de gener del 2019 i el 31 de desembre del 2027, l’AFA pot autoritzar, cas per cas, que les entitats no dedueixin les participacions en el capital d’entitats asseguradores i entitats reasseguradores sempre que es compleixin les condicions següents:
+a) Les condicions establertes en les lletres a, c i e de l’apartat 1 de l’article 32;
+b) Que l’AFA s’hagi assegurat del nivell dels procediments de control del risc i d’anàlisi financera adoptats específicament per l’entitat amb la finalitat de supervisar la inversió en l’entitat asseguradora i/o reasseguradora;
+c) Que la participació de capital de l’entitat en l’entitat asseguradora o entitat reasseguradora no superi el 15% dels instruments de capital de nivell 1 ordinari emesos per aquesta entitat asseguradora durant el període comprès entre l’1 de gener del 2017 i el 31 de desembre del 2027;
+d) Que l’import de la participació de capital no deduïda no superi l’import de la participació en els instruments de capital de nivell 1 ordinari de l’entitat asseguradora o l’entitat reasseguradora a 31 de desembre del 2017.
+2. La participació en capital que no es dedueixi de conformitat amb l’apartat 1 es considera com a exposició i se li ha d’aplicar una ponderació de risc del 370%.

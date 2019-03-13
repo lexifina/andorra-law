@@ -1,0 +1,3 @@
+# Article 188. Supervisió de les exposicions a ECC
+1. Les entitats han de supervisar totes les seves exposicions enfront d’ECC i establir procediments per informar periòdicament sobre aquestes exposicions la direcció general i el comitè o comitès pertinents de l’òrgan d’administració.
+2. Les entitats han d’avaluar, mitjançant anàlisi d’hipòtesis i proves de resistència adequades, si el nivell de fons propis mantingut per fer front a les exposicions a ECC, incloses les potencials exposicions creditícies futures o resultants de les contribucions al fons per impagaments o, quan l’entitat actuï com un membre compensador en conseqüència, de les disposicions contractuals establertes en l’article 190, té una relació adequada amb els riscs inherents a aquestes operacions.

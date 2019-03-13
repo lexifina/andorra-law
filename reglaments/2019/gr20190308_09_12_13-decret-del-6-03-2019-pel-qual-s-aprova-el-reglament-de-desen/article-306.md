@@ -1,0 +1,10 @@
+# Article 306. Exposició al risc de crèdit de contrapart
+Als efectes de l’incís v de la lletra e de l’apartat 1 de l’article 89 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han de fer pública la informació següent sobre el risc de crèdit de contrapart de l’entitat a què es refereix la secció cinquena del capítol tercer del títol III:
+a) Anàlisi de la metodologia utilitzada per assignar límits de crèdit i capital interns a les exposicions al risc de crèdit de contrapart;
+b) Anàlisi de les polítiques per assegurar garanties reals i establir reserves creditícies;
+c) Anàlisi de les polítiques pel que fa a les exposicions al risc de correlació errònia;
+d) Anàlisi dels efectes de l’import de les garanties reals que l’entitat hauria d’aportar si es produeix un deteriorament de la seva qualificació creditícia;
+e) Valor raonable positiu brut dels contractes, efectes positius com a conseqüència d’acords de compensació, exposició creditícia actual després de la compensació, garanties reals mantingudes i exposició creditícia neta dels derivats. L’exposició creditícia neta dels derivats és l’exposició creditícia a les operacions amb derivats després de considerar tant els beneficis d’acords de compensació jurídicament exigibles com d’acords sobre garanties reals;
+f) Mesures del valor d’exposició d’acord amb qualsevol dels mètodes aplicables indicats en els articles 172 a 180 de la secció cinquena del capítol tercer del títol III;
+g) El valor nocional de les cobertures basades en derivats de crèdit i la distribució de l’exposició creditícia actual, desglossada per la categoria d’exposició creditícia;
+h) Els imports nocionals de les operacions amb derivats de crèdit, separats entre l’ús per a la cartera de crèdit pròpia de l’entitat i en les seves activitats d’intermediació, inclosa la distribució dels productes derivats de crèdit utilitzats, amb desglossaments detallats per a protecció comprada i venuda dins de cada grup de productes.

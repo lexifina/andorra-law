@@ -1,0 +1,5 @@
+# Article 199. Retorn a l’aplicació de mètodes menys complexos
+1. Tal com s’estableix a l’apartat 2 de l’article 72 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats que apliquen el mètode estàndard no poden tornar a aplicar el mètode de l’indicador bàsic, llevat que es compleixin les condicions previstes en l’apartat 2.
+2. Una entitat només pot tornar a aplicar un mètode menys complex en relació amb el risc operatiu quan es compleixen les dos condicions següents:
+a) Que l’entitat hagi demostrat, a criteri de l’AFA, que l’aplicació d’un mètode menys complex no té per objecte reduir els requisits de fons propis de l’entitat relacionats amb el risc operatiu, és necessària tenint en compte la naturalesa i complexitat de l’entitat i no ha de tenir un impacte negatiu important en la solvència de l’entitat o en la seva capacitat de gestionar el risc operatiu de manera efectiva;
+b) Que l’entitat hagi rebut prèviament l’autorització de l’AFA.

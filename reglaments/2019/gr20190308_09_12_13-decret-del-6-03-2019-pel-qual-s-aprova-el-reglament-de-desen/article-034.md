@@ -1,0 +1,5 @@
+# Article 34. Restriccions a la cancel·lació de distribucions per instruments de capital de nivell 1 addicional, i condicions que podrien impedir la recapitalització de l’entitat
+Als efectes del que disposen l’incís v de la lletra l i la lletra o de l’apartat 1 de l’article 33, les disposicions que regulen els instruments de capital de nivell 1 addicional no poden incloure, en particular, el següent:
+a) L’obligació d’efectuar distribucions pels instruments en cas de produir-se una distribució per un instrument emès per l’entitat quan l’ordre de prelació sigui igual o inferior a un instrument de capital de nivell 1 addicional, inclòs un instrument de capital de nivell 1 ordinari;
+b) L’obligació que el pagament de distribucions per instruments de capital de nivell 1 ordinari, capital de nivell 1 addicional o capital de nivell 2 es cancel·li quan no s’efectuïn distribucions per aquests instruments de capital de nivell 1 addicional;
+c) L’obligació de substituir el pagament d’interessos o dividends per un pagament de qualsevol altra naturalesa. L’entitat no està subjecta a aquesta obligació per cap altre motiu.

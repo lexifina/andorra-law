@@ -1,0 +1,3 @@
+# Article 278. Finançament estable
+1. Tal com s’estableix a l’article 82 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han d’assegurar que les seves obligacions a llarg termini, en tot cas superiors a 12 mesos, es cobreixen adequadament mitjançant una varietat d’instruments de finançament estable, tant en condicions normals com en situacions de tensió.
+2. El que disposa el capítol segon respecte al finançament estable s’ha d’aplicar exclusivament a efectes d’especificar les obligacions d’informació que figuren a l’article 280.

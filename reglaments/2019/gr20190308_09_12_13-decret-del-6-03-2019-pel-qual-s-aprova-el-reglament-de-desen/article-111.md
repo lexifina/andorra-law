@@ -1,0 +1,3 @@
+# Article 111. Compensació d’operacions de balanç
+Les entitats poden recórrer, com a forma admissible de mitigació del risc de crèdit, a la compensació d’operacions de balanç que representen crèdits recíprocs entre la mateixa entitat i la seva contrapart.
+Sense perjudici del que disposa l’article 112, l’admissibilitat s’ha de limitar als saldos recíprocs d’efectiu entre l’entitat i la contrapart. Les entitats només poden modificar les exposicions ponderades per risc respecte dels préstecs i dipòsits que han rebut elles mateixes i que són objecte d’un acord de compensació contractual d’operacions de balanç.

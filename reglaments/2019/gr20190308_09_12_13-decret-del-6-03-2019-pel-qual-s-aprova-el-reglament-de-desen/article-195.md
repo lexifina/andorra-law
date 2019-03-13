@@ -1,0 +1,6 @@
+# Article 195. Requisits de fons propis per contribucions prefinançades al fons per impagaments d’una ECC no qualificada i per contribucions amb garanties personals per una ECC no qualificada
+1. Les entitats han d’aplicar la fórmula següent per calcular el requisit de fons propis (Ki) per les exposicions resultants de les seves contribucions prefinançades al fons per impagaments d’una ECC no qualificada (DFi) i de les contribucions amb garanties personals (DFi) a aquesta ECC:
+Ki = c x µ x (DFi + UCi)
+en què c2 i μ estan definides en l’apartat 3 l’article 194.
+2. Als efectes de l’apartat 1, per contribucions amb garanties personals s’han d’entendre les contribucions que una entitat que actuï com a membre compensador s’ha compromès per contracte a proveir a una ECC una vegada que aquesta última ha esgotat el seu fons per impagaments per cobrir les pèrdues que hagi patit arran de l’impagament d’un o diversos dels seus membres compensadors.
+3. Les entitats han de calcular els imports de les exposicions ponderades per risc per a les exposicions derivades de la contribució prefinançada d’una entitat, als efectes de l’apartat 1 de l’article 59, com els requisits de fons propis (Ki) determinats de conformitat amb l’apartat 1, multiplicats per 12,5.

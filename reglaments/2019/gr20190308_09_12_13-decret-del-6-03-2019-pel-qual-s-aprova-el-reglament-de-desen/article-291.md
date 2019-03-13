@@ -1,0 +1,2 @@
+# Article 291. Actualització de futurs requisits de liquiditat
+Després de l’aprovació del reglament tècnic de regulació que especifiqui el requisit de liquiditat d’acord amb l’apartat 4 de l’article 280, el ministeri encarregat de les finances pot elaborar el reglament tècnic d’implementació per especificar les condicions previstes en l’apartat 1 de l’article 286, l’article 287 (a excepció de l’apartat 8), i de l’article 289, per tal de tenir en compte les normes acordades internacionalment.
