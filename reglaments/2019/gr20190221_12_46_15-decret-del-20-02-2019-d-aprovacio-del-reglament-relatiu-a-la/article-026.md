@@ -1,0 +1,5 @@
+# Article 26. Exempció de la condició de realitzar la prova de titulació d’anticossos per a animals de companyia de les espècies considerades en la part A de l’annex I
+No obstant el que estableix la lletra c de l’apartat 1 de l’article 24, la prova de titulació d’anticossos no és necessària per als animals de companyia de les espècies considerades en la part A de l’annex I procedents d’un estat o d’una part del territori d’un estat inclòs a la llista establerta de conformitat amb els apartats 1 i 2 de l’article 27:
+a) Directament, o
+b) després de residir exclusivament en un o diversos d’aquests territoris o països, o
+c) després de transitar per un territori o país no inclòs a la llista establerta de conformitat amb els apartats 1 i 2 de l’article 27, a condició que el propietari o la persona autoritzada faciliti una declaració signada segons el model establert a la part III de l’annex X on exposi que, durant el trànsit, els animals de companyia no han estat en contacte amb animals d’espècies sensibles a la ràbia i han estat confinats en un mitjà de transport o en el recinte d’un aeroport internacional.
