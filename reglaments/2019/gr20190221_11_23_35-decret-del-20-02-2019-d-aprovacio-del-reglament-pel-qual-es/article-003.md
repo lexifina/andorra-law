@@ -1,0 +1,5 @@
+# Article 3. Punts de recollida de residus de medicaments domèstics
+1. S’autoritza les farmàcies a implantar voluntàriament punts de recollida de residus de medicaments domèstics als seus establiments, mitjançant la instal·lació de contenidors a la vista o mitjançant la recepció directament pel personal de la farmàcia.
+2. Els punts de recollida han d’estar habilitats amb contenidors que garanteixin que no es produeix cap vessament ni afectació per a les persones i el medi ambient. Han d’estar dimensionats i concebuts en funció de la quantitat i naturalesa dels residus a recollir i han d’estar degudament senyalitzats i situats allà on determini el titular farmacèutic, sempre dins el local de l’oficina de farmàcia.
+3. Cada farmàcia és responsable del seu punt de recollida. Li correspon la supervisió i la retirada o el buidat dels contenidors amb una periodicitat que asseguri la netedat i salubritat de l’indret on estan implantats, evitant riscos per a les persones i el medi.
+4. Les farmàcies que col·laboren en aquesta recollida disposaran d’un distintiu que les identifiqui de cara al públic.

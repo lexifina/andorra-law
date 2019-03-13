@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. El Reglament s’aplica únicament als residus de medicaments domèstics i als residus de medicaments, no aptes per comercialitzar-los, recollits i generats a les farmàcies.
+2. Queden exclosos de l’àmbit d’aplicació del Reglament els residus de medicaments citotòxics, els residus sanitaris del grup IV i els residus de medicaments de rebuig, residus sanitaris del grup V, generats en centres sanitaris juntament amb altres tipologies de residus sanitaris. Aquests residus es regulen pel Reglament pel qual es regula la gestió dels residus sanitaris, del 17 de gener del 2007.
