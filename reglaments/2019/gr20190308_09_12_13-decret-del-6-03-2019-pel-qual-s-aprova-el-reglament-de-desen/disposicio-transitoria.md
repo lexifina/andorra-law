@@ -1,0 +1,2 @@
+# Disposició transitòria vint-i-unena. Amortització dels elements que es consideren elements del capital de nivell 2 en virtut de disposicions d’anterioritat
+Els elements previstos en l’apartat 5 de la disposició transitòria dissetena que puguin considerar-se elements del capital de nivell 2 esmentats en l’apartat 5 de la disposició transitòria dissetena, o en l’apartat 4 de la disposició transitòria dinovena, estan subjectes als requisits que estableix l’article 42.

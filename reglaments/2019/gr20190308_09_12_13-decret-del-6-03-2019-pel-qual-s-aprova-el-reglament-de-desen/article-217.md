@@ -1,0 +1,2 @@
+# Article 217. Limitació del requisit de fons propis per posicions netes
+L’entitat pot limitar el requisit de fons propis per risc específic d’una posició neta en un instrument de deute a la pèrdua màxima possible derivada del risc d’impagament. Per a una posició curta, aquest límit es pot calcular com un canvi en el valor a causa de l’instrument o, si escau, als subjacents nominals que es converteixen immediatament en lliures de risc d’impagament.

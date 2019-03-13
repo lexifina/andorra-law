@@ -1,0 +1,3 @@
+## Secció segona. Requisits de fons propis per risc de posició
+# Article 208. Requisits de fons propis amb risc de posició
+Tal com disposa l’apartat 1 de l’article 73 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han de determinar els requisits de fons propis per risc de posició com la suma dels requisits de fons propis per al risc general i pel risc específic de les seves posicions en instruments de deute i de renda variable. Les posicions en titulitzacions de la cartera de negociació han de ser tractades com a instruments de deute.

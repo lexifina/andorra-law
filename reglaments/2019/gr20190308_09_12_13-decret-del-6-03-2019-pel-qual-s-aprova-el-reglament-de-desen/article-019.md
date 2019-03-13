@@ -1,0 +1,2 @@
+# Article 19. Ajustaments per risc de crèdit
+Tal com disposa l’apartat 3 de l’article 29 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han d’aplicar el que disposa l’article 65 d’aquest Reglament a tots els seus actius valorats al valor raonable quan calculin l’import dels seus fons propis i, a més, han de deduir del capital de nivell 1 ordinari l’import de tot ajust de valor addicional que sigui necessari.

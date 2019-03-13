@@ -1,0 +1,15 @@
+# Article 80. Exposicions a administracions centrals o bancs centrals
+1. A les exposicions enfront d’administracions centrals i de bancs centrals se’ls ha d’aplicar una ponderació al risc del 100%, tret que siguin aplicables els tractaments establerts en els apartats 2 a 6.
+2. Les exposicions enfront d’administracions centrals i de bancs centrals per a les quals es disposi d’una avaluació creditícia realitzada per una ECAI designada han de rebre la ponderació de risc que s’estableix al quadre 1 que es correspongui amb l’avaluació creditícia de l’ECAI de conformitat amb l’article 102.
+Quadre 1
+Nivell de qualitat creditícia | 1 | 2 | 3 | 4 | 5 | 6
+Ponderació de risc | 0 % | 20 % | 50 % | 100% | 100% | 150%
+3. A les exposicions enfront del BCE se’ls assigna una ponderació de risc del 0%.
+4. A les exposicions enfront de l’Administració central del Principat d’Andorra, i de les administracions centrals i dels bancs centrals dels estats membres de la UE denominats i finançats en la moneda nacional de l’administració central corresponent i el banc central corresponent, se’ls assigna una ponderació de risc del 0%.
+5. Per a les exposicions incloses en la disposició transitòria vint-i-vuitena:
+a) El 2023, la ponderació de risc que s’ha d’aplicar als valors d’exposició ha de correspondre al 20% de la ponderació de risc assignada a tals exposicions de conformitat amb l’apartat 2;
+b) El 2024, la ponderació de risc que s’ha d’aplicar als valors d’exposició ha de correspondre al 50% de la ponderació de risc assignada a tals exposicions de conformitat amb l’apartat 2;
+c) El 2025, la ponderació de risc que s’ha d’aplicar als valors d’exposició ha de correspondre al 100% de la ponderació de risc assignada a tals exposicions de conformitat amb l’apartat 2.
+6. Quan les autoritats competents d’un país tercer que apliqui disposicions de supervisió i regulació almenys equivalents a les aplicades al Principat d’Andorra assignin una ponderació de risc inferior a la indicada als apartats 1 i 2 a les exposicions enfront de la seva administració central i del seu banc central denominades i finançades en la moneda nacional, les entitats poden ponderar de la mateixa manera aquestes exposicions.
+Als efectes d’aquest apartat, l’AFA pot adoptar, amb la sol·licitud prèvia d’una entitat, una decisió sobre si un país tercer aplica requisits de supervisió i regulació prudencial almenys equivalents als aplicats al Principat d’Andorra.
+7. Als efectes de l’apartat 6, es considera que els països de la UE apliquen disposicions de supervisió i regulació prudencials equivalents a les aplicades al Principat d’Andorra. Per altra banda, quan les disposicions de supervisió i regulació prudencials d’un país tercer hagin estat reconegudes per la Comissió Europea com a equivalents a les aplicades a la UE als efectes de l’apartat 7 de l’article 114 del Reglament (UE) núm. 575/2013, es considera que aquestes disposicions de supervisió i regulació prudencials del país tercer són equivalents a les del Principat d’Andorra, a efectes de l’apartat 6 de l’article 80.

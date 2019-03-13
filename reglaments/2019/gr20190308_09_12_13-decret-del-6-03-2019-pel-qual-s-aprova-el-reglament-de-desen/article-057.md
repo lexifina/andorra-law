@@ -1,0 +1,2 @@
+# Article 57. Opció enfront de la ponderació del risc del 1.250%
+Com a opció enfront de l’aplicació d’una ponderació de risc del 1.250% als imports que excedeixin els límits especificats en els apartats 1 i 2 de l’article 56, les entitats poden deduir aquests imports dels elements del capital de nivell 1 ordinari d’acord amb la lletra j de l’apartat 1 de l’article 30 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió.

@@ -1,0 +1,7 @@
+## Secció segona. Mètode de l’indicador bàsic
+# Article 201. Requisits de fons propis
+1. En el mètode de l’indicador bàsic, el requisit de fons propis per risc operatiu és el 15% de la mitjana durant tres anys de l’indicador rellevant definit a l’article 202.
+Les entitats han de calcular la mitjana de tres anys de l’indicador rellevant basant-se en les tres últimes observacions de dotze mesos al final de l’exercici financer. Quan no es disposi de xifres auditades, les entitats poden utilitzar estimacions de negoci.
+2. Quan una entitat ha estat operativa menys de tres anys, pot utilitzar les estimacions del seu pla de negoci en calcular l’indicador rellevant, sempre que comenci a utilitzar les dades històriques tan aviat com estiguin disponibles.
+3. Quan una entitat pot provar a l’AFA que, pel fet que s’ha produït una fusió, una compra o una cessió d’entitats o activitats, la utilització de la mitjana de tres anys per calcular l’indicador rellevant donaria lloc a una estimació esbiaixada del requisit de fons propis per risc operatiu, l’AFA pot permetre que l’entitat modifiqui el càlcul per tenir en compte aquesta situació. En aquestes circumstàncies, l’AFA pot requerir així mateix, per pròpia iniciativa, que una entitat modifiqui el seu càlcul.
+4. Quan per a una observació determinada l’indicador rellevant sigui negatiu o igual a zero, les entitats no han de tenir en compte aquesta xifra en el càlcul de la mitjana de tres anys. Les entitats han de calcular aquesta mitjana com la suma de xifres positives dividida pel nombre de xifres positives.

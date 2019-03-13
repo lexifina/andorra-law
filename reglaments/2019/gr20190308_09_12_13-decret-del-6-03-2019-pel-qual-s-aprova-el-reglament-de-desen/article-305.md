@@ -1,0 +1,7 @@
+# Article 305. Requisits de capital
+Als efectes de l’incís iv de la lletra e de l’apartat 1 de l’article 89 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han de fer pública la informació següent sobre el compliment per l’entitat dels requisits que estableix els articles 15 i 46 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió:
+a) Un resum del mètode que utilitza l’entitat per avaluar si el seu capital intern resulta adequat per cobrir les seves activitats presents i futures;
+b) A petició de l’AFA, el resultat del procés d’avaluació de l’adequació del capital intern de l’entitat, amb inclusió de la composició dels requisits addicionals de fons propis basats en el procediment de revisió supervisora indicat en la lletra a de l’apartat 1 de l’article 97 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió;
+c) El 8% de les exposicions ponderades per risc de cadascuna de les categories d’exposició especificades en l’article 78;
+d) Els requisits de fons propis calculats d’acord amb les lletres b i c de l’apartat 1 de l’article 46 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió;
+e) Els requisits de fons propis calculats d’acord amb les seccions segona i tercera del capítol tercer del títol III i divulgats per separat.

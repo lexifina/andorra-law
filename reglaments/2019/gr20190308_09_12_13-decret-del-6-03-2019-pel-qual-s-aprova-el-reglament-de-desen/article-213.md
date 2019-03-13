@@ -1,0 +1,9 @@
+# Article 213. Risc de tipus d’interès sobre instruments derivats
+1. Les entitats que valoren la seva posició a preus de mercat i gestionen el risc del tipus d’interès sobre els instruments derivats que s’esmenten en els articles 210 a 212 sobre una base de fluxos de caixa descomptats poden utilitzar, prèvia autorització de l’AFA, models de sensibilitat per calcular les posicions a què es fa referència en aquests articles i emprar-los per a qualsevol tipus d’obligació que s’amortitzi durant el seu període restant de vigència, en lloc d’amortitzar mitjançant un únic reemborsament final del principal. L’AFA ha de concedir l’autorització si aquests models estableixen posicions amb la mateixa sensibilitat als canvis dels tipus d’interès que els fluxos de caixa dels subjacents. Aquesta sensibilitat s’ha d’avaluar amb referència als moviments independents d’una mostra de tipus al llarg de la corba de rendiments, amb almenys un punt de sensibilitat en cadascuna de les bandes de venciment que s’estableixen en el quadre 2 de l’article 221. Les posicions s’han de tenir en compte en calcular els requisits de fons propis per risc general dels instruments de deute.
+2. Les entitats que no utilitzin models d’acord amb l’apartat 1 poden tractar com a posicions plenament compensades totes les posicions en instruments derivats previstes en els articles 210 a 212 que compleixin com a mínim les condicions següents:
+a) Que les posicions siguin del mateix valor i estiguin denominades en la mateixa divisa;
+b) Que el tipus de referència (per a les posicions de tipus variable) o el cupó (per a les posicions de tipus fix) estiguin estretament correlacionats;
+c) Que la següent data de fixació del tipus d’interès o, per a les posicions de cupó fix, el venciment residual estiguin dins dels límits següents:
+i) A menys d’un mes: el mateix dia
+ii) Entre un mes i un any: en un termini de set dies
+iii) Amb més d’un any: en un termini de trenta dies

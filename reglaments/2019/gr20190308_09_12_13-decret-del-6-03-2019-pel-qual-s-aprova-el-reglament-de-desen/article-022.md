@@ -1,0 +1,11 @@
+# Article 22. Deducció d’actius per impostos diferits que depenen de rendiments futurs
+1. Als efectes del que disposa la lletra c de l’apartat 1 de l’article 30 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han de determinar l’import dels actius per impostos diferits que depenen de rendiments futurs que han de deduir del capital de nivell 1 ordinari, d’acord amb aquest article.
+2. Excepte quan es compleixi el que disposa l’apartat 3, l’import dels actius per impostos diferits que depenen de rendiments futurs s’ha de calcular sense detreure d’aquest import l’import dels passius per impostos diferits connexos de l’entitat.
+3. L’import dels actius per impostos diferits que depenen de rendiments futurs pot reduir-se per l’import dels passius per impostos diferits connexos de l’entitat, sempre que es compleixen les condicions següents:
+a) Que l’ens tingui reconegut legalment el dret, d’acord amb legislació nacional vigent, de compensar aquests actius corrents per impostos amb passius corrents de la mateixa naturalesa;
+b) Que els actius per impostos diferits i els passius per impostos diferits es derivin de l’impost corresponent a la mateixa autoritat fiscal i sobre el mateix ens fiscal.
+4. Els passius per impostos diferits connexos de l’entitat utilitzats a efectes del que estableix l’apartat 3 no poden incloure els passius per impostos diferits que redueixen l’import d’actius intangibles o d’actius de fons de pensió de jubilació de prestacions definides que hagin de ser deduïts.
+5. L’import dels passius per impostos diferits connexos a què es refereix l’apartat 4 s’ha de distribuir entre els elements següents:
+a) Actius per impostos diferits que depenen de rendiments futurs i originats per diferències temporànies que no es dedueixen de conformitat amb l’apartat 1 de l’article 31;
+b) Els restants actius per impostos diferits que depenen de rendiments futurs.
+Les entitats han de distribuir els passius per impostos diferits connexos d’acord amb la part d’actius per impostos diferits que depenen de rendiments futurs que representin els elements indicats a les lletres a i b.

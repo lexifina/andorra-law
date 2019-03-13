@@ -1,0 +1,4 @@
+# Article 42. Amortització dels instruments de capital de nivell 2
+Tal com disposa la lletra c de l’apartat 2 de l’article 35 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, la mesura en què els instruments de capital de nivell 2 es consideren elements del capital de nivell 2 en els cinc anys anteriors al seu venciment s’ha de calcular multiplicant el resultat obtingut en el càlcul a què es refereix la lletra a següent per l’import a què es refereix la lletra b següent:
+a) El valor nominal dels instruments o els préstecs subordinats el primer dia del període de cinc anys anterior al venciment contractual dividit pel nombre de dies naturals d’aquest període;
+b) El nombre de dies naturals restants fins al venciment contractual dels instruments o préstecs subordinats.

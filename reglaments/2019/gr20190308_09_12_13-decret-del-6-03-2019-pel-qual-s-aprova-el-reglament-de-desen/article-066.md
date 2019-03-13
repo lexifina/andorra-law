@@ -1,0 +1,10 @@
+# Article 66. Cobertures internes
+1. D’acord amb el que s’estableix a l’apartat 4 de l’article 53 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les cobertures internes han de tenir, en particular, les característiques següents:
+a) No han de tenir principalment per objecte evitar o reduir els requisits de fons propis;
+b) Han d’estar degudament documentades i subjectes a procediments interns d’aprovació i auditoria específics;
+c) S’han de realitzar en condicions de mercat;
+d) El risc de mercat que genera la cobertura interna s’ha de gestionar dinàmicament a la cartera de negociació dins dels límits autoritzats;
+e) Han de ser objecte d’un estret seguiment d’acord amb procediments adequats.
+2. L’apartat 1 s’aplica sense perjudici de les disposicions aplicables a les posicions cobertes que es trobin excloses de la cartera de negociació.
+3. Malgrat el que disposen els apartats 1 i 2, quan una entitat cobreixi una exposició al risc de crèdit aliena a la cartera de negociació o una exposició en risc de contrapart mitjançant un derivat de crèdit inclòs en la seva cartera de negociació (per mitjà d’una cobertura interna), l’exposició no inclosa a la cartera de negociació o l’exposició al risc de contrapart no es consideren cobertes a efectes del càlcul de l’exposició ponderada per risc, llevat que l’entitat compri a un tercer, proveïdor admissible de cobertura, un derivat de crèdit que reuneixi els requisits aplicables a les cobertures, amb garanties personals, del risc de crèdit aliè a la cartera de negociació.
+Sense perjudici del que disposa la lletra h de l’apartat 1 de l’article 185, quan es compri aquest tipus de protecció de tercers i es reconegui com a cobertura d’una exposició aliena a la cartera de negociació a efectes del càlcul dels requisits de capital, no s’ha d’incloure en la cartera de negociació a efectes d’aquest càlcul ni la cobertura interna ni la cobertura de externa amb derivats de crèdit.

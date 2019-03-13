@@ -1,0 +1,2 @@
+# Article 248. Significat d’ajustament de valoració del crèdit
+Als efectes d’aquest capítol i la secció cinquena del capítol tercer, per “ajust de valoració del crèdit” o “CVA” (per les seves sigles en anglès) s’entén un ajust de la valoració a preus mitjans de mercat de la cartera d’operacions realitzades amb una contrapart. Aquest ajust reflecteix el valor de mercat actual del risc de crèdit que representa la contrapart per a l’entitat, però no reflecteix el valor de mercat actual del risc de crèdit que representa l’entitat per a la contrapart.

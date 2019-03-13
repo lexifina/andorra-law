@@ -1,0 +1,15 @@
+## Secció quarta. Titulització
+# Article 149. Definicions
+Als efectes d’aquesta secció, s’entén per:
+1. Clàusula d’amortització anticipada: és una clàusula contractual en titulitzacions d’exposicions renovables o en titulitzacions renovables que requereix, en cas de produir determinats esdeveniments, que les posicions dels inversors es reemborsin abans del venciment inicialment fixat per als valors emesos.
+2. Excés de marge: és la recaptació per ingressos financers i d’altra índole percebuda pel que fa a les exposicions titulitzades, neta de costos i despeses.
+3. Exposició renovable: és una exposició en la qual, dins d’uns límits convinguts, es permeten fluctuacions dels saldos pendents dels clients atenent les seves decisions de disposició i reemborsament.
+4. Línia de liquiditat: és la posició de titulització que sorgeix d’un acord contractual amb la finalitat de proporcionar finançament per garantir la puntualitat dels fluxos de caixa als inversors.
+5. Opció d’extinció: és una opció contractual en virtut de la qual l’entitat originadora pot recomprar o extingir les posicions de titulització abans que s’hagin reemborsat totes les exposicions subjacents, quan el saldo viu de les exposicions se situa per sota d’un nivell determinat.
+6. Posició no qualificada: és una posició de titulització que no té una avaluació creditícia admissible realitzada per una ECAI segons s’esmenta als articles 166 a 168.
+7. Posició qualificada: és una posició de titulització respecte de la qual es disposa d’una avaluació creditícia admissible realitzada per una ECAI segons s’esmenta als articles 166 a 168.
+8. Programa de pagarés de titulització (programa ABCP, per les seves sigles en anglès): és un programa de titulitzacions en què els valors emesos adopten predominantment la forma de pagarés amb un venciment original d’un any o menys.
+9. Titulització renovable: és la titulització en la qual es renova la mateixa estructura de titulització (és a dir, s’afegeixen o es retiren exposicions del conjunt de les exposicions) independentment de si les exposicions poden o no ser renovables.
+10. Titulització sintètica: és una titulització en la qual la transferència del risc es porta a terme mitjançant el recurs a derivats de crèdit o garanties i les exposicions titulitzades continuen sent exposicions de l’entitat originadora.
+11. Titulització tradicional: és una titulització que implica la transferència econòmica de les exposicions titulitzades. L’operació es realitza mitjançant una transferència de la propietat de les exposicions titulitzades per l’entitat originadora a una SSPE o mitjançant una subparticipació per una SSPE. Els valors emesos no representen obligacions de pagament de l’entitat originadora.
+12. Tram de primera pèrdua: és el tram més subordinat d’una titulització, que és el primer tram de suportar les pèrdues en què s’incorri en relació amb les exposicions titulitzades i, per tant, ofereix protecció al tram de segona pèrdua i, si és el cas, als trams de major prelació.

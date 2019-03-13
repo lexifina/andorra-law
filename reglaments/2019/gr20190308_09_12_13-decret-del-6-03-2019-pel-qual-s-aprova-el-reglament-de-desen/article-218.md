@@ -1,0 +1,17 @@
+# Article 218. Requisits de fons propis per instruments de deute no consistents en titulitzacions
+1. L’entitat ha d’assignar les seves posicions netes de la cartera de negociació en instruments que no siguin posicions de titulització, calculades com s’indica en l’article 209, a les oportunes categories que figuren en el quadre 1, d’acord amb el seu emissor o deutor, l’avaluació creditícia externa o interna i el venciment residual, i, a continuació, les ha de multiplicar per les ponderacions indicades en aquest quadre. El seu requisit de fons propis per risc específic es calcula sumant les posicions ponderades que es derivin de l’aplicació d’aquest article, amb independència que siguin llargues o curtes.
+Quadre 1
+Categories | Requisit de fons propis per risc específic
+Títols de deute que rebrien una ponderació de risc del 0% d’acord amb el mètode estàndard pel que fa al risc de crèdit | 0%
+Títols de deute que rebrien una ponderació de risc del 20% o del 50% d’acord amb el mètode estàndard pel que fa al risc de crèdit i altres elements admissibles definits en l’apartat 4 | 0,25% (termini residual fins al venciment final: inferior o igual a 6 mesos) 1,00% (termini residual fins al venciment final: superior a 6 mesos i inferior o igual a 24 mesos) 1,60% (termini residual fins al venciment final: superior a 24 mesos)
+Títols de deute que rebrien una ponderació de risc del 100% d’acord amb el mètode estàndard pel que fa al risc de crèdit | 8,00%
+Deute que rebria una ponderació de risc del 150% d’acord amb el mètode estàndard pel que fa al risc de crèdit | 12,00%
+2. Les entitats poden calcular els requisits per risc específic de les obligacions que poden optar a una ponderació de risc del 10% de conformitat amb el règim que preveuen els apartats 4, 5 i 6 de l’article 95, com la meitat del requisit de fons propis aplicable per risc específic corresponent a la segona categoria del quadre 1.
+3. Altres elements admissibles són els següents:
+a) Posicions llargues i curtes en actius per als quals no es disposa d’una avaluació creditícia d’una ECAI designada i que compleixen totes les condicions següents:
+i) Són considerats prou líquids per l’entitat en qüestió
+ii) La seva qualitat inversora és, a discreció de la mateixa entitat, almenys equivalent a la dels actius esmentats en la segona entrada del quadre 1
+iii) Es negocien almenys en un mercat regulat o en una borsa d’un tercer país reconeguda oficialment
+b) Posicions llargues i curtes en actius emesos per entitats subjectes als requisits de fons propis establerts en aquest Reglament i considerats per l’entitat prou líquids i la qualitat inversora, a discreció de la mateixa entitat, és almenys equivalent a la dels actius esmentats en la segona entrada del quadre 1;
+c) Valors emesos per entitats que es consideren d’una qualitat creditícia equivalent, o superior, a les associades amb el nivell 2 de qualitat creditícia d’acord amb el mètode estàndard pel que fa al risc de crèdit de les exposicions enfront d’entitats i que estan subjectes a mesures de supervisió i regulació comparables a les d’aquest Reglament i la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió.
+Les entitats que s’acullin al que disposen les lletres a o b han de comptar amb mètodes documentats per avaluar si els actius compleixen els requisits d’aquestes lletres i els han de notificar a l’AFA.

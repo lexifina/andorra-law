@@ -1,0 +1,3 @@
+# Article 254. Exempcions
+Tal com disposa l’article 78 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, aquest títol no s’aplica a les empreses d’inversió que satisfacin els criteris establerts en l’apartat 1 de l’article 48, o en l’apartat 1 de l’article 49 d’aquest Reglament.
+Aquest títol no s’aplica als grups sobre la base de la situació consolidada del grup, si aquest inclou únicament empreses d’inversió de les previstes en l’apartat 1 de l’article 48, o en l’apartat 1 de l’article 49 d’aquest Reglament, i empreses auxiliars, ni quan aquest grup no inclogui entitats bancàries.

@@ -1,0 +1,6 @@
+# Disposició transitòria trenta-unena. Palanquejament
+1. Malgrat el que disposen els articles 294 i 297, durant el període comprès entre el 24 de gener del 2019 i el 31 de desembre del 2026 les entitats han de calcular i notificar la ràtio de palanquejament utilitzant com a mesura del capital:
+a) El capital de nivell 1;
+b) El capital de nivell 1 subjecte a les excepcions previstes en les disposicions transitòries primera a vint-i-quatrena.
+2. Malgrat el que disposa l’apartat 1 de l’article 316, les entitats poden optar per transmetre la informació relativa a la ràtio de palanquejament basant-se en una o ambdós definicions de mesura del capital especificades en les lletres a o b de l’apartat 1 d’aquesta disposició transitòria. Quan les entitats modifiquin la seva decisió sobre la ràtio de palanquejament a notificar, la primera notificació que tingui lloc després d’aquest canvi ha de contenir una conciliació de la informació relativa a totes les ràtios de palanquejament notificades fins al moment del canvi.
+3. No obstant el que disposa l’apartat 2 de l’article 294, durant el període comprès entre el 24 de gener del 2019 i el 31 de desembre del 2022, les entitats han de calcular la ràtio de palanquejament al final del trimestre.

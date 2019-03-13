@@ -1,0 +1,7 @@
+# Article 312. Exposicions de renda variable que no figurin en la cartera de negociació
+Als efectes de l’incís xii de la lletra e de l’apartat 1 de l’article 89 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han de fer pública la informació següent sobre les exposicions de renda variable que no figurin a la cartera de negociació:
+a) La diferenciació entre exposicions en funció dels seus objectius, en particular per a les plusvàlues, les relacions i raons estratègiques, i una descripció de les tècniques comptables i de les metodologies de valoració utilitzades, incloses les pràctiques i supòsits bàsics que afecten la valoració i qualsevol canvi significatiu en aquestes pràctiques;
+b) El valor de balanç, el valor raonable i, per a la renda variable negociada en mercats organitzats, una comparació amb el preu de mercat quan hi hagi una diferència important respecte al valor raonable;
+c) Els tipus, la naturalesa i els imports de les exposicions en renda variable negociada en mercats organitzats i renda variable no cotitzada en carteres suficientment diversificades, i altres exposicions;
+d) Els guanys o pèrdues acumulades realitzades que procedeixin de les vendes i liquidacions durant el període, i
+e) El total de guanys o pèrdues no realitzades, el total de guanys o pèrdues per revaluació latents, i qualsevol d’aquests imports inclosos en el capital de nivell 1 ordinari.

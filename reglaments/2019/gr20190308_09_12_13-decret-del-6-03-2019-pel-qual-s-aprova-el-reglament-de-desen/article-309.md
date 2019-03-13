@@ -1,0 +1,3 @@
+# Article 309. Actius lliures de càrregues
+1. L’AFA, mitjançant un comunicat tècnic i no més tard del 30 de juny del 2019, ha d’emetre directrius o adoptar directrius d’organismes reconeguts internacionalment que donin precisions sobre la divulgació dels actius lliures de càrregues.
+2. El ministeri encarregat de les finances pot elaborar el reglament tècnic de regulació que doni precisions sobre la divulgació del valor de balanç per categoria d’exposició i qualitat dels actius i l’import total del valor de balanç que està lliure de càrregues, i a reserva que l’AFA estimi que aquesta divulgació complementària aporta informació fiable i útil.

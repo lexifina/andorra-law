@@ -1,0 +1,2 @@
+# Article 215. Valors venuts d’acord amb un pacte de recompra o prestats
+L’entitat que transfereixi els valors o els drets garantits relatius a la titularitat dels valors en un pacte de recompra i l’entitat que presti els valors en un lliurament en préstec de valors han d’incloure aquests valors en el càlcul dels seus requisits de fons propis d’acord amb aquesta secció sempre que els valors siguin posicions de la cartera de negociació.

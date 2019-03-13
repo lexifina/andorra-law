@@ -1,0 +1,3 @@
+# Article 230. Requisits de fons propis per a organismes d’inversió col·lectiva (OIC)
+1. Sense perjudici d’altres disposicions que figuren en els articles 230 a 232 d’aquesta secció, les posicions en OIC estan subjectes a un requisit de fons propis per risc de posició, específic i general, del 32%. Sense perjudici del que disposa l’article 235 en connexió amb el tractament modificat de l’or que estableix l’apartat 4 de l’article 234, les posicions en OIC han d’estar subjectes a un requisit de fons propis per risc de posició, específic i general, i per risc de tipus de canvi del 40%.
+2. Llevat que s’indiqui el contrari en l’article 232, no està permesa la compensació entre les inversions subjacents d’un OIC i altres posicions mantingudes per l’entitat.

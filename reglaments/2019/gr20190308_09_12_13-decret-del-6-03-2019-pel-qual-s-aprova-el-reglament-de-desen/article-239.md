@@ -1,0 +1,7 @@
+# Article 239. Posicions en matèries primeres
+1. Tota posició en matèries primeres o derivats sobre matèries primeres s’ha d’expressar d’acord amb la unitat de mesura estàndard. El preu de comptat de cadascuna de les matèries primeres s’ha d’expressar en la moneda de referència.
+2. Les posicions en or o en derivats sobre or es consideren subjectes a un risc de tipus de canvi i es tractaran de conformitat amb la secció tercera, a l’efecte del càlcul del risc sobre matèries primeres.
+3. A efectes del que disposa l’apartat 1 de l’article 242, l’excés de les posicions llargues d’una entitat sobre les seves posicions curtes, o viceversa, en una mateixa matèria primera i en idèntics contractes de futurs, opcions i certificats d’opció de compra sobre matèries primeres constitueix la posició neta d’aquesta entitat en cadascuna de les matèries primeres. Els instruments derivats tenen la mateixa consideració, tal com s’estableix en l’article 240, que les posicions en la matèria primera subjacent.
+4. Per tal de calcular una posició en una matèria primera, les posicions següents es consideren posicions en aquesta matèria primera:
+a) Posicions en diferents subcategories de matèries primeres quan es puguin lliurar unes per altres;
+b) Posicions en matèries primeres anàlogues si constitueixen substituts propers i si es pot establir amb claredat una correlació mínima de 0,9 entre moviments de preus durant un període mínim d’un any.

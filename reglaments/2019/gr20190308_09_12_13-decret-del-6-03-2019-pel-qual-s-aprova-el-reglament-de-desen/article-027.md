@@ -1,0 +1,4 @@
+# Article 27. Deducció de la tinença d’instruments de capital de nivell 1 ordinari d’ens del sector financer i quan l’entitat té una tinença recíproca destinada a incrementar artificialment els seus fons propis
+Les entitats han d’efectuar les deduccions a què es refereixen les lletres f, g i h de l’apartat 1 de l’article 30 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, d’acord amb el següent:
+a) La tinença d’instruments de capital de nivell 1 ordinari i d’altres instruments de capital d’ens del sector financer es calcula basant-se en les posicions llargues brutes;
+b) Els elements dels fons propis de nivell 1 d’entitats asseguradores o reasseguradores s’han d’assimilar a instruments de capital de nivell 1 ordinari a l’efecte de la deducció.

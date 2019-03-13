@@ -1,0 +1,6 @@
+# Article 277. Requisits de cobertura de liquiditat
+1. Tal com s’estableix a l’article 81 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats han de mantenir actius líquids, la suma dels quals ha de cobrir les sortides de liquiditat menys les entrades de liquiditat, en situacions de tensió, amb la finalitat de garantir que les entitats mantenen un coixí de liquiditat suficient per fer front a qualsevol desequilibri entre les entrades i les sortides de liquiditat en situacions greus de tensió, durant un període de trenta dies.
+En períodes de tensió, les entitats poden utilitzar els seus actius líquids per cobrir les seves sortides netes de liquiditat.
+2. Les entitats han d’evitar el doble còmput de les entrades de liquiditat i els actius líquids.
+3. Les entitats poden utilitzar els actius líquids a què es refereix l’apartat 1 per complir les seves obligacions en circumstàncies de tensió, tal com s’especifica en l’article 279.
+4. El que disposa el capítol segon respecte als requisits de cobertura de liquiditat s’ha d’aplicar exclusivament a efectes d’especificar les obligacions d’informació que figuren en l’article 280.

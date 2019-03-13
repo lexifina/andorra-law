@@ -1,0 +1,2 @@
+# Article 131. Compensació d’operacions de balanç
+Els préstecs i dipòsits en l’entitat creditora subjectes a un acord de compensació d’operacions de balanç han de ser considerats per aquesta entitat com a garanties reals en efectiu a l’hora de calcular els efectes de la cobertura del risc de crèdit mitjançant garanties reals o instruments similars respecte d’aquells préstecs i dipòsits de l’entitat creditora subjectes a un acord de compensació d’operacions de balanç que estiguin denominats en la mateixa divisa.

@@ -1,0 +1,5 @@
+# Article 181. Reconeixement de la compensació contractual a l’efecte de la reducció del risc
+Les entitats només poden reconèixer l’efecte de reducció del risc, d’acord amb l’article 184, dels tipus d’acords de compensació contractual que s’indiquin a continuació, i sempre que l’acord de compensació hagi estat reconegut per l’AFA de conformitat amb l’article 182 i l’entitat compleixi els requisits que estableix l’article 183:
+a) Els contractes bilaterals de novació entre una entitat i la seva contrapart, en virtut dels quals els drets i les obligacions recíprocs queden automàticament amalgamats, de tal manera que, cada vegada que s’aplica, la novació determina un import únic net i es creï així un nou i únic contracte que substitueix tots els contractes anteriors i totes les obligacions entre les parts derivades d’aquests contractes i que sigui vinculant per a les parts;
+b) Altres acords bilaterals entre una entitat i la seva contrapart.
+La compensació entre operacions efectuades per diverses entitats jurídiques d’un grup no s’ha de reconèixer a l’efecte del càlcul dels requisits de fons propis.

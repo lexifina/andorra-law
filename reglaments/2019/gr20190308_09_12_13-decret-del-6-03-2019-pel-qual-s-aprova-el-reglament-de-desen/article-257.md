@@ -1,0 +1,2 @@
+# Article 257. Definició d’entitat als efectes de grans exposicions
+Als efectes del càlcul del valor de les exposicions de conformitat amb aquest títol, també s’entén per “entitat” tota empresa pública o privada, incloses les seves sucursals que, si estan establertes al Principat d’Andorra, s’ajustin a la definició del terme entitat, que hagi estat autoritzada en un tercer país que apliqui requisits prudencials de supervisió i regulació almenys equivalents als aplicables al Principat d’Andorra.

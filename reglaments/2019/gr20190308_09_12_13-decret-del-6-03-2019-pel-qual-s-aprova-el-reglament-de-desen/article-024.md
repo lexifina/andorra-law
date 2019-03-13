@@ -1,0 +1,6 @@
+# Article 24. Deducció dels actius de fons de pensió de jubilació de prestacions definides
+1. Als efectes del que disposa la lletra d de l’apartat 1 de l’article 30 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, de l’import dels actius de fons de pensió de jubilació de prestacions definides que s’ha de deduir s’han de detreure els imports següents:
+a) L’import de tot passiu per impostos diferits connexos que pugui extingir-se si els actius registren una pèrdua de valor per deteriorament o són donats de baixa en comptes d’acord amb el marc comptable aplicable;
+b) L’import dels actius del fons de pensió de jubilació de prestacions definides que l’entitat pugui utilitzar sense restriccions, sempre que l’entitat hagi obtingut prèviament el permís de l’AFA.
+Els actius utilitzats per reduir l’import a deduir han de rebre una ponderació de risc d’acord amb la secció segona del capítol tercer del títol III.
+2. El ministeri encarregat de les finances pot elaborar el reglament tècnic de regulació per especificar els criteris que ha d’aplicar l’AFA per permetre que una entitat redueixi l’import dels actius del fons de pensió de jubilació de prestacions definides, de conformitat amb la lletra b de l’apartat 1 d’aquest article.

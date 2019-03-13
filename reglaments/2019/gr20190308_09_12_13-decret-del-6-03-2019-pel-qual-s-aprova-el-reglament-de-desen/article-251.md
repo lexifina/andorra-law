@@ -1,0 +1,2 @@
+# Article 251. Alternativa a la utilització dels models AVC per calcular els requisits de fons propis
+Com a alternativa a l’article 250, per als instruments esmentats a l’article 249 i amb la condició d’obtenir el consentiment previ de l’AFA, les entitats que utilitzin el mètode de l’exposició original previst en l’article 173 poden aplicar un factor multiplicador de deu (10) a les exposicions ponderades per risc resultants per al risc de crèdit de contrapart d’aquestes exposicions, en comptes de calcular els requisits de fons propis per al risc de CVA.

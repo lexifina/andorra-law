@@ -1,0 +1,12 @@
+# Article 114. Altres garanties reals admissibles d’acord amb el mètode ampli per a les garanties reals de naturalesa financera
+1. A més de les garanties previstes en l’article 113, quan una entitat utilitza el mètode ampli per a les garanties reals de naturalesa financera que estableix l’article 134, l’entitat pot utilitzar com a garanties reals admissibles els elements següents:
+a) Accions o bons convertibles que no estan inclosos en un índex borsari principal però que cotitzen en una borsa de valors reconeguda;
+b) Accions o participacions en organismes d’inversió col·lectiva, sempre que es compleixen els dos requisits següents:
+i) Que les accions o participacions tinguin una cotització pública diària;
+ii) Que els organismes d’inversió col·lectiva es limitin a invertir en instruments reconeguts com a admissibles d’acord amb els apartats 1 i 4 de l’article 113, i en els elements previstos en la lletra a d’aquest paràgraf.
+En el cas que un OIC inverteixi en accions o participacions d’un altre OIC, les condicions de les lletres a i b d’aquest apartat s’han d’aplicar així mateix a l’OIC subjacent.
+L’ús d’instruments derivats per un organisme d’inversió col·lectiva per tal de cobrir inversions en actius admissibles no ha d’impedir que les accions o participacions en aquest organisme siguin admissibles com a garantia real.
+2. Si l’organisme d’inversió col·lectiva o qualsevol dels seus organismes d’inversió col·lectiva subjacents no estan limitats a invertir en instruments reconeguts com a admissibles d’acord amb els apartats 1 i 4 de l’article 113 i en els elements previstos en la lletra a de l’apartat 1, les entitats poden utilitzar les accions o participacions en aquest OIC com a garanties reals per un import igual al valor dels actius admissibles en poder de l’OIC, assumint que aquest últim o qualsevol dels seus organismes d’inversió col·lectiva subjacents han invertit en actius no admissibles fins al límit màxim autoritzat en virtut dels seus respectius mandats.
+En aquells casos en què els actius no admissibles poden tenir un valor negatiu degut a passius o passius contingents derivats de la seva propietat, l’entitat ha de procedir de la manera següent:
+a) Ha de calcular el valor total dels actius no admissibles;
+b) Quan l’import obtingut d’acord amb la lletra a és negatiu, ha de deduir el valor absolut d’aquest import del valor total dels actius admissibles.

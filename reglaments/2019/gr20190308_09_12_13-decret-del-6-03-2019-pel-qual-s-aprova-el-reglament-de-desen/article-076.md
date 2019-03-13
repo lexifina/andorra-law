@@ -1,0 +1,6 @@
+# Article 76. Tractament dels ajustaments per risc de crèdit
+1. En seguiment del que estableix la lletra e de l’apartat 3 de l’article 64 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, les entitats que utilitzen el mètode estàndard han d’aplicar els ajustaments per risc de crèdit general d’acord amb la lletra c de l’apartat 1 de l’article 35 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió.
+2. Als efectes d’aquest article i de la secció segona, els ajustaments per risc de crèdit general i específic han d’excloure els fons per a riscos bancaris generals.
+3. El ministeri encarregat de les finances pot elaborar el reglament tècnic de regulació per especificar el càlcul dels ajustaments per risc de crèdit general i específic d’acord amb el marc comptable aplicable en relació amb el següent:
+a) El valor d’exposició segons el mètode estàndard a què es refereix l’article 77;
+b) El valor d’exposició a efectes del càlcul de les exposicions ponderades per risc corresponents a les posicions de titulització a què es refereix l’article 153.

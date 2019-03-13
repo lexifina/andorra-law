@@ -1,0 +1,5 @@
+## Capítol quart. Requisits de fons propis per risc operatiu
+## Secció primera. Principis generals pels quals es regeix la utilització dels diferents mètodes
+# Article 198. Permís i notificació
+Per poder aplicar el mètode estàndard, les entitats han de complir els criteris que estableix l’article 206, a més de les normes generals de gestió de riscs que s’estableixen en l’article 24 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, així com en l’article 6 de la Llei 8/2013, del 9 de maig, sobre els requisits organitzatius i les condicions de funcionament de les entitats operatives del sistema financer, la protecció de l’inversor, l’abús de mercat i els acords de garantia financera. Abans d’aplicar el mètode estàndard, les entitats ho han de notificar a l’AFA.
+L’AFA ha d’autoritzar les entitats a utilitzar un indicador alternatiu per a les línies de negoci “banca minorista” i “banca comercial” quan es compleixen les condicions establertes en l’apartat 2 de l’article 205 i l’article 206.

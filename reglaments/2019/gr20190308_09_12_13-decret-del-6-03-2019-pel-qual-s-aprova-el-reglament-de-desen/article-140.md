@@ -1,0 +1,12 @@
+# Article 140. Altres béns i drets utilitzats com a garantia real
+1. Quan es compleixin els requisits establerts a l’apartat 1 de l’article 125, els dipòsits mantinguts en una entitat tercera poden ser considerats per aquesta entitat com a garanties reals.
+2. Quan es compleixen els requisits establerts a l’apartat 2 de l’article 125, l’entitat ha de sotmetre la part de l’exposició garantida pel valor corrent de rescat de les pòlisses d’assegurança de vida pignorades a favor de l’entitat creditora ponderant per risc, utilitzant les ponderacions de risc especificades a l’apartat 3;
+En cas de desfasament de divises, l’entitat ha de reduir el valor corrent de rescat d’acord amb el que preveu l’apartat 3 de l’article 141, i el valor de la cobertura del risc de crèdit correspon al valor corrent de rescat de la pòlissa d’assegurança de vida.
+3. A efectes del que està disposat en l’apartat 2, l’entitat ha d’aplicar les següents ponderacions de risc basades en la ponderació de risc atribuït a una exposició preferent no garantida davant l’entitat asseguradora proveïdora de l’assegurança de vida:
+a) Una ponderació de risc del 20%, quan s’atribueixi a l’exposició preferent no garantida davant l’entitat asseguradora proveïdora de l’assegurança de vida un pes de risc del 20%;
+b) Una ponderació de risc del 35%, quan s’atribueixi a l’exposició preferent no garantida enfront de l’entitat asseguradora proveïdora de l’assegurança de vida una ponderació de risc del 50%;
+c) Una ponderació de risc del 70%, quan s’atribueixi a l’exposició preferent no garantida davant l’entitat asseguradora proveïdora de l’assegurança de vida un pes de risc del 100%;
+d) Una ponderació de risc del 150%, quan s’atribueixi a l’exposició preferent no garantida davant l’entitat asseguradora proveïdora de l’assegurança de vida una ponderació de risc del 150%.
+4. L’entitat pot atorgar als instruments recomprats a instàncies del tenidor i admissibles d’acord amb l’apartat c de l’article 115 el tractament de garantia real de l’entitat emissora. El valor de la cobertura del risc de crèdit admissible ha de ser el següent:
+a) Quan l’instrument hagi de ser recomprat pel seu valor nominal, aquest valor ha de ser l’import de la cobertura;
+b) Quan l’instrument hagi de ser recomprat pel seu preu de mercat, el valor de la cobertura ha de ser el valor de l’instrument valorat de la mateixa manera que els títols de deute a què es refereix l’apartat 4 de l’article 113.
