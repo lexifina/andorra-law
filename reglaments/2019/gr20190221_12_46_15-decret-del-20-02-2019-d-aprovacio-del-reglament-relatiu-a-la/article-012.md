@@ -1,0 +1,10 @@
+# Article 12. Reconeixement de la condició de gos de teràpia o d’assistència
+1. El reconeixement de la condició de gos utilitzat amb un objectiu terapèutic o assistencial es du a terme amb la presentació de la sol·licitud adreçada pel propietari al Departament d’Agricultura.
+2. Amb la sol·licitud, el propietari ha d’aportar la documentació següent:
+a) La còpia del document d’identificació del gos per al qual se sol·licita el reconeixement;
+b) L’acreditació que el gos ha estat ensinistrat en un centre especialitzat i legalment establert, per dur a terme un acompanyament terapèutic o assistencial;
+c) La memòria explicativa del tipus de treball terapèutic o assistencial per al qual el gos ha estat ensinistrat.
+3. El Departament d’Agricultura resol la sol·licitud i en el cas que sigui positiva n’ordena la inscripció en el RAC. Per resoldre, el Departament d’Agricultura pot sol·licitar l’informe d’altres departaments de l’Administració per valorar el contingut documental acreditatiu presentat, especialment pel que fa als resultats provats sobre les persones que es beneficien de l’acompanyament de gossos amb finalitats terapèutiques o assistencials. Contra la resolució denegatòria, l’interessat hi pot recórrer d’acord amb el procediment establert pel Codi de l’Administració.
+4. En el RAC s’ha de consignar, a més de les dades establertes a l’apartat 3 de l’article 11, l’especialitat terapèutica o assistencial del gos.
+5. Un cop efectuada la inscripció, el Departament d’Agricultura expedeix i lliura al propietari del gos un carnet acreditatiu de la condició de gos de teràpia o d’assistència, en què figuren el nom, el codi del transponedor i l’especialitat terapèutica o assistencial i la identitat del propietari.
+6. Els propietaris de gossos de teràpia o d’assistència inscrits al RAC han de presentar anualment al Departament d’Agricultura una còpia dels documents de control i seguiment de l’estat de salut físic i psíquic del gos, emesos per un veterinari legalment establert.
