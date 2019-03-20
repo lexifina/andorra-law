@@ -1,0 +1,5 @@
+# Article 9. Permisos per raó del naixement o l’adopció d’un fill
+1. En esdevenir pares pel naixement d’un fill, els membres del Cos de Prevenció i Extinció d’Incendis i Salvaments tenen el dret d’obtenir un permís administratiu de quatre dies naturals en cas de part natural o de cinc dies naturals en cas de part per cesària.
+2. En esdevenir pares o mares per una adopció, sempre que no s’hagi fet ús del període de descans que estableix la normativa vigent en aquesta matèria, els membres del Cos de Prevenció i Extinció d’Incendis i Salvaments tenen el dret d’obtenir un permís administratiu de quatre dies naturals per raó de l’acollida de l’infant adoptat.
+3. Aquests dies de permís es poden gaudir durant els vint dies posteriors a la data del naixement o de l’adopció del fill.
+4. El membre del Cos de Prevenció i Extinció d’Incendis i Salvaments interessat disposa d’un termini de trenta dies naturals a comptar de la data d’acabament del permís administratiu per lliurar al director del Cos la còpia simple del certificat de naixement del Registre Civil o del certificat que acredita l’adopció emès pel ministeri competent en matèria d’adopcions.

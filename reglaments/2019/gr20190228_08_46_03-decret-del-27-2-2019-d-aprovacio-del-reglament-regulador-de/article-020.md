@@ -1,0 +1,7 @@
+# Article 20. Permís de reducció de la jornada laboral de fins a vuit-centes hores
+1. Els membres del Cos de Prevenció i Extinció d’Incendis i Salvaments amb més de cinc anys de servei actiu continuat poden sol·licitar un permís administratiu de reducció de la jornada laboral de fins a vuit-centes hores en un període de vint-i-quatre mesos, sempre que el bon funcionament de l’organització i del servei del Cos ho permeti, en els supòsits següents:
+a) Per raons familiars greus.
+b) Per raó d’estudis.
+2. En el cas del permís establert a la lletra a anterior, en la sol·licitud prèvia adreçada al director del Cos de Prevenció i Extinció d’Incendis i Salvaments el membre del Cos interessat ha de fer constar el nom i el parentiu que l’uneix amb el familiar afectat, els fets o les circumstàncies que justifiquen la cura i el certificat mèdic corresponent.
+3. En el cas del permís establert a la lletra b de l’apartat 1 d’aquest article, en la sol·licitud prèvia adreçada al director del Cos de Prevenció i Extinció d’Incendis i Salvaments el membre del Cos interessat ha d’adjuntar la documentació acreditativa de la inscripció, la matrícula, el pla d’estudis i el calendari de classes, exàmens i altres esdeveniments presencials.
+4. Per poder sol·licitar un nou permís a l’empara de la lletra b de l’apartat 1 d’aquest article, ha d’haver transcorregut un mínim de dos anys a comptar de l’acabament del darrer permís administratiu no retribuït obtingut.
