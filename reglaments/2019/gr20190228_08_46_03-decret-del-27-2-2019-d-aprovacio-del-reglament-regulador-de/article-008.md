@@ -1,0 +1,3 @@
+# Article 8. Permís per raó de matrimoni
+1. En contraure matrimoni, els membres del Cos de Prevenció i Extinció d’Incendis i Salvaments tenen el dret d’obtenir un permís administratiu de quinze dies naturals. La data de la celebració del matrimoni ha de quedar inclosa obligatòriament dins del període esmentat dels quinze dies naturals.
+2. Amb la sol·licitud prèvia adreçada al director del Cos de Prevenció i Extinció d’Incendis i Salvaments, el membre del Cos interessat ha d’indicar la data de la celebració del matrimoni. Posteriorment a la celebració del matrimoni i en el termini de trenta dies naturals, el membre del Cos interessat ha de trametre al director del Cos la documentació acreditativa del matrimoni, expedida pel Registre Civil.
