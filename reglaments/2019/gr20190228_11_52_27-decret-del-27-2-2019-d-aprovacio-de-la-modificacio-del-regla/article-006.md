@@ -1,0 +1,2 @@
+# Article 6. informe d’impacte ambiental
+En cas que sigui necessària l’avaluació d’impacte ambiental, el ministeri responsable del medi ambient elabora un informe d’impacte ambiental sobre aquesta avaluació i sobre les al·legacions presentades, si escau, en el tràmit d’informació pública. L’informe conclou la conveniència, o no, de dur a terme els treballs o les activitats, i informa favorablement o desfavorablement del projecte en l’àmbit ambiental.

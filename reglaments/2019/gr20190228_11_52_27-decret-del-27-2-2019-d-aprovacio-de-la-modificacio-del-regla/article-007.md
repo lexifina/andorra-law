@@ -1,0 +1,4 @@
+# Article 7. Tràmit d’informació pública
+1. En el cas de treballs o activitats que afecten terrenys de titularitat pública i en què és preceptiva l’avaluació d’impacte ambiental, en rebre la sol·licitud el comú sotmet l’avaluació d’impacte ambiental i els altres documents del projecte a informació pública, durant un període de quinze dies hàbils a partir de la data de publicació al Butlletí Oficial del Principat d’Andorra, després de rebre l’informe favorable preliminar del ministeri responsable del medi ambient.
+2. Acabat el període d’informació pública, el comú tramet al ministeri responsable del medi ambient les al·legacions rebudes o, si escau, la notificació que informi que no se n’han presentat.
+3. El ministeri responsable del medi ambient elabora un informe d’impacte ambiental sobre aquesta avaluació i sobre les al·legacions presentades, i el tramet al comú. Si el projecte no ha rebut al·legacions, l’informe preliminar es considera definitiu.
