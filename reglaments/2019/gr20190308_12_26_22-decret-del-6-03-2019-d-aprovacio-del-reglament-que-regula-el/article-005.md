@@ -1,0 +1,7 @@
+# Article 5. Revocació del document de voluntats anticipades
+1. El document de voluntats anticipades és susceptible de revocació en qualsevol moment per part de la persona atorgant.
+2. La inscripció en el Registre d’un document que revoqui un document prèviament inscrit ha de seguir els procediments que estableix aquest Reglament per a la primera inscripció.
+Article 6. Fitxer automatitzat
+1. Es crea el fitxer automatitzat denominat “Registre Nacional de Voluntats Anticipades”, amb les característiques que es descriuen en l’annex d’aquest Reglament i que està subjecte a tots els efectes al que preveu la Llei qualificada 15/2003, del 18 de desembre, de protecció de dades personals.
+2. Del fitxer creat, se’n regula el tractament i se n’estableix a l’annex la denominació; la finalitat del tractament; les fonts de les quals s’obtindran les dades de caràcter personal; la tipologia de dades que contindrà el fitxer; les comunicacions internacionals de dades que es prevegi efectuar; la identificació d’altres entitats de naturalesa pública amb les quals es preveu intercanviar dades personals a l’efecte de gestionar el fitxer; la identificació dels òrgans responsables del fitxer i dels òrgans davant els quals es podran exercir els drets d’accés, de rectificació, de supressió i d’oposició, i una descripció genèrica de les mesures tècniques i d’organització que s’apliquin al tractament del fitxer, d’acord amb l’article 12 de la Llei qualificada 15/2003, del 18 de desembre, de protecció de dades personals.
+Cosa que es fa pública per a coneixement general.
