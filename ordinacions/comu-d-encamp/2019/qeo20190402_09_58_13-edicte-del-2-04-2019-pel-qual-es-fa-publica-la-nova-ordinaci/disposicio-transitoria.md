@@ -1,0 +1,4 @@
+# Disposició transitòria
+Tots els titulars de llicències de terrasses que han estat autoritzades fins a la data d’entrada en vigor d’aquesta Ordinació, tenen de termini màxim fins a l’1 de setembre del 2020 per adaptar-se a aquesta Ordinació.
+Transcorregut aquest termini, el Comú d’Encamp requerirà als qui no compleixin amb aquesta nova Ordinació, retirar la instal·lació i deixar l’espai públic ocupat lliure i a plena disposició del Comú en el termini màxim de 48 hores, comptades des de la data de la notificació del requeriment. Les despeses de desmantellament seran a càrrec del titular de la llicència de terrassa no conforme a aquesta Ordinació o sense la preceptiva autorització comunal i, sense que hi hagi lloc a cap altra indemnització sobre qualsevol altre concepte.
+Transcorregut el termini màxim de 48 hores sense cap actuació del requerit, el Comú d’Encamp iniciarà el procediment escaient per a la seva retirada.
