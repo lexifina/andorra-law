@@ -1,0 +1,2 @@
+# Article 2. Àmbit d’aplicació
+Les entitats bancàries i les empreses d’inversió, tal com es defineixen en el punt 18 de l’apartat 1 de l’article 3 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, han de complir els requisits prudencials tenint en compte les normes tècniques de regulació i d’execució esmentades en l’article 1 d’aquest Reglament.

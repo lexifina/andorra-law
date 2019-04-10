@@ -1,0 +1,7 @@
+# Article 8. Excepcions als requisits generals aplicables als actius líquids (Reglament delegat (UE) 2015/61, de la Comissió, del 10 d’octubre del 2014, pel qual es completa el Reglament (UE) núm. 575/2013, del Parlament Europeu i del Consell, pel que fa al requisit de cobertura de liquiditat aplicable a les entitats de crèdit, article 7, apartat 7) (Diari Oficial de la Unió Europea, L 11, 17.1.2015, p. 1)
+Els requisits establerts en els apartats 5 i 6 de l’article 7 del Reglament delegat (UE) 2015/61, de la Comissió, del 10 d’octubre del 2014, pel qual es completa el Reglament (UE) núm. 575/2013, del Parlament Europeu i del Consell, pel que fa al requisit de cobertura de liquiditat aplicable a les entitats bancàries, no s’apliquen als elements següents:
+a) Els bitllets de banc i les monedes que preveu la lletra a de l’apartat 1 de l’article 10 del Reglament delegat (UE) 2015/61;
+b) Les exposicions enfront de bancs centrals previstes en les lletres b i d de l’apartat 1 de l’article 10 i en la lletra b de l’apartat 1 de l’article 11 del Reglament delegat (UE) 2015/61;
+c) Les línies de liquiditat compromeses d’ús restringit a què es refereix la lletra d de l’apartat 1 de l’article 12 del Reglament delegat (UE) 2015/61;
+d) Els dipòsits i altres tipus de finançament en xarxes de cooperatives de crèdit i sistemes institucionals de protecció previstos en l’article 16 del Reglament delegat (UE) 2015/61;
+e) Actius transferibles que constitueixin crèdits enfront del Govern d’Andorra o els comuns del Principat d’Andorra.
