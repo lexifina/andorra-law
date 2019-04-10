@@ -1,0 +1,4 @@
+## Capítol primer. Àmbit d’aplicació i definicions
+# Article 1. Objecte i àmbit d’aplicació
+Aquest Reglament té per objecte desenvolupar certes disposicions de la Llei 8/2013, del 9 de maig, sobre els requisits organitzatius i les condicions de funcionament de les entitats operatives del sistema financer, la protecció de l’inversor, l’abús de mercat i els acords de garantia financera, d’ara en endavant la Llei 8/2013, que les entitats operatives del sistema financer que prestin serveis d’inversió o serveis auxiliars han de complir en relació amb els requisits organitzatius i les condicions de funcionament.
+Totes les referències fetes a la Llei 8/2013 s’entenen efectuades a la Llei 8/2013, del 9 de maig, sobre els requisits organitzatius i les condicions de funcionament de les entitats operatives del sistema financer, la protecció de l’inversor, l’abús de mercat i els acords de garantia financera en la data d’aprovació d’aquest Reglament.
