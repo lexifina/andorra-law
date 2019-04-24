@@ -1,0 +1,2 @@
+# Article 2. Àmbit d’aplicació
+Aquest Reglament s’aplica a l’Administració general i a les entitats que poden ser objecte del control pressupostari del qual és titular la Intervenció General, d’acord amb el Reglament relatiu a l’establiment del programa de control pressupostari anual, en virtut de l’article 36 de la Llei general de les finances públiques del 19 de desembre del 1996 i de les modificacions posteriors.

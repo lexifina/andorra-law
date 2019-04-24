@@ -1,0 +1,4 @@
+# Article 4. Òrgans de contractació
+1. D’acord amb la Llei de contractació pública, els òrgans de contractació de l’Administració general són el cap de Govern i els ministres, i els òrgans de contractació de les entitats parapúbliques o de dret públic són els directors de les entitats parapúbliques o de dret públic llevat que l’estatut respectiu atorgui aquesta facultat al Consell d’Administració.
+2. En tot cas, els òrgans de contractació poden delegar la seva facultat de contractar. La delegació ha de ser expressa i s’ha de publicar al Butlletí Oficial del Principat d’Andorra.
+3. Pel que fa tant a l’Administració general com a les entitats parapúbliques o de dret públic, és preceptiu l’acord del Govern o del Consell d’Administració, respectivament, per a l’adjudicació dels contractes que comporten una despesa superior a la quantitat que la Llei del pressupost general fixa cada any i els que provoquen despeses de caràcter pluriennal.

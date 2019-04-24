@@ -1,0 +1,4 @@
+# Article 34. Comprovació d’efectius de personal i del patrimoni
+1. El ministeri encarregat de la funció pública comprova periòdicament la correspondència entre les dades de la nòmina i la prestació real dels serveis d’acord amb els procediments interns establerts. La Intervenció General pot efectuar controls a posteriori per verificar aquest punt.
+2. La fiscalització de les existències en metàl·lic, valors i restants béns del patrimoni que es troben dipositats en entitats alienes a l’Administració, se substitueix per un document signat per la persona física o jurídica que custodia els actius d’aquesta naturalesa, que confirma o certifica l’existència d’aquests actius.
+3. La fiscalització del patrimoni és efectuada per la Intervenció General d’acord amb el procediment establert en el manual de procediments de l’àrea d’actius del ministeri encarregat de les finances.

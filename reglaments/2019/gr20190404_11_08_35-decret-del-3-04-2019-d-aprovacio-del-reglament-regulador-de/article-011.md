@@ -1,0 +1,5 @@
+# Article 11. Funció interventora: autonomia i continuïtat
+1. La Intervenció General gaudeix, per a l’exercici de les seves funcions, de plena autonomia respecte a les autoritzacions i les entitats la gestió de les quals controli.
+2. Per a l’acompliment d’aquestes funcions, tant l’interventor general com, si escau, els interventors delegats han de ser atesos, per qualsevol òrgan de l’Administració al qual ho sol·licitin, en les demandes raonades que facin de dades, informes o documentació.
+3. En els supòsits de vacant del càrrec, o d’absència o malaltia per un període superior a un mes de l’interventor general, les funcions de l’interventor general han de ser exercides per l’interventor delegat que designi el cap de Govern a proposta del ministre de Finances. La designació es fa pública al BOPA.
+4. En els supòsits d’absència per un període inferior a un mes per motiu de malaltia o vacances de l’interventor general, les funcions de l’interventor general són assumides de manera mancomunada per dos interventors delegats.
