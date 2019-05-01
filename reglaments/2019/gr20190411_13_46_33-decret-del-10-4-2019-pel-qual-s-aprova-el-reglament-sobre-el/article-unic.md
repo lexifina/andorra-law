@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament sobre el reconeixement de les entitats a què fa referència l’article 38 ter.2.B.d de la Llei 10/2018, del 17 de maig, qualificada de modificació de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, que entrarà en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament sobre el reconeixement de les entitats a què fa referència l’article 38‘ter’.2.‘B’.‘d’de la Llei 10/2018, del 17 de maig, qualificada de modificació de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració
