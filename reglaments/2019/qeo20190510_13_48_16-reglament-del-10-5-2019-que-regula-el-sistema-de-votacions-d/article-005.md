@@ -1,0 +1,7 @@
+# Article 5. Mesa electoral
+1. Es constitueix una mesa electoral al col.legi electoral d’Encamp i una al col.legi electoral del Pas de la Casa. Cada mesa està composada per tres mutualistes: un membre de la Comissió de la Mútua, de més antiguitat al Comú d’Encamp, que ocupa la presidència; i altres dos membres, dels quals un mutualista de la Comissió de la Mútua de menys edat; i un altre escollit pel sistema d’elecció per insaculació d’entre la resta d’empleats del Comú d’Encamp, que són els vocals. D’aquests, el de menys edat, actua com a secretari. Es designen com a suplents els qui segueixen en l’ordre fixat d’antiguitat, d’edat o per nova insaculació quan escaigui.
+2. L’elecció per insaculació dels vocals es fa al Departament de Recursos Humans amb la presència d’un conseller designat de la majoria i un altre conseller designat per l’oposició comunal.
+3. La mesa electoral s’encarrega de la vigilància del procés electoral, de presidir la votació, de realitzar l’escrutini, d’aixecar l’acta corresponent i de resoldre les reclamacions que es puguin produir.
+4. La mesa es constitueix formalment transcorreguts 3 dies laborables a partir de la comunicació de l’inici del procés electoral.
+5. Un cop constituïda, la mesa electoral té la funció d’estendre l’acta d’escrutini en un termini de tres dies hàbils, exhaurit el qual ha de presentar els resultats a la Comissió de la Mútua.
+6. Un membre de la mesa portarà un recompte del nombre d’electors que exercitin el seu dret a votar i es farà constar a la llista corresponent.
