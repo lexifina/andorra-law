@@ -1,0 +1,7 @@
+Reglament del 10-5-2019 que regula el sistema de votacions de les propostes de la Comissió de la Mútua dels empleats del Comú d’Encamp.
+Reglament del 10-5-2019 que regula el sistema de votacions de les propostes de la Comissió de la Mútua dels empleats del Comú d’Encamp.
+Exposició de motius
+La Comissió de la Mútua dels empleats del Comú d’Encamp, en mèrits del que estableix l’article 15 de l’Ordinació de la Mútua dels empleats del Comú d’Encamp (OMutCE), a efectes de poder exercir les funcions principals que té encomanades, i poder sotmetre les propostes corresponents a l’aprovació dels mutualistes, és necessari desenvolupar una normativa reguladora del sistema de votacions de les actuacions com la revisió de la tarifa de cotització superior a l’1,5% de retenció aplicada al salari global mensual dels empleats, com de l’adopció de mesures destinades a la cobertura o contractació d’altres prestacions diferents a les descrites en l’Ordinació de MutCE, així com de les propostes de modificació de l’Ordinació referenciada.
+Vist que els empleats han analitzat, han fet les aportacions escaients, i finalment han validat el contingut de la normativa que es planteja aprovar per millorar el funcionament de la Mútua dels empleats del Comú d’Encamp.
+Vist el contingut de la Llei 1/2019, del 17 de gener, de la funció pública, en concret la disposició addicional quarta;
+Per aquest motiu, en el sessió ordinària de Consell de Comú de data 9 de maig del 2019 s’aprova el present Reglament amb el contingut següent:
