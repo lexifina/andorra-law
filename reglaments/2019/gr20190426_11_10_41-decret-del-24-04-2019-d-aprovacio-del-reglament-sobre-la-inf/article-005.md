@@ -1,0 +1,4 @@
+# Article 5. Indicació de preu en aparadors
+1) Els productes exposats en els aparadors exteriors de l’establiment comercial també han d’acomplir el que prescriu l’article 3.1 d’aquest Reglament pel que fa a la informació del preu dels productes exposats, sense perjudici del que estableix l’article 3.3 de la Llei 12/2013, del comerç.
+2) Queden dispensats de l’obligació d’incloure el preu, per raons de seguretat, les joieries i les pelleteries.
+3) Així mateix, es pot dispensar els establiments comercials que exhibeixen en els seus aparadors mercaderies que pel seu preu elevat poden ser causa objectiva d’inseguretat per a l’establiment de què es tracti. La dispensa d’aquesta obligació la poden sol·licitar, en casos específics, les entitats representatives d’un sector. L’òrgan administratiu competent en matèria de consum és el responsable d’atorgar o no la dispensa esmentada.
