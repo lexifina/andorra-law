@@ -1,0 +1,2 @@
+# Article 97. Extinció de drets
+L’extinció dels drets constituïts sobre els béns de domini públic en virtut de permís, autorització, concessió o de qualsevol altre títol i de les situacions possessòries que en siguin conseqüència té lloc per la via administrativa amb la instrucció prèvia d’un expedient en el curs del qual els interessats han de ser escoltats. Seguint les regles jurídiques aplicables, l’interessat té o no té dret a indemnització.

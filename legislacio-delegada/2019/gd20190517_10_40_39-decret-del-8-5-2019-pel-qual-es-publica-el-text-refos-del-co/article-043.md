@@ -1,0 +1,3 @@
+## Secció quarta. Decisió
+# Article 43. Requisits
+Tota decisió ha de ser exempta de vici. La voluntat de l’autoritat administrativa no ha d’haver estat provocada per l’engany o per la violència. Tampoc no ha de contenir errors de dret o de fet.

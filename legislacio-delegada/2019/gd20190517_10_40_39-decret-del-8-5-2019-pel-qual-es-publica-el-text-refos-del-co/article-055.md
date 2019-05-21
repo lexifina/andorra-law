@@ -1,0 +1,3 @@
+# Article 55. Regles aplicables i modificacions
+1. Els contractes relatius a obres, subministraments o serveis públics es regeixen per les regles dels plecs de condicions que els siguin aplicables, per les que resultin de les lleis i els reglaments vigents amb anterioritat a la seva signatura i, subsidiàriament, pel dret comú.
+2. Si les necessitats del servei públic ho exigeixen, l’Administració pot modificar els termes del contracte i indemnitzar, quan escaigui, el contractant pels danys efectivament ocasionats. Per la mateixa raó i en les mateixes condicions, l’Administració pot rescindir el contracte.
