@@ -1,0 +1,3 @@
+# Article 104. Ús privatiu amb obres permanents
+Les ocupacions privatives de domini públic que requereixin la realització d’obres de caràcter permanent són objecte de concessió administrativa pel procediment de competència de projectes i per un temps limitat que no pot ultrapassar els noranta-nou anys.
+La concessió no afecta el dret de propietat i ha de respectar els drets de tercers, i comporta, encara que no sigui explicitat, la facultat de l’Administració de rescatar-la abans del seu venciment si hi ha raons d’interès públic que ho justifiquin. L’Administració ha de reparar els danys causats al concessionari, llevat que aquest últim no sofreixi cap perjudici.

@@ -1,0 +1,3 @@
+# Article 85. Adquisicions a títol onerós
+Les adquisicions a títol onerós estan sotmeses a regles de publicitat i concurrència i es desenvolupen segons els procediments previstos per a la contractació administrativa.
+Tanmateix, i encara que no sigui utilitzat el procediment d’expropiació, el Consell General, el Consell Executiu, els comuns i els quarts poden prescindir del procediment de contractació i autoritzar l’adquisició directa d’immobles o de terrenys en els quals s’hagi de construir quan l’adquisició sigui feta atenent les particularitats del bé, quan les necessitats del servei públic ho exigeixin o quan l’operació s’hagi d’efectuar amb extrema urgència.

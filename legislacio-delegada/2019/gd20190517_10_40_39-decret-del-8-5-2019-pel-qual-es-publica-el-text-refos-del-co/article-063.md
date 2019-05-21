@@ -1,0 +1,3 @@
+# Article 63. Citació a judici del personal de l’Administració i acció de rescabalament
+Si l’Administració pública estima que el fet danyós està deslligat en tot o en part del servei i que és personalment imputable a l’autoritat, el funcionari o l’agent que n’és l’autor, per raó de dol o negligència greus, pot demanar a la jurisdicció administrativa i fiscal que el citi com a part en el judici, per tal que se sotmeti a la sentència.
+Si l’Administració pública és condemnada sense haver citat l’autoritat, el funcionari o l’agent a què es refereix el paràgraf precedent, pot actuar contra ells per mitjà d’una acció de rescabalament. Aquesta acció es planteja davant la jurisdicció administrativa i fiscal.

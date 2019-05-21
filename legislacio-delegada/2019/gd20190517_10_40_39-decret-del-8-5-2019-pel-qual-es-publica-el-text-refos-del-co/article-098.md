@@ -1,0 +1,3 @@
+# Article 98. Responsabilitat del personal de l’Administració
+Els funcionaris encarregats de la gestió dels béns de les persones públiques que, per dol o per negligència, hagin estat a l’origen de la pèrdua o de la degradació d’aquests béns han de respondre davant l’Administració del dany o perjudici sofert per aquesta Administració.
+Aquesta responsabilitat se substancia en un procediment administratiu independent o en un procediment disciplinari. L’Administració pot rescabalar-se del dany a partir del sou o del patrimoni del funcionari, sense perjudici de recurs del funcionari davant la jurisdicció administrativa i fiscal.

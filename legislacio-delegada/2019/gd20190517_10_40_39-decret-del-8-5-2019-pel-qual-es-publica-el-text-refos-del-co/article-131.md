@@ -1,0 +1,2 @@
+# Article 131. Còmput
+Els terminis es compten sempre a partir de l’endemà de la notificació o publicació de l’acte de què es tracti. Sempre que no s’estableixi expressament una altra cosa, els terminis determinats en dies ho són en dies hàbils, i s’exclouen del còmput els dies festius. Els terminis determinats en mesos o en anys es compten data a data. Si en el mes del venciment no hi havia un dia equivalent al de l’inici del còmput, el termini finalitza el dia primer del mes següent. Si el darrer dia del termini és festiu, el termini finalitza el primer dia hàbil següent.

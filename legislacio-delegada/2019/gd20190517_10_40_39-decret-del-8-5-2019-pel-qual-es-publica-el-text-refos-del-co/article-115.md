@@ -1,0 +1,7 @@
+# Article 115. Abstenció
+L’autoritat o funcionari en el qual es doni alguna de les circumstàncies que es detallen en el paràgraf següent s’ha d’abstenir d’intervenir en el procediment i ho ha de comunicar al seu superior immediat, el qual ha de resoldre el que sigui adient. Són motius d’abstenció:
+a) Tenir interès personal en la qüestió o ser administrador d’una societat o entitat interessada, o tenir interès en alguna altra qüestió semblant la resolució de la qual pogués influir en aquella qüestió, o tenir una qüestió litigiosa pendent amb algun interessat.
+b) Parentiu de consanguinitat fins al quart grau o d’afinitat fins al segon, amb qualsevol dels interessats, amb els administradors de societats o d’entitats interessades i també amb els assessors, representants legals o mandataris que intervinguin en el procediment.
+c) Amistat íntima o enemistat manifesta amb alguna de les persones esmentades a l’apartat anterior.
+d) Haver tingut intervenció com a perit o com a testimoni en el procediment de què es tracti. L’actuació dels funcionaris en els quals concorrin motius d’abstenció no implica necessàriament la invalidesa dels actes en què hagin intervingut.
+Els òrgans superiors poden ordenar a les persones en les quals concorri alguna circumstància detallada en aquest article que s’abstinguin de tota intervenció en l’expedient. La no abstenció en els casos en què l’abstenció sigui procedent dona lloc a responsabilitat.
