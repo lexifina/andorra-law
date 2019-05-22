@@ -1,0 +1,5 @@
+# Article Sisè. Normativa subsidiària
+En tot allò que no estigui previst en aquest Reglament, s’aplica subsidiàriament en primer lloc el Codi de l’Administració, i en segons lloc la Llei d’Arrendaments Urbans.
+Article Setè. Procediment per a la cessió
+1. La cessió d’ús dels espais als què es refereix aquest Reglament es porta a terme prèvia publicació de la voluntat del Servei Andorrà d’Atenció Sanitària de portar a terme aquesta cessió. La publicació inclourà la especialitat dels facultatius als que es dirigeix el concurs, la modalitat de la cessió, la situació concreta de la consulta i la seva superfície, el preu de la cessió, la seva durada, i el termini dintre del qual el metge especialista interessat en l’ús de la consulta ha de formalitzar la seva petició.
+2. En cas que hi hagi diversos metges especialistes que hagin manifestat el seu interès en l’ús de la consulta, el la Direcció General del Servei Andorrà d’Atenció Sanitària convocarà un concurs per a adjudicar la cessió d’ús de la consulta, amb un plec de bases que garanteixi els criteris objectius per a la seva adjudicació.
