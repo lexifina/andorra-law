@@ -1,0 +1,7 @@
+# Article únic
+S’aprova la modificació de la disposició transitòria segona del Reglament d’acreditació dels metges per signar conveni amb la Caixa Andorrana de Seguretat Social, que entrarà en vigor el mateix dia que es publiqui al Butlletí Oficial del Principat d’Andorra. La disposició transitòria segona esmentada queda redactada de la manera següent:
+“Disposició transitòria segona
+Els metges que en el moment d’entrada en vigor d’aquest Reglament estiguin convencionats amb la CASS queden acreditats, si bé la seva acreditació queda sotmesa a les causes de revocació recollides a l’article 5 d’aquest Reglament.
+Els metges que en algun moment anterior a l’entrada en vigor d’aquest Reglament han estat convencionats amb la CASS, un mínim de dos anys consecutius de forma ininterrompuda, així com els metges a qui s’ha revocat l’acreditació, en incórrer en algun dels supòsits de l’article 5, exceptuant l’apartat f, poden sol·licitar novament l’acreditació si compleixen els requisits de l’article 3 d’aquest Reglament, salvat els dels apartats a i b, dels quals queden exempts.
+Els metges que acreditin l’exercici a Andorra en el moment de l’entrada en vigor d’aquest Reglament i que hagin exercit un mínim de dos anys consecutius de forma ininterrompuda poden sol·licitar l’acreditació si compleixen els requisits de l’article 3 d’aquest Reglament, salvat els dels apartats a i b, dels quals queden exempts.”
+Cosa que es fa pública per a coneixement general.
