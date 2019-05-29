@@ -1,0 +1,3 @@
+# Article únic
+A l’empara del que disposa la disposició final quarta de la Llei 12/2017, del 22 de juny, d’ordenació i supervisió d’assegurances i reassegurances del Principat d’Andorra, s’aprova el Reglament de desenvolupament de la dita Llei, en virtut del qual s’estableix un règim de supervisió simplificada per a les delegacions al Principat d’Andorra de les companyies d’assegurances estrangeres que compleixin determinats requisits, que entrarà en vigor el dia 1 de juliol del 2019.
+Reglament de desenvolupament de la Llei 12/2017, del 22 de juny, d’ordenació i supervisió d’assegurances i reassegurances del Principat d’Andorra per a certes delegacions al Principat d’Andorra
