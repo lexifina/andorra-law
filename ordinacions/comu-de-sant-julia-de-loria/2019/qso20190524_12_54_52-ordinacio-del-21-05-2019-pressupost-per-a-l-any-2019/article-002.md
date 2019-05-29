@@ -1,0 +1,7 @@
+# Article 2. Estat d’ingressos i despeses
+1. En l’estat de despeses del Comú es concedeixen crèdits per un total de 19.827.002,19 euros, dels quals es destinen 9.967.011,62 euros per fer front a les despeses corrents, crèdits per un import de 4.704.176,26 euros per fer front a les despeses de capital, i crèdits per un import de 5.155.814,31 euros per fer front a les despeses derivades d’operacions financeres.
+El pressupost de despeses del Comú es finança amb els drets econòmics que es preveuen liquidar durant l’exercici, especificats en l’estat d’ingressos, estimats en un total de 19.827.002,19 euros.
+2. En el pressupost de la societat Camprabassa, S.A. es concedeixen crèdits per atendre la totalitat de les seves obligacions per un total d’1.000.000 euros. Els recursos previstos durant l’exercici es xifren en 4.308.500 euros.
+3. En el pressupost de la societat SASECTUR, S.A.U. es concedeixen crèdits per atendre la totalitat de les seves obligacions per un total de 296.668,79 euros. Els recursos previstos durant l’exercici es xifren en 866.825,36 euros.
+4. En el pressupost de la societat Escola Bressol Laurèdia, S.A.U. es concedeixen crèdits per atendre la totalitat de les seves obligacions per un total de 370.958,00 euros. Els recursos previstos durant l’exercici es xifren en 568.258,02 euros.
+5. En el pressupost de la societat Promoció Econòmica i Turística de Sant Julià de Lòria, S.L.U., es preveuen crèdits per un import de 2.700.000 euros, destinats a l’explotació d’activitats turístiques i esportives.
