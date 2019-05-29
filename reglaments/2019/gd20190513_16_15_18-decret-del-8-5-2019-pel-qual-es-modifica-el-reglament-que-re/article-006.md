@@ -1,0 +1,8 @@
+# Article 6. Compliment de l’obligació d’expedir factura per part del client destinatari o d’un tercer
+1. L’obligació d’expedir i lliurar factures a què es refereixen els articles 3 i 4 d’aquest Reglament la poden complir materialment els clients destinataris de les operacions o tercers als quals n’encomanin l’expedició. En qualsevol d’aquests casos, l’empresari o professional o subjecte passiu obligat a l’expedició de la factura és el responsable del compliment de totes les obligacions que s’estableixen.
+2. Perquè aquesta obligació la pugui complir materialment el client destinatari de les operacions, s’han d’atendre els requisits següents:
+a) Hi ha d’haver un acord entre l’empresari o professional que realitzi les operacions i el client destinatari de les mateixes operacions pel qual el primer autoritzi el segon a expedir les factures corresponents a aquestes operacions. Aquest acord s’ha de subscriure amb caràcter previ a la realització de les operacions i s’hi han d’especificar les operacions a les quals es refereixi.
+b) Cada factura així expedida ha de ser objecte d’un procediment d’acceptació per part de l’empresari o professional que hagi realitzat l’operació. Aquest procediment s’ha d’ajustar al que determinin les parts.
+c) El client destinatari de les operacions que expedeixi les factures n’ha de remetre una còpia a l’empresari o professional que les va realitzar.
+d) Aquestes factures han de ser expedides en nom i per compte de l’empresari o professional que hagi realitzat les operacions que s’hi documenten.
+3. L’obligació d’expedir i lliurar una factura del client destinatari o d’un tercer es pot complir per mitjans electrònics en idèntics termes als indicats a l’article 15 ter d’aquest Reglament.
