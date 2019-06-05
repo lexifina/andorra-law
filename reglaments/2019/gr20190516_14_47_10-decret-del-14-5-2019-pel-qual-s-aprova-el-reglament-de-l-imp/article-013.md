@@ -1,0 +1,3 @@
+# Article 13. Obligació de presentar informació país per país
+1. Tota societat ha d’informar a la declaració de l’impost, mitjançant el model corresponent aprovat pel ministeri encarregat de les finances, si està subjecta a l’obligació de presentar un informe país per país d’acord amb el que disposa l’article 16 bis de la Llei de l’impost sobre societats.
+2. No obstant el que preveu l’apartat 1, les entitats residents fiscals a Andorra integrants d’un grup multinacional que no tingui la consideració d’exclòs d’acord amb el que preveu la lletra c de l’article 16 quater de la Llei de l’impost sobre societats han d’informar al ministeri encarregat de les finances la identitat i la residència fiscal de l’entitat informadora, mitjançant la declaració de l’impost.

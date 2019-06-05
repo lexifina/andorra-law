@@ -1,0 +1,5 @@
+# Article 20. Eliminació de la doble imposició econòmica internacional sobre les rendes atribuïbles a establiments permanents situats a l’estranger
+Els obligats tributaris han de presentar, conjuntament amb la seva declaració per l’impost sobre societats dels exercicis en els quals practiquin l’exempció prevista en l’article 21 de la Llei de l’impost sobre societats, la informació següent en relació amb l’establiment permanent:
+- La identificació de l’establiment permanent.
+- La descripció de les activitats de l’establiment permanent.
+- Una prova que les rendes positives obtingudes a l’estranger a través d’un establiment permanent han estat efectivament subjectes a un impost sobre la renda de característiques similars a l’impost sobre societats del Principat d’Andorra, a un tipus nominal equivalent, almenys, al 40% del tipus general de gravamen previst per l’article 41 de la Llei de l’impost sobre societats. Es consideren prova la declaració i la liquidació que per l’impost sobre la renda de característiques similars a l’impost sobre societats del Principat d’Andorra s’hagi fet en el territori on està situat l’establiment permanent.
