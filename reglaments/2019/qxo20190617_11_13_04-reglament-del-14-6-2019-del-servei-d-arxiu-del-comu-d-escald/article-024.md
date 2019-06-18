@@ -1,0 +1,2 @@
+# Article 24
+A efectes d’organització, els fons documentals que no superin els 30 anys d’antiguitat, formaran part de la Secció Administrativa de l’Arxiu Comunal. Altrament, la documentació que superi els 30 anys d’antiguitat serà considerada com a fons documental històric i serà transferida a la Secció Històrica de l’Arxiu Comunal seguint el protocol de transferències estipulat pel SAC, llevat d’aquells casos concrets en què ho determini la Junta de Govern, previ informe dels Tècnics del Servei d’Arxiu Comunal.

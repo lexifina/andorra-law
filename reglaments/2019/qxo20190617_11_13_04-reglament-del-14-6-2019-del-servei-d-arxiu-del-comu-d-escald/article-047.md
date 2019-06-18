@@ -1,0 +1,4 @@
+## Secció 1a. De la reproducció i ús de documents
+# Article 47
+1. No es facilitaran reproduccions documentals, fotogràfiques o digitals, d’aquells documents l’ús dels quals sigui restringit o limitat per imperatiu legal, conforme a la normativa enunciada en l’Exposició de Motius del present Reglament. Excepcionalment es podran autoritzar aquelles reproduccions que afectin directament els titulars de la demanda o per finalitats de recerca o docència i sota les condicions establertes en l’article 39.2, amb l’autorització expressa i escrita del tècnic pertinent del SAC.
+2. Pel que fa a la documentació històrica es podran facilitar reproduccions documentals, fotogràfiques o digitals sempre i quan el seu ús no sigui restringit o limitat per imperatiu legal i les seves condicions de conservació ho permetin.

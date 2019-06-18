@@ -1,0 +1,2 @@
+# Article 46
+Correspon al Servei d’Arxiu Comunal divulgar el patrimoni documental de la Parròquia com a part integrant del Patrimoni cultural d’Andorra. Amb aquest objectiu, col·laborarà en actuacions, activitats i iniciatives del mateix Comú o d’altres Serveis d’Arxiu, així com amb diferents organismes i/o particulars que contribueixin a la conservació i divulgació del patrimoni cultural de la Parròquia.

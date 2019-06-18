@@ -1,0 +1,2 @@
+# Article 3. El Servei d’Arxiu Comunal
+El SAC és un servei adscrit a la Secretaria General o a l’òrgan del departament especificat a l’organigrama aprovat per la Corporació i que coordina la seva activitat relativa a la custòdia, tractament i difusió de la documentació històrica amb el Departament de Cultura, al qual s’adscriu l’Arxiu Històric d’Escaldes-Engordany, espai que constitueix la seva Secció Històrica.
