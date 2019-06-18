@@ -1,0 +1,2 @@
+# Article 42
+L’extracció de documents del l’Arxiu Comunal, tant en els casos indicats com en qualsevol altre cas que es determini en el seu moment, mai no es podrà fer sense l’autorització expressa i per escrit del Servei d’Arxiu Comunal o l’existència clarament determinada d’un responsable, persona física o jurídica, que es faci càrrec del trasllat, custòdia i retorn dels documents a l’Arxiu Comunal en el termini i condicions establertes, d’acord amb la normativa contemplada en el present Reglament i en general, en qualsevol normativa vigent que li sigui d’aplicació.

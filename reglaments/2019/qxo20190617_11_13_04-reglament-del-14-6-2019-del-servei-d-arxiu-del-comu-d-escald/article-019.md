@@ -1,0 +1,2 @@
+# Article 19
+La inclusió en el Quadre de Classificació de la documentació comunal i en el de la comunal històrica de noves sèries documentals és funció exclusiva del SAC, el qual haurà de prendre en consideració les propostes o criteris de les unitats productores de documentació. Qualsevol modificació o alteració del contingut o de tramitació de les sèries documentals ja existents, haurà d’ésser comunicada al SAC per tal que aquest procedeixi a una nova avaluació i actualització, si s’escau, del Quadre de Classificació així com els calendaris corresponents.

@@ -1,0 +1,2 @@
+# Article 50
+De tota edició en la que s’hagin utilitzat reproduccions de documents procedents de l’Arxiu Comunal del Comú d’Escaldes-Engordany s’hauran de lliurar dos exemplars al SAC, de manera prèvia a la seva comercialització, a fi d’incorporar-les al seu fons. Les edicions de llibres, vídeos, cartells publicitaris o altres suports destinats a la reproducció d’imatges es regiran pel mateix criteri. El SAC es reservarà el dret de modificar aquests criteris en funció del tipus de reproducció que es tracti.

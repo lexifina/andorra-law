@@ -1,0 +1,6 @@
+# Article 2. Concepte de Patrimoni documental
+1. En els termes d’aquest reglament, s’entén per document tota expressió en llenguatge natural o convencional i qualsevol altra expressió gràfica, sonora o en imatge, recollides en qualsevol tipus de suport.
+2. Integren el Patrimoni documental del Comú d’Escaldes-Engordany tots aquells documents produïts, rebuts o reunits per les seccions, departaments i/o serveis del Comú, organismes autònoms administratius i persones jurídiques i entitats sense personalitat jurídica creades pel Comú o amb participació majoritària del Comú i altres entitats de les quals el Comú és membre de ple dret amb independència de la data i el suport en que hagin estat generats.
+3. Els documents objecte de cessió o donació expressa, relacionats amb la Parròquia i el seu territori.
+4. Els documents de més de 100 anys d’antiguitat produïts o rebuts per a qualsevol persona física o jurídica de la parròquia d’Escaldes-Engordany i els de menor antiguitat però que continguin un valor testimonial, històric i d’investigació.
+5. El patrimoni documental esmentat en l’apartat anterior, és de titularitat pública i, en conseqüència, ha de romandre al Comú i no pot ser traslladat fora de les dependències comunals llevat dels supòsits excepcionals que es recullen a l’article 41 del present Reglament.
