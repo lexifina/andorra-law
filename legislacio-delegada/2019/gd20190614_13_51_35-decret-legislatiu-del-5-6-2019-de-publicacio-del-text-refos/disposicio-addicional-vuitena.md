@@ -1,0 +1,2 @@
+# Disposició addicional vuitena. Col·laboració de la Caixa Andorrana de Seguretat Social en la determinació de les rendes de treball
+El ministeri encarregat de les finances pot accedir a la informació sobre les rendes registrades en els formularis de declaració de cotització de la Caixa Andorrana de Seguretat Social, per tal de valorar i determinar les rendes del treball definides a l’article 12 d’aquesta Llei.
