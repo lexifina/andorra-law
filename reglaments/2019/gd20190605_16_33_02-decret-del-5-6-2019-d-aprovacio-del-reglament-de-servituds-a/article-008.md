@@ -1,0 +1,4 @@
+# Article 8. Incorporació de les servituds aeronàutiques als plans directors i als plans d’ordenació urbanístics parroquials
+L’aprovació de l’establiment o la modificació de les servituds aeronàutiques comporta la incorporació d’aquestes servituds als plans directors, als plans d’ordenació urbanístics parroquials i als plans parcials i especials.
+Els plans que afectin els espais subjectes a les servituds aeronàutiques dels aeròdroms han de tenir un informe favorable de l’AAA. Aquests informes tenen caràcter preceptiu i vinculant.
+Excepcionalment, l’AAA pot fer informes favorables sobre projectes en què s’incloguin actuacions que vulnerin les servituds aeronàutiques, sempre que quedi acreditat mitjançant un estudi aeronàutic de seguretat que no es compromet la seguretat o regularitat de les operacions de l’aeròdrom.
