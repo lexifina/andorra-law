@@ -1,0 +1,2 @@
+# Disposició final primera (Llei 16/2012, del 31 de juliol)
+S’encarrega al Govern que, en el termini màxim d’un (1) mes a partir de la data d’entrada en vigor d’aquesta Llei, publiqui al Butlletí Oficial del Principat d’Andorra, mitjançant el decret legislatiu corresponent, el text refós de l’articulat i de les disposicions transitòries de la Llei general d’ordenació del territori i urbanisme, incloent-hi totes les modificacions aportades mitjançant aquesta Llei.
