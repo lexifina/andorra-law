@@ -1,0 +1,2 @@
+# Article 1
+S’aprova un suplement de crèdit per un import de 35.000€ a la partida pressupostària 50401/44201/223100 (Circulació/Bus Comunal/Col·lectiu de persones) per finançar les despeses relacionades amb l’adjudicació del concurs nacional relatiu al servei de transport públic de viatgers per a la parròquia d’Andorra la Vella (bus comunal) així com de l’increment de la despesa del període gener-agost 2019 de l’actual contracte del bus comunal.
