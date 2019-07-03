@@ -1,0 +1,5 @@
+# Article 8. Tipus de gravamen
+1. El tipus de gravamen estatal és de l’1%.
+Aquest tipus no és aplicable quan l’adquirent de l’immoble es dediqui a l’arrendament d’habitatges residencials i arrendi l’immoble adquirit durant com a mínim cinc anys, d’acord amb les disposicions de la Llei d’arrendaments de finques urbanes. En cas que no ho faci o que arrendi l’immoble durant menys de cinc anys, procedeix la tributació per aquest impost aplicant el tipus de gravamen juntament amb els interessos de demora.
+2. Si els comuns han establert un tribut sobre les transmissions patrimonials immobiliàries, el tipus de gravamen comunal és el que prevegin les ordinacions comunals, i no pot ser inferior al 0,50 % ni superior al 3%.
+No obstant això, en el supòsit que estableix el segon paràgraf de l’apartat 1 anterior, els comuns poden decidir mitjançant una ordinació comunal de reduir o no aplicar aquest tipus. En aquest cas, s’apliquen les disposicions que també s’hi estableixen en cas no s’arrendi l’immoble o es faci durant menys de cinc anys.
