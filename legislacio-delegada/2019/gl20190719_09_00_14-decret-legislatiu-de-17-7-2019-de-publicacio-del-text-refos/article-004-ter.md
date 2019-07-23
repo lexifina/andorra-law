@@ -1,0 +1,7 @@
+# Article 4 ter. Procediment de comunicació de possibles infraccions
+1. L’AFA estableix, mitjançant comunicats tècnics, mecanismes efectius i fiables per encoratjar la comunicació sobre la comissió d’infraccions potencials o reals previstes en la Llei de regulació del règim disciplinari del sistema financer, el capítol IV de la Llei 8/2013, del 9 de maig, sobre els requisits organitzatius i les condicions de funcionament de les entitats operatives del sistema financer, la protecció de l’inversor, l’abús de mercat i els acords de garantia financera i la Llei 12/2017 d’ordenació i supervisió d’assegurances i reassegurances del Principat d’Andorra.
+2. Els mecanismes a què es refereix l’apartat 1 inclouran com a mínim:
+a) procediments específics per a la recepció d’informes sobre infraccions i el seu seguiment;
+b) protecció adequada per als empleats d’entitats sotmeses a la normativa disciplinaria esmentada en el paràgraf 1 anterior, que informen d’infraccions comeses en l’entitat envers les represàlies, la discriminació o altres tipus de tractament injust com a mínim;
+c) protecció de les dades personals tant de la persona que informa de les infraccions com de la persona física que presumptament és responsable d’una infracció; i
+d) regles precises que garanteixin en tots els casos la confidencialitat de la persona que informa de les infraccions comeses dins de l’entitat, llevat que una disposició legal vigent exigeixi la revelació en el context de noves investigacions o procediments judicials posteriors.
