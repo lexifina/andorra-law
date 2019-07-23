@@ -1,0 +1,2 @@
+# Article 4 bis. Potestats de control i supervisió, i criteris d’exercici en l’àmbit de la supervisió de les assegurances i reassegurances
+Les potestats de control i supervisió en el sector assegurador i reassegurador i els criteris del seu exercici són els que li encomanen els articles 8 a 12 i concordants de la Llei 12/2017, del 22 de juny, d’ordenació i supervisió d’assegurances i reassegurances del Principat d’Andorra.
