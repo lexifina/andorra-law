@@ -1,0 +1,4 @@
+## Secció tercera. Gestió i caça de les espècies sotmeses a un pla de caça mitjançant caça no acompanyada o acompanyada
+# Article 38. Sol·licitud i participació en el sorteig de les llicències especials de caça no acompanyada o acompanyada
+1. Les sol·licituds de participació en els sortejos de les llicències especials de caça no acompanyada o acompanyada (d’ara endavant, “les llicències especials de caça”), el seu pagament i el lliurament de les anelles o dels sistemes de marcatge de captura corresponents (només en els plans de caça no acompanyada) es fan en dos períodes fixats pel ministeri responsable de la caça, d’acord amb la publicació establerta a l’article 6 d’aquest Reglament.
+2. Per participar en els plans de caça, el sol·licitant ha de ser titular del carnet de caçador vigent i no tenir cap deute pendent amb l’Administració derivat de l’aplicació de la normativa sobre caça.
