@@ -1,0 +1,19 @@
+# Article 40. Ordre i procediment del sorteig
+1. El procediment del sorteig, en cas que la unitat de gestió sigui un vedat de caça o un vedat temporal de caça, s’estableix de la manera següent:
+a) El 50%, com a mínim, de les llicències especials de caça es distribueixen entre els caçadors que figuren en el cens de residència de la parròquia on està situat el vedat de caça o el vedat temporal de caça, seguint l’ordre de prioritats establert en l’apartat 3 d’aquest article. En cas que el vedat de caça o el vedat temporal de caça cobreixi més d’una parròquia, aquestes llicències es distribueixen en funció del terreny corresponent.
+b) S’estableix per sorteig, entre els vedats de caça o vedats temporals de caça en què s’aplica el Pla de caça, l’ordre dels vedats o vedats temporals de caça en el qual s’adjudicaran les llicències especials de caça.
+c) Tot seguit s’estableix per sorteig, entre les parròquies on està situat el vedat de caça o vedat temporal de caça, l’ordre de les parròquies en el qual s’adjudicaran les llicències especials de caça.
+d) El tipus de captura s’adjudica en funció de la prioritat definida al Pla de caça.
+e) A continuació, s’adjudiquen per sorteig les llicències especials de caça que corresponen als caçadors que figuren en el cens de residència de la parròquia on està situat el vedat de caça o el vedat temporal de caça, segons els subapartats a, b, c i d d’aquest apartat i respectant l’ordre de prioritats que s’estableix a l’apartat 3 d’aquest article.
+f) Posteriorment, es fa el sorteig de la resta de llicències especials de caça, entre tots el caçadors andorrans o residents que no hagin resultat adjudicataris i els caçadors estrangers no residents, segons l’article 39, respectant l’ordre de prioritats que s’estableix a l’apartat 3 i seguint l’ordre establert al subapartats b, c i d de l’apartat primer, ambdós d’aquest article.
+g) Un cop atorgades per sorteig totes les llicències especials corresponents a les captures del Pla de caça, se sorteja, entre la resta de participants no adjudicataris de cap llicència especial, l’ordre de substitució.
+2. El procediment del sorteig, en cas que la unitat de gestió sigui en terreny cinegètic comú, s’estableix de la manera següent:
+a) Se sortegen les sol·licituds de les llicències especials de caça de l’espècie sotmesa al Pla de caça per ordre de prioritat, segons l’article 39 i respectant l’ordre de prioritats que s’estableix a l’apartat 3 d’aquest article.
+b) El tipus de captura s’adjudica en funció de la prioritat definida al Pla de caça.
+c) Un cop atorgades per sorteig totes les llicències especials corresponents a les captures del Pla de caça, se sorteja, entre la resta de participants no adjudicataris de cap llicència especial, l’ordre de substitució.
+3. En tots els casos, l’ordre de sorteig de les llicències especials de caça de l’espècie sotmesa al Pla de caça s’estableix per prioritats i aquestes prioritats es defineixen a continuació:
+a) Prioritat 1: sol·licituds de llicències especials de caça de l’espècie sotmesa al Pla de caça els sol·licitants de les quals van ser adjudicataris en el sorteig anterior d’una captura femella que va ser caçada. Aquest supòsit només s’aplica en cas que el Pla de caça especifiqui el tipus de captura: femella o mascle.
+b) Prioritat 2: sol·licituds de llicències especials de caça de l’espècie sotmesa al Pla de caça els sol·licitants de les quals es van presentar en el sorteig anterior i no van ser adjudicataris de captura.
+c) Prioritat 3: sol·licituds de llicències especials de caça de l’espècie sotmesa al Pla de caça els sol·licitants de les quals no es van presentar en el sorteig anterior.
+d) Prioritat 4: resta de sol·licituds de llicències especials de caça de l’espècie sotmesa al Pla de caça.
+4. El ministeri responsable de la caça comunica el resultat dels sortejos de les llicències especials dels plans de caça.

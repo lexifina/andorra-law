@@ -1,0 +1,5 @@
+# Article 32. Sistema d’adjudicació de les captures restants
+1. Un cop efectuades totes les adjudicacions directes i en cas que restin captures per atorgar, aquestes captures s’adjudiquen mitjançant un sistema de sorteig públic. En el sorteig hi participen de forma automàtica i individualment:
+a) Els caçadors que formen part d’una colla i que han pres part en els censos generals de l’isard de la temporada en curs.
+b) Els caçadors que formen part d’una colla i que, en efectuar una captura d’isard en el Pla de caça anterior, van lliurar al Cos de Banders les mostres orgàniques que s’especifiquen en l’ordre ministerial corresponent al Pla de caça. En cas que aquesta ordre ministerial no especifiqui cap tipus de mostra orgànica, aquesta mesura no s’aplica.
+2. El caçador que obté una captura pot participar en sortejos d’anys posteriors sempre que compleixi un dels requisits establerts en els paràgrafs a o b de l’apartat 1 d’aquest article. Aquesta captura passa a pertànyer a la colla de la qual el caçador és membre.

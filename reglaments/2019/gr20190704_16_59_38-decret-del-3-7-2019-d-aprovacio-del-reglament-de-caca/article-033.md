@@ -1,0 +1,3 @@
+# Article 33. Sol·licitud de les llicències especials de caça de l’isard, constitució de les colles de caça de l’isard i recollida de les anelles de captura o sistemes de marcatge
+1. La sol·licitud i el pagament de la llicència especial de caça de l’isard, la constitució de les colles de caça de l’isard per part del cap de colla i el lliurament de les anelles de captura, es fan en tres períodes fixats pel ministeri responsable de la caça, d’acord amb la publicació establerta a l’article 6 d’aquest Reglament.
+2. Per participar en el Pla de caça de l’isard, el sol·licitant ha de ser titular del carnet de caçador vigent i no tenir cap deute pendent amb l’Administració derivat de l’aplicació de la normativa sobre caça.
