@@ -1,0 +1,4 @@
+# Article 16. Durada, revisió i extinció dels ajuts econòmics ocasionals
+1. Els ajuts econòmics ocasionals no es poden atorgar per un període superior a l’exercici pressupostari en què s’hagin concedit, excepte els ajuts per a l’habitatge de lloguer i els ajuts per desocupació involuntària. La resta d’ajuts econòmics ocasionals es poden prorrogar més enllà de l’exercici pressupostari quan així consti en el pla individual o familiar d’intervenció, sempre que la persona beneficiària segueixi aquest pla i col·labori en la millora de la seva situació.
+2. Els ajuts econòmics ocasionals que se supediten al compliment del pla individual o familiar d’intervenció, atorgats per un període superior a sis mesos, s’han de revisar periòdicament per comprovar que se segueixen complint els objectius establerts.
+3. Els ajuts econòmics ocasionals s’extingeixen per alguna de les causes establertes a l’article 28, apartat 9, de la Llei 6/2014.

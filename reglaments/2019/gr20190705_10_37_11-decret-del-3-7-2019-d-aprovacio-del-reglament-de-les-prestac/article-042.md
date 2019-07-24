@@ -1,0 +1,3 @@
+# Article 42. Majors de 65 anys amb discapacitat
+1. Les persones amb discapacitat majors de 65 anys accedeixen a la pensió de jubilació d’acord amb els requisits i les condicions que estableixi la normativa de la seguretat social aplicable.
+2. D’acord amb l‘article 25, apartat 6 de la Llei 6/2014, en cas que la pensió de jubilació sigui inferior a la quantia de la pensió de solidaritat per a persones amb discapacitat, el Govern garanteix l’import de la pensió de solidaritat esmentada. En el moment que correspongui, la CASS avisa amb una antelació de tres mesos i informa la persona amb discapacitat o, si escau, els seus representants legals sobre els drets establerts a l’article 25, apartat 6, de la Llei 6/2014.

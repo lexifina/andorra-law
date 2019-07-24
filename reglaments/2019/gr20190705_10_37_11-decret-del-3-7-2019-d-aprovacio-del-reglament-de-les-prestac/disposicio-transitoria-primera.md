@@ -1,0 +1,2 @@
+# Disposició transitòria primera
+Les sol·licituds de prestacions econòmiques de serveis socials i sociosanitaris presentades amb anterioritat a la data de l’entrada en vigor d’aquest Reglament es tramiten i es resolen d’acord amb les normes vigents en el moment de la presentació d’aquestes sol·licituds, excepte que la persona sol·licitant manifesti per escrit que accepta que la seva sol·licitud es tramiti i es resolgui d’acord amb aquest Reglament.
