@@ -1,0 +1,2 @@
+# Article 33. Informes al secretari general del Govern
+En cas que la competència en relació amb l’Oficina de Serveis de Confiança Electrònica del Principat d’Andorra hagi estat delegada per part del ministre de Presidència, Economia i Empresa, el nou titular ha d’elaborar trimestralment un informe que, almenys, contingui un resum del nivell d’execució de les competències a què es refereix l’article 31 i que ha de remetre al ministre de Presidència, Economia i Empresa perquè valori el grau de compliment dels serveis de confiança electrònica.
