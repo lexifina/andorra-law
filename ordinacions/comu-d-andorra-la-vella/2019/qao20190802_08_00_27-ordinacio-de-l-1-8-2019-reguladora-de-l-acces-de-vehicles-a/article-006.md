@@ -1,0 +1,2 @@
+# Article 6. Sistema de gestió, vigilància i control
+Per tal de garantir el compliment d’aquesta Ordinació i la seguretat dels vianants, es pot establir un servei de gestió i control mitjançant la instal·lació de càmeres de reconeixement i d’identificació de matrícules de vehicles autoritzats per accedir a la zona per a vianants, que redirigirà les dades i imatges captades a la central de control instal·lada al Servei de Circulació del Comú.

@@ -1,0 +1,3 @@
+# Article 8. Càrrega i descàrrega
+1. Queda prohibit l’accés de vehicles per a la càrrega i descàrrega de mercaderies a la zona reservada per a vianants de l’avinguda Meritxell, havent-se d’efectuar sempre la càrrega i descàrrega des dels aparcaments i/o des de les zones habilitades a l’efecte als carrers adjacents.
+2. La càrrega i descàrrega de mercaderies en els carrers de la Borda, Prat Primer, Sant Salvador i el tram del carrer Bonaventura Riberaygua adjacent a l’Avinguda Meritxell, fins a l’encreuament amb el carrer Verge del Pilar, queden limitades als dies laborables, des de les 8.00 fins a les 11.00 hores, durant un temps màxim de 20 minuts, i segons els circuits i indicacions que estableixi el Comú.

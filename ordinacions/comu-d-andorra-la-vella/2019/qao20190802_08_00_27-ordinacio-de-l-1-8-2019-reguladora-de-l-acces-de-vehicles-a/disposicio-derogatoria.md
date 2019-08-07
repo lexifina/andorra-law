@@ -1,0 +1,2 @@
+# Disposició derogatòria
+A partir de l’entrada en vigor d’aquesta Ordinació queden derogades totes aquelles normes i preceptes que siguin o resultin contraris, contradictoris o oposats a aquesta Ordinació, i de forma expressa, l’Ordinació del 21-7-2016, reguladora de l’accés de vehicles a la zona de vianants de l’avinguda Meritxell, en el tram comprès entre el carrer de la Unió/carrer del Valira i el carrer Bonaventura Armengol.
