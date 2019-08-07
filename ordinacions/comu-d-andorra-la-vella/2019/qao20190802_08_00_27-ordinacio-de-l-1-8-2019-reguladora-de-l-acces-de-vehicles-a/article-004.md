@@ -1,0 +1,6 @@
+# Article 4. Vehicles autoritzats
+Poden accedir a la zona reservada per vianants, en condicions d’horari i permanència restringits, els vehicles següents:
+a. Els vehicles conduits pels ocupants (propietaris o arrendataris) de places d’aparcament radicades en edificis ubicats dins la zona de vianants, autoritzades amb anterioritat a la creació de la zona de vianants, i que no disposin de cap altra alternativa llevat del pas per la zona reservada per a vianants, prèvia autorització del Comú. Els referits vehicles no estan facultats per realitzar cap parada en l’espai públic per a vianants, i única i exclusivament poden transitar-hi per accedir als immobles on radiquen les places d’aparcament assenyalades.
+b. Els vehicles de serveis destinats a la realització d’obres majors o menors o de serveis a la zona de vianants, sempre que no sigui possible l’execució dels treballs a través dels carrers travessers, prèvia autorització del Comú.
+c. Els que traslladin persones malaltes amb domicili o atenció dins la zona de prioritat de vianants, podent estacionar un màxim de 15 minuts. El Servei de Circulació Comunal podrà comprovar els fets.
+d. Els que, prèvia sol·licitud degudament justificada, disposin d’una autorització comunal.
