@@ -1,0 +1,4 @@
+# Article 4. Els familiars de la persona que realitza una activitat econòmica per compte propi
+1. Els familiars de les persones indicades a l’article 19.a de la Llei 17/2008, del 3 d’octubre, de la seguretat social, cotitzen per compte propi si exerceixen, en règim no laboral, una activitat efectiva en el comerç, la indústria o l’explotació agrícola o ramadera de titularitat d’aquelles persones.
+2. A aquests efectes, i salvat prova en contrari, s’entén que l’activitat s’exerceix en règim no laboral si els familiars esmentats a l’article 19.c de la Llei 17/2008, del 3 d’octubre, de la seguretat social de la persona titular de l’activitat econòmica desenvolupen funcions de direcció en l’activitat econòmica.
+3. La base de cotització de les persones esmentades a l’article 19.c és la mateixa que la del familiar que realitza l’activitat per compte propi.
