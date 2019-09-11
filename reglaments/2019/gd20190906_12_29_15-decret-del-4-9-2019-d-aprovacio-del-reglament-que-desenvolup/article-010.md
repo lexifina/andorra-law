@@ -1,0 +1,6 @@
+# Article 10. Regularització voluntària de cotitzacions
+1. Les persones que realitzen una activitat per compte propi poden regularitzar, a instància seva i a través d’una declaració extraordinària, les cotitzacions efectuades durant el corrent any natural en virtut de la declaració ordinària. La regularització voluntària solament pot realitzar-se una vegada a l’any.
+2. Si la base de cotització resultant de la regularització de les cotitzacions és superior a la de la declaració ordinària, la regularització produeix efectes des del primer dia de l’any natural en curs.
+Si la base de cotització resultant de la regularització és inferior a la de la declaració ordinària, la regularització produeix efectes des del primer dia de l’any natural en curs si s’efectua no més tard del 31 de juliol. Si s’efectua després d’aquesta data, produeix efectes exclusivament respecte de les cotitzacions posteriors.
+3. La declaració extraordinària no genera recàrrecs si s’efectua no més tard del 31 de juliol del corrent any natural.
+4. La regularització amb efectes a partir del primer dia de l’any natural no comporta el recàlcul de les prestacions eventualment abonades durant el període regularitzat, llevat que comporti la devolució de prestacions indegudes.

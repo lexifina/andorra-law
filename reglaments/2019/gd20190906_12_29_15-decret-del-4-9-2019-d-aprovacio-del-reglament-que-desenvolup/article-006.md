@@ -1,0 +1,8 @@
+# Article 6. Supòsits de multiactivitat
+1. A l’objecte de determinar la base de cotització en els supòsits de realització de diverses activitats per compte propi, es tenen en consideració les regles següents.
+2. Si la persona és titular de diverses activitats previstes a l’article 19, apartat a, de la Llei 17/2008, del 3 d’octubre, de la seguretat social, per determinar la base de cotització se sumen les rendes netes i les xifres de negoci de totes les activitats realitzades de l’any immediatament anterior, i es pren la referència prevista a l’article 101, apartat 2, de la mateixa Llei.
+Si la persona realitza alhora activitats professionals o empresarials i activitats comercials, la suma de les rendes netes i de les xifres de negoci es considera obtinguda en activitats professionals o empresarials.
+3. Si la persona és titular d’activitats incloses en més d’un dels apartats de l’article 19 de la Llei 17/2008, del 3 d’octubre, de la seguretat social, aplica la base de cotització més alta d’entre les que correspondrien a cadascun dels tipus d’activitats realitzades, després de sumar les rendes netes de totes elles i de sumar les xifres de negoci de les activitats del mateix tipus.
+S’inclouen en un mateix tipus d’activitat totes les compreses en un dels apartats a, b, c o d de l’article 19 de la Llei.
+Si alguna de les activitats és professional o empresarial, es prenen els llindars de les activitats professionals o empresarials de cada apartat de l’article 19 de l’esmentada Llei que resultin aplicables.
+4. Per verificar la cotització, els serveis de l’Àrea de Control Administratiu poden requerir a les persones interessades la documentació de la comptabilitat dels empresaris.

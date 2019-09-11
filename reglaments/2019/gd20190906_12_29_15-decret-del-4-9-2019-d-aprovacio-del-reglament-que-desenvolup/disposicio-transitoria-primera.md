@@ -1,0 +1,3 @@
+# Disposició transitòria primera
+Els efectes del reconeixement per la Caixa Andorrana de Seguretat Social d’existir cessament definitiu de l’activitat econòmica sense inscripció al Registre de Comerç i Indústria per motius aliens al titular, a l’objecte de no generar el deure de cotitzar, poden retrotreure’s fins al moment en què s’acrediti que existeix el cessament, sempre que aquest cessament sigui anterior a l’entrada en vigor d’aquest Reglament.
+Entre la documentació que cal incorporar a l’expedient per resoldre la baixa de l’afiliació s’hi inclou un certificat emès pel Departament de Tributs i Fronteres conforme el titular no ha presentat declaracions de l’impost general indirecte durant el període.
