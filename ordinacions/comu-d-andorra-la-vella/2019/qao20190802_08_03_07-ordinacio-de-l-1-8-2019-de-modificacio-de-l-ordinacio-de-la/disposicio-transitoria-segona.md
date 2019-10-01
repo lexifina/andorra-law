@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+El règim establert en l’article 2 s’aplica -amb caràcter retroactiu, únicament pel que fa a la temporalitat de la mesura, però en cap cas als drets econòmics que s’hagin meritat durant el període de suspensió de l’aplicació de l’article 60.c)- als funcionaris o treballadors públics indefinits que formen part del Comú d’Andorra la Vella a comptar de l’1 de juny del 2010.
