@@ -1,0 +1,2 @@
+# Article 1
+S’aprova una transferència de crèdit de despesa de capital per un import de 138.500€ a la partida pressupostària 50107/17100/607710 (Medi Ambient/Parcs i jardins. General/Àrees verdes i parcs) per poder licitar els concursos per adjudicar, per lots, els treballs de fabricació, subministrament i instal·lació de jardineres metàl·liques per a l’embelliment de la voravia del passeig del Riu, i el subministrament de jardineres esfèriques de formigó per a l’embelliment de la plaça de l’antiga caserna de Bombers, respectivament.
