@@ -1,0 +1,7 @@
+# Article 1
+Se suprimeix la lletra b i es modifica la lletra c de l’apartat 2 de l’article 15 (Derivació entre professionals de la salut dins la VAI), que queda redactat com segueix:
+“c) El metge referent només pot sol·licitar la derivació externa per motius d’accessibilitat (més d’una setmana de demora per a consultes preferents i més d’un mes de demora en cas de consultes ordinàries), o bé per tal de garantir la lliure elecció en casos que al país hi hagi un sol especialista disponible o per manca d’especialista al país o, tal com disposa la disposició transitòria segona, quan el pacient té un metge especialista que ja exercia les funcions de MER de forma prèvia a l’aprovació d’aquest Reglament. En tots els casos en què la derivació externa sigui sol·licitada pel metge referent, l’ha d’autoritzar la Caixa Andorrana de Seguretat Social.”
+Article 2
+Es modifica la disposició transitòria primera, que queda redactada com segueix:
+“A partir de l’entrada en vigor d’aquest Reglament, els usuaris que ja seguien controls per especialistes dins d’Andorra podran accedir-hi sense derivació prèvia per metge referent fins al 30 de juny del 2020. Si durant aquest període el professional no fa la declaració de metge especialista referent, en visites successives a la dita data caldrà la derivació per metge referent per accedir-hi dins la via d’atenció integrada.”
+Cosa que es fa pública per a coneixement general.
