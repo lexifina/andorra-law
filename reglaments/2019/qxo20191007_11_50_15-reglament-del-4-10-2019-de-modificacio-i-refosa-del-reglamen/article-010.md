@@ -1,0 +1,2 @@
+# Article 10. Alteració de requisits, incompliments i irregularitats
+En el cas d’incompliment de les normes establertes en aquest reglament, de la posterior obtenció de noves subvencions, de l’alteració dels requisits necessaris per a l’obtenció de la subvenció o de constatació d’irregularitats administratives i/o comptables en la gestió de la subvenció atorgada, el Comú es reserva el dret de suspendre els pagaments o fins i tot de revocar la subvenció atorgada.
