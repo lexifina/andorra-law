@@ -1,0 +1,2 @@
+# Article 2n.
+Aquesta despesa plurianual es finançarà, tal com preveu l’article 77.5 de la Llei 10/2003 de les finances comunals, amb afectació a les dotacions previstes al pressupost 2019 i les que obligatòriament caldrà preveure en els pressupostos anuals per als exercicis 2020 a 2024, o si escau, s’activarà de forma automàtica en el període de pròrroga pressupostària que calgui endegar durant el termini necessari per l’aprovació del nou marc pressupostari 2020/2023 i pressupost 2020.
