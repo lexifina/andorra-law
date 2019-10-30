@@ -1,0 +1,3 @@
+# Article 14. Incompliment de les condicions establertes
+En cas d’incompliment d’algun dels requisits establerts en aquesta ordinació o en el decret de convocatòria de l’ajut, el Comú instarà les accions legals, administratives, civils i penals que consideri adequades, inclosa la reclamació dels imports satisfets.
+Així mateix, la persona beneficiària de l’ajut econòmic que hagi falsejat les dades trameses o hagi omès aquelles que haguessin impedit la seva concessió, ha de retornar en un termini d’un mes a partir de la seva reclamació l’import abonat incrementat en un 20% en concepte de sanció.
