@@ -1,0 +1,2 @@
+# Disposició addicional segona
+Els professionals mèdics contractats pels centres o establiments dins del Principat d’Andorra que, com el SAAS, signen conveni amb la CASS no han de complir el criteri previst en l’article 3, apartat 3, quan les tasques que desenvolupen en el centre no requereixen disposar de l’especialitat i sempre que es trobin sota la responsabilitat d’una estructura organitzada i especialitzada.
