@@ -1,0 +1,2 @@
+# Disposició addicional primera
+Queden fora de l’àmbit d’aplicació d’aquest Reglament els professionals contractats pels centres o establiments dins del Principat d’Andorra que, com el SAAS, signen conveni amb la CASS. No obstant, a partir de l’entrada en vigor d’aquest Reglament, han d’exigir als professionals de la salut que contractin en règim laboral dels àmbits previstos en l’article 2 els requisits establerts en l’article 3, apartats de l’1 al 4, en l’apartat 5, lletra a i en l’apartat 6.
