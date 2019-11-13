@@ -1,0 +1,4 @@
+# Article 3. Reunions extraordinàries
+1. La CENBA, en funció de les necessitats derivades de les seves funcions, pot mantenir reunions extraordinàries en qualsevol moment si les circumstàncies ho aconsellen. El/La president/a convoca les reunions extraordinàries per iniciativa pròpia o a petició de la meitat més un dels membres de la Comissió.
+2. La convocatòria de les reunions extraordinàries es fa com a mínim cinc dies hàbils abans de la data de la sessió. La convocatòria ha d’especificar la data, l’hora i el lloc de la sessió i l’ordre del dia. La convocatòria ha de comportar la documentació necessària per al bon desenvolupament de la sessió.
+3. Els membres han de confirmar l’assistència a la sessió, o la de la persona delegada, com a màxim dos dies hàbils abans de la data de la convocatòria.
