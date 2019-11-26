@@ -1,0 +1,2 @@
+# Disposició addicional segona. Aplicació de la present Llei a l’ordenament financer dels comuns (Llei general de les finances públiques, del 19 de desembre de 1996)
+Els comuns adaptaran la seva comptabilitat pública al règim general establert en aquesta Llei, procedint al desenvolupament específic que millor s’escaigui a la seva missió mitjançant la consegüent ordinació pressupostària i financera.
