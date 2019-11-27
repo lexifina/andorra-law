@@ -1,0 +1,4 @@
+# Disposició transitòria
+Les persones titulars d’activitats comercials, empresarials i professionals amb rètols, tendals i vinils actualment instal·lats tenen fins a l’1 de gener del 2021 per adaptar-se a aquesta Ordinació.
+Transcorregut aquest termini, el Comú d’Encamp requereix a qui no compleixi amb aquesta nova Ordinació que retiri els elements instal·lats en el termini màxim de 48 hores, comptades des de la data de la notificació del requeriment. Les despeses de desmantellament són a càrrec de la persona titular de l’establiment comercial i/o de l’activitat empresarial i/o professional no conforme a aquesta Ordinació o sense la preceptiva autorització comunal i sense que correspongui cap altra indemnització sobre qualsevol altre concepte.
+Transcorregut el termini màxim de 48 hores sense cap actuació de la persona requerida, el Comú d’Encamp inicia el procediment escaient per a la seva retirada amb les despeses a càrrec de la persona titular.
