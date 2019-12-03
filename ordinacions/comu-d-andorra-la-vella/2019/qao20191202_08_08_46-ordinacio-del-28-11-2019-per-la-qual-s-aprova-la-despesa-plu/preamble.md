@@ -1,0 +1,8 @@
+Ordinació
+Ordinació del 28-11-2019 per la qual s’aprova la despesa plurianual relativa al finançament de la licitació del concurs per adjudicar les obres de reconstrucció per l’incendi, reforç estructural i condicionament del Centre Esportiu dels Serradells.
+Vistes la Llei qualificada de delimitació de competències dels comuns, del 4 de novembre del 1993, article 5.1, i la Llei 10/2003, de les finances comunals;
+Atès l’informe emès per la cap d’Àrea d’Urbanisme, en relació amb la proposta de concurs per licitar les obres de reconstrucció per l’incendi, reforç estructural i condicionament del Centre Esportiu dels Serradells, per un import estimatiu de 6.802.693,54€, IGI no inclòs, projecte que inclou unes millores generals de reconstrucció adaptades a la millora dels acabats i la qualitat dels elements que conformen aquest equipament, quantificades en un import d’1.168.709,94€;
+Atès que, per tal de poder iniciar els tràmits necessaris per poder licitar les obres de referència, no es disposa dels crèdits pressupostaris plurianuals, cal aprovar una Ordinació de despesa plurianual per als exercicis 2020 i 2021, per un import de 4.500.000€ i 2.303.000€, respectivament.
+Vist el que preveu l’article 77 de la Llei 10/2003, de les finances comunals, i examinada la corresponent memòria explicativa de les obres de referència;
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 28 de novembre del 2019, ha aprovat la següent:
+Ordinació per la qual s’aprova la despesa plurianual relativa al finançament de la licitació del concurs per adjudicar les obres de reconstrucció per l’incendi, reforç estructural i condicionament del Centre Esportiu dels Serradells
