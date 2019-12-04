@@ -1,0 +1,5 @@
+Decret
+Decret legislatiu del 27-11-2019 de publicació del text refós de la Llei 1/2015, del 15 de gener, per a l’eradicació de la violència de gènere i la violència domèstica.
+Vist l’article 59 de la Constitució andorrana, segons el qual, mitjançant llei, el Consell General pot delegar l’exercici de la funció legislativa en el Govern;
+Vista la delegació legislativa a favor del Govern establerta en la disposició final setena de la Llei 13/2019, del 15 de febrer, per a la igualtat de tracte i no-discriminació, segons la qual s’encomana al Govern que publiqui al Butlletí Oficial del Principat d’Andorra el text consolidat de la Llei 1/2015, del 15 de gener, per a l’eradicació de la violència de gènere i la violència domèstica, que inclogui la modificació efectuada per la disposició final quarta de la Llei 13/2019 en l’article 2.1 de la Llei 1/2015;
+A proposta del ministre d’Afers Socials, Habitatge i Joventut, el Govern, en la sessió del 27 de novembre del 2019, ha aprovat el Decret següent:
