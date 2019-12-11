@@ -1,0 +1,7 @@
+# Article 8. Data d’efecte del certificat
+1. Els beneficis concedits a les famílies nombroses tenen efecte des de la data de la resolució favorable de reconeixement o renovació.
+2. Amb caràcter general, el certificat té validesa fins que el fill més gran faci 18 anys sempre que es continuïn complint els requisits que van atorgar-li el dret a gaudir del certificat i el carnet corresponent.
+3. La validesa del certificat i el carnet és anual en el cas dels fills majors de 18 anys i fins als 25 anys inclosos si estudien, i triennal per a la resta de situacions.
+4. Sense perjudici del que estableix l’apartat 2, el títol seguirà en vigor encara que el nombre de fills que compleixin les condicions per formar-ne part sigui inferior al mínim establert, mentre almenys un d’ells reuneixi les condicions previstes a l’article 4 d’aquest Reglament. No obstant això, en aquests casos la vigència del títol s’entendrà exclusivament respecte dels membres de la unitat familiar que en continuïn formant part i pels terminis establerts a l’apartat 3, i no serà aplicable als fills que ja no compleixen les condicions.
+5. Per a les persones estrangeres residents, la validesa del certificat i el carnet corresponent mai no superarà la data de validesa del permís de residència expedit pel Servei d’Immigració.
+6. En cas que el nucli familiar deixi de complir els requisits que li van generar el dret a gaudir del certificat i el carnet corresponent, ho haurà de notificar a l’Administració i haurà de retornar el carnet expedit.
