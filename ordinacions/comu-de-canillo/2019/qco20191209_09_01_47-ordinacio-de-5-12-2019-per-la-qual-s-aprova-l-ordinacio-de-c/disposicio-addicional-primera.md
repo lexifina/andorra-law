@@ -1,0 +1,4 @@
+## Disposicions addicionals
+# Primera
+1. Totes les transmissions (vendes) de nínxols, tombes i contenidors d’urnes dels columbaris efectuades pel Comú de Canillo anteriors a l’entrada en vigor de la present Ordinació es consideraran automàticament transformades en concessions amb el límit de 99 anys previst a l’article 105 del Codi de l’Administració, i quedaran sotmeses al previst en la present Ordinació; sense necessitat d’abonar cap import dels establerts a l’ordinació de preus públics.
+2. Tots els arrendaments de nínxols, tombes i contenidors d’urnes dels columbaris efectuats pel Comú de Canillo anteriors a l’entrada en vigor de la present Ordinació es consideraran automàticament transformats en concessions per la mateixa durada inicial (6 anys), renovables d’acord amb la present ordinació, i quedaran sotmesos al previst en la mateixa; sense necessitat d’abonar cap import dels establerts a l’ordinació de preus públics.
