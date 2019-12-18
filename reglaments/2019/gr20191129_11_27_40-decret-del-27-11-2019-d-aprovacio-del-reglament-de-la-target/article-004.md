@@ -1,0 +1,8 @@
+# Article 4. Procediment
+El procediment de tramitació de les sol·licituds de la targeta s’ha d’ajustar al que estableix el Codi de l’Administració vigent amb les especificacions que es regulen als apartats següents:
+a) La sol·licitud es formalitza en l’imprès oficial establert a aquest efecte que s’ha de presentar al Servei de Tràmits del Govern.
+b) La persona sol·licitant ha d’acreditar que compleix els requisits establerts i ha d’aportar els documents requerits a l’article 5 d’aquest Reglament.
+c) El Servei de Tràmits entra la sol·licitud i la tramet amb la documentació adjuntada al ministeri encarregat dels afers socials.
+d) Si s’observa que falta informació o dades o que manquen documents exigits, el ministeri encarregat dels afers socials s’adreça a la persona sol·licitant perquè esmeni les omissions o mancances constatades, i l’adverteix que si no ho fa en el termini de deu dies hàbils es considerarà que desisteix de la seva sol·licitud i s’arxivarà l’expedient corresponent sense cap altre tràmit.
+e) La sol·licitud l’ha de resoldre el titular del ministeri encarregat dels afers socials dins el termini màxim de dos mesos, comptats a partir de la data d’entrada de la sol·licitud al Servei de Tràmits o, si escau, de la data d’esmena dels defectes o de l’aportació dels documents requerits per completar la sol·licitud.
+f) Notificada la resolució favorable, el Servei de Tràmits del Govern lliura la targeta. Si es justifica la impossibilitat de la persona titular de la targeta per desplaçar-se a fi que li sigui entregada, la persona titular pot autoritzar una tercera persona perquè la reculli amb la presentació del document que s’inclou a l’annex d’aquest Decret.
