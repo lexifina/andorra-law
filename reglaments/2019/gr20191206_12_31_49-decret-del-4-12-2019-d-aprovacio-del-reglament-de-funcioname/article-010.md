@@ -1,0 +1,6 @@
+# Article 10. Elaboració de la memòria d’anàlisi
+1. Les propostes d’aprovació de textos normatius, polítiques, plans, programes o protocols que incideixin directament o indirectament en els drets dels infants i els adolescents, han de ser comunicades a la CNIA, perquè elabori una memòria d’anàlisi d’impacte de manera prèvia a la seva aprovació.
+2. Quan la CNIA tingui coneixement de les propostes dalt mencionades, la presidència, per mitjà de la secretaria, adreça una comunicació a la resta de membres de la CNIA juntament amb tota la documentació de la qual disposa. Tots els membres de la CNIA han d’emetre de forma individual les seves valoracions i les han de fer arribar a la secretaria en el termini indicat.
+3. La CNIA pot encomanar, si escau, un informe complementari a un organisme competent i qualificat, d’acord amb el que estableix la normativa en matèria de contractació pública.
+4. La secretaria tramet al Comitè Tècnic les valoracions i les conclusions de l’informe complementari, en cas que aquest s’hagi encomanat, per a que elabori una proposta de memòria.
+5. Els membres de la CNIA han d’aprovar la proposta de memòria d’anàlisi d’impacte per la majoria simple dels seus membres. L’aprovació de la proposta es pot realitzar per qualsevol mitjà que n’acrediti la seva recepció.
