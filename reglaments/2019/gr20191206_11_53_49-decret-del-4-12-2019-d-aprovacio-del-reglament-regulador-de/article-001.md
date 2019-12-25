@@ -1,0 +1,3 @@
+# Article 1. Objecte del Reglament
+1. Aquest Reglament té per objecte regular les especialitats que poden desenvolupar els membres del Cos de Policia, la seva classificació, les condicions per accedir-hi i per mantenir-les, la retribució que en dimana i les especificitats en matèria de sistemes de compensació, en compliment del que preveuen l’apartat 2 de l’article 43 i l’apartat 2 de l’article 70 del text refós de la Llei 8/2004, del 27 de maig, qualificada del Cos de Policia.
+2. El desenvolupament de les especialitats per part dels membres del Cos de Policia està vinculat a l’adscripció als serveis i les estructures funcionals en què s’estructura orgànicament el Cos.

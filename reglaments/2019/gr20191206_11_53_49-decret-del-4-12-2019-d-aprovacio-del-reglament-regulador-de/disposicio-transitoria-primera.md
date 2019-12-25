@@ -1,0 +1,3 @@
+# Disposició transitòria primera
+Els membres del Cos de Policia que a l’entrada en vigor d’aquest Reglament compleixin les condicions d’adquisició dels nivells d’especialitat previstes a l’article 5 d’aquest Reglament i, en particular, que hagin superat els períodes de permanència mínima previstos a l’annex 1 i disposin de les formacions desglossades al mateix annex, o que hagin estat nomenats de conformitat amb el que estableix l’apartat 3 de l’article 5, tenen dret a percebre la prima prevista a l’article 7 d’aquest Reglament a partir de la data d’entrada en vigor.
+A l’efecte de computar els períodes de permanència previstos a l’annex 1, es valoraran els períodes iniciats amb anterioritat a la data d’entrada en vigor d’aquest Reglament.
