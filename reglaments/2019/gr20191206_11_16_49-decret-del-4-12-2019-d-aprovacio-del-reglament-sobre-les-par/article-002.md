@@ -1,0 +1,2 @@
+# Article 2. Requisits en la provisió de places
+El policia auxiliar ha de complir els requisits establerts als apartats 1, 2 i 4 de l’article 49 del text refós de la Llei 8/2004, del 27 de maig, qualificada del Cos de Policia, i ha de complir els altres requisits generals o específics que es corresponguin justificadament amb el perfil del lloc de treball de què es tracti i s’especifiquin en les bases de la convocatòria.
