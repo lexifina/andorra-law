@@ -1,0 +1,6 @@
+## Secció sisena. Prestacions passives i mútua de funcionaris
+# Article 85. Prestacions passives i mútua de funcionaris i treballadors públics
+1. Es reconeix als funcionaris i als treballadors públics de caràcter indefinit el dret a les prestacions per jubilació, d’acord amb el que estableix la normativa vigent sobre aquesta matèria.
+2. El Comú pot establir millores a les prestacions passives de l’organisme encarregat de la seguretat social mitjançant l’aprovació de plans dirigits, o bé a col·lectius concrets o bé amb caràcter general a tots els funcionaris i treballadors públics de caràcter indefinit. En tot cas, per ser beneficiari de les millores, els plans han d’incloure per a la seva efectivitat i el seu finançament, a més de les aportacions de l’Administració comunal, aportacions dels funcionaris i treballadors públics de caràcter indefinit interessats.
+3. La percepció de prestacions de jubilació a càrrec de l’Administració comunal, és incompatible amb qualsevol altra retribució com a funcionari o treballador públic de caràcter indefinit o interí, per serveis prestats al sector públic.
+4. La gestió i funcionament de la mútua de funcionaris i treballadors públics del Comú es regula per reglament.
