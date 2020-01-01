@@ -1,0 +1,3 @@
+# Article 5. Benefici de la defensa i l’assistència tècnica lletrades gratuïtes
+1. La part que en el marc d’un procés judicial hagi obtingut el benefici de la defensa i l’assistència tècnica lletrades gratuïtes queda eximida de pagar la part de la provisió de fons i els honoraris de la persona mediadora que li correspondria satisfer en cas que tingui lloc una mediació judicial.
+2. En el supòsit esmentat a l’apartat anterior, la provisió de fons a què fa referència l’apartat 3 de l’article 3 anterior i els honoraris de la persona mediadora, fixats de conformitat amb l’annex 1 d’aquest Reglament, són abonats a càrrec dels pressupostos generals de l’Estat, a través del ministeri encarregat de la justícia.
