@@ -1,0 +1,10 @@
+Ordinació
+Ordinació del 28-10-2019 de modificació de l’Ordinació de la funció pública del Comú d’Andorra la Vella, del 10 de desembre del 2002.
+Exposició de motius
+L’article 55 de l’Ordinació de la funció pública del Comú d’Andorra la Vella regula els permisos administratius del personal al servei de l’administració del Comú d’Andorra la Vella. L’objectiu d’aquesta modificació se centra en la revisió i adaptació d’aquests permisos administratius a les novetats derivades de l’aprovació de la legislació en matèria de funció pública i laboral, a més d’ésser fruit de les reunions mantingudes en el si de la Comissió Consultiva del Comú d’Andorra la Vella.
+D’entre les modificacions més significatives, en destaca la revisió dels permisos administratius per raó de naixement o adopció i per malaltia o estat greus d’un familiar, així com els permisos per raó de fills a càrrec menors d’edat. També en ressurten els permisos administratius proporcionalment retribuïts per raó d’estudis i per afavorir la incorporació progressiva de la persona treballadora després d’un atur de treball derivat d’una malaltia o d’un accident laboral greus, juntament amb els permisos administratius no retribuïts per facilitar l’atenció a familiars a càrrec afectats d’una discapacitat o malaltia greu i per l’atenció d’un infant fins a l’inici de l’escolarització obligatòria.
+Vista la Llei qualificada de delimitació de competències dels comuns;
+Vista la Llei 1/2019, del 17 de gener, de la funció pública;
+Vista l’Ordinació de la funció pública del Comú d’Andorra la Vella, del 10 de desembre del 2002, i les seves modificacions del 6 de febrer del 2006, del 26 de març del 2010, del 13 de maig del 2010, del 23 de novembre del 2010, del 24 de maig del 2012, del 21 de juny del 2012, del 10 d’abril del 2013, del 26 de novembre del 2014, del 17 de desembre del 2014, del 25 de febrer del 2016, del 12 d’octubre del 2017 i de l’1 d’agost del 2019.
+El Comú d’Andorra la Vella, en la seva sessió del Consell de Comú del 28 d’octubre del 2019, ha aprovat la següent
+Ordinació del 28-10-2019 de modificació de l’Ordinació de la funció pública del Comú d’Andorra la Vella del 10-12-2002
