@@ -1,0 +1,2 @@
+# Article 44 bis. Càrrega de la prova
+En els processos en què es justifiqui la concurrència d’indicis que s’ha produït una conducta lesiva dels drets fonamentals o de les llibertats públiques, o una conducta discriminatòria per algun dels motius prohibits per la Constitució i les lleis, correspon a la part demandada aportar una justificació objectiva i raonable, suficientment provada, de les mesures adoptades i de la seva proporcionalitat.
