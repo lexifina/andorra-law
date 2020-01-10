@@ -1,0 +1,3 @@
+# Article 11. Supressió de les dades
+1. El professional del Cos d’Educació pot adreçar un escrit a l’àrea responsable del recursos humans del ministeri competent en matèria d’educació per demanar que les dades a què fa referència la lletra c de l’article 2 se suprimeixin o bé per especificar les dades que no haurien de figurar al Registre.
+2. L’àrea responsable dels recursos humans del ministeri competent en matèria d’educació ha de donar resposta a la persona interessada en un termini màxim d’un mes a comptar del moment en què rebi la seva sol·licitud i, si escau, donar les instruccions oportunes per suprimir aquestes dades al Registre.

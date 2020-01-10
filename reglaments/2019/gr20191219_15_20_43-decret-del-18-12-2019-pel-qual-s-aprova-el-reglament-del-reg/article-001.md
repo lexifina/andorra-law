@@ -1,0 +1,3 @@
+# Article 1. Objecte
+1. L’objecte d’aquest Reglament és regular el contingut i el funcionament del Registre del Cos d’Educació establert a l’article 10 de la Llei del Cos d’Educació.
+2. El Registre del Cos d’Educació és un fitxer en suport informàtic i en paper en què hi ha centralitzades les dades de tots els professionals del Cos esmentat, amb la relació dels llocs de treball corresponents. Les dades personals que consten al Registre s’obtenen de la persona interessada o del ministeri que tingui atribuïdes les competències de la funció pública i les dades administratives s’obtenen del ministeri competent en matèria d’educació o del ministeri que tingui atribuïdes les competències de la funció pública, segons correspongui.
