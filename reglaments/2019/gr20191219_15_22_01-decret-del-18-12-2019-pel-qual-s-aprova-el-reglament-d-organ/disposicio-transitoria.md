@@ -1,0 +1,5 @@
+# Disposició transitòria
+1. En el termini de deu dies hàbils a partir de la data de publicació d’aquest Reglament, el director o responsable del departament del qual depèn l’àrea de recursos humans del ministeri competent en matèria d’educació ha de demanar als sindicats del Cos d’Educació que, en el termini d’uns altres deu dies hàbils, designin quatre membres per formar part de la Comissió del Cos d’Educació.
+2. Dins dels deu dies hàbils següents al dia en què hagin estat designats els representants dels sindicats del Cos d’Educació a la Comissió del Cos d’Educació, el ministre competent en matèria d’educació ha de designar quatre membres per formar part de la Comissió, un per cada família professional del Cos d’Educació.
+3. Una vegada completada la composició de la Comissió, s’ha de publicar en el Butlletí Oficial del Principat d’Andorra i el president n’ha de convocar la reunió constitutiva, amb antelació suficient perquè es pugui celebrar en el termini màxim de vint dies hàbils a comptar de la publicació.
+Cosa que es fa pública per a coneixement general.
