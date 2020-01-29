@@ -1,0 +1,2 @@
+# Article 1
+L’esquí escolar és una activitat física obligatòria per a tots els alumnes de primera ensenyança del sistema educatiu andorrà, per a tots els alumnes d’élémentaire de l’ensenyament francès i per a tots els alumnes de primària de l’ensenyament espanyol, i opcional per a tots els alumnes de segona ensenyança del sistema educatiu andorrà, per a tots els alumnes de secundària de l’ensenyament espanyol i per a tots els alumnes del collège de l’ensenyament francès escolaritzats a Andorra. Aquesta activitat s’ha de desenvolupar d’acord amb aquest Reglament.
