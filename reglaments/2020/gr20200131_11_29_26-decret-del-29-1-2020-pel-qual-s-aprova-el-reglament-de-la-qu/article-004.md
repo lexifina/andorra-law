@@ -1,0 +1,6 @@
+# Article 4. Qualificació de l’eficiència energètica en l’edificació
+1. Correspon al propietari de l’edifici disposar de les qualificacions energètiques emeses per tècnics autoritzats per fer qualificacions de l’eficiència energètica en l’edificació i registrades a l’Administració, i comunicar aquesta informació als adquirents o als arrendataris d’acord amb les previsions de l’article 31 i concordants de la Llei 21/2018, del 13 de setembre, d’impuls de la transició energètica i del canvi climàtic (Litecc).
+2. Els certificats de l’eficiència energètica dels edificis s’estableixen mitjançant el mètode de càlcul definit al punt 2.3 de l’annex I.
+3. Les etiquetes energètiques s’estableixen mitjançant el mètode de mesura previst al punt 2.4 de l’annex I. A aquest efecte el client o el propietari ha de facilitar les dades necessàries previstes pel mateix annex i és l’únic responsable de la seva veracitat. En absència de les dades necessàries, el tècnic competent podrà estimar-les sempre que sigui possible d’acord amb les previsions del punt 2.4 de l’annex I.
+4. La qualificació energètica mostra gràficament el nivell de qualificació energètica obtingut, així com la informació que estableix el punt 5 de l’annex I, i indica el mètode emprat per determinar-lo.
+5. La qualificació segueix el model normalitzat previst per l’annex II.

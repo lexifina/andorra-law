@@ -1,0 +1,3 @@
+# Article 7. Tècnics competents autoritzats
+1. Es considera “tècnic autoritzat i competent per fer qualificacions d’eficiència energètica” el professional legalment autoritzat, amb formació universitària. Aquesta formació acadèmica i el nivell de competència han de permetre la gestió, el transport i la implantació de les fonts d’energia, així com les mesures destinades al seu ús eficient.
+2. En tot cas, i sense perjudici de la qualificació d’altres professions, es considera que reuneixen aquesta formació els tècnics autoritzats i col·legiats que disposin de la titulació d’arquitecte, arquitecte tècnic, enginyer i enginyer tècnic.
