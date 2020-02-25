@@ -1,0 +1,4 @@
+# Article 10. Comissió de Personal
+1. El Comú pot crear la Comissió de Personal com a òrgan col·legiat de consulta i participació sobre funció pública, tot i determinant la seva composició d’acord amb la legislació vigent.
+2. Són funcions de la Comissió de Personal, en cas d’haver-se creat, emetre informes, preceptius però no vinculants, sobre propostes de noves normes reglamentàries comunals relacionades amb la funció pública i, a iniciativa del Comú, informar sobre temes relacionats amb la funció pública que li siguin consultats. La Comissió, a iniciativa seva, pot recomanar al Comú l’adopció de mesures dirigides a millorar el funcionament de l’Administració, les condicions de treball, i qualsevol altra que afavoreixi l’eficiència administrativa i la consideració social del personal.
+3. Correspon al Comú aprovar les normes d’organització, funcionament i les modalitats de nomenament dels membres de la Comissió de Personal d’acord amb la normativa vigent.

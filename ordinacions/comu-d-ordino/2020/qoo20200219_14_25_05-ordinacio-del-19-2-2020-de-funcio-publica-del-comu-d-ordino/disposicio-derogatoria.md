@@ -1,0 +1,2 @@
+# Disposició derogatòria
+Es deroga l’Ordinació de la funció pública del Comú d’Ordino del 18 de desembre de 2002, modificada successivament mitjançant ordinacions de data 26 de febrer de 2003, 22 de febrer de 2006, 19 de desembre de 2008, 23 d’abril de 2009, 29 d’abril de 2010, el 28 de juny de 2012, 26 de setembre de 2013, 29 d’octubre de 2015, 29 de setembre de 2016 i 31 de maig de 2018, i totes aquelles altres disposicions de rang igual o inferior que s’oposin al que estableix aquesta Ordinació.

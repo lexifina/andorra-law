@@ -1,0 +1,2 @@
+# Article 37. Inexistència de candidats per mobilitat interna
+Quan les places no es cobreixen per mitjà del concurs de mobilitat interna, sigui per falta de concurrència, sigui perquè no hi ha funcionaris o treballadors públics indefinits amb qualificació suficient o perquè els que són candidats per ocupar-les no reuneixen els requisits exigits, aquestes places s’han d’incloure en les convocatòries dels processos selectius d’ingrés.
