@@ -1,0 +1,3 @@
+# Article 15. Retribucions del personal
+D’acord amb el que disposa l’apartat 4 de la disposició addicional sisena de la Llei de la funció pública i la disposició addicional tercera de l’Ordinació de la funció pública del Comú d’Ordino, els augments de tots els conceptes retributius, serà el resultat d’aplicar la variació de l’IPC interanual.
+En aquest sentit, d’acord amb l’article 29 “Retribució” de l’Ordinació d’organització i funcionament del Comú del 28 de març del 2013, els honoraris bruts pels càrrecs polítics per aquest exercici s’actualitzaran en base a l’IPC en relació a l’exercici anterior
