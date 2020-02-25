@@ -1,0 +1,9 @@
+# Article 72. Vacances
+1. La distribució dels períodes de vacances i l’atorgament de permisos queden condicionats al bon funcionament de l’Administració comunal i del servei que correspongui.
+2. Els funcionaris i els treballadors públics del Comú tenen dret, amb caràcter general, a vint-i-cinc dies hàbils de vacances retribuïdes cada any, o bé a la part proporcional al menor temps de la relació de servei. El període de vacances no fet durant l’any natural a què correspon, o com a màxim fins al 31 de gener de l’any següent, no es pot acumular en anys posteriors, llevat de casos excepcionals i justificats, amb l’informe previ favorable del cap del departament concernit i del cap del Departament de Gestió i Desenvolupament Humà, i amb l’autorització del Conseller Delegat corresponent.
+3. Les vacances únicament es poden dividir en un màxim de tres períodes, en aquest cas un període ha de ser obligatòriament d’un mínim d’onze dies.
+Excepcionalment, per necessitats del servei, el Conseller Delegat corresponent, previ informe favorable del Departament de Gestió i Desenvolupament Humà i del cap del departament concernit, pot autoritzar altres períodes de vacances.
+4. En el supòsit en què el funcionari o treballador públic es trobi en situació de baixa mèdica, durant tot o part del seu període de vacances, aquestes queden suspeses i els dies de vacances no gaudits són traslladats al moment immediatament següent en què el funcionari o treballador públic es trobi d’alta mèdica, encara que s’hagi superat el límit temporal del 31 de gener de l’any posterior establert en l’apartat 2 anterior.
+5. A efectes de meritar vacances:
+a) En el supòsit de baixa mèdica per causa d’accident de treball, maternitat o risc durant l’embaràs es computen vacances tot el període.
+b) En el supòsit de baixa mèdica per causa de malaltia, no es computa cap període de baixa mèdica que sigui superior a quatre mesos en un any natural.

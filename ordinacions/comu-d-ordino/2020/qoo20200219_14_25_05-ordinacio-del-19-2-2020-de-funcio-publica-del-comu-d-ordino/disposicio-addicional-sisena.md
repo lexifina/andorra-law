@@ -1,0 +1,4 @@
+# Disposició addicional sisena. Avaluació de l’acompliment
+El Consell de Comú determinarà el moment en què el sistema d’avaluació de l’acompliment hagi de ser implantat, d’acord amb l’aprovació de la dotació pressupostaria corresponent un cop s’hagi desenvolupat reglamentàriament.
+Tenint en compte que la carrera horitzontal és el reconeixement individualitzat del desenvolupament professional del personal funcionari o del treballador públic indefinit com a conseqüència de la valoració de la trajectòria i l’actuació professionals, de la qualitat i l’eficiència dels treballs realitzats, del nivell de competència assolit i, si escau, del resultat de l’avaluació de l’acompliment.
+En el període en que no es disposi d’un sistema d’avaluació de l’acompliment, per fer efectiva la carrera professional horitzontal serà necessari disposar d’una avaluació favorable sobre el desenvolupament al lloc de treball.
