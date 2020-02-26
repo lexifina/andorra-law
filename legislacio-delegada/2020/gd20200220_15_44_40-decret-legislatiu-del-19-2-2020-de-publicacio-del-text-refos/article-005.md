@@ -1,0 +1,2 @@
+# Article 5. Prohibició de prestar activitats reservades a les entitats operatives del sistema financer sense autorització
+Es prohibeix dur a terme activitats bancàries, financeres, de pagament o de diner electrònic sense autorització prèvia. Cap persona, física o jurídica, no pot prestar professionalment o com a activitat habitual a tercers un o diversos serveis sobre instruments financers o auxiliars, ni cap de les activitats o serveis que s’inclouen en els articles 8, 20, 21, 38, 49 i 61, si no ha obtingut prèviament l’autorització administrativa corresponent.

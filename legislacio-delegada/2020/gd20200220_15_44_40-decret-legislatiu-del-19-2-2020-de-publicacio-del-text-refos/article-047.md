@@ -1,0 +1,4 @@
+## Secció tercera. Condicions per a l’exercici de l’activitat
+# Article 47. Obertura d’oficines i contractació del personal
+Les societats gestores d’organismes d’inversió col·lectiva han de mantenir oberta almenys una oficina en una parròquia del Principat i el personal que hi presti serveis ha de ser suficient en nombre i tenir la formació, els coneixements i l’experiència necessaris per desenvolupar les activitats que se li encomanin.
+En particular, les societats gestores d’organismes d’inversió col·lectiva que prestin serveis d’inversió i/o serveis auxiliars han de garantir que les persones competents coneguin els procediments a seguir per tal de complir adequadament les seves responsabilitats. Almenys el 20% del personal que hi presti serveis ha de ser andorrà o resident al Principat amb una antiguitat no inferior a dos anys.
