@@ -1,0 +1,2 @@
+# Article 69. Condicions
+Per obtenir i conservar l’autorització administrativa, les entitats de pagament i les entitats de diner electrònic han de complir en tot moment amb les condicions per accedir a l’activitat i amb les condicions per a l’exercici d’aquesta, inclosos els requisits organitzatius i les condicions de funcionament, establerts en aquest capítol i en altres disposicions de la legislació vigent.

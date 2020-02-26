@@ -1,0 +1,7 @@
+# Article 14. Consell d’administració
+1. Les entitats bancàries han de tenir obligatòriament un consell d’administració format per cinc membres com a mínim.
+2. Les persones que componen el consell d’administració, incloses les persones físiques que representen les persones jurídiques, han de ser persones de reconeguda honorabilitat empresarial i professional.
+3. Els membres del consell d’administració, incloses les persones físiques que representen les persones jurídiques, han de ser persones amb coneixements idonis per exercir les funcions inherents al càrrec. El consell d’administració posseirà col·lectivament els coneixements, competències i experiència oportuns per poder entendre les activitats de les entitats bancàries, inclosos els principals riscos.
+4. El president nomenat no pot ser el director general de l’entitat.
+5. El consell d’administració de les entitats bancàries ha d’aprovar un reglament intern de funcionament que faciliti el compliment de les obligacions i les responsabilitats de tots els seus membres.
+6. Els membres del consell d’administració han de complir, en particular, els requisits establerts en els articles 6 bis i 6 quarter de la Llei 8/2013, del 9 de maig, sobre els requisits organitzatius i les condicions de funcionament de les entitats operatives del sistema financer, la protecció de l’inversor, l’abús de mercat i els acords de garantia financera. La composició general del consell d’administració ha de reflectir de manera adequada una àmplia gamma d’experiències.
