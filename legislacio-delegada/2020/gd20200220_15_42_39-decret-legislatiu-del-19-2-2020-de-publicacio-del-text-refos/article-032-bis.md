@@ -1,0 +1,2 @@
+# Article 32 bis. Sol·licitud de tractament com a client professional
+A efectes de l’article 32, poden sol·licitar el tractament com a clients professionals els organismes del sector públic i els clients minoristes, sempre que es respectin els criteris pertinents i el procediment desenvolupat reglamentàriament. En tot cas, no es considera que els clients esmentats en aquest apartat posseeixen uns coneixements i una experiència del mercat comparables als dels clients professionals.

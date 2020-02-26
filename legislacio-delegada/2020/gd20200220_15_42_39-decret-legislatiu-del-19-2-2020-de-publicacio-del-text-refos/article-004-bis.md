@@ -1,0 +1,3 @@
+# Article 4 bis. Adhesió al Fons Andorrà de Garantia de Dipòsits i el Sistema andorrà de garantia d’inversions
+L’AFA ha de verificar que tota entitat que sol·liciti autorització com a entitat operativa del sistema financer compleixi, en el moment de l’autorització, les seves obligacions en virtut de la Llei 20/2018, del 13 de setembre, reguladora del Fons Andorrà de Garantia de Dipòsits i del Sistema andorrà de garantia d’inversions.
+L’obligació establerta en el paràgraf anterior s’aplica en relació amb els dipòsits estructurats emesos per les entitats bancàries membres del Fons Andorrà de Garantia de Dipòsits.

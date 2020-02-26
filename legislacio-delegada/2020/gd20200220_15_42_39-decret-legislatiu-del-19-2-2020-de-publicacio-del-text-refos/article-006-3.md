@@ -1,0 +1,3 @@
+# Article 6 terdecies. Comunicació de possibles infraccions
+Les entitats operatives del sistema financer han de disposar de procediments adequats perquè els seus empleats puguin notificar possibles infraccions internament a través d’un canal independent, específic i autònom. Aquests procediments han de garantir la confidencialitat tant de la persona que informa de les infraccions com de les persones físiques presumptament responsables de la infracció.
+Així mateix, les entitats operatives del sistema financer han de garantir la protecció dels empleats que informin de les possibles infraccions comeses a l’entitat davant de possibles represàlies, discriminacions i qualsevol altre tipus de tracte improcedent.

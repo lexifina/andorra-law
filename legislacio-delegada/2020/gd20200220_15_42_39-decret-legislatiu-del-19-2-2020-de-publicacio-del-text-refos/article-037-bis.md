@@ -1,0 +1,8 @@
+# Article 37 bis. Política d’execució d’ordres
+1. Les entitats operatives del sistema financer han de revisar anualment la política d’execució establerta en l’apartat 3 de l’article 37, així com els seus acords d’execució d’ordres.
+Aquest estudi també s’ha de dur a terme sempre que es produeixi un canvi important que afecti la capacitat de l’entitat per seguir obtenint el resultat òptim d’execució de les ordres dels seus clients de forma coherent utilitzant els centres inclosos en la seva política d’execució.
+2. Les entitats operatives del sistema financer han de facilitar als clients minoristes les dades següents sobre la seva política d’execució amb suficient antelació respecte a la prestació del servei:
+a) Una explicació de la importància relativa que l’entitat operativa del sistema financer atorga, en virtut dels criteris esmentats reglamentàriament, als factors esmentats en l’apartat 1 de l’article 37, o el procés pel qual l’entitat operativa del sistema financer determina la importància relativa d’aquests factors.
+b) Una llista dels centres d’execució que l’entitat operativa del sistema financer utilitza preferentment a l’hora de complir l’obligació d’adoptar totes les mesures raonables per obtenir de manera coherent el resultat òptim d’execució de les ordres dels clients.
+c) Un advertiment clar i visible que qualsevol instrucció específica d’un client pot impedir que l’entitat operativa del sistema financer adopti les mesures que ha concebut i ha aplicat en la seva política d’execució per tal d’obtenir el resultat òptim en l’execució d’aquestes ordres pel que fa als elements coberts per aquestes instruccions.
+La informació s’ha de facilitar en un suport durador o mitjançant la pàgina web, quan no constitueixi un suport durador.
