@@ -1,0 +1,4 @@
+# Article 2. Naturalesa, objectiu i adscripció
+1. D’acord amb l’apartat 3 de l’article 29 de la Llei 13/2019, l’Observatori es constitueix com un òrgan col·legiat específic del Govern de caràcter tècnic i assessor, amb l’objectiu de contribuir al coneixement de la situació de les dones i altres col·lectius amb risc de vulnerabilitat a Andorra per a una millor presa de decisions, planificació i avaluació de les polítiques públiques, coordinant els treballs que s’han de desenvolupar per a la recollida, el tractament i la interpretació de les dades, recursos i estudis i l’avaluació sobre la igualtat i la no-discriminació a Andorra.
+2. L’Observatori s’adscriu al ministeri competent en matèria d’afers socials i en concret a l’àrea encarregada de polítiques d’igualtat.
+3. Juntament amb l’Àrea de Polítiques d’Igualtat, el Departament d’Estadística i l’Institut d’Estudis Andorrans donaran el suport tècnic i els mitjans necessaris per complir les funcions encomanades.
