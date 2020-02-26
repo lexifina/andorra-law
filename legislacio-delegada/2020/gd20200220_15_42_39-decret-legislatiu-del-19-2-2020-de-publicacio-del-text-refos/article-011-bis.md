@@ -1,0 +1,2 @@
+# Article 11 bis. Obligacions d’informació per part de les funcions de control
+El consell d’administració de les entitats operatives del sistema financer ha de rebre periòdicament i, al menys amb una freqüència anual, informes per escrit sobre els assumptes traslladats per part de les funcions de compliment normatiu, gestió de riscos i auditoria interna, i sobre les mesures adoptades per tal d’esmenar qualsevol deficiència.

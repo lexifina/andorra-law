@@ -1,0 +1,8 @@
+# Article 31. Classificació dels clients
+1. Les entitats operatives del sistema financer referides a l’article 30 han de classificar tots els seus clients com a clients minoristes o clients professionals. Són clients minoristes tots els clients que no es consideren clients professionals.
+Les entitats operatives del sistema financer han de notificar als nous clients i als clients existents l’establiment d’un canvi de categoria com a clients minoristes, professionals o contraparts elegibles.
+2. Les entitats operatives del sistema financer referides a l’article 30 han d’informar cadascun dels seus clients, en suport durador, de la categoria concreta en què els han classificat, així com del seu dret a sol·licitar una classificació distinta i les conseqüències que se’n poden derivar respecte de la seva protecció.
+En particular, es permet a les entitats operatives del sistema financer, per iniciativa pròpia o a petició de client:
+a) Tractar com a client professional o minorista un client que podria, per defecte, classificar-se com a contrapart elegible.
+b) Tractar com a client minorista un client que es consideri client professional.
+3. En cas que una de les entitats operatives del sistema financer referides a l’article 30 vulgui considerar algun dels seus clients professionals com a contrapart elegible d’acord amb l’establert a l’article 33; ha d’informar-lo, abans de dur a terme cap transacció amb dita contrapart, que, d’acord amb la informació de què disposa, se’l considera una contrapart elegible i que el tractarà com a tal llevat que ambdues parts acordin un altre tractament.
