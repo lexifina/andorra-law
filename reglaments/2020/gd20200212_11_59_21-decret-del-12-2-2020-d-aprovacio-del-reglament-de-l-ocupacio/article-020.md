@@ -1,0 +1,4 @@
+## Capítol quart. Regulació de les entitats prestadores de serveis d’ocupació o col·laboradores
+# Article 20. Entitats prestadores de serveis d’ocupació o col·laboradores
+1. Els serveis previstos a la Cartera de serveis es presten directament mitjançant els recursos propis del SOA, o bé mitjançant entitats prestadores de serveis d’ocupació o col·laboradores definides a l’article 2 d’aquest Reglament que han d’estar degudament habilitades per prestar serveis d’ocupació a les persones, empreses i altres entitats usuàries del SOA, mitjançant l’acreditació i l’autorització del ministeri encarregat de l’ocupació.
+2. El SOA pot articular la prestació dels seus serveis i programes de polítiques actives, mitjançant línies de subvenció, en concurrència competitiva, contractes públics o convenis específics, d’acord amb la normativa en matèria de contractació pública i els requisits que estableix aquest Reglament.
