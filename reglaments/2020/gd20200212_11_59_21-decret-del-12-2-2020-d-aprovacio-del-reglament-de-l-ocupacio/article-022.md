@@ -1,0 +1,5 @@
+## Capítol cinquè. Polítiques actives d’ocupació
+# Article 22. Concepte i àmbits
+Són polítiques actives d’ocupació el conjunt de serveis i programes d’orientació, ocupació i qualificació adreçats a les persones usuàries del SOA, amb l’objectiu de millorar les possibilitats d’accés i de manteniment de l’ocupació, i a donar suport a la promoció i la formació professional de les persones ja ocupades. Aquestes polítiques fomenten l’ocupació estable i de qualitat i incentiven l’esperit empresarial i d’economia social.
+Les polítiques actives d’ocupació abasten els àmbits que estableix i detalla el capítol quart de la Llei d’ocupació, i s’ajusten a les especificitats que requereixin els col·lectius en situació de vulnerabilitat i les persones amb discapacitat. També tenen en especial consideració la igualtat d’oportunitats en l’ocupació d’acord amb les previsions de l’article 24 de la Llei d’ocupació.
+La implantació de les polítiques actives d’ocupació en desenvolupament d’aquest Reglament s’han d’expressar en el programa corresponent. La finalitat d’aquestes polítiques s’ha d’ajustar a les previstes a l’article 16 de la Llei d’ocupació.

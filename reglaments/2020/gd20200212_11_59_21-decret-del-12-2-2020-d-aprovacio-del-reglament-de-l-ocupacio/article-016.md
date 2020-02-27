@@ -1,0 +1,3 @@
+# Article 16. Accés a les dades de l’Observatori de les polítiques socials
+La secció específica sobre ocupació de l’Observatori de les polítiques socials forma part del sistema d’informació comú del Sistema d’ocupació i del SOA, i és l’instrument operatiu per obtenir dades i per analitzar, elaborar i facilitar informació relacionada amb el mercat de treball, les polítiques d’ocupació i altres aspectes vinculats a l’àmbit de l’ocupació, com ara la igualtat d’oportunitats i l’equitat de gènere.
+La informació generada s’ha de difondre a les entitats que componen el SOA i està a disposició pública, a demanda de les persones interessades, d’acord amb les disposicions que regeixen la protecció de dades personals.
