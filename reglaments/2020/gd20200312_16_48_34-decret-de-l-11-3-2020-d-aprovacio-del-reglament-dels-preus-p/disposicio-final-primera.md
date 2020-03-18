@@ -1,0 +1,2 @@
+# Disposició final primera. Implementació progressiva del sistema de copagament i actualització del cost de referència i preus públics
+El Govern, amb la finalitat de garantir una implementació progressiva del sistema de copagament, ha d’aprovar a l’inici de cada any natural el percentatge del preu públic que ha d’assumir la persona beneficiària amb l’actualització corresponent de conformitat amb l’índex de preus de consum fins que s’assoleixi el copagament complet per la persona beneficiària.
