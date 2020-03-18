@@ -1,0 +1,2 @@
+# Disposició final segona. Publicació dels preus públics dels serveis socials i sociosanitaris per a persones amb discapacitat per a l’any 2020
+Per a l’any 2020, el preu públic exigible a la persona beneficiària es correspon amb les despeses de manutenció i hostaleria. Si el servei social no inclou aquesta despesa, la persona beneficiària es farà càrrec del 25% de la despesa d’atenció personal a l’autonomia, amb excepció del servei d’atenció precoç, en el que el Govern assumeix més càrrega econòmica en tenir caràcter preventiu.

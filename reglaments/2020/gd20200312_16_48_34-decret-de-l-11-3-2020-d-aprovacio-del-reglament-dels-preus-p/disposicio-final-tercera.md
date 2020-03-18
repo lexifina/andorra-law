@@ -1,0 +1,2 @@
+# Disposició final tercera. Autorització dels serveis socials i sociosanitaris.
+La prestació dels serveis socials i sociosanitaris requereix de l’autorització corresponent del ministeri responsable dels afers socials i de salut o en el seu cas, la formalització del conveni de col·laboració pertinent, així com l’aprovació, si escau, de la tarifa sanitària per part de la Caixa Andorrana de la Seguretat Social.
