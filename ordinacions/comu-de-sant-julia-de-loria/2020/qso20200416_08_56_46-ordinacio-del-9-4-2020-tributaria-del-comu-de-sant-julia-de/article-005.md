@@ -1,0 +1,4 @@
+# Article 5. Obligacions tributàries
+La relació jurídica tributària és el conjunt de drets i obligacions generats per l’aplicació dels tributs i dóna lloc a obligacions principals o accessòries., materials o formals, i pot comportar la imposició de sancions en els casos d’incompliment dolós o culpós de les obligacions establertes legalment.
+L’obligació tributària principal consisteix en el pagament de la quota de tributació.
+Són obligacions tributàries accessòries les que consisteixen en prestacions pecuniàries; entre aquestes, l’obligació de satisfer els recàrrecs o els interessos moratoris, conforme al que preveu la Llei de bases de l’ordenament tributari.
