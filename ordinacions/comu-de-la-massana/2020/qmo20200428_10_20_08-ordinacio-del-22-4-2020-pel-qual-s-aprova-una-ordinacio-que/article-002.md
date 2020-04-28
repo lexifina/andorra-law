@@ -1,0 +1,6 @@
+# Article 2. Horari i jornada de treball
+1.L’horari de treball dels treballadors públics es flexibilitza per facilitar la conciliació laboral i familiar, per garantir el seguiment de la feina mitjançant el teletreball i per continuar prestant els serveis necessaris establerts fins que la situació d’excepcionalitat finalitzi.
+Es delega a la Cònsol major, la facultat d’establir l’horari i jornada laboral dels treballadors públics, atenent l’evolució de la situació causada per la pandèmia i d’acord amb el que estableixin els Decrets del Govern a tal efecte. Les decisions que es prenguin a tal efecte es comunicaran als seus destinataris desplegant tots els seus efectes.
+2. Els treballadors han de fitxar amb els mecanismes que posa al seu abast el Comú. En cas contrari, correspon als directors i caps establir les eines de control horari del personal.
+3. Els treballadors que efectuïn teletreball han de portar un registre de les tasques efectuades i traslladar-lo als seus caps. Tanmateix tot el personal resta a disposició de la corporació comunal per treballar en tasques requerides per qualsevol departament, si les seves circumstàncies familiars i/o de salut ho permeten.
+4. Els caps de departament tenen l’obligació de facilitar les tasques a realitzar pel seu personal en situació de teletreball i gestionar les necessitats que puguin sorgir.
