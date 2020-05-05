@@ -1,0 +1,4 @@
+# Article 1
+1. Les quotes corresponents als preus públics de serveis i activitats, que no han estat efectivament prestats pel Comú o que han estat suspesos per raó de les mesures excepcionals decretades per la situació d’emergència sanitària causada pel coronavirus SARS-CoV-2, queden reduïdes de forma proporcional al període de suspensió de l’activitat decretat pel Govern.
+2. En el cas que l’obligat tributari hagi fet front a l’avança de la quota afectada per la reducció, es genera un crèdit a favor del beneficiari que serà descomptat de la següent quota a satisfer en la qual no s’hagi d’aplicar la reducció a què es refereix l’apartat 1 anterior.
+3. En els casos de pagaments anticipats o dipòsits previs a la realització del servei no prestat o suspès, el Comú retornarà l’import corresponent.
