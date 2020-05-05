@@ -1,0 +1,5 @@
+# Article 35. Ubicació i protecció dels comptadors
+1. El comptador s’ha d’emplaçar en el lloc que determina el Servei d’Aigües, que serà el més a prop possible de l’aixeta de pas exterior de l’immoble o finca.
+2. La instal·lació del comptador es realitza dins l’arqueta homologada que subministra el Comú, dins d’una arqueta d’obra seguint les directrius marcades pel Comú, o dins d’una caseta de protecció que es construirà a tal efecte en els casos de comptadors d’obra o de finques rústiques. En tots els supòsits, el comptador s’ha de trobar de forma que els operaris comunals tinguin accés directe per efectuar les lectures i reparacions sense dificultat.
+3. L’abonat ha de protegir el comptador contra tot perjudici o dany, especialment del gel, les intempèries, l’excés de temperatura (proximitat a calderes, forns, retorns d’aigua calenta, etc.), cops i altres actes que puguin malmetre la instal·lació.
+4. L’abonat serà responsable de tot dany que pateixi el comptador a causa de la seva imperícia, imprudència o negligència.

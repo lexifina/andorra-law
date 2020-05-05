@@ -1,0 +1,3 @@
+# Article 14. Modificació del titular de l’abonament
+1. En cas de modificació del titular de l’abonament durant la seva vigència, el primer haurà de comunicar aquesta circumstància al Comú als efectes de rescindir el contracte d’abonament i que se n’estableixi un altre a nom del nou titular.
+2. Mentre l’abonament no hagi estat rescindit, l’antic abonat és responsable de l’execució de les condicions de l’abonament i, en particular, està obligat a pagar tots els consums i serveis prestats al seu successor, sense perjudici que el Comú pugui dirigir-se solidàriament contra el nou beneficiari en cas que aquest utilitzi l’embrancament abans d’haver subscrit el corresponent abonament a títol personal.
