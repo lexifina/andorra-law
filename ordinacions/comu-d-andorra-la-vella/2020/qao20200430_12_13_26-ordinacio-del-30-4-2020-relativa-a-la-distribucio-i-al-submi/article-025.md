@@ -1,0 +1,2 @@
+# Article 25. Conservació, modificació o desplaçament dels embrancaments
+El Servei d’Aigües realitza els treballs de conservació, modificació o desplaçament dels embrancaments o de les conduccions de distribució d’aigua de les vies o carrers públics o cedits al Comú. Resta prohibit a tota persona aliena al Servei d’Aigües fer cap tipus d’intervenció, treball, reforma o modificació sobre aquest tram dels embrancaments.

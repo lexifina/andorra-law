@@ -1,0 +1,7 @@
+# Article 8. Extensió i reforç de la xarxa pública de distribució
+L’extensió o el reforç de la xarxa pública de distribució d’aigua potable en relació amb els embrancaments a nous immobles està subordinada als principis següents:
+a) A l’inici de cada any el Comú fixa el volum i la naturalesa dels treballs que es proposa emprendre durant l’any per l’extensió o el reforç de la xarxa pública de distribució.
+b) Únicament s’instal·len conduccions d’aigua en les vies que figurin al pla d’urbanisme i que es trobin situades a l’interior del perímetre de l’aglomeració. Per motius justificats, la Junta de Govern pot autoritzar la realització d’un altre tipus d’instal·lació.
+c) En cas de prolongar o de reforçar conduccions per embrancar a un o diversos immobles de forma particular, el Comú pot exigir als interessats una participació en les despeses.
+d) La participació dels riberencs en les despeses d’instal·lació d’una conducció pública no els atorga el dret a la utilització exclusiva de la conducció d’aigua.
+e) Els propietaris de les urbanitzacions han de bastir la xarxa de distribució completament al seu càrrec. La propietat ha de fer l’obertura i tancament de les rases i la col·locació dels tubs d’acord amb les indicacions del Servei d’Aigües. Finalitzats els treballs, aquesta xarxa queda propietat del Comú, que realitza els embrancaments de cada parcel·la d’acord amb les condicions generals.

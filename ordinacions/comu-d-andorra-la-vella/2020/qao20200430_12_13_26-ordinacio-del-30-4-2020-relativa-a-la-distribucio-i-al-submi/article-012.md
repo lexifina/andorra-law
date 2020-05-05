@@ -1,0 +1,3 @@
+# Article 12. Titularitat dels abonaments
+1. Els abonaments només s’atorguen al propietari, usufructuari, emfiteuta, superficiari i titular de qualsevol altre dret de naturalesa anàloga sobre l’immoble objecte de subministrament. No obstant això, el Comú pot subscriure abonaments amb llogaters i titulars de comerços que acreditin aquesta condició.
+2. Si l’immoble a subministrar es composa de pisos que pertanyin a diferents propietaris, aquests han de designar un únic representant, el qual ha de signar la demanda d’abonament en nom d’aquests i representar-los davant del Comú pel que fa a la prestació d’aquest servei.
