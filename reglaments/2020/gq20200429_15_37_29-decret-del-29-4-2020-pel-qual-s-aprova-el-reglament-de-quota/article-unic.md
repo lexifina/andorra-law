@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament de quota general de les autoritzacions de residència i treball, i de les autoritzacions de treball fronterer, per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43 i 44, i del grup primari 8610, de la Classificació nacional d’ocupacions (CNO), que entrarà en vigor el 4 de maig del 2020.
+Reglament de quota general de les autoritzacions de residència i treball, i de les autoritzacions de treball fronterer, per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43 i 44, i del grup primari 8610, de la Classificació nacional d’ocupacions (CNO)
