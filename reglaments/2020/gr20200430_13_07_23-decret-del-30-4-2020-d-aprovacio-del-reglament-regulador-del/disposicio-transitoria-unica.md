@@ -1,0 +1,2 @@
+# Disposició transitòria única
+Les persones que hagin presentat la sol·licitud per beneficiar-se de l’ajut per permís retribuït extraordinari abans de l’entrada en vigor d’aquest Decret i d’acord amb el Reglament regulador del permís retribuït extraordinari aprovat pel Decret del 8 d’abril del 2020, no han d’efectuar una nova sol·licitud ni han d’aportar nous documents, si bé la quantia de la compensació del Govern per la pèrdua salarial s’ajustarà, a partir de l’entrada en vigor d’aquest Decret, al límit màxim que estableix la Llei 5/2020.
