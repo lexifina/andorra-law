@@ -1,0 +1,2 @@
+# Article 118. Inspecció dels serveis tècnics del Govern
+Un cop sol·licitada la sol·licitud de cèdula d’habitabilitat, els serveis tècnics del Govern han d’inspeccionar els habitatges en relació a la normativa de seguretat i qualitat industrial. A més, els serveis tècnics del Govern poden, discrecionalment i potestativament, inspeccionar els habitatges per als quals s’hagi presentat sol·licitud de cèdula d’habitabilitat per tal de comprovar-ne l’adequació a la normativa vigent d’habitabilitat.
