@@ -1,0 +1,5 @@
+# Article 82. Caducitat i revocació
+Les llicències urbanístiques per obres o usos temporals n’han d’establir la durada màxima.
+Les llicències urbanístiques per obres o usos provisionals queden revocades amb l’aprovació del planejament derivat de la unitat d’actuació en la què es trobin.
+En el cas que les obres o actuacions provisionals resultin compatibles amb les prescripcions previstes al pla parcial o especial aprovat pel comú, el propietari disposa d’un termini de tres mesos, comptats des de la data de publicació del decret d’aprovació del pla parcial o del pla especial, per tal d’iniciar el tràmit d’obtenció de la llicència urbanística definitiva, amb abonament dels drets, exaccions i tributs que corresponguin, i fent efectiva la cessió obligatòria i gratuïta. Altrament, la llicència queda revocada, tal com preveu el paràgraf anterior.
+L’obtenció de la llicència definitiva segueix les mateixes pautes de procediment aplicades en el seu dia per a l’obtenció de la llicència d’obres i usos provisionals.
