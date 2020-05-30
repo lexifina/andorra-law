@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament que regula l’ajut econòmic ocasional destinat als propietaris de locals comercials i habitatges que han vist reduïts substancialment els ingressos de la unitat familiar amb motiu de les mesures excepcionals per l’emergència sanitària causada pel SARS-CoV-2, que entrarà en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament que regula l’ajut econòmic ocasional destinat als propietaris de locals comercials i habitatges que han vist reduïts substancialment els ingressos de la unitat familiar amb motiu de les mesures excepcionals per l’emergència sanitària causada pel SARS-CoV-2
