@@ -1,0 +1,7 @@
+# Article 7. Registre d’instal·lacions de generació d’energia elèctrica
+1. D’acord amb les eines, els formularis i els procediments previstos a aquest efecte per l’Oficina de l’Energia i del Canvi Climàtic, per posar en funcionament la instal·lació els actors següents tenen l’obligació de registrar totes les instal·lacions de generació d’energia elèctrica, segons la documentació definida a continuació, i mantenir actualitzat el Registre Energètic Nacional (REN):
+a) En el cas de l’instal·lador, a més a més de les dades de referència, el butlletí elèctric.
+b) En el cas de la direcció facultativa de l’obra, a més a més de les dades de referència, el certificat de final d’obra, si escau.
+c) En el cas de l’entitat distribuïdora, a més a més de les dades de referència, el certificat de connexió de la instal·lació.
+2. Aquesta documentació garanteix que la instal·lació reuneix les condicions necessàries per a la posada en funcionament.
+3. La inscripció de la instal·lació al Registre Energètic Nacional deriva de l’aportació de les dades de referència del butlletí elèctric, el certificat de final d’obra, si escau, i el certificat de connexió. Aquesta inscripció comporta l’autorització de l’activitat de generació d’energia elèctrica, i, si escau, la injecció de la mateixa energia a la xarxa si, en el termini de cinc dies des de la data de la recepció de la sol·licitud, no s’ha dictat i notificat la resolució expressa en sentit contrari.
