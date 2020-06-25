@@ -1,0 +1,2 @@
+# Article 1
+La present Ordinació té per objecte la regulació dels ajuts a favor dels propietaris de terrenys interessats, prèvia sol·licitud, per a la construcció exclusivament d’edificis d’habitatges plurifamiliars destinats a lloguer residencial permanent, en les unitats de sòl urbà consolidat en les quals s’accepta com a cessió de sòl l’equivalent econòmic del valor del terreny objecte de cessió obligatòria.

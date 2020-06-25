@@ -1,0 +1,2 @@
+# Article 7
+Si els beneficiaris de l’ajuda per raó de la construcció exclusiva d’edificis d’habitatges plurifamiliars destinats a lloguer residencial permanent canvien aquest destí de lloguer residencial a la venda d’una part o la totalitat, hauran de restituir l’import corresponent de la quantitat subvencionada, incrementat amb els interessos meritats al tipus de sumar tres punts percentuals al tipus d’interès legal.
