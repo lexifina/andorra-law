@@ -1,0 +1,3 @@
+# Article 6
+L’atorgament de l’ajuda s’efectua una vegada el Comú ha verificat que els sol·licitants compleixen les obligacions descrites a l’article 4 de la present ordinació, i al mateix moment de la resolució de la llicència de construcció corresponent i simultàniament al pagament efectiu de la cessió econòmica.
+La liquidació de l’ajuda es farà efectiva en el moment de satisfer l’import corresponent a la cessió econòmica mitjançant el descompte de la mateixa sobre l’import degut. Així, tal i com preveu l’article 57 de la Llei de bases de l’ordenament tributari, el Comú d’Encamp comptabilitzarà la corresponent compensació del saldo creditor generat per l’ajut atorgat sobre el saldo deutor de la referida cessió econòmica.
