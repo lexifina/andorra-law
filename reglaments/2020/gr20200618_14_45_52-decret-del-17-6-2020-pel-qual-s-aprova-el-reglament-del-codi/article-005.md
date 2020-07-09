@@ -1,0 +1,3 @@
+# Article 5. Prohibicions
+1. Estan prohibides les associacions professionals entre notaris i les associacions professionals de notaris amb altres professionals titulats o mercantils, sense perjudici del fet que el ministeri competent en matèria de justícia pugui autoritzar l’establiment de dos notaris en una mateixa notaria.
+2. Està prohibit l’establiment de dos o més notaris que no pertanyin a la mateixa notaria en un mateix immoble, sense perjudici del fet que el ministeri competent en matèria de justícia pugui autoritzar l’establiment d’un notari al mateix immoble on hi hagi hagut anteriorment una altra notaria.
