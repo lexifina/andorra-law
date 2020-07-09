@@ -1,0 +1,4 @@
+# Article 15. Secret professional
+1. En l’exercici de la seva activitat, els notaris estan obligats a respectar el secret professional de tot allò de què hagin tingut coneixement en el decurs de la seva intervenció. També estan obligats a vetllar perquè aquesta obligació sigui igualment respectada pels seus col·laboradors i treballadors.
+2. Els notaris no estan obligats a guardar el secret professional quan se’ls imposi l’obligació de col·laborar amb l’autoritat pública en virtut d’una norma específica o per ordre d’una autoritat judicial o administrativa, especialment de les encarregades de vigilar la transparència de les transaccions econòmiques.
+Aquesta obligació de col·laborar amb l’autoritat pública inclou les declaracions de sospita en matèria de prevenció de blanqueig de diners, en els termes de la legislació vigent.

@@ -1,0 +1,11 @@
+# Article 19. Organització en cas d’interrupció temporal del servei en una notaria
+1. En els supòsits de baixa mèdica o d’interrupció temporal de l’activitat amb causa justificada d’algun notari, els notaris s’han d’organitzar per dur a terme la firma dels instruments públics compromesos i que no s’hagin pogut cancel·lar, de la manera que es consideri més àgil i efectiva per a totes les notaries, sense donar preeminència a la notaria que ha vist interrompuda l’activitat ni tampoc perjudicar els usuaris de cap de les notaries.
+2. En cas d’absència o impossibilitat del notari titular, totes les notaries han de comptar amb un oficial de notaria responsable i amb els substituts corresponents d’aquest oficial, per tal que durant tot el període d’interrupció de l’activitat del notari titular es puguin continuar duent a terme les tasques següents:
+a) Lliurar els instruments públics sol·licitats.
+b) Fer les anotacions corresponents als protocols públics custodiats a la notaria, amb totes les garanties de diligència, exactitud i precisió.
+c) Assegurar els tràmits de resposta i de gestió dels oficis d’embargament o dels requeriments oficials, que han de ser signats per un notari en ple exercici designat per la Cambra de Notaris.
+d) Lliurar les còpies autèntiques sol·licitades, les quals han de ser signades per un notari en ple exercici de la seva activitat en el moment del lliurament. La Cambra de Notaris ha d’establir un sistema àgil de transmissió de la documentació i ha de prioritzar l’enviament telemàtic dels instruments sempre que sigui possible.
+e) Lliurar les còpies simples sol·licitades.
+3. En cas que el notari no designi un oficial responsable i els seus substituts, el president de la Cambra de Notaris en fa la designació.
+4. En qualsevol cas, queda garantit l’accés dels altres notaris i del seu personal al protocol públic custodiat a la notaria que hagi vist interrompuda l’activitat, en la mesura que ho requereixi l’atorgament dels instruments públics sol·licitats.
+5. Durant el període en què una notaria no disposa temporalment de notari, la Cambra de Notaris pot instaurar un sistema d’aprofitament dels recursos humans i materials de la notaria en la qual el notari ha interromput l’activitat a favor de les altres notaries, en benefici del servei als usuaris.
