@@ -1,0 +1,2 @@
+# Article 7
+Els ciutadans de l’Estat d’una part que no puguin sortir del territori de l’Estat de l’altra Part durant el termini indicat en l’Article 1 d’aquest Conveni per causa de força major que es certifiqui amb un document o qualsevol altra forma de confirmació, poden obtenir, prèvia sol·licitud, el permís de romandre en el seu territori durant el període necessari per sortir-ne. En aquest cas no es cobren les taxes per a la pròrroga del període d’estada.

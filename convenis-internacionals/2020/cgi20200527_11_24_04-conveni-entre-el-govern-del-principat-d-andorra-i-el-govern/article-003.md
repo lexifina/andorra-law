@@ -1,0 +1,2 @@
+# Article 3
+Els titulars de passaports vàlids emesos per les autoritats competents de la Federació Russa i del Principat d’Andorra entren al territori de l’Estat de l’altra Part i surten del territori de l’Estat de l’altra Part a través dels punts fronterers oberts per a la circulació internacional (en relació amb la Federació de Rússia) i a la frontera de l’Estat (en relació amb el Principat d’Andorra).
