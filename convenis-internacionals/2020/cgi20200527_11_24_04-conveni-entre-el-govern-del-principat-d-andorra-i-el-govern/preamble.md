@@ -1,0 +1,5 @@
+Conveni entre el Govern del Principat d’Andorra i el Govern de la Federació Russa sobre les condicions de supressió de les formalitats de visat en els viatges mutus dels ciutadans del Principat d’Andorra i dels ciutadans de la Federació Russa
+Conveni entre el Govern del Principat d’Andorra i el Govern de la Federació Russa sobre les condicions de supressió de les formalitats de visat en els viatges mutus dels ciutadans del Principat d’Andorra i dels ciutadans de la Federació Russa.
+Atès que el Consell General en la seva sessió del dia 13 de maig del 2020 ha aprovat el següent:
+Conveni entre el Govern del Principat d’Andorra i el Govern de la Federació Russa sobre les condicions de supressió de les formalitats de visat en els viatges mutus dels ciutadans del Principat d’Andorra i dels ciutadans de la Federació Russa.
+El Govern del Principat d’Andorra i el Govern de la Federació Russa, en endavant “les Parts”, guiats pel desig de desenvolupar les relacions d’amistat entre ambdós Estats, amb l’objectiu de facilitar les condicions en els viatges mutus dels ciutadans dels seus Estats, acorden el que segueix:
