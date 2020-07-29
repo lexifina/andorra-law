@@ -1,0 +1,9 @@
+# Article 21. Control financer
+En aplicació de l’article 87 de la Llei de les finances comunals i de l’article 8 de la Llei de la sostenibilitat de les finances públiques i d’estabilitat pressupostària i fiscal, la intervenció comunal realitza el control financer a les societats participades per l’administració comunal, i aquelles entitats privades receptores de subvencions.
+El control financer és dirigit per la intervenció comunal mitjançant procediments d’auditoria que substitueixen la fiscalització prèvia de les operacions corresponents i que se cenyeixen a la comprovació dels ingressos i els pagaments realitzats, la comprovació material de les existències i la verificació dels llibres de comptabilitat, balanços i comptes d’explotació i d’altres comptes i estats que siguin preceptius.
+Sobre el control financer de les societats públiques participades per l’administració comunal es supervisaran els processos d’auditoria financera per tal d’emetre informe favorable sobre la imatge fidel dels seus estats financers.
+Sobre el control financer d’aquelles entitats que reben una subvenció, es realitzarà:
+a) Comprovació dels ingressos i els pagaments realitzats, la comprovació material de les existències i la verificació dels llibres de comptabilitat, balanços i comptes d’explotació i d’altres comptes i estats que siguin preceptius.
+b) Comprovació del destí dels fons subvencionats a l’activitat subvencionada i acreditar-ho davant el Comú.
+c) Verificació de qualsevol altra subvenció o ajuda pública o privada per a la realització de l’activitat subvencionada.
+Segons l’article 5.3. de la Llei del Tribunal de Comptes es podrà realitzar un control d’auditoria financera per a entitats que reben una subvenció superior a 10.000€ a determinar segons crèdits a la partida pressupostària corresponent.

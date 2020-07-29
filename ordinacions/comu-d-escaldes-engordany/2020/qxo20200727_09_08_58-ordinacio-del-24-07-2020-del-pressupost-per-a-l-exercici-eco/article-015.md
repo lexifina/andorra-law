@@ -1,0 +1,3 @@
+# Article 15. Retribucions del Personal
+1. Per a l’exercici 2020, es preveu un increment salarial vinculat a l’augment de l’índex de preus de consum (IPC), sobre l’estructura retributiva dels funcionaris, agents de l’administració i personal eventual. Aquest increment no és d’aplicació sobre el salari del personal de relació especial, de conselleres i cònsols.
+2. L’aplicació del sistema de gestió i avaluació de l’acompliment al personal del Comú d’Escaldes-Engordany queda totalment suspès, tant pel que fa a la seva gestió com a la retribució, tal com s’estableixi en l’article 7 i segons la disposició addicional quarta de la Llei 2/2012, del 15 de març, de mesures de contenció de la despesa pública en matèria de personal.
