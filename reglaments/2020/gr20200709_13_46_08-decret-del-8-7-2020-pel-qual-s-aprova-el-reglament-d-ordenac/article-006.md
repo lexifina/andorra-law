@@ -1,0 +1,4 @@
+# Article 6. Plans docents
+1. Cada institució d’ensenyament superior ha de desglossar els plans d’estudis de les titulacions estatals en unitats d’ensenyament i cadascuna d’aquestes unitats ha de tenir el seu pla docent.
+2. El pla docent ha de contenir, com a mínim, la informació següent: el nom de la unitat d’ensenyament, la descripció, la modalitat d’ensenyament, el nombre de crèdits ECTS assignat, el caràcter obligatori o optatiu, la llengua o llengües en què s’imparteix, els coneixements o requisits previs, el professorat que l’imparteix, els resultats d’aprenentatge derivats de les competències transversals i especifiques que s’han de desenvolupar, els continguts, la descripció de les activitats d’ensenyament-aprenentatge previstes i la metodologia, l’avaluació, i la bibliografia.
+3. La informació de l’aparat anterior ha de ser pública.
