@@ -1,0 +1,4 @@
+# Article 16. Primer cicle: títols de bàtxelor i bàtxelor d’especialització
+1. El títol de bàtxelor té una càrrega de treball de com a mínim 180 crèdits europeus i el títol de bàtxelor d’especialització té una càrrega de treball mínima de 60 crèdits europeus. Es garantirà, com a mínim, el desenvolupament de les competències establertes al Marc andorrà de titulacions d’ensenyament superior i les descrites al decret de creació del títol.
+2. En el supòsit que els títols habilitin per a l’exercici d’una professió regulada o titulada d’acord amb la normativa vigent, els decrets de creació de títol han de contenir les competències necessàries per exercir-la.
+3. Els plans d’estudis conduents a l’obtenció dels títols de bàtxelor i bàtxelor d’especialització seran elaborats i proposats per les institucions d’ensenyament superior, d’acord amb els decrets de creació dels títols corresponents.

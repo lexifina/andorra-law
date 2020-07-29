@@ -1,0 +1,3 @@
+# Disposició derogatòria
+Queden derogats el Decret del 18-2-2009 relatiu al sistema de crèdits europeus i de qualificacions dels graus de bàtxelor i màster de l’ensenyament superior; el Decret del 14-4-2010 pel qual s’aprova el Reglament d’ordenació de les titulacions universitàries estatals; l’article 6, l’article 10 apartats 1 i 4, pel que fa a l’ensenyament superior, i els articles 12, 13 i 14 pel que fa als títols d’ensenyament superior i la participació de l’AQUA, del Decret del 20-4-2016 pel qual s’aprova el Reglament d’ordenació de les titulacions estatals de formació professional, i qualsevol norma d’igual o inferior rang que contradigui aquest reglament.
+Cosa que es fa pública per a coneixement general.

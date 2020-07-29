@@ -1,0 +1,13 @@
+# Article 26. Modificació dels plans d’estudis
+1. A més del que es preveu a l’article anterior, la institució d’ensenyament superior pot proposar la modificació d’un pla d’estudis en qualsevol moment.
+2. Les modificacions de plans d’estudis es poden classificar en funció del seu abast:
+a) Modificacions no substancials: són les modificacions menors que milloren la titulació sense comportar alteracions en la naturalesa, els objectius o l’estructura del pla d’estudis aprovat pel Govern. Són considerades modificacions no substancials, a títol enunciatiu però no limitatiu, les actualitzacions de contingut o metodologies.
+En aquest supòsit les institucions d’ensenyament superior poden gestionar internament aquestes modificacions i les poden portar a terme sense necessitat d’una acreditació prèvia de l’AQUA.
+b) Modificacions substancials: són les modificacions que comporten alteracions en la naturalesa, els objectius o l’estructura del pla d’estudis, o que afecten a qualsevol aspecte regulat en el decret de pla d’estudis aprovat pel Govern. Aquestes modificacions requereixen una acreditació prèvia de l’AQUA i s’ha d’informar el ministeri encarregat de l’ensenyament superior perquè analitzi la proposta de modificació i l’elevi al Govern perquè, si escau, l’aprovi i la publiqui al BOPA.
+En funció de la seva naturalesa, les modificacions substancials poden resoldre’s de dos maneres:
+i. Menors: són les modificacions substancials que afecten només l’estructura del pla d’estudis en menys del 30% de les unitats d’ensenyament, però no n’afecten la naturalesa ni els objectius. Són considerades modificacions substancials menors, a títol enunciatiu però no limitatiu, el canvi de nomenclatura d’unitats d’ensenyament o el moviment d’unitats d’ensenyament dins la planificació temporal. Aquestes modificacions caldrà que es comuniquin oficialment mitjançant una modificació del pla d’estudis al BOPA.
+ii. Majors: són les modificacions substancials que afecten la naturalesa i els objectius del pla d’estudis o l’estructura del pla d’estudis en més del 31% de les unitats d’ensenyament. Aquestes modificacions requeriran que es publiqui un nou pla d’estudis al BOPA i s’extingeixi l’antic.
+Article 27. Extinció dels plans d’estudis
+1. A més del que s’estableix a l’article 24, la institució d’ensenyament superior pot proposar l’extinció d’un pla d’estudis en qualsevol moment.
+2. En aquest cas ha de presentar una proposta motivada d’extinció al ministeri encarregat de l’ensenyament superior que pot anar acompanyada d’un informe de l’AQUA.
+3. El ministeri encarregat de l’ensenyament superior proposa al Govern, si escau, l’extinció del pla d’estudis i la seva publicació al BOPA.

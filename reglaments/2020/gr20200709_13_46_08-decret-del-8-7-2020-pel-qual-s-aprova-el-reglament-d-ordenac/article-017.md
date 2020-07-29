@@ -1,0 +1,4 @@
+# Article 17. Segon cicle: títols de màster
+1. El títol de màster té una càrrega de treball de com a mínim 120 crèdits europeus després d’haver assolit un títol de bàtxelor o bàtxelor d’especialització. Es garantirà, com a mínim, el desenvolupament de les competències establertes al Marc andorrà de titulacions d’ensenyament superior i les descrites al decret de creació del títol.
+2. En el supòsit que els títols habilitin per a l’exercici d’una professió regulada o titulada d’acord amb la normativa vigent, els decrets de creació de títol han de contenir les competències necessàries per exercir-la.
+3. Els plans d’estudis conduents a l’obtenció del títol de màster seran elaborats i proposats per les institucions d’ensenyament superior, d’acord amb els decrets de creació dels títols corresponents.
