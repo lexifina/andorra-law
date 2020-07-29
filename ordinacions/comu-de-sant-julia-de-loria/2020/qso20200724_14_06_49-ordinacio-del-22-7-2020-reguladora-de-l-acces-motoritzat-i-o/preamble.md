@@ -1,0 +1,13 @@
+Ordinació
+Ordinació del 22-7-2020 reguladora de l’accés motoritzat i/o rodat al medi natural
+Exposició de motius
+El Comú de Sant Julià de Lòria, plenament conscient de la seva obligació de fomentar i assegurar la preservació del patrimoni natural no sols pel seu interès d’equilibri ecològic sinó també de riquesa paisatgística, però també de la importància de les activitats motoritzades i/o rodades en la vida de la parròquia i especialment com a pràctica esportiva, amb la organització d’esdeveniments d’abast nacional i internacional, vol regular la pràctica de la circulació motoritzada i/o rodada en el medi natural.
+L’obligació de preservar el medi natural per les generacions futures fa necessària en tots els àmbits, una regulació de l’impacte de les activitats humanes. Les activitats motoritzades i/o rodades, per les seves condicions i a manca de fer-ne una gestió sostenible, poden tenir un impacte irreversible sobre el medi.
+La conciliació de la protecció d’espais naturals amb les activitats motoritzades i/o rodades ha de permetre, en general, l’accés regulat en aquests espais tant per la pràctica esportiva com per les activitats pròpies dels espais rurals. És per això que el desplegament del present marc normatiu ha de ser suficientment flexible per a què el Comú faci una gestió dinàmica i acurada de l’accés motoritzat i/o rodat als espais naturals.
+Per assolir aquest objectiu, la present Ordinació vol definir i fixar, en primer lloc, les activitats motoritzades i/o rodades i el seu abast, desprès fer-ne la regulació i finalment establir un règim de control i sanció.
+Vista la Llei qualificada de delimitació de competències dels Comuns del 4 de novembre de 1993 i la seva modificació mitjançant la Llei 19/2017 qualificada de modificació de la llei qualificada de delimitació de competències dels comuns;
+Vistos els articles 43 i següents de la Llei 7/2019, del 7 de febrer, de conservació del medi natural, de la biodiversitat i del paisatge;
+Vista la Llei del Codi de circulació del 10 de juny del 1999 i les seves subsegüents modificacions;
+Vistos els articles 6, 7.1.a) i k), 22.2.a), c), e), h) i j) i 23 de la Llei 32/2008, del 18 de desembre del Cos de Banders;
+El Comú de Sant Julià de Lòria, fent ús de la potestat normativa que li és pròpia i d’acord amb el que estableixen sobre aquest fet els articles 79 de la Constitució del Principat d’Andorra i 5 de la Llei qualificada de delimitació de competències dels comuns, en la Sessió Ordinària del Consell de Comú celebrada el dia 22 de juliol del 2020, ha acordat l’aprovació de la següent,
+Ordinació reguladora de l’accés motoritzat i/o rodat al medi natural
