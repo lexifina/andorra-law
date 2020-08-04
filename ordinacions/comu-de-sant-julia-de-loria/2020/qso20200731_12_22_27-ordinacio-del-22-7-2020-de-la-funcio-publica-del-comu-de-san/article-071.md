@@ -1,0 +1,6 @@
+## Secció segona. Jornada de treball, vacances i permisos administratius
+# Article 71. Jornada i horari de treball
+1. La jornada ordinària dels funcionaris i treballadors públics del Comú és de, com a màxim, 40 hores setmanals.
+2. La distribució de les festes setmanals pot variar en funció de les necessitats del servei que correspongui. En qualsevol cas, s’ha de respectar el dret a una jornada completa de descans setmanal.
+3. Els horaris són aprovats la Junta de Govern, prèvia proposta del departament encarregat de recursos humans, i són establerts en funció de les necessitats del servei que correspongui i en funció de les diferents tipologies dels llocs de treball.
+4. Els dies i l’horari de treball concret de cada funcionari o treballador públic o de cada torn de servei es fixen en la planificació horària del departament corresponent, la qual s’ha d’exposar en un lloc visible o per qualsevol mitjà telemàtic que en garanteixi la rebuda per part dels interessats. Els funcionaris i treballadors públics han de ser informats, de manera clara, de qualsevol modificació dels seus horaris, amb una antelació mínima de vuit (8) dies naturals, llevat dels supòsits de modificació de torns per raó de baixa de funcionaris o de treballadors públics o altres causes de força major.
