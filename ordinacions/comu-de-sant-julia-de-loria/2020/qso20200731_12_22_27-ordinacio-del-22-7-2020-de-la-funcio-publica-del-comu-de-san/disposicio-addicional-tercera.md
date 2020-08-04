@@ -1,0 +1,2 @@
+# Disposició addicional tercera. Referències als agents de l’Administració en la normativa anterior
+Les referències contingudes en qualsevol ordinació o reglament comunal als agents de l’Administració de caràcter indefinit o als agents de l’Administració de caràcter eventual, s’han d’entendre fetes, endavant, als treballadors públics de caràcter indefinit i als treballadors públics de caràcter interí, respectivament, amb les adaptacions necessàries a la naturalesa estatutària de la seva relació, quan escaigui.

@@ -1,0 +1,2 @@
+# Article 47. Nomenament definitiu
+Conclòs satisfactòriament el període de prova, el director o responsable del departament al qual estigui adscrit el funcionari o treballador públic indefinit ho ha de comunicar a la Junta de Govern perquè ho notifiqui a la persona interessada. Tot seguit, el Secretari General ha de certificar el caràcter definitiu del nomenament per inscriure’l al Registre de personal del Comú de Sant Julià de Lòria i per publicar-lo al Butlletí Oficial del Principat d’Andorra.
