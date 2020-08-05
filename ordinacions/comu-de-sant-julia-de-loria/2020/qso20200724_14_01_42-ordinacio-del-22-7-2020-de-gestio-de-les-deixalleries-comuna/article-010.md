@@ -1,0 +1,9 @@
+# Article 10. Ús i control de les deixalleries
+a. Deixalleria comunal
+Quan l’usuari arribi a la deixalleria, l’encarregat haurà de comprovar si els materials aportats són acceptables a la instal·lació.
+Si es tracta de materials acceptats, l’encarregat haurà de registrar les dades de l’usuari necessàries en una fitxa d’entrada a la deixalleria. En cas contrari, haurà d’informar l’usuari del motiu de la no acceptació de materials. Si els materials aportats són residus especials, l’encarregat els haurà de dipositar en els contenidors adequats. Si es tracta d’altres materials, haurà d’informar l’usuari d’on i com els ha de dipositar.
+L’encarregat haurà de comprovar de manera periòdica l’estat d’ocupació dels contenidors, i avisar els transportistes i/o gestors corresponents per a la retirada dels materials abans de comprometre la capacitat de la deixalleria per acceptar aquests materials.
+Cada vegada que es porti a terme un lliurament de material a un gestor, l’encarregat de la deixalleria haurà de registrar les dades necessàries en una Fitxa de materials de la deixalleria.
+b. Mini deixalleria i mini deixalleria mòbil
+A les dependències de la mini deixalleria i la mini deixalleria mòbil no hi seran presents les persones encarregades de la deixalleria comunal per efectuar les tasques contingudes a l’apartat anterior, si bé s’informarà degudament als usuaris en lloc visible de les normes i el funcionament de les mini deixalleries.
+El Comú podrà tenir un control del bon ús de les instal·lacions i l’entorn de les deixalleries per mitjà de càmeres de vigilància amb la finalitat de protegir les instal·lacions públiques i els seus voltants, preservar la seguretat dels ciutadans i l’ordre públic, regint-se per les disposicions de la Llei qualificada de protecció de dades i la Llei qualificada de seguretat pública.
