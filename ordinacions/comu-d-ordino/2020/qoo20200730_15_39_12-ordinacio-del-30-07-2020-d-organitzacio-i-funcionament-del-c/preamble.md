@@ -1,0 +1,9 @@
+Ordinació
+Ordinació del 30-07-2020 d’Organització i funcionament del Comú d’Ordino.
+Exposició de motius
+La Constitució defineix als Comuns com a corporacions publiques, amb personalitat jurídica pròpia que administren les parròquies sota el principi d’autogovern mitjançant les competències que tenen atribuïdes per la mateixa Constitució i per la Llei qualificada de delimitació de competències dels comuns, de 4 de novembre de 1993.
+El Comú d’Ordino fent ús de la potestat normativa que li atribueix la Constitució i vista la necessitat de modernitzar l’organització comunal, en sessió de 24 de novembre de 2011 va aprovar l’Ordinació d’organització i funcionament dels comuns publicada al BOPA núm. 76 de data 7 de desembre de 2011, que derogava l’anterior Reglament de funcionament dels comuns, de desembre de 1995.
+L’Ordinació aprovada l’any 2011, adoptada per tots els Comuns del Principat d’Andorra i les posteriors modificacions incorporades pel Comú d’Ordino de data 28 de març de 2013, 26 de març de 2015 i de 19 de febrer de 2020, si bé deixava un ampli camp de desenvolupament de funcionament intern de cada Comú, a la pràctica calia modificar diversos aspectes per donar més agilitat als actes emesos per part del Comú i millorar-ne el seu funcionament.
+La present Ordinació presenta canvis respecte de l’anterior en relació a la convocatòria del Consell de Comú i a la delegació de signatura del Cònsol major. En quant a la delegació de signatura es modifica l’article 9 apartat 3 amb la finalitat d’ampliar els supòsits de delegació per donar més agilitat a l’emissió de diversos actes de tràmit emesos pel Comú i en quant a la convocatòria del Consell de Comú es modifica l’article 20 amb la finalitat de prioritzar l’ús de les noves tecnologies emprant mitjans telemàtics.
+Per això el Consell de Comú reunit en sessió de data 30 de juliol de 2020, acorda aprovar la següent:
+Ordinació d’organització i funcionament del Comú d’Ordino
