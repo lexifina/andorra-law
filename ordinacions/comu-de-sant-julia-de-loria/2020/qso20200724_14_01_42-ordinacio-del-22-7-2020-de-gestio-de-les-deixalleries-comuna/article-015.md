@@ -1,0 +1,2 @@
+# Article 15. Procediment sancionador
+La constatació de la presumpta comissió d’una o diverses infraccions per part de les persones físiques o jurídiques que utilitzin les deixalleries o els seus entorns per part del Servei de Circulació del Comú, comportarà la incoació, instrucció i resolució del corresponent expedient sancionador, seguint el procediment establert al vigent Codi de l’Administració.

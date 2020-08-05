@@ -1,0 +1,2 @@
+# Article 16. Prescripció
+Els terminis de prescripció de les infraccions és de (2) anys per a les molt greus, d’un (1) any per a les greus i de sis (6) mesos per a les lleus, a comptar des de la data de comissió de la infracció o, si aquesta és continuada, des de la data en què es comet la darrera acció constitutiva d’infracció. Si la infracció és desconeguda, des de la data en què s’hagi pogut incoar el procediment sancionador en aparèixer signes externs que hagin permès conèixer els fets constitutius de la infracció.
