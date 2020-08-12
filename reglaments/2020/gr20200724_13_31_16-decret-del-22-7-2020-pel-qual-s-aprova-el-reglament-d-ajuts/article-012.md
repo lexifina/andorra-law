@@ -1,0 +1,5 @@
+# Article 12. Alumnes amb necessitats educatives especials
+1. El ministeri encarregat dels ajuts a l’estudi pot indicar, mitjançant el dictamen oficial oportú de la Conava, que un alumne ha de ser escolaritzat en un tipus de centre especialitzat que no ofereix el Principat.
+2. L’escolarització a l’estranger d’alumnes amb necessitats educatives especials de nivells preobligatori, obligatori, batxillerat i formació professional no superior s’efectua necessàriament en centres docents d’Espanya o de França degudament reconeguts per les autoritats competents del país on s’ubiquin, d’acord amb les indicacions que s’estableixin al dictamen oficial de la Conava.
+Els ministeris andorrans encarregats de l’educació, de la salut i dels afers socials han de reconèixer-los com a centres autoritzats.
+3. Les despeses suplementàries que es derivin de la discapacitat de cada persona en l’àmbit educatiu són acumulables amb les ajudes i les beques establertes en aquest Reglament, sempre que les persones que se’n beneficiïn hagin estat declarades legalment per la Conava com a persones amb discapacitat.
