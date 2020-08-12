@@ -1,0 +1,2 @@
+# Article 3. Situació econòmica del sol·licitant
+A efectes dels ajuts a l’estudi, que estan regulats per la Llei 9/2014, del 3 de juny, d’ajuts a l’estudi, modificada per la Llei 8/2020 i per aquest Reglament, es considera que el sol·licitant o la família del sol·licitant es troben en una situació que possibilita l’obtenció d’un ajut a l’estudi si el conjunt dels ingressos, que es calculen segons es disposa a l’article 25 d’aquest Reglament, se situa per sota dels llindars que es determinin en cada convocatòria anual d’ajuts a l’estudi.

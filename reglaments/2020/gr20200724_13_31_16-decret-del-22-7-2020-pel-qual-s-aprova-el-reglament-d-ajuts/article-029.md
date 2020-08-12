@@ -1,0 +1,9 @@
+## Capítol quart. La verificació de les dades de les sol·licituds
+# Article 29. Procés de verificació de les dades durant la tramitació de les sol·licituds
+1. El ministeri encarregat dels ajuts a l’estudi tramita i valora les sol·licituds d’acord amb les autoritzacions dels membres de la unitat familiar per demanar i utilitzar la informació que contenen els seus registres i els seus arxius, els dels comuns, els de la Caixa Andorrana de Seguretat Social (CASS), els dels centres escolars, els de les ambaixades a Andorra, els de les entitats bancàries i els registres notarials, els administratius i els de la propietat d’Andorra o els equivalents d’altres països i els de qualsevol altre organisme o entitat, amb la finalitat exclusiva de verificar les dades, avaluar la sol·licitud i agilitzar els tràmits.
+2. En cas que es constati la manca d’algun document, el ministeri encarregat dels ajuts a l’estudi requerirà que es presenti per avaluar la sol·licitud.
+3. Si la documentació no es presenta en el període establert d’acord amb el Codi de l’Administració, s’arxivarà la sol·licitud.
+Article 30. Procés de verificació de les dades després de la resolució de les convocatòries
+1. Una vegada resolta la convocatòria, quan el ministeri encarregat dels ajuts a l’estudi faci la revisió de les dades, si s’observen possibles errors o l’ocultació o el falsejament de dades, s’ha de procedir a instruir l’expedient corresponent i s’ha de donar audiència a la persona interessada.
+2. Si de la instrucció es conclou que les dades eren correctes o que, en cas de constatar-se algun error, s’ha corregit i que aquesta correcció no altera el dret a obtenir l’ajut a l’estudi, s’arxiven les actuacions.
+3. Si de la instrucció de l’expedient se’n deriva un possible falsejament o una ocultació de dades, s’ha de resoldre l’expedient d’acord amb el que estableix el Codi de l’Administració.
