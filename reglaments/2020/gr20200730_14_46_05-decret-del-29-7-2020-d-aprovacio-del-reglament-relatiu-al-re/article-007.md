@@ -1,0 +1,3 @@
+# Article 7. Instal·lacions que uneixen unitats immobiliàries
+1. Tota ITC, nova o existent, que uneix unitats immobiliàries ha de disposar dels sistemes de comptabilització de consums basats en comptadors d’energia tèrmica individuals, instal·lats prioritàriament a l’entrada de cada unitat immobiliària, que permeten comptar la quantitat d’energia tèrmica distribuïda de calefacció per a la unitat; aquesta despesa correspon a la despesa repercutible. En el cas de l’aigua calenta sanitària, els sistemes de comptabilització de consums es basen en comptadors volumètrics individuals per a cada unitat immobiliària.
+2. Quan el propietari no és l’usuari final de l’energia no pot repercutir a l’usuari final les despeses comunes de consum d’energia, que són a càrrec seu.
