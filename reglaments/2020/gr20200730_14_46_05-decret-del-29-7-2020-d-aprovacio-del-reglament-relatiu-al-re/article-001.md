@@ -1,0 +1,3 @@
+# Article 1. Objecte
+Aquest Reglament té per objecte establir les condicions administratives, tècniques, econòmiques i d’informació del sistema de repartiment de costos en instal·lacions tèrmiques centralitzades que donen servei a més d’un usuari, per a la distribució justa i transparent de les corresponents despeses de calefacció, aigua calenta sanitària i refrigeració, si escau, d’acord amb les previsions de l’article 32 de la Llei 21/2018, del 13 de setembre, d’impuls de la transició energètica i del canvi climàtic (Litecc).
+El Reglament també pretén crear una metodologia homogeneïtzada que doni garanties als diferents actors i els atorgui la seguretat jurídica necessària en els casos de discrepància o desacord.

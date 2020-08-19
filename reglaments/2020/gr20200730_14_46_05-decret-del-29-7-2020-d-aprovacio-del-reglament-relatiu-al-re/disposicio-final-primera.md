@@ -1,0 +1,2 @@
+# Disposició final primera
+En hotels, aparthotels i qualsevol altre tipus d’allotjament turístic, els costos associats al servei de calefacció, aigua calenta sanitària i refrigeració poden ser repartits i repercutits als usuaris finals de manera implícita en el preu final de l’estada. En aquests casos, les instal·lacions tèrmiques centralitzades no necessiten sistemes de comptatge d’energia per a la individualització de les despeses corresponents.
