@@ -1,0 +1,7 @@
+# Article 33. Importació de productes ecològics
+1. De conformitat amb l’article 13 de la Llei 18/2018, un producte importat d’un altre país pot ser comercialitzat com a ecològic quan compleixi les condicions establertes en la Llei esmentada i en aquest Reglament.
+2. Els importadors de productes ecològics ho han de notificar a l’autoritat competent amb caràcter previ al despatx duaner. El control documental en el moment de la importació es fa de forma sistemàtica i en cas de conformitat dels controls documental i físic, en el cas que es dugui a terme, cal visar la casella corresponent del certificat que acompanya la mercaderia.
+3. El Govern, a proposta de l’autoritat competent, aprova i modifica la relació de països i d’autoritats de control o organismes de control que considera com a equivalents i els productes ecològics dels quals o sotmesos al seu control, no obstant el que estableix l’apartat 2, exempta de l’expedició del certificat de control corresponent. Aquesta relació s’estableix a l’annex XI.
+4. Els importadors han de poder presentar, en tot moment, a les autoritats oficials concernides la informació que permeti identificar els operadors dels quals es proveeixen i les autoritats o els organismes de control d’aquests proveïdors per garantir la traçabilitat del producte concernit.
+Article 34. Règim sancionador
+Les infraccions relatives a l’incompliment de les disposicions d’aquest Reglament se sancionen d’acord amb el capítol cinquè de la Llei 18/2018.
