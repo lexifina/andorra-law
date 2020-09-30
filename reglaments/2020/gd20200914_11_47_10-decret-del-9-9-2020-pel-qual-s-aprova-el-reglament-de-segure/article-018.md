@@ -1,0 +1,3 @@
+# Article 18. Alumnes de maternal i transport escolar
+Les condicions de lliurament dels alumnes de maternal que utilitzin el transport escolar han de ser les mateixes que les que es descriuen a l’article 15.
+Com preveu el Reglament regulador del transport escolar publicat al Butlletí Oficial Principat d’Andorra (BOPA) el dia 9 de setembre de 1998, els pares dels alumnes que l’utilitzin o les persones que ells designin estan obligats a recollir els infants a la parada. Si no és així, els acompanyants els han de portar a l’Edifici Administratiu del Govern, C. Prat de la Creu, 62-64 d’Andorra la Vella. Els pares o les persones que ells designin han de passar a recollir-los abans de les 18.30 hores; en cas contrari, els infants es porten al Servei de Policia.

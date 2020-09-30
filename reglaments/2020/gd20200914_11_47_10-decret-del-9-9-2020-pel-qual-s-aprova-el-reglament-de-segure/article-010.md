@@ -1,0 +1,4 @@
+# Article 10. Pla d’emergència
+El director de cada centre ha d’elaborar, amb la col·laboració del Cos de Prevenció i Extinció d’Incendis i Salvaments, un pla d’emergència que ha d’obtenir la conformitat del Departament d’Indústria del Govern. Aquest pla d’emergència, que s’ha de consensuar amb els ensenyants, ha de tenir en compte les característiques dels edificis, el nombre d’alumnes, la mobilitat dels alumnes i l’existència de sortides d’emergència.
+És responsabilitat del director de cada centre verificar regularment que cap objecte obstaculitzi els passadissos ni les sortides d’emergència.
+Cada planta s’ha d’evacuar en tres minuts com a màxim. En els centres en què els locals són compartits, els directors concernits n’han d’assegurar la coordinació corresponent a fi de complir el que estableix aquest Reglament.
