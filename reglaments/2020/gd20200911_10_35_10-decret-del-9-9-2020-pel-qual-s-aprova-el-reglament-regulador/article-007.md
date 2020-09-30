@@ -1,0 +1,10 @@
+## Capítol segon. Condicions del Programa
+# Article 7. Característiques dels contractes
+1. El contracte de treball ha de recollir almenys els pactes següents:
+a) La jornada legal ordinària de quaranta hores de treball setmanal. En el cas de les persones amb discapacitat i les persones que es troben en situació de vulnerabilitat en la modalitat d’intervenció de treball amb suport, i les persones de setze a vint-i-cinc anys, la jornada pot ser inferior a quaranta hores de treball setmanal.
+b) Una durada determinada de sis mesos del primer contracte de treball i una durada indefinida del segon contracte de treball.
+c) Un període de prova d’un mes per al primer contracte de durada determinada de sis mesos.
+d) Un salari fix igual o superior al salari mínim vigent segons la jornada.
+2. En el supòsit que el jove treballador contractat sigui menor d’edat, el contracte específic del Programa se substitueix pel contracte oficial de menors amb les mateixes condicions descrites anteriorment i d’acord amb el que estableix la legislació laboral vigent.
+L’edat del jove treballador, a tots els efectes del programa, es determina en la data de la intermediació efectiva amb l’oferta presentada per al Programa.
+3. Queden exclosos del Programa els contractes de treball convinguts amb persones més grans de seixanta-cinc anys sempre que tinguin dret a una pensió de jubilació per un import igual o superior al 50% del salari mínim vigent o a una pensió de solidaritat per a gent gran. L’edat de la persona, a tots els efectes del programa, s’ha de determinar a la data de la intermediació efectiva amb l’oferta presentada per al Programa.
