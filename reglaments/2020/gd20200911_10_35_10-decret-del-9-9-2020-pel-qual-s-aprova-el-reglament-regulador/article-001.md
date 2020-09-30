@@ -1,0 +1,3 @@
+## Capítol primer. Disposicions generals
+# Article 1. Objecte
+El Programa de foment de la contractació en el sector privat per donar resposta a la situació causada per l’emergència sanitària del SARS-CoV-2 (d’ara endavant, “el Programa”) té per objecte fomentar la contractació per part de les empreses legalment establertes a Andorra, en el context actual d’increment de la desocupació causat per l’emergència sanitària del SARS-CoV-2, de les persones inscrites al Servei d’Ocupació (SOA) en situació de recerca de feina i que formen part dels col·lectius en una situació de més vulnerabilitat, amb la finalitat de pal·liar les conseqüències de l’emergència sanitària causada pel SARS-CoV-2 en el mercat laboral.
