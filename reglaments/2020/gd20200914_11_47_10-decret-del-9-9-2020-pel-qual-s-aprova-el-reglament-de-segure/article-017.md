@@ -1,0 +1,3 @@
+# Article 17. Zones d’encotxament
+En el cas que el centre disposi d’una zona d’encotxament i desencotxament, està totalment prohibit que els alumnes hi circulin mentre els autobusos efectuen les maniobres d’aparcament. En aquest cas cal que els alumnes romanguin en lloc segur fins a la immobilització total dels vehicles. Quan l’encotxament dels alumnes tingui lloc a la via pública, cal que es faci en els espais degudament assenyalats i autoritzats a aquests efectes, sota el control d’un agent del servei de circulació del comú.
+En qualsevol cas, cal que els alumnes de maternal vagin acompanyats d’un responsable, de forma agrupada i ordenada.

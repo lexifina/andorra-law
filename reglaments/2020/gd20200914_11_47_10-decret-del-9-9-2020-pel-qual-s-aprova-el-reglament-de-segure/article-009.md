@@ -1,0 +1,2 @@
+# Article 9. Revisions de material
+És responsabilitat dels directors dels centres mantenir tots els aparells en disposició de funcionament, fer passar les inspeccions de seguretat de conformitat amb la legislació vigent i indicar en un llibre registre específic la data de cada revisió, les instal·lacions revisades, els incidents i la data de la propera revisió. En els centres en què els locals són compartits, els directors concernits n’han d’assegurar la coordinació corresponent a fi de complir el que estableix aquest Reglament.
