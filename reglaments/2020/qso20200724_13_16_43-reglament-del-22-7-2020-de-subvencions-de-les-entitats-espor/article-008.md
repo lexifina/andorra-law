@@ -1,0 +1,3 @@
+# Article 8. Atribucions dineràries
+1. Si les atribucions dineràries es destinen a activitats que tenen lloc durant tota una temporada, les assignacions s’efectuen, sempre que la disponibilitat pressupostària ho permeti, el 80 % de la subvenció durant el primer semestre, i la resta en el moment en què es justifiqui la totalitat de la subvenció atorgada.
+2. Les atribucions dineràries que es destinin a activitats o esdeveniments de curta durada i a activitats per formacions tècniques i/o directives, es poden fer efectives mitjançant el pagament de les despeses una vegada s’hagin produït, amb la presentació prèvia de les factures corresponents.
