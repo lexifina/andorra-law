@@ -1,0 +1,3 @@
+# Article cinquè.
+Es modifica el punt 1 de l’article 28 de l’Ordinació del Comú de Canillo d’organització i funcionament dels Comuns, que queda amb el següent redactat:
+“1. Els consellers han d’assistir a les sessions del Consell de Comú i, si en són membres, a les sessions de la Junta de Govern i de les diferents Comissions (presencialment o per videoconferència en els casos previstos). Els consellers absents s’excusen davant del cònsol major o del president de la comissió de la qual formin part. Tanmateix, els consellers es poden fer substituir per un altre conseller en les sessions de les Comissions de què formin part, per simple manifestació verbal al president.”
