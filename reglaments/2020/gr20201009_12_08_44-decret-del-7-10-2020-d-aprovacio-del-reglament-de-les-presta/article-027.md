@@ -1,0 +1,8 @@
+# Article 27. Ajuts per contribuir a atendre necessitats bàsiques
+1. Els ajuts per contribuir a atendre necessitats bàsiques estan destinats a persones o famílies que es troben en una situació de precarietat deguda a una malaltia, una dependència funcional, la condició de víctima del tràfic d’éssers humans, una dificultat per incorporar-se al món laboral o una altra carència greu, d’acord amb la normativa vigent, i sempre que no siguin perceptores de cap altra ajuda o prestació, pública o privada, igual o superior i per a la mateixa finalitat, i alhora no disposin de familiars obligats que se n’hagin de fer càrrec en els termes establerts a la Llei 6/2014.
+2. La finalitat d’aquests ajuts consisteix a atendre necessitats de subsistència, com les bàsiques d’alimentació, higiene, roba, inclosa la protecció sanitària mínima quan sigui imprescindible, mitjançant la cobertura de la CASS.
+3. Requisits específics:
+a) Acreditar, mitjançant informes oficials mèdics o psicològics, o de valoració social, que la situació de precarietat en què es troba la persona o la família és deguda a una malaltia, una dependència funcional, una dificultat per incorporar-se al món laboral o una altra carència greu.
+b) Complir el tractament terapèutic, rehabilitador o el pla d’intervenció social prescrit pel professional o el servei especialitzat corresponent.
+c) En el cas de les víctimes del tràfic d’éssers humans, cal tenir atorgat el període de reflexió i de recuperació en els termes establerts a la llei de mesures per lluitar contra el tràfic d’éssers humans i protegir-ne les víctimes que sigui vigent.
+4. Per fomentar la inserció laboral dels perceptors d’aquests ajuts, es coordinen les accions oportunes amb el Servei d’Ocupació.

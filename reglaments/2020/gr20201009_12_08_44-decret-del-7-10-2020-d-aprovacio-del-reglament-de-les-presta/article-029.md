@@ -1,0 +1,7 @@
+# Article 29. Ajuts per garantir el dret a la cobertura sanitària de menors tutelats o en situació de vulnerabilitat
+1. La finalitat d’aquests ajuts consisteix a garantir el dret a la cobertura sanitària als infants i adolescents la tutela o guarda dels quals es confia a l’Estat per decisió judicial o administrativa.
+No obstant, els infants o adolescents que no es trobin en aquesta situació i que no gaudeixin de cobertura sanitària, els seus progenitors, tutors o guardadors dels quals no disposin dels ingressos suficients per assumir la cobertura corresponent, tenen dret a accedir a aquesta prestació, sense perjudici del deure que tenen atribuït els progenitors, tutors o guardadors.
+2. Requisit específic:
+- Acreditar la manca de mitjans econòmics per complir amb l’obligació establerta a l’apartat anterior.
+3. La durada de la cobertura és de com a màxim 6 mesos a partir de la data de la resolució administrativa emesa pel ministeri encarregat dels afers socials. Es pot prorrogar si es manté la situació que va generar el dret a cobertura sanitària, sempre que la situació s’hagi revisat i el ministeri encarregat dels afers socials hagi emès l’informe corresponent.
+4. La cobertura sanitària finalitza en el moment en què es dicta una resolució ferma, judicial o administrativa, que deixa sense efecte o revoca la tutela o la guarda de la persona menor d’edat a càrrec de l’Estat o quan la persona compleix la majoria d’edat.
