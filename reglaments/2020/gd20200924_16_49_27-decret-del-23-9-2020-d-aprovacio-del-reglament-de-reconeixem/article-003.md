@@ -1,0 +1,3 @@
+# Article 3. Àmbit d’aplicació
+1. Aquest Reglament és aplicable a totes les famílies que compleixin els requisits establerts en la normativa vigent i en aquest Decret i acreditin la residència permanent i efectiva al Principat d’Andorra, llevat que es trobin en una situació d’absència temporal permesa en virtut d’aquest Decret.
+2. Els títols de família nombrosa i de família monoparental només són vàlids a Andorra, llevat que els tractats internacionals disposin el contrari, o si no hi ha disposicions sobre aquesta qüestió, regirà el que disposin els convenis signats pel Principat d’Andorra. En tot cas, ha de regir el principi de reciprocitat.
