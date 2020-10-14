@@ -1,0 +1,11 @@
+# Article 2. Requisits generals de les prestacions econòmiques
+1. Les persones beneficiàries de les prestacions econòmiques han de trobar-se en la situació que assenyala l’article 4 i reunir els requisits que estableix l’article 5 de la Llei 6/2014, que s’apliquen tenint en compte els criteris següents:
+a) En els supòsits de l’article 5, apartat 1, lletra b, per determinar les situacions que s’hi preveuen i la idoneïtat i l’especificitat del centre estranger es tenen en compte els dictàmens de la Comissió Nacional de Valoració (Conava), de la Comissió de Valoració Sociosanitària (Covass) i del Servei de Salut Mental del Servei Andorrà d’Assistència Sanitària (d’ara endavant, “el SAAS”).
+El ministeri competent en matèria d’afers socials (d’ara endavant, “el ministeri”) valora la idoneïtat i l’especificitat del centre estranger, i en tot cas revisa que compleixi els estàndards de qualitat en els serveis d’acord amb la legislació del territori on estiguin situats. Així mateix, es valora que el centre estranger hagi signat un conveni amb la Caixa Andorrana de Seguretat Social (d’ara endavant, “la CASS”).
+b) A l’efecte de l’excepcionalitat establerta per a les persones amb residència per raons de reagrupament familiar, a l’article 5, apartat 1, lletra d, segon paràgraf, de la Llei 6/2014, es consideren necessitats sobrevingudes les que reuneixen els requisits següents:
+i. Que la causa de les necessitats hagi estat imprevisible.
+ii. Que la impossibilitat de complir les obligacions sigui objectiva i posterior al reagrupament.
+iii. Que aquesta impossibilitat no sigui imputable al sol·licitant del reagrupament.
+iv. Que la impossibilitat esmentada s’acrediti documentalment.
+2. A més de les situacions i els requisits establerts als articles 4 i 5 de la Llei 6/2014, per poder accedir a les prestacions econòmiques les persones beneficiàries han de complir els requisits i les condicions específics de cadascuna de les prestacions.
+3. Les víctimes del tràfic d’éssers humans a les quals s’ha atorgat un període de reflexió i recuperació i, si escau, els seus fills menors d’edat, tenen dret a accedir a les prestacions econòmiques de serveis socials i sociosanitaris en els termes establerts en la llei de mesures per lluitar contra el tràfic d’éssers humans i protegir-ne les víctimes que sigui vigent.
