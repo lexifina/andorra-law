@@ -1,0 +1,3 @@
+# Art. 6. Règim de compatibilitats
+1. Excepte en els supòsits de compatibilitat expressament reconeguda, l’obtenció dels ajuts i subvencions socials establerts en aquest Reglament són incompatibles amb l’obtenció d’altres ajuts atorgats amb la mateixa finalitat i pel mateix període de temps per organismes públics o privats, nacionals o estrangers.
+2. Els ajuts i les subvencions socials són compatibles i acumulables de forma complementària amb els ajuts a l’estudi, a l’habitatge i les prestacions socials atorgades pels ministeris competents, i amb els ajuts atorgats per altres entitats o associacions públiques o privades.

@@ -1,0 +1,7 @@
+Reglament
+Reglament del 28-9-2020 d’ajuts socials del Comú de La Massana.
+Exposició de motius
+D’acord amb el que disposen els articles 4.13 i 4.16 de la Llei qualificada de delimitació de competències dels comuns del 4 de novembre de 1993, segons modificació operada per la Llei 19/2017, i tenint en compte els principis enunciats en la Constitució del Principat d’Andorra , es proposa l’aprovació d’un Reglament d’ajudes i subvencions socials amb la vocació de contribuir a la cohesió social i reduir desigualtats dels ciutadans de la parròquia de la Massana, per facilitar, dins de les seves competències, l’accés als serveis comunals per situacions de necessitat específiques i donar així resposta a situacions socials detectades i prevenir-ne d’altres de situacions de risc o d’exclusió social.
+Entenem per exclusió social totes les situacions que no permeten a una persona o família poder accedir a certs recursos o serveis amb normalitat, ja sigui per un problema econòmic o de caire social.
+Es preveuen ajudes i subvencions destinades a la família, la infància, la gent gran i les persones amb discapacitat en situació de necessitat social, per poder millorar la seva qualitat de vida i amb la finalitat que puguin viure de manera digna i integrada en la societat andorrana.
+Per acomplir tot això, el Comú de la Massana, en la sessió de Consell de Comú del 28 de setembre del 2020, ha aprovat el Reglament següent:
