@@ -1,0 +1,3 @@
+# Article 12. Prestacions econòmiques per a les persones afectades per la Covid-19
+1. El Comú atorga les prestacions per a les persones afectades per la Covid-19 per al finançament de baixes laborals o confinaments personals i/o en cas de tenir cura d’una persona a càrrec confinada. S’atorga un complement per aquells progenitors que es vegin obligats a demanar la baixa laboral pel positiu d’un fill o que no poden treballar com a conseqüència del confinament d’un fill o d’una persona a càrrec.
+2. Es contempla, prèvia valoració del Departament d’Acció Social, una prestació en cas que la persona estigui en situació d’ERTO.
