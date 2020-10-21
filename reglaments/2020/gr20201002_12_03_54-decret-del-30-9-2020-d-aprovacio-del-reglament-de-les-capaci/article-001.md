@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquest Reglament té per objecte establir les condicions de capacitació dels professionals que presten serveis en l’àmbit executiu de la instal·lació, del muntatge i de l’obra en l’edificació, en el context de la transició energètica, amb l’objectiu final de garantir un alt grau de qualitat en els serveis prestats i d’assegurar la protecció del consumidor, d’acord amb les previsions de l’article 43 de la Llei 21/2018, del 13 de setembre, d’impuls de la transició energètica i del canvi climàtic (Litecc).
