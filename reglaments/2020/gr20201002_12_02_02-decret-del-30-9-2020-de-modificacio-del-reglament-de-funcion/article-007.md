@@ -1,0 +1,3 @@
+# Article 7. Secretari de la CNECC
+1. Les funcions de secretari de la Comissió de les reunions de la CNECC recauen en el tècnic designat pel ministeri.
+2. El secretari aixeca acta de la sessió i envia la proposta d’acta als membres a tot estirar cinc dies hàbils després de la sessió. Els membres poden fer esmenes a la proposta d’acta en un termini màxim de deu dies hàbils comptats a partir de la data d’enviament. L’acta modificada s’envia a tots els membres de la Comissió i s’aprova i se signa a tot tardar en la reunió posterior. L’Oficina de l’Energia i del Canvi Climàtic arxiva l’acta signada.
