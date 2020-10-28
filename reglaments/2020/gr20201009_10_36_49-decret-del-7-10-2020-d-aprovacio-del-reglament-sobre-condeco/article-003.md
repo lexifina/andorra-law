@@ -1,0 +1,5 @@
+# Article 3. Condecoració daurada al Mèrit policial
+1. La condecoració daurada al Mèrit policial, amb distintiu de color vermell, es concedeix a títol individual per recompensar les actuacions policials següents:
+a) Com a conseqüència d’un acte de servei amb resultat de mort, sempre que la persona interessada hagi tingut una actuació exemplar i extraordinària, i que suposi el compliment d’un servei de reconeguda importància, del qual derivi un prestigi per al Cos de Policia.
+b) Com a conseqüència d’un acte de servei en les condicions fixades a l’apartat anterior amb resultat de lesions o ferides greus que impedeixin o incapacitin de forma permanent el funcionari per al servei, amb independència del fet que la persona interessada es pugui acollir a la situació de reforma prevista a l’article 75 de la Llei 8/2004.
+c) Com a conseqüència d’un acte de servei, sempre que la persona interessada hagi tingut una actuació exemplar i extraordinària, que hagi suposat un risc molt greu, en el compliment d’un servei de reconeguda importància, del qual derivi un prestigi per al Cos de Policia.
