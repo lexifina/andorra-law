@@ -1,0 +1,2 @@
+# Disposició transitòria
+El personal del Departament de Policia que amb l’entrada en vigor d’aquest Reglament hagin assolit una antiguitat d’entre tretze i quinze anys rebran la insígnia de bronze l’any 2021, i els que hagin assolit una antiguitat d’entre deu i dotze anys rebran la insígnia l’any 2022. Així mateix, el personal en actiu del Cos de Policia que amb l’entrada en vigor d’aquest Reglament hagin assolit els vint, trenta i quaranta anys d’antiguitat podran aspirar a la condecoració prevista en el punt 4 de l’article 7.
