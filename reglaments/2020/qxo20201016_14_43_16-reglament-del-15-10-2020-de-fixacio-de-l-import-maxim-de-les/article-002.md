@@ -1,0 +1,3 @@
+# Article 2. Proposta d’assignació i aprovació definitiva de les prestacions
+1. Previ estudi de cada cas, el Departament d’Acció Social presenta una proposta d’assignació de prestacions socials a la Comissió d’Atenció a les Persones i Proximitat, la qual procedeix a l’estudi de la proposta i a la seva validació, que eleva a la Junta de Govern per a l’aprovació definitiva.
+2. Un cop analitzades les sol·licituds per part del Departament d’Acció Social, i fruit del posterior estudi i aprovació per part de la Comissió d’Atenció a les Persones i Proximitat, la Junta de Govern aprova l’import mensual de la prestació o bé la quantia per a prestacions puntuals (despeses escolars, tecnològiques, entre d’altres).
