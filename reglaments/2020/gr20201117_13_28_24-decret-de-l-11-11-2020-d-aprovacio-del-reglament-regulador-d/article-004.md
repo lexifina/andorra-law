@@ -1,0 +1,13 @@
+# Article 4. Conceptes
+1. Als efectes d’aquest Reglament, s’entén per:
+a) Maltractament: qualsevol tipus de violència, física o psicològica, com ara els càstigs corporals, la negligència, els abusos sexuals, la violència de gènere, domèstica o familiar i l’explotació sexual, laboral o amb qualsevol altra finalitat, incloent-hi quan es du a terme mitjançant les tecnologies de la informació i la comunicació, amb independència de l’entorn o la persona o la institució que el genera. També ho és la manca d’atenció de les necessitats bàsiques de l’infant que afectin el seu desenvolupament, d’acord amb l’article 59, apartat 3 de la Llei 14/2019.
+b) Maltractament físic (agut): qualsevol acció no accidental per part de les persones que tenen cura de l’infant o l’adolescent que provoqui o pugui provocar danys físics evidents o malalties, o el col·loqui en un risc greu de patir-ne.
+c) Agressió sexual: qualsevol conducta que, mitjançant violència o intimidació, atempti contra la llibertat sexual de l’infant o l’adolescent.
+d) Abús sexual: comportament sexual amb una persona menor de divuit anys en situació de desigualtat, ja sigui per raó de l’edat o perquè s’exerceix un poder sobre l’infant o l’adolescent. La persona menor no comprèn aquest tipus de situacions o no hi està preparat, i no hi pot donar el seu consentiment. El que defineix l’abús és l’asimetria entre els implicats en la relació i la presència de coacció –explícita o implícita– mitjançant poder, coneixements o gratificació.
+i. En funció de la relació entre la víctima i la persona que comet l’abús
+- Abús sexual intrafamiliar: relació sexual protagonitzada per una persona que manté consanguinitat lineal amb el menor (pare, mare, avi, àvia) o per un germà, oncle o nebot. També s’hi inclou el cas en què l’adult estigui cobrint de manera estable el rol parental (per exemple, tutors, pares adoptius, etc.).
+- Abús sexual extrafamiliar: relació sexual protagonitzada per qualsevol persona no inclosa en el paràgraf anterior.
+ii. En funció del tipus de contacte sexual
+- Abús sexual sense contacte físic: exhibicionisme, sol·licituds a l’infant o l’adolescent d’implicar-se en una activitat sexual sense contacte físic, mostrar material pornogràfic o parlar-ne amb el menor, comentaris verbals sexualitzats, ciberassetjament pedòfil (grooming), entre d’altres.
+- Abús sexual amb contacte físic: tocar i acaronar els genitals de l’infant o l’adolescent, coit, intents de penetració vaginal, oral o anal, penetració digital, inducció de l’infant o l’adolescent a fer tocaments a la persona agressora, entre d’altres.
+e) Sospita fonamentada: la situació en què, tot i els indicadors detectats, el diagnòstic no permet confirmar una situació de maltractament, abús o agressió sexual.
