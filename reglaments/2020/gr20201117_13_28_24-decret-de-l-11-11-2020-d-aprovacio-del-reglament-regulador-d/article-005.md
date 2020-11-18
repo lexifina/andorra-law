@@ -1,0 +1,9 @@
+# Article 5. Principis
+a) Interès superior de l’infant o l’adolescent. És un principi que ha de regir en totes les actuacions que derivin d’aquest Reglament i del protocol (PAI) annexat. El fet de garantir aquest principi ha de ser una consideració primordial en el moment de ponderar diversos interessos i prendre una decisió que afecti l’infant o l’adolescent.
+b) Atenció individualitzada i planificada. Tot i l’establiment d’un circuit homogeni per atendre els casos de sospita d’abús, agressió sexual o maltractament físic agut, s’adaptaran les intervencions professionals a les necessitats detectades per abordar el cas considerant l’atenció individualitzada de la víctima.
+c) Atenció a la discapacitat. Els infants i els adolescents amb discapacitat han de rebre l’assistència adequada d’acord amb les seves necessitats.
+d) Intervenció mínima i prioritària. Suposa prioritzar i actuar amb immediatesa davant de situacions de qualsevol tipus de maltractament per evitar, en la mesura que es pugui, que la víctima sigui objecte d’intervencions repetitives.
+e) Coordinació. Suposa una actuació unificada dels professionals i les institucions que intervenen en el PAI, en què es vetlla especialment perquè aquesta coordinació faciliti l’optimització dels recursos i l’adequació de les intervencions a l’objectiu que es vulgui obtenir.
+f) Especialització. L’actuació dels professionals i els serveis és duta a terme per personal amb formació específica en matèria d’infància i adolescència.
+g) Recuperació física i emocional. Totes les mesures d’intervenció establertes en aquest protocol aporten garanties per a la recuperació física i emocional i la reinserció psicosocial de l’infant o de l’adolescent víctima.
+h) Perspectiva de gènere. Totes les actuacions que es derivin d’aquest Reglament i de l’aplicació del PAI han de tenir en compte i integrar les qüestions de gènere.
