@@ -1,0 +1,3 @@
+# Article 3. Àmbits d’aplicació
+Aquest Reglament, i els annexos que el desenvolupen, s’aplica als infants i adolescents menors de divuit anys, amb independència de les seves característiques o condicions, sobre els quals no s’efectua cap tipus de seguiment per part del ministeri encarregat dels afers socials, però es considera que poden requerir una valoració i intervenció per part dels professionals especialitzats. El seu àmbit territorial és el Principat d’Andorra.
+S’entén per infant la persona amb una edat compresa entre el naixement i els onze anys i per adolescent, la persona que té una edat compresa entre els dotze anys i la majoria d’edat, d’acord amb la Llei 14/2019.
