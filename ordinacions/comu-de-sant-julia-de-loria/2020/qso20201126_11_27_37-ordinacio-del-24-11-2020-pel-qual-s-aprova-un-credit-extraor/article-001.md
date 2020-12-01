@@ -1,0 +1,2 @@
+# Article 1
+S’aprova un crèdit extraordinari per un import de 7.000,00 euros per a la partida 720 Infància i Joventut - 23210 Infància i Joventut - 60790 Altres actuacions.
