@@ -1,0 +1,12 @@
+## Capítol tercer. Comitè Tècnic de Selecció
+# Article 13. Composició
+1. El Comitè Tècnic de Selecció està integrat, com a mínim, per quatre persones:
+a) Un membre de la Direcció del Cos, nomenat pel ministre competent en matèria d’interior o per la persona que delegui.
+b) Un treballador públic de caràcter indefinit o un funcionari del Departament de Prevenció i Extinció d’Incendis i Salvaments, nomenat pel ministre competent en matèria d’interior o per la persona que delegui.
+c) Dos membres del Cos de Prevenció i Extinció d’Incendis i Salvaments designats per la Direcció del Cos i que ocupin una plaça d’un lloc de treball de nivell de classificació o d’especialitat superior al de la plaça vacant o de nova creació que s’ha de cobrir, per garantir l’avaluació tècnica adequada, que actuen en qualitat de membres titulars.
+d) Els membres nomenats pel ministre competent en matèria d’interior o la persona que delegui ocupen la presidència i el càrrec de secretari del Comitè.
+2. El ministre responsable d’interior o la persona que delegui i el director del Cos poden designar membres substituts de les les persones designades com a titulars. Les persones designades per participar en el Comitè tenen l’obligació de fer-ho; tanmateix, poden ser dispensades pel membre que els ha nomenat quan es trobin compresos en una causa d’abstenció, o per raó d’alguna circumstància personal justificada. En qualsevol cas, els canvis eventuals en la composició del Comitè Tècnic de Selecció s’han de reflectir a les bases de la convocatòria.
+3. En qualitat d’observadors, poden assistir a les reunions del Comitè Tècnic de Selecció i a les proves del procés de selecció els representants de les associacions de bombers.
+4. Quan els requisits exigits per ocupar el lloc de treball ho aconsellin, o l’aplicació de tècniques de selecció ho facin necessari, el Comitè Tècnic de Selecció pot incorporar experts interns o externs al Cos de Prevenció i Extinció d’Incendis i Salvaments, en qualitat d’assessors.
+5. Els membres del Comitè Tècnic de Selecció han de tenir la idoneïtat i la professionalitat necessàries, així com els coneixements suficients sobre el contingut funcional dels llocs de treball que s’han de proveir i de les tècniques de selecció que s’utilitzen en el procés de provisió.
+6. Els membres del Comitè Tècnic de Selecció han de guardar reserva del que coneguin en l’exercici de la seva funció, i complir la normativa i el procediment de la convocatòria.
