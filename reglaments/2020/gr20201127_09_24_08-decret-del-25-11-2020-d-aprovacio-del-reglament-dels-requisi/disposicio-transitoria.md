@@ -1,0 +1,2 @@
+# Disposició transitòria
+Les empreses explotadores d’estacions d’esquí afectades per aquest Reglament que en el moment de l’entrada en vigor d’aquest text legal ja tenien autorització administrativa del Govern disposen, a comptar de l’entrada en vigor d’aquest Reglament, fins al 31 de desembre del 2020 per presentar el reglament d’ús de les pistes d’esquí al departament competent en matèria de transport per cable perquè en tingui coneixement i per fer-ne la validació administrativa.
