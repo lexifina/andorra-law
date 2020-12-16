@@ -1,0 +1,3 @@
+# Article 14. Resolució de les sol·licituds i recurs
+El ministeri encarregat de l’habitatge resol la sol·licitud i publica al Butlletí Oficial del Principat d’Andorra, a la fi de l’exercici pressupostari, les resolucions definitives de les persones a les quals s’ha atorgat la subvenció econòmica per a l’emancipació de joves i de les persones a les quals s’ha denegat aquesta subvenció.
+Les persones sol·licitants tenen a la seva disposició, al Servei de Tràmits en què han presentat la sol·licitud, la resolució que els concerneix. Contra aquesta resolució es pot interposar recurs davant del Govern en el termini d’un mes a comptar de l’endemà de la notificació de la resolució impugnada, d’acord amb el que estableix el Codi de l’Administració.

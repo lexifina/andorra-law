@@ -1,0 +1,2 @@
+# Article 4. Tipus de subvencions
+Les subvencions per a l’emancipació de joves que s’estableixen en aquest Reglament són de dos tipus: la subvenció econòmica a joves que decideixen emancipar-se mitjançant un habitatge de lloguer, sempre que compleixin els requisits establerts en aquest Reglament, i les subvencions per col·laborar en la despesa del transport públic, si l’habitatge de lloguer es troba fora de les parròquies centrals.
