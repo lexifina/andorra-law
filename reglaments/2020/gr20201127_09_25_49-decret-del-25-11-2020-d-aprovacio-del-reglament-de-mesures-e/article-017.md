@@ -1,0 +1,8 @@
+# Article 17. Seguiment i verificació de les dades després de la resolució
+1. Una vegada resolta la sol·licitud, el ministeri responsable de l’habitatge pot revisar l’atorgament de la subvenció econòmica per a l’emancipació de joves.
+2. Si en aquesta revisió s’observen possibles errors o omissions en els deures i les obligacions establerts en aquest Reglament, s’ha de procedir a la instrucció de l’expedient corresponent, en el qual s’ha de donar audiència a la persona interessada.
+3. Si de la instrucció se’n conclou que les dades eren correctes o que, en el cas de constatar-se, s’ha corregit l’error o l’omissió de comunicació i que aquesta correcció no altera el dret a l’obtenció de la subvenció, s’arxiven les actuacions.
+4. Per contra, si de la instrucció de l’expedient se’n deriva un possible falsejament o ocultació de dades, s’ha de resoldre l’expedient amb la revocació de la subvenció atorgada i la possible remissió de les actuacions a l’autoritat judicial, per tal que substanciï el procediment oportú.
+5. La revocació d’una subvenció econòmica per a l’emancipació de joves, segons el que s’estableix en el punt anterior, comporta la impossibilitat d’obtenir cap ajut a l’habitatge en el termini de cinc anys.
+6. El falsejament o l’ocultament d’informació o de les dades que integren o han d’integrar la sol·licitud de la subvenció econòmica per a l’emancipació de joves comporta la revocació de la subvenció econòmica atorgada i l’obligació de retornar el total dels imports rebuts indegudament.
+7. En els casos de modificació de la situació socioeconòmica de les persones titulars de la subvenció, l’Administració es reserva el dret de revisar l’atorgament de la subvenció o, si escau, l’import de la subvenció.
