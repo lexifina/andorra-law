@@ -1,0 +1,9 @@
+Reglament
+Reglament del 26-11-2020 del Programa de jubilació voluntària dels funcionaris i treballadors públics de caràcter indefinit del Comú de Canillo.
+Exposició de motius.
+La implantació d’un reglament per la jubilació voluntària dels funcionaris i treballadors públics de caràcter indefinit és un objectiu per al Comú de Canillo en vistes a consolidar un cos funcionarial altament motivat i implicat en les tasques que té encomanades.
+L’Ordinació de la Funció Pública del Comú de Canillo, del 20-12-2002, preveu que el Comú pugui establir millores a les prestacions passives de l’organisme encarregat de la seguretat social mitjançant l’aprovació de plans dirigits, o bé a col·lectius concrets o bé amb caràcter general a tots els funcionaris i treballadors públics de caràcter indefinit.
+En aquest sentit, el present Reglament desenvolupa les condicions en què els funcionaris i treballadors públics de caràcter indefinit del Comú de Canillo poden acollir-se a aquest Programa de jubilació voluntària, que consisteix en una prestació econòmica, en funció dels anys treballats i de l’edat, als treballadors compresos en la franja d’edat de 57 a 65 anys, que tinguin un mínim de 15 anys d’antiguitat i que decideixin acollir-s’hi.
+El Reglament també regula el règim d’incompatibilitats i preveu la creació d’una Comissió de seguiment que ha d’exercir la tutela i el control del Programa de jubilació voluntària.
+La finalitat que persegueix el Comú de Canillo amb aquest Programa és doble. D’una banda, oferir la possibilitat de finalitzar la relació laboral a les persones que així ho desitgin, sense haver d’esperar a l’edat de jubilació obligatòria per percebre una remuneració econòmica i, de l’altra, oferir llocs de treball a la població jove, i això sense haver d’augmentar la plantilla laboral.
+Per aquest motiu, el Consell de Comú Canillo, en la sessió del dia 25 de novembre del 2020, ha aprovat el Reglament següent:
