@@ -1,0 +1,2 @@
+# Article 2. Àmbit d’aplicació
+En l’àmbit del REN, les exigències establertes per aquest Reglament s’apliquen a les entitats del sector elèctric, dels hidrocarburs, d’altres fonts d’energia, així com a les entitats l’activitat comercial de les quals estigui relacionada amb la producció, la importació, l’exportació, el transport, l’emmagatzematge, la distribució i la venda d’energia tèrmica o elèctrica.

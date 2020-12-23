@@ -1,0 +1,5 @@
+# Article 7. Informació que constitueix el Registre energètic nacional
+1. Tota informació que sigui objecte del Registre energètic nacional s’inscriu d’acord amb el que estableix aquest Reglament. Els actors que generen la informació objecte de registre són els únics responsables de la seva veracitat.
+2. La informació que incorpora el Registre energètic nacional segueix la classificació estàndard internacional de productes energètics, així com les recomanacions internacionals per a l’estadística energètica vigents.
+3. El Registre energètic nacional vincula internament els fluxos d’energia registrats amb les infraestructures energètiques específiques que els generen. No obstant això, qualsevol publicació de les informacions que hi són contingudes es duu a terme mitjançant agregacions sectorials que permetin mantenir l’anonimat de l’entitat responsable del seu registre, sense perjudici de les previsions de la Llei 21/2018.
+4. En tot allò relatiu als fluxos d’energia, l’annex recull la informació mínima continguda al REN.

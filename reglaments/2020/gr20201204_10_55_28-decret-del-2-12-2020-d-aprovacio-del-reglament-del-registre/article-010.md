@@ -1,0 +1,5 @@
+# Article 10. Gestió, seguiment i control del Registre energètic nacional
+1. L’Oficina de l’Energia i del Canvi Climàtic és l’òrgan encarregat de la gestió del REN.
+2. La integritat del Registre energètic nacional es garanteix mitjançant la consolidació automàtica dels registres, que poden ser modificats únicament en els termes i les condicions establerts per l’article 9 d’aquest Reglament.
+3. L’Oficina de l’Energia i del Canvi Climàtic pot requerir les justificacions tècniques i administratives necessàries per comprovar la veracitat del comptatge, la mesura o el procediment de registre corresponent i el compliment dels requisits reglamentaris que siguin d’aplicació.
+4. Quan l’Oficina de l’Energia i del Canvi Climàtic tingui dubtes raonables que un registre no reuneix les condicions reglamentàries establertes o no és representatiu de la instal·lació que l’origina, pot ordenar que es facin les comprovacions i els controls necessaris per contrastar-ne la idoneïtat a càrrec de la persona o l’entitat responsable de la instal·lació.

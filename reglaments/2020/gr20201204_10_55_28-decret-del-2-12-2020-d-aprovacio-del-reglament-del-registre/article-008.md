@@ -1,0 +1,4 @@
+# Article 8. Rol exemplar de l’Administració
+1. El Registre energètic nacional incorpora informació detallada dels consums energètics de tots els edificis que siguin propietat del conjunt dels organismes públics d’Andorra o bé gestionats pels mateixos organismes.
+2. En l’àmbit específic de l’Administració pública, el Registre energètic nacional incorpora, a més, un registre de les actuacions de reforma, de rehabilitació i de manteniment en matèria d’eficiència energètica i d’implantació d’energies renovables dels seus edificis i dels edificis que gestiona.
+3. El gestor energètic o, si no n’hi ha, la persona responsable del manteniment i la conservació de cada edifici registra la informació relativa a aquest article per mitjà dels procediments que estableix aquest Reglament i els canals que defineixi l’Oficina de l’Energia i del Canvi Climàtic.
