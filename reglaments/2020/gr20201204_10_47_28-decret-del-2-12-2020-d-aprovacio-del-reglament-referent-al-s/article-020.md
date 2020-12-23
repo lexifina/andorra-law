@@ -1,0 +1,4 @@
+# Article 20. Destí dels animals domèstics capturats en viu objecte d’un control especial
+1. Tots els animals de companyia objecte d’un control especial queden subjectes als procediments previstos a la Llei 11/2016, del 28 de juny, de tinença i de protecció d’animals i a les normes que la desenvolupen.
+2. Tots els animals de renda objecte d’un control especial queden subjectes als procediments previstos a la Llei d’agricultura i ramaderia, del 22 de juny del 2000, i a la Llei 14/2012, del 12 de juliol, de salut animal i seguretat alimentària i a les disposicions reglamentàries respectives que les desenvolupen.
+3. Els animals de companyia o els animals de renda objecte d’un control especial que s’hagin de sacrificar s’han de sotmetre a eutanàsia en les condicions establertes en aquest Reglament.

@@ -1,0 +1,2 @@
+# Article 14. Comunicació de perjudicis de més gravetat
+La comunicació dels perjudicis de més gravetat definits segons l’apartat 1 de l’article 13 d’aquest Reglament es fa directament als ministeris encarregats de l’agricultura i de la fauna per via telefònica o per mitjà d’un correu electrònic i és ratificada posteriorment per escrit per part de qualsevol persona afectada o per part d’algun testimoni dels fets.

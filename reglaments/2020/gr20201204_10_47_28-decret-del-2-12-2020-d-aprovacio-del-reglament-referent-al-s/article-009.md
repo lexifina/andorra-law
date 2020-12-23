@@ -1,0 +1,3 @@
+# Article 9. Condicions de l’eutanàsia
+L’acte de l’eutanàsia l’ha de fer un veterinari, que actua en cada cas en les condicions que es considerin més apropiades per evitar, tant com sigui possible, l’estrès i el patiment dels animals.
+No obstant això, en el cas d’animals d’espècies caçables o pescables segons el que s’estableix a les disposicions reglamentàries vigents en matèria de caça i de pesca, l’eutanàsia pot ser practicada per personal del ministeri encarregat de la fauna i del Cos de Banders expressament autoritzat, sempre que s’actuï d’acord amb els protocols establerts a criteri facultatiu veterinari a aquests efectes.
