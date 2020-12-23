@@ -1,0 +1,4 @@
+# Article 38. Contingut de la llicència o de la concessió de domini públic.
+1. La llicència o la concessió de domini públic expressaran la identificació de la persona o entitat autoritzada, eventualment incorporaran la fotografia del titular. També faran esment a la ubicació i la delimitació de la zona ocupada autoritzada, el termini de vigència, l’horari d’ocupació, les característiques de les instal·lacions, les activitats que es poden desenvolupar i les altres condicions que siguin escaients.
+2. Les actuacions que suposin l’execució d’obres sobre la via pública o que l’afectin s’ajustaran, en tot cas, a la normativa en vigor.
+3. Les llicències i les concessions de domini públic són personals i intransferibles sense prèvia, expressa i escrita, autorització comunal. Les concessions són transmissibles mortis causa en les condicions previstes en l’article precedent. En tot cas, el nou titular haurà de complir els requeriments exigibles.

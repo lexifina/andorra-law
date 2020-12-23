@@ -1,0 +1,9 @@
+# Article 36. Procediment d’atorgament de llicències.
+1. L’atorgament de les llicències d’ocupació de domini públic per a ús privatiu correspon a la Junta de Govern del Comú.
+2. Les sol·licituds de les llicències d’ocupació de domini públic es tramiten d’acord amb la normativa de procediment comú. Les sol·licituds aniran acompanyades de la documentació que, per a cada cas, es determini. En el procediment se sol·licitarà informe del Departament de via pública i dels altres departaments si resulten afectats.
+3. En cas que el Comú no resolgui expressament la sol·licitud de llicència en el termini legalment previst, s’entendrà desestimada a tots els efectes.
+4. En atorgar-se la llicència es pot exigir la constitució d’un dipòsit o d’un aval per tal de garantir els possibles danys al domini públic o per tal d’atendre els costos de reposició del mobiliari o les instal·lacions afectades per l’ús autoritzat, així com la neteja de l’espai afectat. La garantia serà cancel·lada o executada quan finalitzi l’ocupació, prèvia comprovació dels danys causats. Es pot exigir, igualment, la subscripció d’una assegurança per tal de cobrir els riscos de l’activitat que es pretén exercir en el domini públic.
+5. La present Ordinació actuarà com a normativa supletòria, en aquells supòsits d’atorgament de llicències i permisos d’ocupació temporal del domini públic per raons específiques, com l’obertura de rases, canalitzacions, i altres.
+6. Les llicències caduquen per transcurs del termini específic o general al que estiguin sotmeses o per renúncia expressa o tàcita a l’exercici de l’ocupació o de l’activitat autoritzada.
+7. La llicència és revocable per raons d’interès públic, i no dóna dret d’indemnització al seu titular.
+8. Un cop extingida la llicència per caducitat, anul·lació, revocació o renúncia, el seu titular té l’obligació de cessar en l’ús i/o l’ocupació autoritzada, retirar les instal·lacions i reposar els elements de la via pública afectats.

@@ -1,0 +1,2 @@
+# Article 48. Grans esdeveniments en el medi natural
+La realització de grans esdeveniments en el medi natural dins del terme de la parròquia està sotmès a l’autorització del Comú, i d’acord amb els requisits i condicions que s’estableixin per via reglamentària per part del Govern en desenvolupament de la Llei relativa a la conservació del medi natural, de la biodiversitat i del paisatge vigent en cada moment.

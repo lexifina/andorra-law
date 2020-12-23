@@ -1,0 +1,3 @@
+# Article 18. Neteja en relació a les obres.
+1. Els contractistes d’obres o instal·lacions han de protegir la zona en què porten a terme els treballs de forma que s’impedeixi embrutar els espais públics, escampar materials o posar en risc les persones o els béns situats a la via pública. En tot cas, el contractista ha de netejar immediatament la brutícia que eventualment es pugui produir.
+2. És obligat utilitzar contenidors o sacs de residus per dipositar la runa. El règim dels contenidors o dels sacs de runa resta específicament sotmès al que disposa l’Ordinació d’ocupació de la via pública vigent.

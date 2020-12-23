@@ -1,0 +1,2 @@
+# Article 59. Prescripció de les sancions.
+Les sancions previstes en la present Ordinació prescriuen en el termini d’un any les sancions per infraccions de caràcter lleu, dos anys les sancions per a les infraccions de caràcter greu i tres anys les sancions per a les infraccions de caràcter molt greus. Aquests terminis es computaran a comptar de l’endemà de la fermesa de la resolució per la qual s’imposa la sanció.

@@ -1,0 +1,8 @@
+# Article 26. Obres i neteja de façanes.
+1. L’ocupació de la via pública per a la realització d’obres o per a la neteja de façanes requereix la llicència comunal, que es concedirà en les condicions que s’escaiguin per no perjudicar innecessàriament la circulació de persones i vehicles, o altres usos. Quan no sigui possible l’ocupació de la via pública, es podrà autoritzar la instal·lació de ponts volants o bastides que ocupin l’espai aeri públic.
+2. La present llicència podrà incloure l’autorització de reserva d’estacionament per facilitar la càrrega i descàrrega de materials en obres d’edificació, prevista a l’Ordinació de circulació de vianants i de vehicles.
+3. La llicència serà temporal i limitada a la durada de l’obra. El titular de la llicència té l’obligació de tancar l’espai pel qual s’autoritza l’ocupació i establir els elements de protecció escaients per tal d’impedir la caiguda de materials a la via pública, i també l’obligació de garantir el pas de vianants.
+4. La construcció de tanques i de bastides s’ajustarà a allò que disposen l’article 18 d’aquesta Ordinació i l’Ordinació d’ocupació de la via pública vigent.
+5. El titular de la llicència té l’obligació de posar un rètol a l’exterior del tancat en el què s’indiqui la referència de la llicència comunal, les dates previstes d’inici i acabament de l’obra.
+6. El titular de l’autorització té l’obligació de retirar la tanca i/o la bastida i reposar els materials o el mobiliari de la via pública que puguin resultar malmesos, d’acord amb les indicacions dels serveis tècnics del Comú.
+7. El propietari de l’immoble és responsable subsidiari de les obligacions que s’estableixen en el present article en relació al titular de la llicència d’ocupació, pel cas que no coincideixin.

@@ -1,0 +1,7 @@
+# Article 3. Retolació i numeració de les vies públiques i denominació dels espais i béns comunals.
+1. Les vies i els espais públics s’identifiquen amb un nom i el medi natural per topònims.
+2. Correspon al Consell de Comú atribuir la denominació de les vies públiques urbanes i la numeració dels immobles; les propostes poden ésser sotmeses a informació pública prèvia.
+3. Correspon igualment al Consell de Comú col·laborar amb el Govern per a l’establiment dels noms oficials dels territoris, i per tant dels topònims del terme parroquial, dels nuclis de població i de les vies interurbanes.
+4. Els propietaris d’immobles limítrofs a la via pública tenen l’obligació de col·locar la placa del número de l’edifici i admetre la placa de denominació del carrer, amb les característiques i en el lloc assenyalats pel Comú. Correspon als titulars de l’immoble mantenir les plaques netes i en bon estat de conservació.
+5. Als efectes d’homogeneïtzar la retolació de carrers de la Parròquia s’estableix un model homologat pel Comú de plaques de retolació i de numeració, d’acord amb les característiques que figuren definides en l’annex núm. 1.
+6. Les plaques de numeració són adquirides pels propietaris dels immobles al Comú, previ abonament del corresponent preu públic. Les plaques de retolació de carrers són facilitades gratuïtament pel Comú. Ambdues són fixades a la façana seguint les indicacions del Servei Tècnic del Comú.
