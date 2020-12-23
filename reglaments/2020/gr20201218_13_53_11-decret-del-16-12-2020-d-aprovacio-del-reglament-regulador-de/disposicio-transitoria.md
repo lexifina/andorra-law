@@ -1,0 +1,2 @@
+# Disposició transitòria
+Aquest Reglament és aplicable el dia establert per la disposició final d’aquest Reglament. Tanmateix, per als operadors considerats històrics segons la disposició addicional tercera de la Llei, és aplicable a partir de la data en què subscriguin respectivament els preceptius convenis amb el Consell Regulador Andorrà del Joc i sempre de forma subsidiària a allò que no quedi previst en els convenis referits, ni els contradigui.

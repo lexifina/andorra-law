@@ -1,0 +1,2 @@
+# Article 5. Presentació de la sol·licitud al concurs públic
+Les societats mercantils que reuneixin tots els requisits establerts a l’article 11 de la Llei i que estiguin interessades en l’obtenció de les llicències de classe C i C@ poden prendre part en el concurs públic convocat a aquest efecte, presentant una sol·licitud davant del CRAJ. La sol·licitud ha de complir els requisits establerts a l’article 12 de la Llei i ha de recollir totes les precisions contingudes en el plec de bases corresponent.

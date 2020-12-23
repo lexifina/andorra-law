@@ -1,0 +1,4 @@
+# Article 37. Suspensió, revocació i renúncia de la llicència
+1. La llicència pot ser suspesa o revocada en execució d’una decisió administrativa, que inhabiliti per a l’exercici de l’activitat professional desenvolupada o com a conseqüència de la potestat sancionadora en aplicació del títol VI de la Llei.
+2. La renúncia voluntària de la llicència es produeix amb el cessament de l’activitat professional desenvolupada pel seu titular, i és preceptiu comunicar-lo davant del CRAJ dins el termini màxim de cinc dies, a comptar del darrer dia d’exercici de l’activitat. Amb la comunicació esmentada s’ha de procedir a la devolució de la targeta d’identificació prop de l’organisme regulador que l’ha lliurada.
+3. Qualsevulla que sigui la causa d’extinció o renúncia de la llicència, no implica la devolució de l’import de la taxa corresponent.

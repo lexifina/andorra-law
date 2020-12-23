@@ -1,0 +1,2 @@
+# Article 13. Tipus d’establiments de distribució i el seu funcionament
+Els titulars d’una llicència de classe C i C@ poden disposar d’espais físics fixos, de forma exclusiva, principal i permanent. No obstant això, poden arribar a subscriure contractes amb titulars de llicències de classe G als efectes de comercialitzar els seus jocs d’atzar proposats d’acord amb les modalitats establertes per cada tipus de llicència.

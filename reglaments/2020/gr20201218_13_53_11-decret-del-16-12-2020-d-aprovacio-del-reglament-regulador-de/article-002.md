@@ -1,0 +1,5 @@
+# Article 2. Definicions
+1. És operador de joc d’atzar de categoria 3 la persona jurídica que, de manera exclusiva, explota de forma presencial i/o en línia els serveis de jocs d’atzar pur de sorteig i presortejats, entre els quals les loteries i jocs mixtos d’atzar i habilitat d’apostes mútues esportives, hípiques o altres.
+2. El distribuïdor principal és la persona física o jurídica que, de manera principal i permanent, comercialitza de manera exclusiva i en llocs físics jocs d’atzar d’un o més operadors de categoria 3.
+3. El distribuïdor mixt és la persona física o jurídica que, de manera accessòria a la seva activitat principal, comercialitza en llocs físics jocs d’atzar obtinguts d’un o més distribuïdors principals.
+4. Són considerats operadors històrics les entitats públiques i privades: La Française des Jeux (FDJ), Sociedad Estatal de Loterías y Apuestas del Estado (SELAE), Organización Nacional de Ciegos Españoles (ONCE) i Loteries de Catalunya, les quals apareixen relacionades en la disposició addicional tercera del text refós de la Llei 37/2014, de l’11 de desembre, de regulació dels jocs d’atzar.
