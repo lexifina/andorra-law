@@ -1,0 +1,7 @@
+Decret
+Decret del 18-12-2020 d’aprovació del Reglament dels requisits per practicar esports de neu altres que l’esquí alpí i l’esquí de fons a les estacions d’esquí.
+Exposició de motius
+Per decret del 25-11-2020 el Govern va aprovar el Reglament dels requisits per practicar esports de neu altres que l’esquí alpí i l’esquí de fons a les estacions d’esquí amb la finalitat de fer compatible la pràctica de l’esport de l’esquí en totes les modalitats i alhora concretar i establir les responsabilitats de les empreses explotadores de les estacions d’esquí i dels usuaris que practiquen l’esquí o altres modalitats esportives associades al món de la neu.
+Vist que aquest Reglament desenvolupa qüestions que seran objecte d’una regulació independent que formarà part de la Llei relativa a les estacions d’esquí i les instal·lacions de transport per cable, d’acord amb els temps actuals i que doni resposta a les necessitats actuals del sector de l’esquí, se n’adapta el contingut pel que fa als drets i deures dels usuaris dels dominis esquiables.
+A l’efecte de garantir la seguretat jurídica amb l’objecte de no dificultar el coneixement i la localització del dret aplicable, es deroga el Reglament dels requisits per practicar esports de neu altres que l’esquí alpí i l’esquí de fons a les estacions d’esquí aprovat per decret del 25-11-2020.
+D’acord amb aquestes consideracions, a proposta del ministre de Presidència, Economia i Empresa, el Govern, en la sessió del 18 de desembre del 2020, aprova aquest Decret amb el contingut següent:
