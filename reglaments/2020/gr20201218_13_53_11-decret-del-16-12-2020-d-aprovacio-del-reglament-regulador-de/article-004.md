@@ -1,0 +1,5 @@
+# Article 4. Forma d’atorgament de les llicències
+1. Les persones jurídiques interessades a organitzar i explotar de forma presencial i/o en línia els serveis de jocs d’atzar pur de sorteig i presortejats, entre els quals les loteries i jocs mixtos d’atzar i habilitat d’apostes mútues esportives, hípiques o altres, que reuneixin els requisits establerts a l’article 11 del text refós de la Llei 37/2014, de l’11 de desembre, de regulació dels jocs d’atzar, han d’obtenir, amb la convocatòria prèvia de concurs públic, la llicència de classe C.
+2. La convocatòria de concurs públic s’ha de dur a terme mitjançant resolució del Govern a proposta del CRAJ. Aquesta resolució s’ha de publicar al Butlletí Oficial del Principat d’Andorra.
+3. Les condicions i els requisits que han de regir el concurs s’han d’establir en el plec de bases corresponent que, a proposta del CRAJ, sigui aprovat pel Govern.
+4. Únicament pot obtenir la llicència de classe C@ l’operador que ja sigui titular d’una llicència de classe C, el qual ha d’instar la sol·licitud corresponent d’acord amb l’article 12 de la Llei.
