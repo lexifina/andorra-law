@@ -1,0 +1,2 @@
+# Article 28. Utilització de les vies i espais públics en zona de casc antic, a proximitat de monuments i en els seus entorns de protecció.
+Les activitats i usos en zona de casc antic, en les proximitats de monuments declarats d’interès històric i cultural i degudament catalogats al Pla general d’ordenació i urbanisme parroquial, o en els seus entorns de protecció s’autoritzaran, sempre que es garanteixi que no tindran cap efecte negatiu sobre els mateixos, i d’acord amb la normativa sectorial que els sigui d’aplicació.

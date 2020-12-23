@@ -1,0 +1,6 @@
+# Article 17. Neteja i manteniment dels immobles confrontants a la via pública o als espais públics. Instal·lació d’elements del mobiliari urbà.
+1. Els propietaris d’immobles, edificis, instal·lacions, solars o parcel·les i, subsidiàriament, els seus usuaris, estan obligats a mantenir-los en condicions de neteja, salubritat, seguretat i ornat públic, especialment aquelles parts visibles des de la via pública o des dels espais públics.
+2. És prohibit tenir roba estesa a les façanes que donen directament a la via pública o als espais públics, així com fixar-hi cartells o adhesius.
+3. Resta igualment prohibit produir caigudes d’aigua o de terra a la via pública des de balcons, terrasses, finestres, façanes i obertures d’edificis en regar les plantes.
+4. És prohibit espolsar catifes, tapissos i, en general, robes d’ús domèstic des de portes, balcons, finestres i obertures a la via pública.
+5. Els propietaris de les finques limítrofs amb la via pública tenen l’obligació d’admetre a la façana la instal·lació de fanals, senyals de circulació o altres elements del mobiliari urbà. Aquesta obligació és gratuïta, sense perjudici de la reparació o compensació dels desperfectes que la seva instal·lació produeixi.

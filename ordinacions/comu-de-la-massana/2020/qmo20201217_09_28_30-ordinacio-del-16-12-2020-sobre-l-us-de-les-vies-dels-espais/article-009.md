@@ -1,0 +1,2 @@
+# Article 9. Respecte de les fonts públiques i dels espais enjardinats.
+No és permès envair o practicar qualsevol activitat en els espais destinats a fonts públiques, a les zones enjardinades no obertes al públic, a les estàtues i als espais o instal·lacions similars. A les fonts aptes per consum humà, hom hi pot beure o recollir aigua, sempre i quan no consti informació que indiqui “aigua no tractada”.

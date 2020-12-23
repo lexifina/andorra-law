@@ -1,0 +1,5 @@
+# Article 8. Comportament general a la via pública.
+1. Els ciutadans tenen dret a comportar-se lliurement a la via i als espais públics de la Parròquia i a ésser respectats en la seva llibertat. Aquest dret pot ésser limitat per les disposicions sobre l’ús dels béns públics i pel deure de respectar les altres persones i els béns privats.
+2. No és admès el comportament que afecti les pautes generalment admeses sobre la convivència.
+3. No és permès realitzar actes o produir sorolls, de qualsevol tipus, que pertorbin el descans dels veïns, ni participar en aldarulls nocturns, sortir sorollosament dels locals d’esbarjo nocturns o utilitzar la via pública per al consum en grup de begudes, salvat en aquells espais degudament autoritzats com terrasses i similars, i en festes o esdeveniments populars. El període durant el que regeix el dret de descans dels veïns és el comprès entre les 22 hores i les 8 hores els dies laborables i fins a les 9 hores els caps de setmana i dies festius.
+En aquest supòsit els agents de circulació del Comú col·laboraran amb el Cos de Policia, per fer cessar les vulneracions anteriors.

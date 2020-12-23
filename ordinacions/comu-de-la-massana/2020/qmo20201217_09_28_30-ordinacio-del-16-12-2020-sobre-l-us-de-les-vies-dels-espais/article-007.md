@@ -1,0 +1,5 @@
+# Article 7. Activitats a la via pública.
+1. L’organització d’esdeveniments esportius culturals, de lleure, festius o de qualsevol altra índole, haurà de sol·licitar prèviament l’autorització al Comú, atès que poden interferir l’esdevenir normal de la parròquia. Amb la petició, s’haurà d’acreditar la comunicació realitzada al Cos de Policia i/o Protecció Civil.
+2. Resta sotmès a autorització prèvia del Ministeri de l’Interior, ens els termes establerts a la Llei 30/2018, del 6 de desembre, qualificada de seguretat pública, l’exercici del dret de manifestació en el terme de la parròquia.
+3. Resta prohibida la venda ambulant o l’exercici de qualsevol activitat remunerada a la via pública, salvat en aquells supòsits específics autoritzats pel Comú com a ús especial transitori, tal com figura previst en l’Ordinació d’ocupació de la via pública vigent.
+4. I en general, totes les activitats que es desenvolupin en la via pública es realitzaran d’acord amb la normativa sectorial que sigui d’aplicació i prèvia obtenció de la corresponent autorització.

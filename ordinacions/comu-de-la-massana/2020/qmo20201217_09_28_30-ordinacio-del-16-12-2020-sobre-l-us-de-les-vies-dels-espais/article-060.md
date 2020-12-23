@@ -1,0 +1,6 @@
+## Capítol IV.- Normes de procediment.
+# Article 60. Disposicions generals.
+1. La instrucció d’expedients i la imposició de sancions per infracció a les disposicions d’aquesta Ordinació, s’efectua de conformitat amb el procediment administratiu sancionador vigent.
+2. Actuarà com a òrgan instructor dels procediments sancionadors el personal adscrit al Comú, el qual s’encarregarà de recepcionar els constats d’infracció establerts pels agents, les denuncies ciutadanes i les al·legacions presentades pels afectats; impulsar el procés en totes les seves fases i practicar les proves que consideri necessàries per a l’aclariment dels fets.
+L’òrgan competent per a la imposició de les sancions serà la Junta de Govern. Contra les resolucions sancionadores es podrà imposar recurs d’alçada davant del Consell de Comú en els termes previstos en el Codi de l’Administració.
+3. Les persones no residents al Principat que siguin objecte d’un constat d’infracció han de constituir un dipòsit equivalent a l’import de la multa que els pugui ésser imposada. Si no ho poden fer se’ls permet que aportin una caució o aval suficient emès per una entitat bancària del Principat o per persona solvent a criteri de l’agent del Comú.

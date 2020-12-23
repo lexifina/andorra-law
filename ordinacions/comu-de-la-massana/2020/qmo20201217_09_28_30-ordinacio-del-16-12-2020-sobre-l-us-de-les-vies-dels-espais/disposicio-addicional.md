@@ -1,0 +1,2 @@
+# Disposició addicional
+S’autoritza al Consell de Comú a augmentar, mitjançant la seva Ordinació de pressupost i amb la periodicitat que cregui convenient, l’import de les sancions establertes en la present Ordinació, amb la condició que es mantingui la proporció entre elles establerta, i no sigui superior a l’augment que hagi experimentat l’índex de preus al consum (IPC) per aquell any, des del darrer augment dels imports esmentats.

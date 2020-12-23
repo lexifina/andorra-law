@@ -1,0 +1,4 @@
+# Article 4. Conservació i reparació de les vies públiques.
+1. Correspon al Comú portar a terme els treballs de reparació i conservació de les vies públiques urbanes i interurbanes que no siguin de titularitat estatal o de les que l’Estat no en tingui el deure de manteniment, i d’efectuar reparacions, obres de conservació o millora del mobiliari urbà i de la xarxa de serveis comunals que transcorrin per qualsevol tipus de via.
+2. Correspon igualment al Comú els treballs de conservació, manteniment i reparació dels camins comunals.
+3. Cap persona, física o jurídica, pot portar a terme obres d’aquesta naturalesa o aquelles altres que modifiquin la via pública, el seu mobiliari o les seves instal·lacions sense l’autorització expressa del Comú, o sense disposar d’un encàrrec previ del Comú que l’habiliti per a realitzar-les.

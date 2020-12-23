@@ -1,0 +1,4 @@
+# Article 2. Principis generals sobre la utilització de les vies púbiques i dels béns comunals.
+1. Les vies, els espais públics, les seves instal·lacions i mobiliari urbà, i els béns comunals són destinats a l’ús general per part dels ciutadans, d’acord amb la pròpia naturalesa d’aquests béns i sota el principi d’un ús lliure i responsable.
+2. Alguns d’aquests espais i dels béns comunals podran ésser objecte d’ús comú especial o, inclusiu, d’ús privatiu en les condicions previstes al Codi de l’Administració.
+3. Correspon al Consell de Comú, i per delegació, a la Junta de Govern, harmonitzar els usos que es desenvolupen a la via pública o als béns comunals, tot donant preferència a aquells que en cada moment siguin prioritaris a l’interès públic. Es podran restringir temporalment les activitats que esdevinguin inconvenients o incompatibles.

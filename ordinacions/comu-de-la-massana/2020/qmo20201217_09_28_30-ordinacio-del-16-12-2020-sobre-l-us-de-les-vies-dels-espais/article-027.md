@@ -1,0 +1,3 @@
+# Article 27. Utilització especial de mobiliari urbà o arbrat.
+La utilització de mobiliari urbà, de l’arbrat o de qualsevol altre element situat a la via pública per a la instal·lació de pancartes, pasquins, elements de decoració propis de les festes, per posar a coneixement general la celebració d’events esportius o culturals, o per a qualsevol altra utilitat queda reservat al Comú. Les activitats de publicitat en aquests elements queda regulat a l’Ordinació sobre publicitat exterior vigent.
+La instal·lació de propaganda electoral s’efectuarà en els emplaçaments establerts pel Comú a tal efecte, en cada campanya electoral.

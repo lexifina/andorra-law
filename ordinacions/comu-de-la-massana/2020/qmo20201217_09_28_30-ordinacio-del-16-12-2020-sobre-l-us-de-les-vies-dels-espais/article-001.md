@@ -1,0 +1,4 @@
+## Títol I.- Disposicions generals.
+# Article 1. Finalitat i àmbit d’aplicació.
+1. La present Ordinació té per objecte, en el marc de les competències comunals, la regulació dels usos i de les activitats que es duen a terme a les vies i els espais destinats a l’ús públic de titularitat comunal o dels quarts, particularment dels carrers, places, parcs, jardins, camins (tots ells identificats en la present Ordinació com a vies públiques o via pública) i del medi natural, espais naturals de domini públic que siguin de titularitat comunal o de quart, així com també de la utilització del mobiliari urbà i d’altres béns públics situats en aquests espais.
+2. L’Ordinació s’aplica igualment als titulars i usuaris d’espais privats en allò que es refereix a la conducta necessària per tal de mantenir l’agençament i la neteja de tot el territori parroquial i, en general, en tot allò que afecti els espais i béns públics.
