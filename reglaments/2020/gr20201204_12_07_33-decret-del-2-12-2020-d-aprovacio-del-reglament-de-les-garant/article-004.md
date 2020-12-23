@@ -1,0 +1,3 @@
+# Article 4. Sistema de garantia d’origen
+1. El Sistema de garantia d’origen és l’instrument a través del qual s’assegura el control i la vigilància de l’activitat objecte d’aquest Reglament, alhora que s’assegura la traçabilitat, la publicitat, la gestió permanent i l’actualització de la titularitat i el control de les garanties d’origen atorgades a l’electricitat generada a partir de fonts d’energia renovables i de cogeneració d’alta eficiència.
+2. L’Oficina de l’Energia i del Canvi Climàtic és responsable del Sistema de garantia d’origen, així com de l’expedició, les eines d’assentament i la gestió de les garanties d’origen generades.
