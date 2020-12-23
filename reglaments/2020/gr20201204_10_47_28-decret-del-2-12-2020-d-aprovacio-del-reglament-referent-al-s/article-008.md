@@ -1,0 +1,2 @@
+# Article 8. Altres vies d’administració
+Pel que fa als animals als quals, per la mida o per l’estat de deshidratació, hipovolèmia o xoc, no sigui físicament possible aplicar per via intravenosa els productes inclosos en l’article 7 d’aquest Reglament, se’ls pot administrar, després d’haver-los sedat o anestesiat, si aquesta opció és possible, pentobarbital sòdic, tiopental sòdic o embutramida per via intracardíaca, intraperitoneal o intrapulmonar.

@@ -1,0 +1,2 @@
+# Article 16. Delimitació de competències
+Correspon als departaments dels ministeris encarregats de l’agricultura i de la fauna del Govern i als comuns, en l’àmbit de les competències respectives que els atorga el Decret legislatiu del 30 de maig del 2018 de publicació del text refós de la Llei 11/2016, del 28 de juny, de tinença i de protecció d’animals, qualificar els perjudicis que s’hagin comunicat i decidir les mesures que cal emprendre en cada cas, siguin de control o de sacrifici, en les condicions establertes en aquest Reglament.
