@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquest Reglament té per objecte establir el règim jurídic de les infraestructures d’accés als serveis de telecomunicacions, així com fixar les obligacions i les responsabilitats dels usuaris, els propietaris, les comunitats de propietaris, els promotors o constructors d’edificis, els instal·ladors i d’Andorra Telecom envers aquestes infraestructures, i aprovar les normes tècniques aplicables de manera obligatòria a les diferents infraestructures de telecomunicacions que figuren en els annexos d’aquest Reglament.

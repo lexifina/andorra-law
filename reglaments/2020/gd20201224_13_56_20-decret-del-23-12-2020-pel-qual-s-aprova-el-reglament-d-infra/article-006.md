@@ -1,0 +1,4 @@
+# Article 6. Execució del projecte tècnic
+1. Els treballs d’execució de les infraestructures de telecomunicacions s’han de dur a terme de conformitat amb el o els projectes tècnics corresponents i seguint les indicacions i els requeriments del representant d’Andorra Telecom. Abans de l’execució és obligatori posar-se en contacte amb el departament tècnic, que ha de fer un replanteig sobre el terreny i identificar la xarxa existent per evitar danys durant les obres.
+2. Tant els equips inclosos en cada projecte tècnic de la instal·lació com els materials emprats en l’execució han de ser conformes a aquest Reglament i la resta de normes que siguin aplicables.
+3. Per executar treballs de modificació d’una instal·lació ja operativa, és igualment preceptiu obtenir el o els projectes tècnics corresponents, seguint el procediment d’execució establert en aquest article.
