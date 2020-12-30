@@ -1,0 +1,3 @@
+# Article 3. Definicions
+1. Pla de mobilitat sostenible per al personal de l’Administració, les entitats públiques i les empreses (PMSP): conjunt de mesures aprovades i planificades per l’òrgan gestor o de govern d’una administració, una entitat pública o una empresa que han d’optimitzar i incrementar l’eficàcia dels desplaçaments relatius a l’activitat, amb l’objectiu final de reduir les emissions de gasos d’efecte d’hivernacle (GEH), l’emissió de gasos contaminants de l’atmosfera i el trànsit rodat.
+2. Treballadors: es considera treballador la persona física que s’obliga a prestar un servei o a dur a terme una obra a canvi d’una remuneració.
