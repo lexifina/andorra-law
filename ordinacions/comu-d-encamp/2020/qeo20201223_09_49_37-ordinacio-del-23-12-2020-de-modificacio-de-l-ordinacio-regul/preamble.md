@@ -1,0 +1,12 @@
+Ordinació
+Ordinació de modificació de l’Ordinació reguladora de l’accés motoritzat i/o rodat al medi rural i natural.
+Exposició de motius
+El fort increment de la circulació de vehicles tant motoritzats com no motoritzats, els darrers anys, ha comportat un augment considerable de la pressió humana sobre els espais naturals i rurals. La potència i la maniobrabilitat dels vehicles i, d’altra banda, el progressiu accés de la població a indrets fins fa poc preservats de l’acció humana, on habiten espècies animals i comunitats vegetals d’interès natural, constitueixen una amenaça que a vegades posa en perill el manteniment de l’equilibri ecològic i la conservació dels sistemes naturals i afecta negativament els drets i la qualitat de vida de la població rural.
+El Comú d’Encamp, conscient d’aquest fet, publica aquesta modificació per tal de conciliar la pràctica de la circulació motoritzada i/o rodada amb la conservació del patrimoni natural i rural de la parròquia d’Encamp.
+L’Ordinació de modificació de l’Ordinació reguladora de l’accés motoritzat i/o rodat al medi rural i natural es divideix en tres capítols. El capítol primer regula l’objectiu, l’àmbit d’aplicació, les definicions terminològiques, les exclusions i el respecte al medi rural i natural; el capítol segon defineix les condicions per circular pels camins; i en el capítol tercer es regula l’activitat de control i el règim sancionador.
+Vista la Llei 7/2019, del 7 de febrer, de conservació de medi natural, de la biodiversitat i del paisatge; en concret, el títol setè, els articles 41, 42 i 43;
+Vista la Llei qualificada de delimitació de competències dels Comuns del 4 de novembre de 1993 i la seva modificació mitjançant la Llei 19/2017 qualificada de modificació de la Llei qualificada de delimitació de competències.
+Vista la Llei del Codi de circulació del 10 de juny del 1999 i les seves subsegüents modificacions.
+Vistos els articles 6, 7.1.a) i k), 22.2.a), c), e), h) i j) i 23 de la Llei 32/2008, del 18 de desembre del Cos de Banders;
+El Comú d’Encamp, fent ús de la potestat normativa que li és pròpia i d’acord amb el que estableixen sobre aquest fet els articles 79 de la Constitució del Principat d’Andorra i 5 de la Llei qualificada de delimitació de competències dels comuns, en la sessió de Consell de Comú celebrada el dia 23 de desembre de 2020, ha acordat l’aprovació de la següent:
+Ordinació de modificació de l’Ordinació reguladora de l’accés motoritzat i/o rodat al medi rural i natural
