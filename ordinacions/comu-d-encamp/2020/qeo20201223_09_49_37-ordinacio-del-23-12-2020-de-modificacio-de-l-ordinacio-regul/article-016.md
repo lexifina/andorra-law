@@ -1,0 +1,2 @@
+# Article 16. Control de la circulació
+Els banders comunals, els agents de circulació del Comú d’Encamp, el Servei de Policia, els agents del Cos de Banders, i, si escau, altres agents de l’autoritat, actuen com a servei de control de la circulació de vehicles motoritzats i/o rodats pels espais rurals i naturals de la parròquia d’Encamp, d’acord amb aquesta Ordinació, les Lleis i altres reglaments que la desenvolupin i les normes complementàries.
