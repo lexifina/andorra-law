@@ -1,0 +1,5 @@
+# Article 79. Inspecció periòdica dels assortidors i dels comptadors volumètrics i sistemes de transvasament anàlegs
+1. Cada any ha de ser comprovat i calibrat qualsevol sistema de transvasament dels assortidors i de comptador volumètric previst en aquest Reglament per part d’un organisme de control autoritzat, d’acord amb el procediment fixat a l’annex II. També s’ha de comprovar que s’han efectuat les revisions i comprovacions en els terminis establerts en aquest Reglament.
+2. El certificat s’ha de lliurar al departament competent, segons les modalitats i eines facilitades. El departament competent pot fixar un model de certificat únic per als organismes de control.
+3. En el cas que el calibratge sigui adequat, l’organisme de control ha de col·locar a l’assortidor un adhesiu en el qual s’indica el resultat positiu i la pròxima data de calibratge.
+4. El calibratge d’aquests sistemes és facultatiu en el cas de subministrar a vehicles o a altres elements on es produeixi un canvi de dipositari del producte, sense transacció comercial.

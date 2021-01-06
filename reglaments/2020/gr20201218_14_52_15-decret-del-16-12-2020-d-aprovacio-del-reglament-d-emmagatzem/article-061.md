@@ -1,0 +1,4 @@
+# Article 61. Modificació o canvi substancial d’una instal·lació
+1. Els tràmits que s’han de fer per a l’execució i posada en marxa d’aquestes instal·lacions són els mateixos que es preveuen en aquest Reglament per a les instal·lacions noves, segons les dimensions i la classe del producte que s’ha d’emmagatzemar.
+2. Les instal·lacions on es faci una modificació i un canvi substancial han de complir totes les prescripcions del Reglament, com si fossin instal·lacions noves.
+3. L’instal·lador, o bé el projectista, ha de proporcionar al titular de la instal·lació un informe complet sobre l’estat global de la instal·lació, tant de la part d’emmagatzematge com la de consum (comptadors, estat de la caldera, rendiments mínims, estat de les sales tècniques, etc.), perquè en tingui coneixement. Si la instal·lació requereix una declaració, cal adjuntar-hi aquesta justificació tècnica; en cas contrari, cal adjuntar la justificació tècnica en la sol·licitud de placa.
