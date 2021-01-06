@@ -1,0 +1,6 @@
+# Disposició transitòria primera
+1. Els dipòsits de paret simple s’han de substituir per dipòsits de doble paret que compleixin els requisits establerts en aquest Reglament o s’han de transformar en dipòsits de doble paret seguint les prescripcions descrites en aquest Reglament, abans del 31 de desembre del 2030, a excepció de les estacions de servei.
+2. No és necessària la transformació o el canvi de dipòsits a doble paret en les situacions següents:
+a) Dipòsits de superfície a l’interior d’edificis, quan es respectin les prescripcions de l’article 9 “Emmagatzematge en dipòsits de superfície” d’aquest Reglament, que estableix les condicions que s’han de respectar per als emmagatzematges en dipòsits de superfície.
+b) Dipòsits en fossa tancada o mig oberta, descrits a l’article 10 “Emmagatzematge en dipòsits en fossa “ d’aquest Reglament, sempre que la fossa sigui impermeable al producte emmagatzemat, que s’asseguri que no hi pot entrar aigua a l’interior i que disposi de detector de presència de producte.
+3. Els dipòsits de les estacions de servei s’han de substituir per dipòsits de doble paret o s’han de transformar en dipòsits de doble paret amb un sistema de detecció de fuites de conformitat amb la norma EN 13160, abans del 31 de desembre del 2023.

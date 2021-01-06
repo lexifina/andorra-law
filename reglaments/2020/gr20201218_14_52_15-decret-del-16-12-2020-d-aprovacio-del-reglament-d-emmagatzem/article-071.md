@@ -1,0 +1,3 @@
+# Article 71. Adaptació d’una instal·lació per fases
+1. En cas que per algun motiu raonat no es pugui adaptar de manera immediata la totalitat de la instal·lació a la reglamentació, el titular pot demanar al departament competent una autorització d’adaptació de la instal·lació per fases.
+2. El titular ha d’explicar en la sol·licitud els motius pels quals no es pot fer l’adaptació de tota la instal·lació i ha de proposar un calendari d’actuacions per adaptar-la íntegrament a la normativa. En qualsevol cas, els primers treballs que s’han de fer són la instal·lació dels elements de seguretat (com ara el limitador de sobreompliment), les proves d’estanquitat del dipòsit i les proves de pressió de les canonades.

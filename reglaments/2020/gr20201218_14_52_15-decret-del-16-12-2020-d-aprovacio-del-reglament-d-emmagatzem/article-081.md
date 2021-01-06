@@ -1,0 +1,4 @@
+## Capítol vuitè. Obligacions, responsabilitats i infraccions i sancions
+# Article 81. Assegurança de les instal·lacions i dels qui subministren
+1. Els titulars de les instal·lacions sotmeses a aquest Reglament han de disposar d’una assegurança contractada amb una companyia legalment autoritzada a operar a Andorra que cobreixi la responsabilitat derivada dels danys que, amb motiu de l’explotació de la instal·lació, es puguin ocasionar a tercers o al medi ambient, per un import no inferior a tres-cents mil euros (300.000 €), amb franquícies inferiors a l’1% i sense limitacions.
+2. Les empreses que subministren productes previstos en aquest Reglament han de disposar d’una assegurança contractada amb una companyia legalment autoritzada a operar a Andorra que cobreixi la responsabilitat civil derivada de les actuacions professionals de l’empresa, per un import no inferior a tres-cents mil euros (300.000 €), amb franquícies inferiors a l’1% i sense limitacions.

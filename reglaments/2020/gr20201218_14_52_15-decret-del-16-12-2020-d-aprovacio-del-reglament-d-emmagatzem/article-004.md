@@ -1,0 +1,5 @@
+# Article 4. Formes i capacitats d’emmagatzematge i consum
+1. L’emmagatzematge es pot efectuar en dipòsits fixos o recipients mòbils, segons les limitacions que es determinen en aquest Reglament per a cada cas.
+2. Les instal·lacions de consum fixes només poden ser alimentades per instal·lacions d’emmagatzematge fixes, a excepció de les instal·lacions provisionals previstes en aquest Reglament.
+3. La capacitat d’emmagatzematge de la instal·lació no pot ser inferior a l’equivalent a quaranta-cinc dies de la despesa nominal normal total dels aparells de consum que alimenta. El càlcul d’aquesta capacitat mínima s’ha de fer segons el que estableix l’annex I d’aquest Reglament.
+4. En cas de reforma o adaptació d’una instal·lació ja existent, i en cas que sigui tècnicament impossible complir amb aquesta capacitat, es poden instal·lar dipòsits amb menys volum, però sempre vetllant per instal·lar el dipòsit amb la màxima capacitat que es pugui donar. En aquest cas cal adjuntar en la documentació administrativa el document que ho justifiqui.

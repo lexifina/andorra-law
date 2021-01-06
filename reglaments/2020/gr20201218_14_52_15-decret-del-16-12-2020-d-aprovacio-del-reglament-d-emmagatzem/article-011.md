@@ -1,0 +1,3 @@
+# Article 11. Emmagatzematge en dipòsits mig soterrats
+Els dipòsits mig soterrats són les instal·lacions en què part del dipòsit queda per sobre del nivell del terreny. Aquesta part ha d’estar coberta per sorra de riu rentada i inerta, amb un gruix comprès entre 0,5 i 1,5 metres a la part superior del dipòsit (zona a de l’esquema 3) i d’1 metre com a mínim en qualsevol punt d’encontre entre el dipòsit i el nivell del terreny (zona b de l’esquema 3). Aquests dipòsits han de complir les condicions dels dipòsits soterrats.
+Esquema 3: definició dels gruixos en funció de la zona (a: entre 0,5 i 1,5 metres; b: 1 metre).
