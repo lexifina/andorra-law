@@ -1,0 +1,4 @@
+# Article 9. Liquidació de l’impost sobre habitatges buits (IHB)
+1. L’Administració tributària liquida, mitjançant el model aprovat pel Ministeri de Finances, l’impost sobre habitatges buits (IHB), d’acord amb les dades que constin al Registre d’Habitatges Buits (RHB), l’últim dia del trimestre següent a la meritació de l’impost.
+2. La presentació del rebut a la domiciliació bancària té efectes de notificació de la liquidació practicada per l’Administració.
+3. En el supòsit que la declaració d’alta o de modificació al Registre d’Habitatges Buits (RHB) s’hagi presentat amb posterioritat a la liquidació de l’impost per part de l’Administració tributària, l’obligat tributari ha de presentar la declaració per liquidar l’impost, mitjançant el model aprovat pel ministeri encarregat de les finances.

@@ -1,0 +1,2 @@
+# Article 11. Declaracions addicionals o substitutives
+Els obligats tributaris han de presentar declaracions addicionals o substitutives de la liquidació emesa per l’Administració tributària quan hagin presentat declaracions d’alta, modificació o baixa al Registre d’Habitatges Buits (RHB) amb dades errònies o incompletes, i calgui esmenar-ne els defectes, en tots els casos en què aquestes declaracions perjudiquin els interessos de l’Administració tributària, perquè s’hagin liquidat quantitats inferiors a les que corresponguin com a conseqüència d’aquests errors o omissions.

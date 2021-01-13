@@ -1,0 +1,5 @@
+# Article 12. Requeriments d’informació
+En els requeriments d’informació que faci l’Administració tributària en virtut del que està establert a l’apartat 8 de l’article 26 de la Llei 3/2019, del 17 de gener, de mesures urgents relatives a l’arrendament d’habitatges, s’ha de concedir un termini no inferior a tretze dies, comptats a partir de l’endemà de la notificació del requeriment, per aportar la informació sol·licitada, pel que fa als requeriments que afecten un sol obligat tributari, i de dos mesos quan afecten una pluralitat d’obligats tributaris o un nombre indeterminat d’integrants d’un cens o registre.
+Article 13. Procediment de comprovació
+En cas de discrepància, la determinació de si l’habitatge està buit als efectes de l’impost sobre habitatges buits (IHB) s’ha de fer d’acord amb el procediment de comprovació de gestió, establert al Reglament d’aplicació dels tributs, i sempre de conformitat amb els principis generals de prova i les presumpcions en matèria tributària de la Llei de bases de l’ordenament tributari.
+Cosa que es fa pública per a coneixement general.
