@@ -1,0 +1,4 @@
+# Article 28. Carnet d’instal·lador elèctric de molt baixa tensió i fibra òptica
+1. La persona que realitza, fa el manteniment, repara, modifica o amplia aparells o instal·lacions de molt baixa tensió i fibra òptica ha de disposar del carnet professional amb la categoria d’instal·lador elèctric de molt baixa tensió i fibra òptica.
+2. Per obtenir la categoria d’instal·lador elèctric de molt baixa tensió i fibra òptica cal superar les proves de capacitació convocades pel ministeri competent i segons les disposicions del Reglament de capacitació professional vigent. Els requeriments teòrics i pràctics queden determinats pel ministeri competent en seguretat industrial.
+3. L’expedició, la renovació i la baixa del carnet professional queda regulat pel que disposa el Reglament regulador del carnet professional vigent.

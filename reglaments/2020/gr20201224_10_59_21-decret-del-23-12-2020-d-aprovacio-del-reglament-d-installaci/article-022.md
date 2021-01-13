@@ -1,0 +1,6 @@
+# Article 22. Posada en servei de les instal·lacions de molt baixa tensió de tipus C
+1. La direcció d’obra ha de vetllar perquè s’efectuïn tots els controls i totes les comprovacions necessàries abans de la posada en servei de la instal·lació de molt baixa tensió de tipus C.
+2. En finalitzar els treballs i les comprovacions pertinents, abans de la posada en servei de la instal·lació, el tècnic director de l’obra ha de registrar al departament competent, segons les modalitats i les eines facilitades i d’acord amb el que està establert al Reglament de tramitació administrativa simplificada, del 19 de desembre del 2018, el certificat final d’obra de baixa tensió que acrediti que els treballs s’han executat subjectes estrictament al projecte autoritzat.
+3. En el supòsit que s’hagin efectuat modificacions respecte al projecte original, s’ha d’adjuntar al certificat de final d’obra un annex en què es justifiquin les modificacions fetes.
+4. L’instal·lador, un cop acabada la instal·lació elèctrica de molt baixa tensió, ha de registrar al departament competent un butlletí elèctric de molt baixa tensió, que valida el departament competent un cop es registra el certificat de final d’obra.
+5. Un cop validat el butlletí, si escau, el titular de la instal·lació pot formalitzar el contracte de subministrament a l’empresa subministradora dels diferents serveis.
