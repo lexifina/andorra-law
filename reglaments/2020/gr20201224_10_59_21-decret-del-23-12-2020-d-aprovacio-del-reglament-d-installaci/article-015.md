@@ -1,0 +1,2 @@
+# Article 15. Requisits per a les instal·lacions de telecomunicacions relatives a la xarxa de distribució de fibra òptica
+Els requisits tècnics per a les instal·lacions de telecomunicacions relatives a la xarxa de distribució de fibra òptica queden regulats per les normes tècniques, en especial en l’annex I, norma tècnica de les infraestructures de telecomunicacions, i l’annex II, norma tècnica de construcció de rases i cambres del Reglament d’infraestructures de telecomunicacions del Principat d’Andorra vigent.

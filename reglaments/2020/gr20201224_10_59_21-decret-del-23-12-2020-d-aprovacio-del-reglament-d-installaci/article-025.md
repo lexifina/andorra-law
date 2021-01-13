@@ -1,0 +1,3 @@
+# Article 25. Manteniment de les instal·lacions
+Els titulars de les instal·lacions han de mantenir en bon estat de funcionament les seves instal·lacions, i fer-les servir d’acord amb les seves característiques i abstenint-se d’intervenir-hi per modificar-les. Si són necessàries modificacions, les ha de dur a terme un instal·lador autoritzat.
+Les empreses que disposen de personal de manteniment propi, amb carnet d’instal·lador de molt baixa tensió i fibra òptica en vigència, poden efectuar, per si mateixes, el manteniment, però han de procedir a les revisions periòdiques efectuades per un organisme d’inspecció i control.
