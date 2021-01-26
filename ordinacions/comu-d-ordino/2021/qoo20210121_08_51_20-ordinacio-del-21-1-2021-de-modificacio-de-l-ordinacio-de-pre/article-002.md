@@ -1,0 +1,8 @@
+# Article 2
+Es modifica l’apartat 4 “Pagament” de l’article 30 Aparcaments comunals que queda de la següent manera:
+L’import dels preus fixats per utilització horària, es farà efectiu abans de la retirada del corresponent tiquet lliurat pels sistemes expenedors habilitats.
+Pel que fa al preu horari, la primera ½ hora d’aparcament serà gratuïta.
+Pel que fa el preu públic del pupil·latge de vehicles retirats per la grua del Servei d’atenció ciutadana i circulació, cal fer-lo efectiu, juntament amb l’import de la sanció, abans de retirar el vehicle, a les oficines de l’aparcament comunal.
+La resta de preus es faran efectius a principis de cada mes, a les oficines comunals, i pel que fa als pagaments successius mitjançant càrrec domiciliat al compte que l’obligat al pagament designi en una entitat bancària legalment establerta al Principat, o també subsidiàriament per ingrés a les oficines comunals.
+Pel que fa als abonaments, l’abonat haurà d’ingressar a la signatura del contracte, un dipòsit per l’import corresponent a una mensualitat contractada, a fi de garantir els pactes del contracte. Tanmateix, abonarà l’import de 5 € en concepte de dipòsit pel lliurament de la targeta d’accés, que li serà reemborsat a la finalització del contracte previ retorn de la targeta en condicions de reutilització.
+Al lliurament del comandament a distància de la porta d’accés als usuaris de l’aparcament vertical caldrà abonar la quantitat establerta en concepte de dipòsit, el qual podrà ser recuperat a la finalització del contracte i retorn de l’aparell en estat de correcte funcionament. En cas de pèrdua o deteriorament de l’aparell aquest dipòsit es cancel·larà a favor del Comú.
