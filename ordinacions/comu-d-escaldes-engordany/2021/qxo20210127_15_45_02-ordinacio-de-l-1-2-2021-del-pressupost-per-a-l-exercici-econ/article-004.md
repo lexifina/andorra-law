@@ -1,0 +1,2 @@
+# Article 4. Vinculació de crèdits pressupostaris
+Als efectes previstos a l’article 64.2 de la Llei de les finances comunals, els crèdits consignats en els estats de despeses tenen un abast limitatiu i vinculant a nivell de concepte per a la generalitat de les despeses, encara que no siguin plurianuals, i, per consegüent, no es poden autoritzar despeses l’import de les quals excedeixi els crèdits pressupostaris d’acord amb la seva vinculació respectiva.
