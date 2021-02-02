@@ -1,0 +1,3 @@
+# Article 4. Obligacions accessòries
+El Comú pot demanar i exigir a les persones obligades al pagament dels preus públics, les declaracions o aportacions d’informació que consideri necessàries per a determinar les dades o els elements referents als serveis i que siguin necessàries per a l’aplicació de les tarifes.
+Tret que existeixin normes específiques que ho prohibeixin, el Comú pot suspendre la prestació dels serveis o la realització d’activitats sotmeses a preu públic, quan les persones obligades al pagament incompleixin l’obligació d’aportar declaracions o les dades sol·licitades, quan obstaculitzin les comprovacions o quan no satisfacin les quotes vençudes, sense perjudici d’exigir els pagaments dels preus públics, els recàrrecs i interessos moratoris acreditats.
