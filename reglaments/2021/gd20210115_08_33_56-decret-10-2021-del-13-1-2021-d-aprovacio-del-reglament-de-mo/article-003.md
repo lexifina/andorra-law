@@ -1,0 +1,6 @@
+# Article 3. Modificació del primer paràgraf de l’apartat 8 de l’article 5 del Reglament de quota especial de les autoritzacions d’immigració temporals per a les activitats de la temporada d’hivern 2020-2021 en el sector hoteler
+Es modifica el primer paràgraf de l’apartat 8 de l’article 5 del Reglament de quota especial de les autoritzacions d’immigració temporals per a les activitats de la temporada d’hivern 2020-2021 en el sector hoteler, que queda redactat com segueix:
+“Article 5. Nombre d’autoritzacions per a cada empresa i condicions de concessió
+[…]
+8. Les empreses que apliquen una suspensió temporal dels contractes de treball o una reducció de la jornada laboral dels assalariats, de conformitat amb la normativa aplicable en matèria de mesures excepcionals i urgents per la situació d’emergència sanitària causada per la pandèmia del SARS-CoV-2, no poden sol·licitar cap autorització d’immigració en el marc d’aquest Reglament de quota si l’autorització d’immigració és per a la mateixa ocupació que la d’un treballador de l’empresa afectat per alguna d’aquestes mesures. El Servei d’Immigració efectua les verificacions corresponents prop del ministeri competent en matèria de treball abans d’atorgar-ne cap.
+[…]”
