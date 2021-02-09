@@ -1,0 +1,5 @@
+# Article 2
+Es creen els codis i les tarifes següents per als serveis d’atenció al pacient subagut geriàtric i d’atenció psicogeriàtrica aguda següents:
+Lletra clau | Codi | Descripció | Tarifa diària | % reemb.
+ESP | ESG | Estada subaguda geriàtrica. Atenció a persones més grans de 65 anys que presenten una descompensació del seu estat de salut que requereix una atenció especialitzada en règim d’ingrés sense necessitat d’alta tecnologia diagnòstica o terapèutica. Ingrés en la unitat de subaguts de geriatria d’El Cedre. Estada no superior a 60 dies. | 160 € | 90%
+ESP | EPG | Estada de psicogeriatria. Atenció de pacients més grans de 65 anys, majoritàriament, afligits de trastorns mentals orgànics (demència), que requereixen un tractament perquè presenten símptomes greus o alteracions conductuals importants, deguts a la malaltia de base o a malalties intercurrents, que no són susceptibles de maneig en el medi habitual de la persona (domicili o residència). Ingrés en la unitat de psicogeriatria d’El Cedre. Estada no superior a 90 dies. | 160 € |

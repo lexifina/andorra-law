@@ -1,0 +1,16 @@
+Decret 34/2021, del 3 de febrer del 2021
+Decret 34/2021, del 3-2-2021 de modificació de l’annex del Reglament d’aplicació núm. 20, “Nomenclatura general d’actes professionals, procediments i pròtesis de la Caixa Andorrana de Seguretat Social”, pel que fa al pacient subagut geriàtric i d’atenció psicogeriàtrica aguda del Servei Andorrà d’Atenció Sanitària.
+Exposició de motius
+En el marc del Servei d’Envelliment i Salut creat dins el Servei Andorrà d’Atenció Sanitària (SAAS), escau establir el finançament de les diferents prestacions que ofereix aquest servei.
+Una de les prestacions és l’atenció al pacient subagut geriàtric, adreçada a persones més grans de 65 anys que presenten una descompensació del seu estat de salut que requereix una atenció especialitzada en règim d’ingrés sense necessitat d’alta tecnologia diagnòstica o terapèutica.
+Aquesta atenció la proveeix de forma interdisciplinària l’equip professional format pel metge especialista en geriatria, la infermera, l’auxiliar d’infermeria fisioterapeuta i el treballador social.
+L’objectiu de l’atenció és oferir la possibilitat d’una recuperació funcional adient al pacient geriàtric, que li permeti retornar al seu entorn habitual en les mateixes o similars condicions funcionals que tenia prèviament a la descompensació aguda de la seva patologia crònica.
+L’ingrés es du a terme a la unitat de subaguts del Centre Sociosanitari El Cedre.
+Una altra prestació és l’atenció psicogeriàtrica aguda, destinada a l’atenció de pacients més grans de 65 anys, majoritàriament, afligits de trastorns mentals orgànics (demència), que requereixen un tractament perquè presenten símptomes greus o alteracions conductuals importants, deguts a la malaltia de base o a malalties intercurrents, que no són susceptibles de maneig en el medi habitual de la persona (domicili o residència).
+L’objectiu del servei de psicogeriatria és el diagnòstic, el tractament i la rehabilitació dels pacients ancians que pateixen un trastorn mental orgànic o mental greu no susceptible de ser assistit de forma ambulatòria, i mantenir l’ingrés fins que la compensació de la malaltia permeti reintegrar-los en la comunitat o ubicar-los en un nivell assistencial d’acord amb les seves necessitats.
+L’atenció la proveeix en règim d’ingrés de forma interdisciplinària l’equip professional format pel metge especialista en geriatria, la infermera, l’auxiliar d’infermeria fisioterapeuta i el treballador social.
+L’ingrés es du a terme a la unitat de psicogeriatria del Centre Sociosanitari El Cedre.
+Per assegurar el finançament adequat d’aquests serveis, escau aprovar les lletres clau i les tarifes de responsabilitat corresponents de la Caixa Andorrana de Seguretat Social.
+Vistos els articles 134, 135, 136 i 141 de la Llei 17/2008, del 3 d’octubre, de la seguretat social, que estableixen que correspon al Govern fixar i actualitzar la nomenclatura i les tarifes de responsabilitat, així com el règim d’atorgament de les prestacions, després d’un informe del Consell d’Administració de la Caixa Andorrana de Seguretat Social;
+Vist l’informe del Consell d’Administració de la Caixa Andorrana de Seguretat Social aprovat en la sessió del 26 de gener del 2021;
+A proposta del ministre de Salut, el Govern, en la sessió del 3 de febrer del 2021, aprova aquest Decret amb el contingut següent:
