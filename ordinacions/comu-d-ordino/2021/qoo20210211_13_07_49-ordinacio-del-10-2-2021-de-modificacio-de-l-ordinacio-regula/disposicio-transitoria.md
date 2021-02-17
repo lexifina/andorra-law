@@ -1,0 +1,2 @@
+# Disposició transitòria 2
+Els establiments situats en el casc antic que a l’entrada en vigor de la present ordinació disposin de llicència d’obertura de comerç i no compleixin amb l’obligació establerta en l’article 11.1 de la mateixa, en quant a les característiques dels materials de les taules i cadires, disposaran de termini fins al 15 de març de 2022 per poder-se adaptar. Si transcorregut aquest termini no es compleix amb la referida obligació quedarà sense efecte la llicència atorgada.
