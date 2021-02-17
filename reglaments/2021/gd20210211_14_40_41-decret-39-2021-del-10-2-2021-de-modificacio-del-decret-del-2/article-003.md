@@ -1,0 +1,3 @@
+# Article 3. Modificació de l’apartat 6 de l’article 7
+Es modifica l’apartat 6 de l’article 7, intitulat Contingut de cada apartat, del Reglament del Butlletí Oficial del Principat d’Andorra, que queda redactat de la forma següent:
+“6. Els apartats 6 a 13, “Comuns”, inclouen les ordinacions, els reglaments i les altres disposicions aprovades per cada comú, els plans d’ordenació i urbanisme parroquials (POUP), els nomenaments i els cessaments, els edictes i anuncis relatius a concursos i subhastes, a oferta pública de treball i a adjudicació i ampliació de contractes, els calendaris i horaris, les notificacions, les subvencions i tots els altres anuncis la publicació dels quals sigui ordenada per un òrgan d’un comú.”
