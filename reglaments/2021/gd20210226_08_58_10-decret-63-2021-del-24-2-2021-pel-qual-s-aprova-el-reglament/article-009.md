@@ -1,0 +1,2 @@
+# Article 9. Pròrroga de les reunions del Comitè Director, de les comissions i dels grups de treball o dels panels d’experts
+Les reunions podran ser prorrogades durant un o més dies. La pròrroga podrà acordar-se a proposta del president del Comitè Director o de qualsevol de les altres comissions, o a petició com a mínim d’un 25% dels seus membres. Independentment del nombre de sessions en què se celebri la reunió, es considerarà única i s’aixecarà una sola acta per a totes les sessions.
