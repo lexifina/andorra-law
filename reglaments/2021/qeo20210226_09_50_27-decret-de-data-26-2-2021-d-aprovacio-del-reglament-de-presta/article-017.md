@@ -1,0 +1,4 @@
+# Article 17. Suspensió i retorn de la prestació
+1. La prestació podrà ser suspesa quan la persona beneficiària no atengui de manera justificada els requeriments que el Comú dugui a terme per comprovar la continuïtat del compliment dels requisits per ser beneficiari de la prestació social concedida.
+2. En aquest cas, el Comú notificarà per escrit aquesta suspensió i atorgarà un termini de 10 dies hàbils als efectes que compleixi amb el requeriment realitzat i/o realitzi les al·legacions que consideri escaients. Transcorregut l’indicat termini el Comú pot resoldre de forma motivada l’extinció de la prestació.
+3. Els perceptors de les prestacions socials o els membres de la unitat familiar o de convivència estan obligats a comunicar al Comú d’Encamp que s’ha produït alguna de les causes d’extinció de l’article 16 o de suspensió indicades als apartats 1 i 2 d’aquest article i, si escau, han de reintegrar les quanties corresponents.
