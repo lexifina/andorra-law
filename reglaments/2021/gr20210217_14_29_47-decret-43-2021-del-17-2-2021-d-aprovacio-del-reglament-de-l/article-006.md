@@ -1,0 +1,4 @@
+# Article 6. Pròrroga
+A partir de l’aprovació de l’ajut, la persona beneficiària ha de presentar en els primers deu dies del mes la declaració mensual de pèrdua d’ingressos derivada del lloguer de locals comercials o habitatges del mes anterior.
+Article 7. Durada
+La durada de l’ajut econòmic ocasional destinat als propietaris de locals comercials i d’habitatge de lloguer que han vist reduïts substancialment els ingressos de la unitat familiar amb motiu de les mesures excepcionals per l’emergència sanitària causada pel SARS-CoV-2 és per al període comptat a partir de l’1 de gener i mentre es continuïn complint els requisits i estigui en vigor la reducció de la renda de locals per a negoci i dels habitatges de lloguer, regulada per la normativa que s’assenyala en l’article 1 d’aquest Reglament.

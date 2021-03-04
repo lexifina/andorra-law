@@ -1,0 +1,2 @@
+# Article 1. Objecte
+L’objecte d’aquest Reglament és regular els requisits exigits per beneficiar-se de l’ajut econòmic ocasional destinat als propietaris de locals comercials i d’habitatges que han vist reduïts substancialment els ingressos de la unitat familiar en virtut de les mesures excepcionals en matèria d’arrendaments establertes als articles 46 i 48 de la Llei 16/2020, del 4 de desembre, de noves mesures excepcionals i urgents per la situació d’emergència sanitària causada pel SARS-CoV-2; el procediment de sol·licitud, la quantia i la durada de l’ajut.
