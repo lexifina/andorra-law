@@ -1,0 +1,4 @@
+# Article 5. Beneficis del Programa
+1. Els beneficis del Programa, quan els oferents d’ocupació que se’n poden beneficiar siguin el Consell General, les entitats parapúbliques, les societats públiques, les entitats socials sense afany de lucre que fan treballs per a la inclusió social o laboral de les persones al Principat d’Andorra i les empreses d’inclusió sociolaboral, consisteixen en subvencions, d’acord amb el que estableix l’article 26.1.a del Reglament de l’ocupació, i s’atribueixen en aplicació del règim reglat.
+Quan les entitats beneficiàries siguin l’Administració general o l’Administració de justícia, la contractació la fa directament el SOA, tot i que la dependència funcional de les persones contractades mitjançant aquest Programa de millora de l’ocupabilitat és de les administracions corresponents.
+2. Pot ser objecte de subvenció, en seguiment de les previsions del Programa, la contractació de persones demandants d’ocupació en recerca inscrites al SOA.
