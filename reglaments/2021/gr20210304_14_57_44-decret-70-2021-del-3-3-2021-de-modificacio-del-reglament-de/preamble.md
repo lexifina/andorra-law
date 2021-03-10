@@ -1,0 +1,9 @@
+Decret 70/2021, del 3 de març del 2021
+Decret 70/2021, del 3-3-2021 de modificació del Reglament de creació de la Direcció Assistencial i la Direcció Econòmica i de Recursos Generals del Servei Andorrà d’Atenció Sanitària.
+Exposició de motius
+En data 14 de desembre del 2016 es va aprovar el Reglament de la Direcció Assistencial i la Direcció Econòmica i de Recursos Generals del Servei Andorrà d’Atenció Sanitària (SAAS).
+Per decret del 25 d’abril del 2018 es va fer una primera modificació del contingut d’aquest Reglament a l’efecte de reorganitzar l’estructura de la Direcció Econòmica i de Recursos Generals del Servei Andorrà d’Atenció Sanitària.
+Per decret del 14 de maig del 2019, es va fer una segona modificació del contingut d’aquest Reglament a l’efecte d’incorporar a l’estructura de la Direcció Econòmica i de Recursos Generals del Servei Andorrà d’Atenció Sanitària la figura d’un assessor jurídic i a l’ensems cap de contractació, i es va transformar la Secció de Contractació en el Servei d’Assessoria Jurídica i Contractació.
+En l’actualitat, s’ha evidenciat la necessitat d’incorporar a l’estructura de la Direcció Assistencial del Servei Andorrà d’Atenció Sanitària les figures d’un director mèdic i d’un director d’infermeria, sota el comandament de la figura del director assistencial o sotsdirector assistencial, tenint en compte que l’estructura que s’estableix unifica els processos de suport assistencial de les unitats organitzatives que configuren el Servei Andorrà d’Atenció Sanitària.
+Ateses les consideracions esmentades, a proposta del ministre de Salut, el Govern, en la sessió del 3 de març del 2021, aprova aquest Decret amb el contingut següent:
+Decret 70/2021, del 3 de març, de modificació del Reglament de creació de la Direcció Assistencial i la Direcció Econòmica i de Recursos Generals del Servei Andorrà d’Atenció Sanitària
