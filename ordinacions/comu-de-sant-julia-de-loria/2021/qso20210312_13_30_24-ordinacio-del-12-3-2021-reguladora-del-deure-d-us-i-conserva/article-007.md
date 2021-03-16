@@ -1,0 +1,3 @@
+# Article 7. Resolució
+1.- Adoptada la resolució per la Junta de Govern, es notifica l’acord mitjançant ordre d’execució, que és requeriment administratiu al propietari, que l’obliga a complir el contingut de la resolució en els termes, condicions i terminis establerts.
+2.- L’obligat ha de realitzar les actuacions necessàries i requerides en un termini raonable per a la seva realització de la forma que s’estableix en l’ordre d’execució, amb l’advertiment que, en cas que no es realitzin, es declara l’incompliment s’habilita al Comú per a realitzar l’execució subsidiària dels treballs necessaris.
