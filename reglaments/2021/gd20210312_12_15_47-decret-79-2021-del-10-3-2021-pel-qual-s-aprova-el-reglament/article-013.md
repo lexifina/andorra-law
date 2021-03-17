@@ -1,0 +1,10 @@
+# Article 13. Inscripció i derivació al Servei d’Ocupació d’Andorra
+1. Les persones beneficiàries del Programa poden inscriure’s al Servei d’Ocupació d’Andorra (SOA) com a demandants de serveis en situació d’ocupació i poden iniciar l’itinerari d’orientació, les formacions ocupacionals i les accions de capacitació. Una vegada inscrites disposen d’un tècnic d’orientació de referència que està en coordinació directa amb la persona referent del Programa.
+2. Finalitzada la durada del contracte del Programa, es pot inscriure en recerca de feina com a demandant al SOA.
+3. Si l’adolescent o jove ha conclòs correctament el Programa, pot optar a les ofertes de feina disponibles al Servei d’Ocupació d’Andorra i a les que s’obtinguin mitjançant el prospector laboral, a través del Programa de foment de la contractació de joves de 16 a 25 anys, sempre que compleixin els requisits següents:
+a) Estar disponible per a la recerca activa d’ocupació.
+b) Seguir un itinerari personal d’ocupació, elaborat a partir d’una primera entrevista de diagnòstic individualitzada amb un tècnic d’ocupació del Servei d’Ocupació d’Andorra, que serà el seu orientador laboral de referència, per identificar el conjunt d’accions necessàries per millorar la seva ocupabilitat.
+c) Seguir un itinerari de capacitació i formació, a partir de les propostes de la cartera de serveis del Servei d’Ocupació d’Andorra, amb l’objectiu de millorar les possibilitats d’accés a l’ocupació, complint els terminis establerts en el calendari d’implementació pactat amb el Servei d’Ocupació en formalitzar l’acord individual.
+d) Haver cotitzat a la CASS un mínim de sis mesos pel Programa, amb un mínim de quatre mesos consecutius en una mateixa empresa.
+e) Presentar un informe favorable de la Comissió d’Avaluació de Seguiment del Programa.
+4. A aquest efecte, el ministeri competent en matèria d’afers socials i el d’ocupació poden establir els protocols que considerin oportuns per garantir l’efectivitat de la inscripció i derivació al SOA.
