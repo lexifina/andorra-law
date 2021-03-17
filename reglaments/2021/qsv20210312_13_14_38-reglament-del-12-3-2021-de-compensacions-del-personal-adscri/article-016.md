@@ -1,0 +1,6 @@
+# Article 16. Formació interna.
+1. S’entén per formació interna la circumstància per la qual el personal adscrit al Comú de Sant Julià de Lòria imparteix formació especialitzada relativa al seu àmbit de responsabilitat i/o derivada dels seus coneixements tècnics a altres membres del Comú, de forma voluntària, autoritzada i formalment motivada.
+2. La persona que fa formació interna desenvolupa aquesta tasca dins del seu horari laboral sempre que sigui possible, i pot redistribuir la seva jornada laboral ordinària si fos necessari en funció de les necessitats del departament.
+3. La compensació amb hores de descans pel concepte de formació interna impartida fora de la jornada laboral diària ordinària s’estableix segons l’annex nº 1.
+4. La compensació amb hores de descans es pot efectuar en el termini d’un mes a partir de la sol·licitud de realització de la formació o durant els 3 mesos posteriors a la realització de la formació.
+5. La compensació en temps de descans per formació interna elaborada i impartida fora de la jornada laboral diària ordinària es realitza a raó de 1h 20 minuts en cas de realitzar-se de dilluns a divendres i 1h i 35 minuts en cas de realitzar-se en caps de setmana.
