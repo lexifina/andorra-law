@@ -1,0 +1,4 @@
+# Article 2. Objecte
+1. L’objecte del present reglament rau en la regulació, concreció i unificació de criteris relacionats amb l’ascens o la progressió en un escalat de graus consecutius sense necessitat de canviar de lloc de treball.
+2. Els objectius principals del sistema de la gestió de la carrera professional horitzontal estan relacionats amb la millora de la productivitat, la motivació, la formació i la capacitació del personal per assolir una millora en la qualitat de servei prestat i fomentar i retenir el talent dins del Comú.
+3. La gestió i sistematització del conceptes inclosos en aquest reglament impliquen un compromís per part de tot el personal adscrit al Comú de Sant Julià de Lòria, i sobre tot pels comandaments, els quals han de vetllar per potenciar el creixement de les persones a través d’una gestió que garanteixi la igualtat d’oportunitats.
