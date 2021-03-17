@@ -1,0 +1,10 @@
+## Capítol V. Uniformitat, emblemes i material
+# Article 34. Uniformitat
+1. La uniformitat es composa pel conjunt de peces que constitueixen cadascun dels uniformes, epis, distintius, equip i altres complements de que es disposa per dur a terme les tasques i funcions a desenvolupar pel Servei de Circulació Comunal.
+2. Tots els membres del Servei de Circulació Comunal, sempre que estiguin de servei portaran la uniformitat que pertoqui al complert, que haurà d’estar en perfectes condicions d’ús i de neteja per garantir la bona imatge i la seguretat de la persona.
+3. L’uniforme de gala s’ha de vestir en els actes oficials i públics en que s’exigeixi així, i pot vestir-se en els actes socials en que les circumstàncies ho aconsellin.
+4. El Cap de Servei, mitjançant circular interna, determinarà el moment de canvi de la uniformitat d’estiu i d’hivern així com la composició de les peces corresponents. Eventualment, quan les circumstàncies climatològiques del moment ho aconsellin, el comandament de servei podrà autoritzar que s’ajustin les peces de l’uniforme a les eventualitats climatològiques.
+5. En cap cas es portarà cap peça, complement, insígnia, estri o element que no pertanyi a la uniformitat que pertoqui segons l’època de l’any o retirats d’ús. Tampoc s’utilitzarà l’uniforme o els seus complements per a fins particulars.
+6. Els aspirants que no superin el període de prova resten obligats a retornar l’uniforme, equipament, material, emblemes. en el termini màxim de 72 hores a comptar de la notificació del resultat amb total independència dels recursos que es puguin interposar contra la decisió de no superació del període de prova.
+7. Les persones que causin baixa definitiva del servei resten obligats a retornar l’uniforme, equipament, material, emblemes,. en el termini màxim de 72 hores a comptar de la data efectiva de finalització del l’activitat laboral en el Servei de Circulació Comunal.
+8. En cas de no retornar part dels components lliurats inicialment a la persona, li serà descomptat de la darrera nòmina o de la quitança els imports corresponents als components que manquin.

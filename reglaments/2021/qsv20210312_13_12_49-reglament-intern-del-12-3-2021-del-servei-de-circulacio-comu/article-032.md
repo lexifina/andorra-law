@@ -1,0 +1,5 @@
+# Article 32. Permisos administratius
+1. És d’aplicació al personal del Servei de Circulació Comunal els permisos administratius previstos a l’Ordinació de la Funció Pública del Comú de Sant Julià de Lòria.
+2. Es poden concedir els permisos retribuïts sempre que estiguin degudament aprovats pel Cap de Servei, pel departament de Gestió i Desenvolupament de Persones o si s’escau per la Junta de Govern previ informe del Cap del Servei de Circulació Comunal.
+3. En causes justificades, i de manera excepcional, es poden tramitar els permisos administratius amb 48 hores d’antelació, però aquests resten a l’aprovació pertinent i el Cap de Servei i/o el departament de Gestió i Desenvolupament de Persones poden demanar el justificant corresponent.
+4. No s’autoritzen permisos administratius per assumptes personals el dia següent o anterior a un període de vacances i/o recuperables, excepte casos excepcionals aprovats directament pel Cap de Servei i el Cap del Departament de Gestió i Desenvolupament de Persones.

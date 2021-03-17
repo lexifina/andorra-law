@@ -1,0 +1,5 @@
+# Article 4. Registre de dades personals
+1. Es crea, depenent del Cap de Servei i del departament de Gestió i Desenvolupament de Persones el registre de dades professionals i personals en el que s’inscriuen les dades referents a la situació professional dels membres del Servei de Circulació comunal de Sant Julià de Lòria.
+2. El Cap de Servei i el departament de Gestió i Desenvolupament de Persones del Comú de Sant Julià gestionen aquest registre i han de vetllar per adoptar les mesures necessàries per assegurar la protecció i el caràcter confidencial de les dades contingudes.
+3. Tota persona adscrita al Servei de Circulació Comunal haurà de notificar al Cap de Servei i/o al departament de Gestió i Desenvolupament de Persones del Comú tota modificació de les dades incloses en dit registre.
+4. La persona té dret d’accés i a l’obtenció de certificacions sobre tota la informació existent al seu nom en el registre de personal, així com de rectificació, supressió i oposició en els termes previstos per la Llei qualificada de protecció de dades personals per als fitxers de naturalesa pública.
