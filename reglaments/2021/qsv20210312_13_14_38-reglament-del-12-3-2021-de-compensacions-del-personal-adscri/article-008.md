@@ -1,0 +1,9 @@
+# Article 8. Responsabilitat addicional (CRA)
+1. S’entén per responsabilitat addicional la circumstància per la qual una persona assumeix provisional i transitòriament unes funcions de nivell superior per un període seguit no inferior a 30 dies naturals.
+2. Per determinar i atorgar un CRA es seguirà el procediment i condicions establertes a l’annex 2 del present reglament.
+3. La compensació per aquesta circumstància és un complement retributiu mensual segons el nivell del lloc de treball que assumeixi la persona i es deixarà de percebre en el moment que les funcions es deixen de realitzar.
+4. El càlcul per determinar l’import del CRA es realitzarà a partir dels càlculs següents:
+a) La diferència entre l’import de la banda 80 (mínima) del grup funcional i nivell de classificació del lloc de treball que passa a ocupar temporalment i l’import de la banda 80 (mínima) del grup funcional i nivell de classificació del lloc de treball que ocupa en l’actualitat.
+b) En el cas que la persona tingui una experiència superior a 4 anys en el lloc de treball inferior al que ocuparà temporalment l’import a percebre es determinarà partint de la diferència entre l’import de la banda 85 del grup funcional i nivell de classificació del lloc de treball que passa a ocupar temporalment i l’import de la banda 80 (mínima) del grup funcional i nivell de classificació del lloc de treball que ocupa en l’actualitat.
+c) En el cas que la persona tingui una experiència superior a 8 anys en el lloc de treball inferior al que ocuparà temporalment l’import a percebre es determinarà partint de la
+diferència entre l’import de la banda 90 del grup funcional i nivell de classificació del lloc de treball que passa a ocupar temporalment i l’import de la banda 85 del grup funcional i nivell de classificació del lloc de treball que ocupa en l’actualitat.

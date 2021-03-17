@@ -1,0 +1,4 @@
+# Article 13. Activitats socials, esportives, de lleure i culturals
+1. S’entén per activitats socials, esportives, de lleure i culturals la circumstància per la qual el personal del Comú de Sant Julià de Lòria es troba en situació d’organització, suport, acompanyament, presència, gestió d’un grup. fora del centre de treball habitual.
+2. La compensació per acompanyament i presència en activitats socials, esportives, de lleure o culturals fora del Principat es realitza segons s’estableix l’annex 1 en relació a la compensació de dietes i transport. En el cas d’activitats dins del Principat i que estiguin fora de la jornada laboral ordinària i no s’hagin pogut recuperat a l’avança es compensaran segons l’article 10.
+3. La presència en activitats és d’obligat compliment per al personal adscrit als departaments concernits segons la planificació establerta pel Cap de Departament.

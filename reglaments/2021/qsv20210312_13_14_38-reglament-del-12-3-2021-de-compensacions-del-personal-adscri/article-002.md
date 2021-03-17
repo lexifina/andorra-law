@@ -1,0 +1,3 @@
+# Article 2. Objecte
+1. L’objecte del present reglament rau en la regulació, concreció i unificació de criteris en la fixació dels sistemes de compensació de les circumstàncies laborals estructurals i no estructurals i d’organització per tot el personal adscrit al Comú de Sant Julià de Lòria.
+2. La gestió i sistematització del conceptes salarials inclosos en aquest reglament impliquen un compromís per a tot el personal adscrit al Comú de Sant Julià de Lòria, sobretot per als seus comandaments, els quals han de vetllar per fer-ne una aplicació racional a través d’una planificació adequada amb l’objectiu de racionalitzar la despesa pública.

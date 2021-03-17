@@ -1,0 +1,4 @@
+# Article 12. Assistència a actes i/o fires
+1. S’entén per assistència a actes i/o fires la circumstància per la qual el personal ha d’assistir, fora de la seva jornada laboral ordinària i amb autorització expressa de la Junta de Govern a actes i/o fires relacionades estrictament amb les funcions pròpies del lloc de treball que ocupa.
+2. Les hores d’assistència a actes i/o fires, tant dins com fora del Principat, es consideren com a hora ordinària si estan dins de la seva jornada laboral o dins del còmput de jornada ordinària setmanal o d’acord amb l’article 10 si són fora de la seva jornada laboral.
+3. Dins del còmput de les hores, es comptarà com a màxim una jornada laboral ordinària completa per dia, així com la totalitat del temps necessari per als desplaçaments (en el cas que es realitzin fora del Principat).
