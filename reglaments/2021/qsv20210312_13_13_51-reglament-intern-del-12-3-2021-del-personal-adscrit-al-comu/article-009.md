@@ -1,0 +1,4 @@
+# Article 9. Defensa jurídica
+1. El Comú de Sant Julià de Lòria garanteix la defensa jurídica necessària en les causes que se segueixen contra el seu personal com a conseqüència d’actuacions portades a terme en l’exercici de les seves funcions.
+2. Així mateix, el Comú de Sant Julià de Lòria ha de formar part en qualsevol procediment judicial, si així ho permeten les normes de procediment, en els casos d’atemptat contra la vida, la integritat física o moral o la dignitat dels membres del Comú, i també en els casos d’injúries, difamació o calúmnia, quan aquestes accions s’hagin produït en ocasió del desenvolupament de les funcions, fins i tot si s’ha acabat la jornada laboral o estant fora de servei.
+3. Tota defensa jurídica del Comú de Sant Julià de Lòria als treballadors estarà supeditada a que no sigui per dol (voluntarietat de l’acció).
