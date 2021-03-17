@@ -1,0 +1,7 @@
+# Article 14. Segona activitat
+1. S’estableix una situació administrativa especial, anomenada de segona activitat, dels membres del Servei de Circulació Comunal que segons un dictamen mèdic es troben en una situació de minva de llur capacitat per complir el servei ordinari.
+El dictamen mèdic que valori la minva de capacitat ha de ser confirmat pel Servei de Prevenció aliè de riscos laborals contractat pel Comú.
+2. La Junta de Govern a demanda del Cap de Servei i/o el departament de Gestió i Desenvolupament de Persones pot requerir en qualsevol moment que la persona declarada en situació de segona activitat se sotmeti a un examen mèdic per tal d’asseverar que les circumstàncies que van donar lloc a la referida situació administrativa es mantenen.
+3. Els agents de circulació comunals que es trobin en estat de gestació han de passar a la situació de segona activitat de manera directa des del moment que se’n tingui coneixement de la seva situació personal.
+4. L’agent o comandament declarat en situació de segona activitat es regeix per les disposicions d’aquest reglament i la llei dels agents de circulació, sempre que continuï desenvolupant les seves tasques dins del Servei de Circulació Comunal.
+5. En cas que, a causa de l’atorgament de la situació de segona activitat, la persona deixarà d’estar adscrita al Servei de Circulació Comunal deixarà de percebre el complement específic i s’incorporarà dins del cos general del Comú a tots els efectes.

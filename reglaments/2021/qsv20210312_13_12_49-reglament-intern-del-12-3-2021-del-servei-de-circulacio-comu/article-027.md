@@ -1,0 +1,3 @@
+# Article 27. Comitè tècnic de selecció
+1. El Comitè tècnic de selecció és l’òrgan encarregat d’establir els requisits, organitzar les diferents proves d’accés i promoció de cada convocatòria així com avaluar els resultats i presentar els candidats finalistes que hagin obtingut la millor qualificació global segons les bases de la mateixa. La Junta de Govern decideix entre els candidats proposats els que consideri més adequats per ocupar les places.
+2. A més de les persones que segons l’article 21 de la Llei dels agents de Circulació composen el comitè tècnic de selecció, es podran incorporar a dit comitè experts externs a l’administració comunal.
