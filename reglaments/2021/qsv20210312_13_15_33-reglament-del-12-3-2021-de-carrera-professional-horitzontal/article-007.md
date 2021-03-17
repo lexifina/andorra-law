@@ -1,0 +1,3 @@
+# Article 7. Personal procedent d’altres administracions o excedència
+1. El personal que accedeixi a un lloc de treball del Comú de Sant Julià de Lòria mitjançant concurs de mobilitat interna, se li reconeixerà la progressió assolida en el sistema de carrera horitzontal del seu lloc d’origen, sempre que el Comú de Sant Julià de Lòria disposi de la documentació demostrativa corresponent.
+2. El personal que es reincorpori al seu lloc de treball després d’una excedència i com a conseqüència d’haver prestat serveis en una altra administració pública, se li reconeixerà la progressió assolida en el sistema de carrera horitzontal d’aquella administració, sempre que el Comú de Sant Julià de Lòria disposi de la documentació demostrativa corresponent.
