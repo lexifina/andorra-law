@@ -1,0 +1,5 @@
+# Article 4. Horaris Generals
+Aquests horaris afecten als llocs de treball, serveis i/o departaments regulats pel present reglament
+1. L’horari general de dilluns a divendres de les 08h00 a les 18h30 afecta als departaments d’Administració i Finances, Secretaria General, Gestió i Desenvolupament de Persones, Sistemes d’Informació, Obres Públiques Urbanisme i Cadastre i el lloc de treball d’Interventor/a Adjunt/a.
+2. L’horari general de dilluns a dissabte de les 08h00 a les 22h00 afecta al Servei d’Activitats Esportives i als departaments de Cultura i Educació, Turisme i Serveis Socials i Participació Ciutadana (a excepció del lloc de treball d’Auxiliar de la Llar de Lòria que es regirà per l’horari definit al punt 3 del present article).
+3. L’horari general de dilluns a diumenge de les 06h00 a les 22h00 afecta als departaments de Comunicació i Protocol i Serveis Generals (a excepció dels llocs de treball de Tècnic Administratiu de Sostenibilitat i Tècnic Administratiu de Serveis Generals que es regiran per l’horari definit al punt 1 del present article).
