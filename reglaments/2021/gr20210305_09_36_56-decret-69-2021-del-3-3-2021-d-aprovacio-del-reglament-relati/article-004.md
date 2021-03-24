@@ -1,0 +1,10 @@
+# Article 4. Principi rector
+Als efectes d’aquest Reglament, l’apartat 2 de l’article 18 de la Llei 21/2018 s’interpreta tenint en compte les definicions establertes a l’article 3 d’aquest Reglament.
+Article 5. Condicions de facturació
+1. La facturació a la qual es refereix l’apartat 3 de l’article 18 de la Llei 21/2018 persegueix la repercussió d’un import just i transparent del servei auxiliar prestat per l’abonat al tercer. A aquest efecte, només són repercutibles en la definició de les tarifes unitàries els costos relatius a la potència i al consum d’energia elèctrica, l’amortització de l’aparellatge necessari a la transmissió i les despeses generals i el benefici industrial del transmissor.
+2. El transmissor resta obligat a justificar les condicions de facturació i els conceptes que inclou a l’empara d’aquest Reglament, sempre que l’usuari final així li ho requereixi.
+3. En els supòsits previstos als subapartats a, c i d de l’article 18.2 de la Llei 21/2018, el transmissor pot facturar directament a l’usuari final pel servei auxiliar prestat que aquest últim ha usat de forma individual, o de manera proporcional per l’energia elèctrica que ha consumit. Qualsevol altra despesa queda inclosa en el preu del servei principal.
+4. En el supòsit previst al subapartat b de la mateixa referència, el transmissor repercuteix el servei al conjunt d’usuaris d’acord amb criteris objectius, característics i representatius del grau en què cada client gaudeix, en menys o més mesura, del servei.
+5. En el supòsit previst al subapartat e, el transmissor, en aquest cas una comunitat de propietaris segons el sentit de la Llei 12/2004 i que produeix energia elèctrica en el marc de l’autoconsum regulat per l’article 22 de la Llei 21/2018, segueix el que està establert en el reglament de la generació d’energia elèctrica vigent.
+6. En els casos en què la facturació s’efectuï en funció del temps, les fraccions de temps per a la facturació no podran ser superiors a 15 minuts.
+7. Sempre que la instal·lació ho permeti, el transmissor informa l’usuari final de la quantitat d’energia consumida.
