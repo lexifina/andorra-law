@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+L’abast del Reglament se cenyeix a la transmissió d’energia elèctrica d’un abonat a tercers, d’acord amb les previsions de la Llei 21/2018 i amb les definicions sobre la qüestió previstes a l’article 3 d’aquest document.
+S’exclouen les condicions de facturació de les transmissions d’energia elèctrica en els serveis de recàrrega dels vehicles de mobilitat elèctrica en la via pública, que, en allò que hi sigui previst, es regeixen pel decret vigent que fixi les condicions aplicables als serveis que FEDA ofereix als seus clients per a la recàrrega dels vehicles de mobilitat elèctrica i que són igualment aplicables a la resta d’empreses subministradores d’electricitat.
