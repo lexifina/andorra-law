@@ -1,0 +1,3 @@
+# Disposició transitòria segona
+Els tècnics en transport sanitari (TTS) que es trobin en exercici en l’entrada en vigor d’aquest Reglament i que compleixen els requisits de l’article 14 apartat 6 disposen de tres mesos per inscriure’s al Registre de Professionals Sanitaris.
+En el termini d’un any a partir de la data d’entrada en vigor d’aquest Reglament, tots els professionals que duen a terme les funcions de tècnic en transport sanitari han de complir els requisits de formació i experiència que estableix l’article 14 apartat 6 d’aquest Reglament i inscriure’s en el Registre de Professionals Sanitaris.
