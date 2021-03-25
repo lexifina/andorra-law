@@ -1,0 +1,2 @@
+# Article 5. Autorització administrativa sanitària
+Per efectuar el servei de transport sanitari terrestre, tota empresa o entitat privada ha d’obtenir la corresponent autorització administrativa sanitària d’obertura i funcionament d’acord amb el que preveu el Reglament pel qual es regulen els centres, els serveis i els establiments sanitaris i sociosanitaris, i la inscripció al Registre de Centres, Serveis i Establiments Sanitaris i Sociosanitaris.
