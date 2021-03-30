@@ -1,0 +1,3 @@
+# Article 1. Objecte del Reglament
+1.1. Aquest Reglament té per objecte regular les prestacions econòmiques socials que pot atorgar el Comú d’Andorra la Vella en l’exercici de les competències establertes en la Llei 6/2014, del 24 d’abril, de serveis socials i sociosanitaris.
+1.2. La finalitat que persegueix el Comú a través de les prestacions econòmiques socials és col·laborar amb les persones o famílies que no disposen de suficients recursos econòmics per afrontar el cost d’alguns dels serveis comunals, ajudant així a prevenir situacions d’exclusió i desigualtat entre els residents de la parròquia d’Andorra la Vella, d’acord amb els principis rectors i les delimitacions competencials dels Comuns que estableix la legislació vigent.
