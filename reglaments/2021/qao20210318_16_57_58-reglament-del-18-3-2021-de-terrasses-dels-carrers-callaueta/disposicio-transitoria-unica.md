@@ -1,0 +1,2 @@
+# Disposició transitòria única
+Les autoritzacions de les terrasses ubicades en els trams regulats per aquest Reglament queden revocades pel Comú des de l’inici de les obres d’embelliment del carrer Callaueta i del carrer Sant Esteve, de manera que els interessats a instal·lar una terrassa en aquests carrers han de presentar una nova sol·licitud, de conformitat amb l’establert en l’Ordinació reguladora de la instal·lació de terrasses annexes als establiments del sector d’hostaleria, del 19 de desembre del 2012, i en aquest Reglament.

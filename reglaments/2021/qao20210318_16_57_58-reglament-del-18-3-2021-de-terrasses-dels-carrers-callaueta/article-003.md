@@ -1,0 +1,8 @@
+# Article 3. Emplaçament, distribució i dimensions de l’espai de terrassa
+3.1. El Comú valida i concreta l’espai destinat a terrassa que figuri a la sol·licitud de l’establiment, seguint en tot cas els criteris següents:
+a) Les terrasses s’han de situar de forma que sempre es respecti un pas lliure per a vianants de 3,5 metres com a mínim. Aquest espai ha d’estar en tot moment lliure de qualsevol mena d’obstacle i ha d’estar previst en la disposició de les taules i mobiliari de la terrassa de manera que la separació de la cadira respecte de la taula no pugui suposar un envaïment d’aquest espai.
+b) Les terrasses no poden superar una llargada equivalent al tram de façana que ocupa l’establiment sense perjudici del que estableix l’article 11 de l’Ordinació reguladora de la instal·lació de terrasses annexes als establiments del sector d’hostaleria, del 19 de desembre del 2012.
+c) Per tal de millorar les condicions d’accessibilitat dels vianants, quan les terrasses s’autoritzin a tocar de la façana de l’edifici, és obligatori incloure en el mobiliari separador de les característiques descrites a l’article 2.f, a l’inici i al final de la terrassa i de la mateixa amplada que la terrassa.
+d) Les terrasses dels locals ubicats als xamfrans tenen un tractament individualitzat en funció de l’espai de maniobra de gir dels vehicles d’urgències i serveis públics.
+3.2. Al carrer Callaueta es prioritza la situació de les terrasses al centre del carrer, mentre que al carrer Sant Esteve es prioritza la seva ubicació a la façana dels edificis.
+3.3. El Comú pot, en tot moment, modificar l’espai autoritzat per a terrassa per millorar l’espai dels vianants, la concurrència de diferents terrasses, aspectes de mobilitat o qualsevol altre motiu d’interès públic.
