@@ -1,0 +1,2 @@
+# Disposició addicional única
+Amb caràcter excepcional, el Comú d’Andorra la Vella pot autoritzar, prèvia la presentació d’un projecte concret, un tractament de material, mobiliari, dissenys i colors diferents, sempre que respecti els criteris establerts en l’Ordinació reguladora de la instal·lació de terrasses annexes als establiments del sector d’hostaleria, del 19 de desembre del 2012, i els restants criteris tècnics regulats en l’article 2 d’aquest Reglament.
