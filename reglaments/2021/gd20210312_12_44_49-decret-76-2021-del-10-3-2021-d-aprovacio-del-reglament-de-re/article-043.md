@@ -1,0 +1,3 @@
+## Capítol 2. Disposicions generals
+# Article 43
+Correspon al Ple, a proposta del Comitè Executiu, nomenar els representants de la Cambra en altres organismes i entitats nacionals o internacionals. Les persones que exerceixen les esmentades representacions estan obligades a informar oportunament el Comitè Executiu pel que fa a les activitats d’aquells organismes i entitats, a lliurar-li la documentació rebuda d’aquells, a demanar-li les instruccions pertinents i a donar compliment a les que rebin del Comitè. Una vegada l’any han d’informar al Ple de l’activitat de l’organisme o entitat en el si de la qual representen la Cambra.
