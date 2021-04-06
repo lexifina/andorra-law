@@ -1,0 +1,5 @@
+## Capítol II. Procediment per atorgar les prestacions
+# Article 17. Sol·licitud
+1. El document de la sol·licitud de prestació social s’haurà de presentar al punt d’informació del Departament d’Acció Social amb tota la documentació que sigui necessària. El Departament d’Acció Social assessorarà els sol·licitants i tramitarà les sol·licituds.
+2. Juntament amb la sol·licitud, el beneficiari adjuntarà una declaració de promesa o jurament en la que es manifesti que les dades de la sol·licitud són certes, mencionant tots aquells ajuts que estigui obtenint d’administracions públiques. S’autoritzarà al Comú a realitzar les gestions necessàries davant les administracions públiques, institucions i organitzacions no governamentals per confirmar si reben algun tipus d’ajuda per part d’aquestes.
+3. Té facultat per sol·licitar les prestacions socials la persona beneficiària que la sol·licita i, en el cas que el beneficiari sigui un menor o persona incapacitada, el pare/mare, tutor o curador. En el cas que el sol·licitant de la prestació sigui el tutor o curador de beneficiari, serà necessària la còpia de la resolució judicial del seu nomenament.

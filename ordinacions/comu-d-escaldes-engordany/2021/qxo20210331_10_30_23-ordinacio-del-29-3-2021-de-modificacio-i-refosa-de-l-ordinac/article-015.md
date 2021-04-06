@@ -1,0 +1,4 @@
+# Article 15. Protecció i comprovació de dades, confidencialitat i secret professional
+1. Els treballadors públics adscrits al Departament d’Acció Social informaran a les persones sol·licitants de les prestacions, d’acord amb el que estableix l’article 13 de la Llei 15/2003, del 18 de desembre, qualificada de protecció de dades personals, i sol·licitaran el consentiment per a l’obtenció, el tractament i la comunicació de les seves dades.
+2. Totes les persones que intervenen en el procés de tramitació, valoració i resolució de les prestacions resten sotmeses al secret professional i han de respectar la confidencialitat de la informació i les dades.
+3. L’òrgan gestor de les prestacions econòmiques recerca i comprova d’ofici els documents i la informació dels quals ja disposa l’administració comunal, mitjançant la consulta directa als departaments o serveis corresponents.
