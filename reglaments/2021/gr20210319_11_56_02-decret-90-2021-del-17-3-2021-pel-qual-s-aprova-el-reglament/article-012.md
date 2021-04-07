@@ -1,0 +1,4 @@
+# Article 12. Comitè d’Admissió de Candidatures
+1. El Comitè d’Admissió de Candidatures és l’òrgan encarregat d’admetre les sol·licituds d’ingrés dels candidats a les diferents borses de treball.
+2. El Comitè d’Admissió de Candidatures està format pel cap de l’àrea responsable dels recursos humans del ministeri encarregat de l’educació, que actua com a president, i per tècnics de la mateixa àrea encarregats de la selecció, un dels quals actua com a secretari.
+3. Les persones designades per formar part del Comitè d’Admissió de Candidatures tenen l’obligació de fer-ho. Poden ser-ne dispensades pel superior jeràrquic quan es trobin compreses en una causa d’abstenció, o per raó d’alguna circumstància personal que els ho impedeixi. En aquest cas, la persona que concedeix la dispensa ha de designar un suplent.

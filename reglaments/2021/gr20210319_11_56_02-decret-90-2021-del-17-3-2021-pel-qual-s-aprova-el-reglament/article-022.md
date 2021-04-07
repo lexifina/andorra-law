@@ -1,0 +1,2 @@
+# Article 22. Pla d’acollida
+Per garantir una integració òptima al lloc de treball, l’àrea responsable dels recursos humans del ministeri encarregat de l’educació i el comandament immediat de la persona nomenada estableixen un pla d’acollida. El pla d’acollida és l’eina que serveix, entre altres coses, per informar la persona candidata seleccionada de les condicions de nomenament del lloc de treball, del procediment d’avaluació, de les característiques del lloc de treball adjudicat i del seu entorn.
