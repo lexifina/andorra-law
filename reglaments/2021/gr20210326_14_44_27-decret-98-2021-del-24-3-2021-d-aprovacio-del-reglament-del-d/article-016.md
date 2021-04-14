@@ -1,0 +1,2 @@
+# Article 16. Desplaçaments a l’estranger
+Quan l’advocat que presta la defensa i l’assistència tècnica lletrades en virtut dels torns d’ofici s’hagi de desplaçar imprescindiblement a l’estranger per al seguiment o la pràctica d’actuacions que hagin decidit els batlles i els tribunals andorrans, pot sol·licitar al ministeri encarregat de la justícia, a través del Col·legi Oficial d’Advocats d’Andorra, l’abonament de les despeses ocasionades pel desplaçament, d’acord amb els barems que aplica el Govern en aquesta matèria.
