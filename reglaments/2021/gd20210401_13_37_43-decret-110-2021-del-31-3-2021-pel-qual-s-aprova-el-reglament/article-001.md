@@ -1,0 +1,2 @@
+# Article 1. Oficina de Processos de l’Administració General
+Es crea l’Oficina de Processos de l’Administració General (d’ara endavant, “l’Oficina de Processos” o “l’Oficina”), com un servei adscrit al ministeri encarregat dels sistemes de la informació, per desenvolupar la simplificació, l’estandardització i la millora contínua dels processos de l’Administració, d’acord amb els plantejaments i el marc tècnic dels serveis de la informació, i qualsevol altra estratègia o política nacional sobre la transformació digital.

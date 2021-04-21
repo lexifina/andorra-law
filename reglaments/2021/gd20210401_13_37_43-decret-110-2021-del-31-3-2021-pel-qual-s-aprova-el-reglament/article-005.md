@@ -1,0 +1,3 @@
+# Article 5. Estructura de l’Oficina de Processos
+L’Oficina de Processos es compon d’un responsable que coordina un equip permanent de l’Oficina i un equip transversal de funcionaris, treballadors públics de caràcter indefinit i treballadors públics interins assignats als projectes de simplificació i de processos de tots els departaments de l’Administració.
+L’equip permanent multidisciplinari de l’Oficina de Processos ha d’estar integrat per tres tècnics amb perfils que incorporin, almenys, competències en els àmbits de la gestió de processos, la tecnologia, la gestió de tràmits, la gestió dels recursos humans, la ciència política, el dret, l’organització i la comunicació.
