@@ -1,0 +1,8 @@
+# Article 3. Condicions d’ús
+Els usuaris han de respectar els horaris i les normes d’ús dels materials i dels equipaments i han de procurar utilitzar-los sense malmetre’ls. També han de respectar les instruccions o la informació dels rètols, així com les indicacions de qualsevol dels treballadors de la instal·lació. El personal del Centre està facultat per impedir qualsevol conducta que representi un risc per als usuaris o per a la instal·lació.
+El Centre no es fa responsable de l’actitud dels usuaris, ni dels danys o desperfectes que puguin ocasionar a terceres persones o als seus béns. Tampoc no es fa responsable de cap objecte oblidat, perdut o furtat.
+El Centre no es fa responsable de cap accident derivat d’una activitat física, d’un ús inadequat de les instal·lacions o de la realització d’activitats no adequades a l’estat físic de l’usuari.
+Cap usuari, tant si el titular de l’abonament o del títol d’accés és una entitat com si és una persona física, no pot fer actes comercials al Centre ni promoure-hi actes publicitaris sense l’autorització del Comú. Tampoc no es permet utilitzar les instal·lacions amb la finalitat d’obtenir rendiments econòmics, llevat en cas que hi hagi una autorització expressa del Comú.
+Els organitzadors d’una activitat autoritzada es responsabilitzen de tot el que pugui passar abans, durant i després d’aquesta activitat.
+No es permet menjar ni beure en espais d’interior, excepte a les zones destinades a aquesta finalitat. No es pot deixar cap mena de residu a les instal·lacions; cal dipositar-los a les papereres o els contenidors habilitats al Centre a aquest efecte.
+No es permet fumar.
