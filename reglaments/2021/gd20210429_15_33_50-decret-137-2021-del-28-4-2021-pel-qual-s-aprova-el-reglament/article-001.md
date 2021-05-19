@@ -1,0 +1,2 @@
+# Article 1. Objecte
+D’acord amb el que preveuen l’apartat 6 de l’article 23 i l’article 38 de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, el Govern fixa en aquest Reglament la quota general de les autoritzacions de residència i treball, i de treball fronterer, per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43, 44 i 98, dels grups primaris 3532, 5143 i 8610, i dels subgrups primaris 3320021, 3541009, 4510001, 4522001 i 9440001 de la Classificació nacional d’ocupacions (CNO).
