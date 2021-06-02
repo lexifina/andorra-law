@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Es traslladen d’ofici al Registre de Nuclis Zoològics d’Animals de Companyia (RNZAC) les dades registrals dels centres als quals correspongui i que constaven inscrits al Registre de Nuclis Zoològics d’Animals Domèstics (RNZAD). No obstant això, aquests centres han de regularitzar la seva situació d’acord amb el que s’estableix en aquest Reglament o, en cas contrari, seran donats de baixa d’ofici del Registre de Nuclis Zoològics d’Animals de Companyia.

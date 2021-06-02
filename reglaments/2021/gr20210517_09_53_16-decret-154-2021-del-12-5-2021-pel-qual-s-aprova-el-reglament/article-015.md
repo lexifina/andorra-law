@@ -1,0 +1,4 @@
+# Article 15. Deure de col·laboració
+Les persones responsables dels centres de detenció d’animals de companyia i els titulars dels establiments, els centres i les instal·lacions considerats com a nuclis zoològics segons el que s’estableix a l’article 2 tenen el deure de col·laborar en tot moment amb els agents de l’Administració pública que estan habilitats, d’acord amb el que es determina als articles 32 i 38 de la Llei 11/2016, del 28 de juny, de tinença i de protecció d’animals, per efectuar els controls oficials que es puguin estimar necessaris amb els objectius de verificar que es compleixen els requisits fixats en aquest Reglament i altra normativa vigent que els pugui ser aplicable i de vetllar perquè es compleixin.
+Article 16. Règim sancionador
+L’incompliment del que es preveu en aquest Reglament se sanciona d’acord amb el que s’estableix al títol VII, d’infraccions i sancions, de la Llei 11/2016, del 28 juny, de tinença i protecció d’animals vigent.

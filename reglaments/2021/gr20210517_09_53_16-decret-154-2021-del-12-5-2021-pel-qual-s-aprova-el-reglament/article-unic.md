@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament relatiu a les condicions tècniques de benestar i seguretat dels centres en què es detenen animals domèstics de companyia i el procediment per autoritzar, classificar i registrar els nuclis zoològics d’animals domèstics de companyia, que entra en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament relatiu a les condicions tècniques de benestar i seguretat dels centres en què es detenen animals domèstics de companyia i el procediment per autoritzar, classificar i registrar els nuclis zoològics d’animals domèstics de companyia
