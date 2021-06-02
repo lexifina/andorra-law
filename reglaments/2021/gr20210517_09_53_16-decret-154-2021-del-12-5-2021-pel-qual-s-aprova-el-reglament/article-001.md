@@ -1,0 +1,8 @@
+# Article 1. Objecte i àmbit d’aplicació
+1. Aquest Reglament té per objecte definir les condicions que han de complir els establiments, els centres i en general totes les instal·lacions o els espais que estiguin destinats a acollir i albergar, ja sigui de forma permanent o temporal, animals domèstics de companyia, entesos, a efectes d’aquest Reglament, com els animals domèstics de les espècies Canis lupus familiaris (gossos) i Felis silvestris catus (gats), atès que són les espècies animals que conviuen més habitualment amb les persones.
+2. Aquest Reglament no s’aplica als casos següents:
+a) Les explotacions agràries en què es detinguin animals domèstics de renda amb la finalitat de produir productes destinats al consum humà, incloent-hi la producció de productes per a l’autoconsum personal, o en què es criïn animals domèstics de renda amb la finalitat de produir productes destinats a l’alimentació animal, llana, pells o altres activitats agràries.
+b) Els centres en què es detinguin animals domèstics de renda de l’espècie equina que tenen com a finalitat el desenvolupament d’activitats esportives o de prestació de serveis de lleure.
+c) La tinença d’animals domèstics de companyia en domicilis particulars per al lleure dels seus propietaris.
+d) Els indrets de titularitat pública comunal en què radiquin colònies urbanes de gats domèstics ferals.
+e) Els establiments que alberguin animals domèstics amb finalitats científiques, que s’han de regir per les normes específiques que els siguin aplicables per a la protecció dels animals utilitzats en la recerca i l’experimentació i altres finalitats científiques, inclosa la docència.

@@ -1,0 +1,2 @@
+# Article 9. Obligació de notificació de les dades registrals
+Qualsevol modificació de l’activitat que comporti canvis en les instal·lacions, el trasllat temporal o definitiu de l’activitat o canvis de la titularitat dels establiments, els centres i en general les instal·lacions considerats com un NZAC, s’ha de comunicar al Departament d’Agricultura com a òrgan gestor de l’RNZAC mitjançant el formulari corresponent del Servei de Tràmits previst a aquest efecte.

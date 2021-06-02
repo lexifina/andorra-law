@@ -1,0 +1,3 @@
+# Article 7. Obligació d’autorització i inscripció al Registre de Nuclis Zoològics d’Animals Domèstics de Companyia (RNZAC)
+1. Les persones físiques o jurídiques que tinguin la titularitat d’un establiment, centre, empresa i en general totes les instal·lacions en què es dugui a terme qualsevol de les activitats esmentades a l’article 2.2, i en què s’albergui i es detingui animals domèstics de companyia de forma permanent o temporal, resten obligades a sol·licitar la respectiva autorització i inscripció a l’RNZAC.
+2. L’obtenció d’aquesta autorització i inscripció a l’RNZAC és igualment obligatòria quan aquestes activitats s’efectuen en centres o establiments conjuntament amb altres activitats diferents o bé quan es fan a l’interior d’establiments polivalents.
