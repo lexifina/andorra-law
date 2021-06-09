@@ -1,0 +1,5 @@
+# Article 13. Assaigs d’acceptació: disposicions generals
+Es duu a terme un assaig d’acceptació a cadascun dels ancoratges instal·lats a l’obra, excepte aquells als quals s’hagi efectuat un assaig d’idoneïtat.
+La finalitat de l’assaig d’acceptació és verificar que l’ancoratge suporta la càrrega de prova, lleugerament superior a la de servei, i confirmar la fluència de l’ancoratge. Així mateix, aquest assaig permet calcular la llargada lliure efectiva i constata si la càrrega de tesat s’ajusta a les prescripcions del projecte.
+Si el resultat de l’assaig d’acceptació d’un ancoratge s’ajusta al que està previst segons els assaigs d’idoneïtat, l’ancoratge és acceptable. En cas contrari, l’ancoratge pot ser sotmès a un assaig d’idoneïtat per aprovar-ne l’acceptació.
+La direcció d’obra defineix la longitud de tall dels tendons i ha de vetllar perquè sigui suficient per deixar cues de tesat amb les dimensions suficients per poder dur a terme les comprovacions de càrrega residuals i el seu reajustament durant la vida útil dels ancoratges.

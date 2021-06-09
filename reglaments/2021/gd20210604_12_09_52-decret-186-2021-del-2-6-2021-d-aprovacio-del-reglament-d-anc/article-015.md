@@ -1,0 +1,3 @@
+# Article 15. Mètode de cicles de càrrega amb control de l’evolució de l’índex de fluència
+El mètode de cicles de càrrega amb control d’evolució de l’índex de fluència per als assaigs d’investigació, d’idoneïtat i d’acceptació, consisteix a aplicar diferents càrregues en un o més cicles incrementals, amb control i anotació de les mesures de les elongacions del tirant i del temps de l’estabilització de les càrregues màximes de cada cicle.
+Al capítol cinquè es detalla el procediment per executar els diferents tipus d’assaigs pel mètode de cicles de càrrega amb control de l’evolució de l’índex de fluència.

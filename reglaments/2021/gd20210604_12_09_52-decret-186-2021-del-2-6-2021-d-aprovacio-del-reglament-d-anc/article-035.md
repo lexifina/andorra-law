@@ -1,0 +1,5 @@
+## Capítol desè. Identitat i responsabilitat de les parts
+# Article 35. Projectista, director d’obra i director de campanya de revisió
+El tècnic signant de projectes o de direccions d’obra que incloguin la instal·lació d’ancoratges al terreny i el tècnic director de campanyes de revisió i manteniment d’ancoratges han de ser professionals competents per executar aquests treballs, autoritzats per a l’exercici de la professió a Andorra i, si escau, col·legiats al col·legi oficial corresponent.
+Els redactors de projectes i els directors de les obres que incloguin treballs d’instal·lació d’ancoratges, i els directors de campanyes de revisió, han de disposar d’una assegurança de responsabilitat civil que cobreixi les seves actuacions professionals per un import no inferior a sis-cents mil euros (600.000,00 €) i sense clàusules limitatives per un import inferior a aquest últim.
+Si la redacció del projecte o la direcció d’obra requereixen un equip multidisciplinari, com a mínim un dels components ha de complir els requisits establerts en aquest article, que és el responsable en l’àmbit de l’estabilització amb ancoratges.

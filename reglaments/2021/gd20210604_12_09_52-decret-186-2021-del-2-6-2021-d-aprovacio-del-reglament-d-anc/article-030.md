@@ -1,0 +1,9 @@
+# Article 30. Valoració dels resultats de la campanya de revisió i manteniment
+En el cas que es detectin defectes més enllà del manteniment efectuat, el director de la campanya ha de classificar-los en funció del risc social o econòmic que puguin representar en cas de fallida de l’estabilització, segons els criteris següents:
+a) Els defectes lleus són els defectes les conseqüències dels quals no produirien alarma social i el risc econòmic dels quals seria baix.
+b) Els defectes greus són els defectes les conseqüències dels quals tindrien fortes repercussions econòmiques però no posarien en perill la seguretat de persones.
+c) Els defectes molt greus són els defectes les conseqüències dels quals tindrien serioses repercussions econòmiques o causarien alarma social per posar en risc la seguretat de persones.
+En el cas que el resultat de les revisions o de les proves constati defectes lleus, la propietat ha d’encomanar a una empresa instal·ladora els treballs necessaris per reparar-los, sota la supervisió del director de la campanya. El termini màxim per a reparar els defectes lleus és de sis (6) mesos.
+Si els defectes detectats són greus, el director de la campanya comunica aquest fet als serveis comunals en el termini més breu possible i, com a màxim, en 12 hores. La propietat ha de fer reparar els defectes a una empresa instal·ladora en el termini màxim de tres (3) mesos, sota la supervisió del director de la campanya.
+En el cas de detectar defectes molt greus, el director de la campanya ha de contactar immediatament amb els cossos d’emergència i amb els serveis comunals.
+Quan els defectes hagin estat reparats, el director de la campanya ha d’incloure les actuacions efectuades a l’informe definitiu. En tot cas, cal atenir-se al que disposa l’article 129 de la Llei general d’ordenació del territori i urbanisme pel que fa a la declaració d’estat de ruïna.

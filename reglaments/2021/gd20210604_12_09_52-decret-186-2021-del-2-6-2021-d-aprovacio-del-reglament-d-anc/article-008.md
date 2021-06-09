@@ -1,0 +1,4 @@
+# Article 8. Certificats de components i de materials
+L’empresa instal·ladora ha de gestionar amb el fabricant dels ancoratges els certificats dels components i de la fabricació en taller, si és el cas, dels bulbs dels ancoratges subministrats a l’obra. Els certificats esmentats, juntament amb els dels materials i productes aplicats in situ per l’empresa instal·ladora, s’han de lliurar a la direcció d’obra perquè els aprovi o els refusi s’aprovin.
+Tots els materials, productes i components han de ser compatibles i en cap cas no poden utilitzar-se els que perjudiquin la integritat o la durabilitat de tot el dispositiu dels ancoratges.
+La direcció d’obra pot definir i demanar els assaigs de verificació dels productes i dels components dels ancoratges que cregui convenients, especialment els que estan en contacte amb elements metàl·lics.

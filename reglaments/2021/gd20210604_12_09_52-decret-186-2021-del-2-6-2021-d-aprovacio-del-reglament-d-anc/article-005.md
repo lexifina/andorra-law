@@ -1,0 +1,35 @@
+# Article 5. Notacions
+Dp = diàmetre nominal de la perforació (mm)
+TA = càrrega inicial de prova (kN)
+Tp = càrrega màxima d’assaig (kN)
+Td = càrrega de treball nominal de projecte (kN)
+Tad = càrrega admissible de l’ancoratge determinada per consideracions geotècniques o assaigs (kN)
+To‘= càrrega de tesat (kN)
+To = càrrega de bloqueig (kN)
+Tro = càrrega residual inicial d’un ancoratge en el moment de la posada en tensió (kN)
+Trx = càrrega residual d’un ancoratge en un moment donat de la seva vida útil (kN)
+Ty = força corresponent al límit elàstic de l’acer del tirant d’un ancoratge (kN)
+Tcf = càrrega crítica de fluència (kN)
+γt = factor de seguretat de la tensió mitjana última en el contacte bulb-terreny
+γl = factor de seguretat de majoració de càrregues
+γy = factor de seguretat de minoració de la resistència de l’acer del tendó
+Et = mòdul elàstic de l’acer del tendó (MPa)
+As = superfície de la secció d’acer del tirant (mm2)
+Llt = longitud lliure teòrica (m)
+Lb = longitud fixa teòrica (m)
+Lg = longitud d’agafament del gat de tesat (mm)
+Llap = longitud lliure efectiva (o aparent) (m)
+∆L = allargament del tirant d’un ancoratge, per a un esgraó de càrrega (mm)
+∆G = recorregut del pistó del gat en un esgraó de càrrega (mm)
+∆s = assentament de la placa de l’ancoratge respecte d’un punt fix (mm)
+∆Lg = elongació teòrica de la part de la cua de tesat fins a l’agafament del gat (mm)
+∆Le = component elàstic del desplaçament del tirant (mm)
+∆Le,x = component elàstic del desplaçament del tirant en qualsevol punt de la corba de càrrega (mm)
+∆Lpl = component plàstic del desplaçament del tirant (mm)
+∆Let = allargament elàstic teòric a la càrrega màxima (Tp) a partir de la càrrega inicial (TA) (mm)
+Rk,s = resistència característica al trencament de l’ancoratge (kN); Rks = 10-3 As fs
+fs = resistència característica a tracció de l’acer de l’ancoratge (MPa)
+fy0,1 = límit elàstic de l’acer de l’ancoratge al 0,1% de deformació permanent (MPa)
+Rd = resistència de càlcul de l’ancoratge (kN); Rd = mín {Rd,b, Rd,s}
+Rd,b = resistència de càlcul a l’arrencament del bulb de l’ancoratge (kN)
+Rd,s = resistència de càlcul de trencament de l’acer de l’ancoratge (kN)
