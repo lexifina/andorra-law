@@ -1,0 +1,2 @@
+# Article 2. Objecte
+L’objecte d’aquest Reglament és establir els procediments d’inspecció i control dels ancoratges en fase constructiva, i possibilitar i regular la revisió i el manteniment periòdics posteriors per tal de dur a terme el seguiment del comportament dels ancoratges i del terreny durant tota la seva vida útil, així com establir les responsabilitats de les persones físiques o jurídiques que intervenen.

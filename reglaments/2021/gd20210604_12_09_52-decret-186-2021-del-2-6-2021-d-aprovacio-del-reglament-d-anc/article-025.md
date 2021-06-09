@@ -1,0 +1,3 @@
+# Article 25. Assaigs de càrrega en ancoratges passius
+Els ancoratges passius es comproven mitjançant els mateixos assaigs descrits per als ancoratges actius, sempre que sigui possible. La direcció d’obra defineix els paràmetres de càrregues de prova i el temps de manteniment d’aquestes càrregues, i interpreta i avalua els resultats.
+En el cas particular dels bulons, o ancoratges passius sense llargada lliure, no pertoca dur a terme assaigs de control de càrrega. La direcció d’obra pot ordenar a l’empresa instal·ladora fer comprovacions aleatòries a càrrega mantinguda per verificar que s’assoleixen els resultats requerits.

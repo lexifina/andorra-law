@@ -1,0 +1,3 @@
+# Article 34. Excepció
+Estan exempts de revisions i proves periòdiques els ancoratges passius en túnels que pel sistema constructiu queden ocults i no són enregistrables. Així mateix, resten exclosos de l’obligació d’efectuar proves de desenganxament els ancoratges instal·lats abans de l’entrada en vigor d’aquest Reglament, que pel seu sistema d’instal·lació, no permeten tècnicament o operativament dur a terme les proves esmentades.
+No obstant això, en tots els casos el director de la campanya de revisions periòdiques ha de definir l’aplicació d’altres metodologies tècnicament fiables i contrastades i fer el seguiment del comportament de l’estabilització.
