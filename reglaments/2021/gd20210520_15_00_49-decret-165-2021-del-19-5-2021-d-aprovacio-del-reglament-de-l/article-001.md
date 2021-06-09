@@ -1,0 +1,2 @@
+# Article 1. Objecte del Reglament
+El Reglament de la publicitat en els vehicles del taxi, de lloguer i de transport públic i privat de viatgers i de mercaderies, i en les infraestructures del transport públic (d’ara endavant “el Reglament”) té per objecte definir els continguts, la localització, les dimensions, els tipus i la memòria informativa de la publicitat en els vehicles matriculats i en les infraestructures del transport públic.

@@ -1,0 +1,5 @@
+# Article 8. Localització i dimensions de la publicitat en el transport públic i privat de viatgers
+1. La publicitat en el vehicle de transport públic i privat de viatgers pot ser interior i exterior.
+2. A l’interior del vehicle, la publicitat pot estar adossada a la part posterior dels seients, a les parets interiors o a les finestres interiors. Aquesta publicitat no ha de molestar la visibilitat del conductor. El material utilitzat ha de ser fàcil de netejar i de desinfectar.
+3. A l’exterior del vehicle, la publicitat pot cobrir la part posterior i les tres quartes parts dels laterals a comptar de la part posterior. S’inclouen en aquest apartat els accessoris del vehicle, com els faldons, el portaequipatge, els retrovisors i altres. La quarta part davantera dels laterals del vehicle s’ha de reservar com a mínim per retolar el nom comercial de l’empresa.
+4. A l’exterior del vehicle de transport privat de viatgers, la publicitat pot cobrir la totalitat del vehicle. S’ha de reservar un espai per retolar el nom comercial de l’empresa.

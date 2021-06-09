@@ -1,0 +1,2 @@
+# Disposició transitòria. Posada en norma de la publicitat existent
+Les empreses que a l’entrada en vigor d’aquest Reglament tenen publicitat en l’interior o l’exterior dels vehicles han d’adequar-la amb el que està previst en el Reglament. El termini previst ha de ser com a molt tard fins a la data en la qual s’acaba el contracte de publicitat signat. L’empresa ha d’aportar una còpia del contracte signat al departament competent en matèria de transport.

@@ -1,0 +1,2 @@
+# Article 3. Retolació del nom comercial de l’empresa
+Es regula la publicitat en els vehicles sense perjudici del que està previst en l’article 26.5 de la Llei 4/2015, del 15 de gener, dels transports per carretera en relació amb l’obligació de portar retolat el nom comercial de l’empresa en els vehicles de transport públic i privat excepte en els taxis discrecionals o ocasionals i els vehicles de lloguer amb conductor.

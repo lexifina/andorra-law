@@ -1,0 +1,4 @@
+# Article 7. Localització i dimensions de la publicitat en el servei del taxi o lloguer de vehicles amb conductor
+1. La publicitat en el vehicle del servei del taxi o del vehicle de lloguer amb conductor pot ser interior i exterior.
+2. A l’interior del vehicle, la publicitat pot estar adossada a la part posterior del seient del conductor i de l’acompanyant. Les dimensions màximes són de 30 centímetres d’amplada i 55 centímetres d’altura. Aquesta publicitat no ha de molestar la visibilitat del conductor, no ha de provocar danys als usuaris i no ha de tenir arestes. El material utilitzat ha de ser fàcil de netejar i de desinfectar.
+3. A l’exterior del vehicle, la publicitat pot estar localitzada a partir de les portes i de les finestres posteriors laterals i al parabrisa posterior. En els vehicles del servei del taxi la publicitat ha de respectar l’espai previst per a la identificació de la llicència i del dia festiu del taxi.
