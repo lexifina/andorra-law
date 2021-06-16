@@ -1,0 +1,2 @@
+# Article 15. Ampliació de categories professionals
+Si l’empresa vol ampliar les categories del carnet professional de l’operari, ho ha de fer mitjançant el mateix procediment que s’ha establert a l’article 13, Sol·licitud del carnet professional, i ha d’adjuntar-hi el carnet obsolet. La resolució de la dita sol·licitud també s’ha d’efectuar segons l’article 14, Resolució de la sol·licitud de carnet professional, d’aquest Reglament.
