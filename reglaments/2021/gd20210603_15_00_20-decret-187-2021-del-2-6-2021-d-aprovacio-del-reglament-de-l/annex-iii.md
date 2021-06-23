@@ -1,0 +1,2 @@
+# Annex III: Peu de signatura als documents que es generin via actuació automatitzada
+Document produït per l’actuació administrativa automatitzada i signat electrònicament a l’empara del Decret del 26-05-2021 d’aprovació del Reglament de l’actuació administrativa automatitzada, emprant el segell d’òrgan del/de l’(posar Ministeri/Departament/Àrea) de l’entitat de certificació de l’Administració Pública d’Andorra, amb número de sèrie (per determinar en funció del segell d’òrgan), que es pot comprovar a la pàgina web del/ de l’(posar Ministeri/Departament/Àrea).
