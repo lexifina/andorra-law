@@ -1,0 +1,3 @@
+# Disposició transitòria segona. Termini de presentació de la declaració de l’impost sobre la renda dels no-residents fiscals dels obligats tributaris que operen mitjançant un establiment permanent
+Per derogació de l’article 15 del Reglament de l’impost sobre la renda dels no-residents fiscals, el termini màxim per presentar la declaració de l’impost sobre la renda dels no-residents fiscals dels obligats tributaris que operen mitjançant un establiment permanent corresponent al període impositiu finalitzat entre l’1 i el 31 de desembre del 2020 és el 31 d’agost del 2021.
+Cosa que es fa pública per a coneixement general.
