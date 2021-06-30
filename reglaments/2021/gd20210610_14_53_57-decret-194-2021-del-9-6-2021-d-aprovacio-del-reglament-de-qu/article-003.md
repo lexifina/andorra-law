@@ -1,0 +1,9 @@
+# Article 3. Definicions
+1. Brillantor del fons de cel: és la brillantor o resplendor atribuïble a la radiació de fonts o objectes celeste i a la luminescència de les capes altes de l’atmosfera. Per avaluar la brillantor del fons de cel es mesura el flux lluminós procedent del cel per unitat de superfície i d’angle sòlid. La unitat en cada banda fotomètrica és magnituds per segon d’arc al quadrat (mag.arcsec-2).
+2. Contaminació lumínica: correspon a la presència a l’aire d’energia lumínica que impliqui risc, dany o molèstia per a les persones i les coses, de tal manera que l’emissió de flux lluminós de fonts artificials en intensitats, direccions o rangs espectrals és innecessària per dur a terme l’activitat prevista.
+3. Densitat superficial del flux lluminós instal·lat: és el flux lluminós total de fonts respecte a la superfície que es pretén il·luminar; es mesura en lúmens per metre quadrat i es relaciona amb la capacitat d’il·luminar segons l’estricta necessitat.
+4. Enllumenat: és un conjunt de llums amb l’objectiu de possibilitar la correcta activitat per a la qual s’han dissenyat.
+5. Flux lluminós: és una magnitud fotomètrica que mesura la potència emesa per una font de llum en forma de radicació lluminosa a la qual l’ull humà és sensible. La seva unitat és el lumen (lm).
+6. Flux lluminós d’hemisferi superior/inferior instal·lat: és la proporció de flux lluminós radiat per damunt/sota del pla horitzontal que passa pel centre òptic del llum respecte al flux total emès per una font. S’expressa en tant per cent.
+7. Il·luminació: és l’acció d’encendre l’enllumenat.
+8. Temperatura de color: relació entre la temperatura d’un objecte negre escalfat i la radiació electromagnètica de la llum emesa per aquest objecte i que les persones perceben en forma de diferents colors. S’expressa en graus kelvin (K), tot i que no reflecteix expressament una mesura de temperatura.

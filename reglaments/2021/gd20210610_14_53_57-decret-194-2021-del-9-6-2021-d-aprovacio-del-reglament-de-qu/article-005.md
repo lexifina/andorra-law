@@ -1,0 +1,7 @@
+## Capítol segon. Criteris aplicables a totes les instal·lacions d’enllumenament, noves i existents
+# Article 5. Criteris d’estalvi i d’eficiència energètica
+1. Les instal·lacions i els aparells d’enllumenament s’han de dissenyar, instal·lar i fer funcionar de manera que es garanteixin l’estalvi i l’eficiència energètica, i han de comptar amb els components necessaris per a aquest fi, com ara els dispositius de sectorització i sistemes d’accionament necessaris que permetin optimitzar l’enllumenat. I en aquest sentit, cal minimitzar qualsevol pèrdua d’energia per l’efecte Joule i emissions lumíniques innecessàries.
+2. La quantitat de llum s’ha d’adequar a les necessitats a fi que se n’utilitzi només la justa per portar a terme amb normalitat l’activitat que es vol desenvolupar d’acord amb les normes europees aplicables en cada cas, i cal mantenir apagats els llums mentre no es faci cap activitat.
+3. El disseny de l’enllumenat pot preveure la instal·lació de detectors de presència que facin incrementar la il·luminació fins als límits permesos en cas de moviment, en certes zones adequades al seu ús, com ara camins aïllats o aparadors.
+4. Les instal·lacions i els aparells d’enllumenat han d’estar degudament netejats i mantinguts per garantir-ne el funcionament correcte.
+5. Les instal·lacions i els aparells d’enllumenament han de complir amb les normes europees aplicables i les guies tècniques que l’Oficina de l’Energia i del Canvi Climàtic pugui desenvolupar.
