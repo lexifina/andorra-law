@@ -1,0 +1,10 @@
+# Article 7. Regulació dels horaris de funcionament de les instal·lacions d’enllumenament
+1. La il·luminació dels espais públics, com ara els camins, els carrers, les carreteres, els aparcaments, els parcs, els jardins i els altres espais de titularitat pública s’encén no més aviat del vespre, amb la posta de sol, i s’apaga no més tard de la matinada, amb la sortida de sol, mitjançant interruptors automàtics, de preferència astronòmics.
+2. Per als esdeveniments culturals i esportius que requereixin il·luminació, s’encén no més aviat de dos hores abans de l’inici de l’esdeveniment, i s’apaga no més tard d’una hora després que finalitzi.
+3. La il·luminació dels edificis emblemàtics, els monuments i les escultures i la d’elements amb una funció ornamental, com ara de façanes, monuments, estàtues i fonts, s’encén no més aviat del vespre, amb la posta de sol, i s’apaga no més tard de la 1 h, mitjançant interruptors automàtics.
+4. L’enllumenat exterior dels establiments i les activitats comercials, dels seus aparcaments i accessos s’encén no més aviat d’una hora abans de l’inici de l’activitat i s’apaga una hora després que finalitzi.
+5. L’enllumenat dels aparadors i dels rètols comercials s’encén no més aviat d’una hora abans de l’inici de l’activitat i s’apaga no més tard de la 1 h.
+6. L’enllumenat dels panells publicitaris s’encén no més aviat del vespre, amb la posta de sol, i s’apaga no més tard de la 1 h.
+7. Els panells publicitaris de leds s’encenen no més aviat de la matinada, amb la sortida de sol, i s’apaguen no més tard de la 1 h.
+8. A partir de la 1 h, només és permès el funcionament de rètols que compleixin una funció informativa necessària de localització de serveis (farmàcies, transports públics, hotels, benzineres, etc.), i únicament mentre es doni el servei, sempre que no produeixin molèsties al veïnat o riscos per a la conducció viària.
+9. L’enllumenat de les pistes d’esquí s’encén no més aviat del vespre, amb la posta de sol, i s’apaga no més tard de les 22 hores.

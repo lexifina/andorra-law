@@ -1,0 +1,4 @@
+# Article 2. Àmbit d’aplicació
+1. Els criteris d’estalvi i d’eficiència energètica, els criteris per prevenir la contaminació i les regulacions dels horaris de funcionament establerts al capítol segon d’aquest Reglament s’apliquen a totes les instal·lacions d’il·luminació, tant de titularitat pública com privada.
+2. Les regulacions de disseny i d’instal·lació incloses al capítol tercer d’aquest Reglament s’apliquen només a les noves instal·lacions d’il·luminació, tant de titularitat pública com privada, i als elements d’aquestes instal·lacions que es modifiquin.
+3. Queden excloses de l’àmbit d’aplicació d’aquest Reglament la il·luminació interior, la il·luminació de seguretat en general i particularment de senyalització viària, de seguretat per a altres infraestructures de transport, de seguretat en obres, de seguretat en el treball i dels cossos de seguretat.
