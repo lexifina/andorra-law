@@ -1,0 +1,3 @@
+# Article 7. Treball per torns
+1. El treball per torns és la circumstància per la qual el personal presta el servei de forma successiva i constant en períodes horaris diferents de forma rotativa, a fi de cobrir el servei les 24 hores del dia, inclosos els caps de setmana i festius. El treball per torns és objecte d’una compensació econòmica segons s’estableix a l’annex 1.
+2. Els membres del Servei de Circulació que es regeixen per la graella salarial del Servei de Circulació, disposen dins la seva estructura retributiva del complement per torn, el qual retribueix el treball per torns que realitzen els agents de circulació comunals. L’import del complement de torn s’estableix a l’annex 1.
