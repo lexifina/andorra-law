@@ -1,0 +1,3 @@
+# Article 21. Escrit d’al·legacions i accés a l’expedient
+1. L’operador encausat o subjecte infractor disposa d’un termini de dos mesos, a comptar de la recepció de la notificació del plec de càrrecs, per transmetre les seves observacions escrites o al·legacions a l’instructor, per qualsevol mitjà que n’acrediti la data de recepció, de forma fefaent.
+2. Disposa també del dret a presentar observacions orals o escrites al Consell, assistit, si així ho desitja, d’un assessor de la seva elecció. Des de la notificació dels càrrecs disposa d’accés a la totalitat de l’expedient, sense perjudici de la protecció de qualsevol element, emparat pel secret empresarial degudament justificat.

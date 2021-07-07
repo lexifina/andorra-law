@@ -1,0 +1,4 @@
+# Article 29. Examen de les sol·licituds de protecció del secret empresarial
+1. Com a part de la instrucció, l’instructor examina, abans que els elements concernits de l’expedient hagin esdevingut accessibles o s’hagin comunicat, les sol·licituds de protecció dels secrets empresarials que s’han formulat.
+2. El president notifica al sol·licitant la decisió respecte del tractament confidencial de la informació, els documents o les parts de documents que es consideren compromesos pel fet de ser secrets empresarials. Només la versió no confidencial i el resum d’aquests elements poden ser revelats. Els procediments es basen en la decisió del president del Consell.
+3. El president del Consell pot refusar la sol·licitud en la seva totalitat o en part, si no es presenta de conformitat amb l’article 28 i concordants d’aquest Reglament o si aquesta sol·licitud és manifestament infundada.
