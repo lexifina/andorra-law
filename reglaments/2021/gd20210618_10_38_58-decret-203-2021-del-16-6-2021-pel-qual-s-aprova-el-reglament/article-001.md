@@ -1,0 +1,3 @@
+# Article 1. Objecte del Reglament i fonts d’obtenció de les dades personals
+1. L’objecte d’aquest Reglament és crear i regular el contingut i el funcionament dels fitxers de les borses de treball del Cos d’Educació.
+2. Els fitxers de les borses de treball del Cos d’Educació són uns fitxers en suport informàtic i en paper en què hi ha centralitzades les dades de tots els candidats a les borses de treball del Cos d’Educació. Les dades personals que consten al fitxer s’obtenen directament de la persona interessada. Les dades administratives s’obtenen tant de la persona interessada com dels departaments del ministeri encarregat de l’educació.
