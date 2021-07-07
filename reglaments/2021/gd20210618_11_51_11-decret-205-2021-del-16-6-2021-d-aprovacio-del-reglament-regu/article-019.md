@@ -1,0 +1,3 @@
+# Article 19. Delegació de la designació d’un instructor i la seva notificació
+1. El membre del Consell que hagi estat designat per desenvolupar les funcions d’instructor i no s’hagi abstingut per algun dels motius de l’article 115 del Codi de l’Administració, del 29 de març de 1989, pot delegar les seves funcions en qualsevol dels membres dels serveis tècnics administratius del CRAJ.
+2. Aquesta delegació s’ha de dur a terme durant el mateix acte de designació, per mitjà d’un acte formal i per escrit, i s’ha de notificar al subjecte infractor, conjuntament amb la designació inicial. El subjecte infractor la pot recusar dins el termini de quinze dies hàbils, a comptar de l’endemà de la data de notificació.

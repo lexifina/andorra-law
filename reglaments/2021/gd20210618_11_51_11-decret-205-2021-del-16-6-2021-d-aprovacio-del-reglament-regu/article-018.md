@@ -1,0 +1,3 @@
+## Capítol segon. Designació de l’instructor
+# Article 18. Designació d’un instructor i la seva notificació
+De conformitat amb l’article 103 de la Llei, després de l’obertura d’un procediment sancionador per part del Consell i de la recepció de la notificació del plec de càrrecs corresponent, el president de l’entitat designa un instructor, escollit entre els membres de l’òrgan col·legial, que és l’encarregat de dirigir la instrucció de l’expedient sancionador, i comunica aquesta designació al subjecte infractor, per qualsevol mitjà que permeti atestar la data de recepció, incloent-hi la correspondència electrònica. El subjecte infractor la pot recusar dins el termini de quinze dies hàbils, a comptar de l’endemà de la data de notificació.

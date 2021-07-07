@@ -1,0 +1,7 @@
+# Article 26. Relacions amb altres autoritats
+1. El president del Consell informa sense demora el Ministeri Fiscal dels fets susceptibles de rebre una qualificació penal, atenent a la gravetat dels fets.
+Quan el Ministeri Fiscal decideix en l’exercici de l’acció pública sobre els fets tramesos, n’informa el Consell.
+2. El president posa en coneixement de l’autoritat responsable en matèria de la competència les situacions que podrien constituir pràctiques que impedeixen el lliure exercici de la competència en el camp dels jocs d’atzar.
+L’autoritat responsable en matèria de la competència comunica al Consell qualsevol informació o incidència que pugui estar relacionada amb les seves potestats. Dins l’àmbit de col·laboració establert, quan sigui consultat per l’autoritat responsable sobre pràctiques conegudes per aquesta autoritat en el sector del joc, el CRAJ ha d’informar de tots els fets o les incidències que li constin i que consideri necessaris per dur a terme les seves funcions.
+3. El president posa en coneixement de l’autoritat responsable de l’Administració tributària les situacions que podrien constituir pràctiques que vulnerin la normativa sobre fiscalitat, i li comunica totes les dades amb transcendència tributària que es desprenguin de les actuacions de control i inspecció, d’acord amb el que preveu l’article 79.9 de la Llei.
+L’autoritat responsable de l’Administració tributària comunica al Consell qualsevol informació o incidència que pugui estar relacionada amb les seves potestats.

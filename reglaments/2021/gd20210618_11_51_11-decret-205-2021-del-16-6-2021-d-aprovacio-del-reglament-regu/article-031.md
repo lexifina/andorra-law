@@ -1,0 +1,3 @@
+# Article 31. Comunicació d’un document o una part d’un document
+1. Si el president del Consell autoritza la comunicació d’un document o una part d’aquest document en la versió confidencial, en virtut de l’article anterior, pot fixar, si cal, un temps per permetre un debat sobre la informació, els documents o les parts de documents comunicats recentment.
+2. Només es poden discutir les decisions relatives a la protecció del secret empresarial adoptades pel president del Consell en el recurs contra la decisió del Govern respecte del plec de càrrecs presentat en la incoació del procediment sancionador corresponent.

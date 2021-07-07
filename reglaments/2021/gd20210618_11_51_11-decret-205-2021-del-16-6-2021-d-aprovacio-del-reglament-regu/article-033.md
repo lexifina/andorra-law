@@ -1,0 +1,3 @@
+# Article 33. Naturalesa de les sancions
+1. De conformitat amb les disposicions de la Llei, l’import de les sancions pecuniàries ha de ser proporcional a la gravetat de la infracció, a la situació de l’infractor o operador i de l’establiment del joc d’atzar encausat, i a les persones que tinguin el control de l’establiment, a la magnitud del dany causat, als beneficis o avantatges obtinguts fruit de la infracció, i a l’eventual reiteració o reincidència de les dites pràctiques infractores.
+2. Si una infracció es correspon amb més d’una categoria de sanció, la seva qualificació especial se subscriu a la qualificació més general. En cas de mancament d’aquest punt, preval la qualificació menys greu.
