@@ -1,0 +1,2 @@
+# Article 1
+S’aprova un Suplement de crèdit per un import de 45.000,00 euros per a la partida 342 Aigua – 16100 Sanejament, abastament i distribució d’aigües – 60890 Altre immobilitzat material;
