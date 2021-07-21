@@ -1,0 +1,2 @@
+# Article 5. Deure de confidencialitat
+Tots els membres de la CAIA, titulars i suplents, així com les persones que assisteixen ocasionalment a les sessions ordinàries i extraordinàries de la Comissió, han de respectar la intimitat de la infància i l’adolescència i les seves famílies, i mantenir la confidencialitat de totes les dades i la informació que constin en els seus expedients, d’acord amb el que estableix la normativa vigent en matèria de protecció de dades.
