@@ -1,0 +1,10 @@
+# Article 6. Vies d’obtenció del diploma de batxillerat professional
+1. El candidat declarat apte a la convocatòria del mes de juny del 2021 per la via dels candidats presencials o lliures, i que s’hagi presentat a la convocatòria extraordinària per millorar els seus resultats, recuperarà el seu títol de batxillerat professional i la QFB PRO modificada en funció del resultats obtinguts.
+2. El candidat declarat no apte a la convocatòria del mes de juny del 2021 per la via presencial pot:
+a) Cursar de nou la formació, d’acord amb els requisits i les condicions establerts a l’apartat 2.a de l’article 56 del Decret de Creació del Diploma de batxillerat professional, del 28 de novembre del 2012.
+b) Presentar-se a la convocatòria extraordinària, d’acord amb el que estableix aquest decret.
+c) Inscriure’s amb matrícula condicionada a la formació presencial de la mateixa branca i endemés presentar-se a la convocatòria extraordinària. Si el candidat és declarat no apte, pot continuar la formació presencial o bé donar-se de baixa de la formació presencial i presentar-se per la via de candidats lliures a convocatòries posteriors, d’acord amb el que estableixen els apartats 2 i 3 de l’article 56 del Decret de Creació del Diploma de batxillerat professional, del 28 de novembre del 2012.
+d) Presentar-se per la via dels candidats lliures a convocatòries posteriors a la convocatòria extraordinària, d’acord amb els requisits i condicions establerts al Decret de Creació del Diploma de batxillerat professional, del 28 de novembre del 2012.
+3. El candidat declarat no apte a la convocatòria del mes de juny del 2021 per la via dels candidats lliures pot:
+a) Presentar-se a la convocatòria extraordinària, d’acord amb el que estableix aquest decret.
+b) Presentar-se per la via dels candidats lliures a convocatòries posteriors a la convocatòria extraordinària, d’acord amb els requisits i les condicions establerts al Decret de Creació del Diploma de batxillerat professional, del 28 de novembre del 2012.

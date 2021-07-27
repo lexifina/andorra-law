@@ -1,0 +1,4 @@
+# Article 4. Inscripció a la convocatòria extraordinària
+a) Per formalitzar la inscripció a la prova oficial de batxillerat professional, els candidats s’han d’adreçar al Ministeri d’Educació i Ensenyament Superior i omplir la sol·licitud d’inscripció a la convocatòria extraordinària. Es deixa sense efecte l’article 40 del Decret de Creació del Diploma de batxillerat professional, del 28 de novembre del 2012, per aquesta convocatòria.
+b) Els candidats que hagin obtingut el títol de batxillerat professional a la convocatòria del juny del 2021 i que desitgin presentar-se a la convocatòria extraordinària hauran de retornar obligatòriament el títol de batxillerat professional i la QFB PRO en el moment de la inscripció.
+c) Els candidats només poden inscriure’s a aquelles proves que s’hagin presentat a la convocatòria del juny del 2021.
