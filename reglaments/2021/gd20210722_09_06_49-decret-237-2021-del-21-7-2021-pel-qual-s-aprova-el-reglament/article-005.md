@@ -1,0 +1,5 @@
+# Article 5. Sistema de notació i resultats
+a) La qualificació de la prova que constarà al certificat acadèmic de final de batxillerat professional correspondrà a la millor qualificació obtinguda entre ambdós convocatòries (ordinària, del juny del 2021 i extraordinària, del setembre del 2021).
+b) El Comitè tècnic de la prova oficial de batxillerat professional valida les qualificacions obtingudes en convocatòria extraordinària sense necessitat de convocar la junta d’avaluació. En conseqüència, es deixa sense efecte l’article 44 del Decret de Creació del Diploma de batxillerat professional, del 28 de novembre del 2012, per aquesta convocatòria.
+c) Els candidats que es presentin rebran els resultats definitius al correu electrònic que hagin facilitat en el moment de la inscripció, i en la data publicada a l’avís d’exàmens corresponent.
+d) Per a la resta de requisits i condicions de la prova oficial de batxillerat professional no previstos en aquest decret, s’aplicarà el que preveu el Decret de Creació del Diploma de batxillerat professional, del 28 de novembre del 2012.
