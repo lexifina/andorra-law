@@ -1,0 +1,8 @@
+# Article 3. Composició de la Comissió de Disciplina contra el Dopatge (CDD)
+1. La CDD estarà formada per un President independent i tres membres més independents. El President de la Comissió serà nomenat per la Direcció de l’AGAD a raó de la seva experiència en l’àmbit legal i de la seva aptitud per examinar els casos amb total equitat e imparcialitat.
+2. Al seu torn, el President de la CDD designarà tres membres per conèixer del cas. Els professionals nomenats per formar part de la Comissió han de tindre una experiència mínima de tres anys en l’exercici de la seva professió, concretament en l’àmbit mèdic, científic i esportiu.
+3. En cada afer, el President de la CDD designa un membre de la Comissió (que pot ser el mateix president) per dur a terme la instrucció.
+4. Els membres de la Comissió no poden haver participat prèviament en el procediment que afecta a l’esportista o altra persona afectada pel mateix. En el referit cas, han de comunicar al president tota circumstància susceptible d’afectar la seva imparcialitat envers alguna de les parts.
+5. Si concorre alguna incompatibilitat descrita en aquest Reglament, o qualsevol altra impossibilitat, el President de la Comissió nomena un o més substituts per ocupar el càrrec dels membres afectats.
+6. Els membres de la CDD són nomenats per un període de tres anys i només poden ser substituïts o destituïts de les seves funcions si concórrer alguna de les causes establertes a l’article 15. Els mandats són renovables.
+7. La CDD pot requerir la intervenció a títol consultiu de qualsevol expert en l’àmbit concret de l’assumpte que li ha estat sotmès.

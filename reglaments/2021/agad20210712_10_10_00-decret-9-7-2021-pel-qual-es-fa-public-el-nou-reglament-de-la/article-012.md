@@ -1,0 +1,3 @@
+# Article 12. Conclusió de la instrucció
+1. Un cop el membre instructor estableix el final de la instrucció, dona trasllat del dossier ales parts i els hi atorga un termini de deu (10) dies laborables perquè puguin, si s’escau, sol·licitar motivadament que completi la instrucció.
+2. En cas de que s’hagi sol·licitat un complement de la instrucció, el membre instructor decidirà si aquest és necessari o no. En cas de denegació del complement d’instrucció, l’instructor ho notifica a les parts abans o en el moment de cloure la instrucció i informa que poden sol·licitar el complement d’instrucció denegat en l’audiència davant la CDD.
