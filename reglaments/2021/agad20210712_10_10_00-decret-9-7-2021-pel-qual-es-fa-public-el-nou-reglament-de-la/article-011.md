@@ -1,0 +1,3 @@
+# Article 11. Mesures provisionals
+1. Un cop iniciat el procediment, el president de la Comissió o el membre instructor poden adoptar, d’ofici o a instància d’una de les parts, les mesures provisionals que considerin oportunes, especialment la suspensió provisional de la persona denunciada, o bé instar la federació esportiva de la persona denunciada per tal de que adopti aquestes mesures. La suspensió provisional s’aplica en les condicions establertes a l’article 7.4 de les Regles antidopatge.
+2. Excepte si la decisió d’una mesura provisional ho disposa altrament, la mesura entra en vigor l’endemà de la recepció de la notificació per part de la persona interessada.

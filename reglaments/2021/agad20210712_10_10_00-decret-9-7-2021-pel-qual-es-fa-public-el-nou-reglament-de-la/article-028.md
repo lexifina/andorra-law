@@ -1,0 +1,5 @@
+# Article 28. Despeses del procés
+1. La decisió presa per la CDD ha de fixar l’import de les despeses del procés corresponents tant a la fase d’instrucció com de la fase d’audiència, tenint en compte allò que disposa l’article 10.12 de les Regles antidopatge.
+2. En cas de condemna, les despeses corresponen en principi a la part condemnada. Si no hi ha condemna, les despeses corresponen o bé a l’AGAD o bé a la federació nacional esportiva a la qual pertany la persona encausada per la CDD.
+De fet, si l’AGAD s’assabenta que una federació nacional del Principat d’Andorra o de qualsevol altra organització esportiva competent ha incomplert les seves obligacions de respectar, aplicar o mantenir les regles antidopatge, l’AGAD pot imposar-li el reemborsament de totes les despeses (incloses, tot i que no exclusivament, les despeses de laboratori, les despeses d’audiència i les de desplaçament) relacionades amb una infracció de les regles comesa per un esportista o una altra persona afiliada a aquesta organització.
+3. La Comissió de Disciplina contra el Dopatge (CDD) pot establir el repartiment de les costes aplicant per analogia l’ordenament jurídic andorrà.
