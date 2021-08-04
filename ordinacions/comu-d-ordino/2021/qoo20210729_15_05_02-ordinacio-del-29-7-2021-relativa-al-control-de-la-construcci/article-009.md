@@ -1,0 +1,11 @@
+# Article 9. Prohibicions i obligacions
+Aquelles persones que desenvolupen un ús agrícola periurbà en els coberts estan subjectes a les prohibicions i obligacions següents:
+a) Queda prohibit tenir, llençar, abocar i dipositar residus domèstics, industrials o agrícoles, així com escombraries, runes i terres, electrodomèstics, residus urbans, papers, cartons o qualsevol classe de deixalla, i l’abocament de líquids contaminants, deslligats de l’acció del conreu. No es permet la tinença, ni l’abocament de residus que es considerin perillosos. Cal complir amb l’Ordinació d’higiene pública.
+b) L’abandonament de maquinària o estris agrícoles, fems i/o restes d’explotacions hortícoles, agrícoles o animals domèstics, cendres, brancades procedents de la poda d’arbres i residus de l’hort. Cal complir amb la llei 25/2004 del 14 de desembre de residus.
+c) Qualsevol mostra d’incivisme o de conducta poc adequada que pugui malmetre els espais públics o els predis on estiguin ubicats els coberts.
+d) No es podrà emmagatzemar en cap cas, ni sota cap circumstància, matèries perilloses o inflamables dins de les barraques o en parcel·la.
+e) Els usuaris de les casetes de camp tindran cura de la neteja de l’espai i de la natura, de forma que no hi hagi restes o deixalles provinents d’escombraries o d’altres materials. Per motius d’higiene i seguretat ciutadana, no està permès l’estancament d’aigües, ni la manca d’higiene que comporti la proliferació d’insectes al voltant del manteniment d’animals domèstics menuts.
+f) Tota persona titular d’un terreny que confronti amb una via o pas públic té l’obligació de mantenir-lo amb les degudes condicions de seguretat, higiene i salubritat, amb la finalitat d’evitar possibles danys a tercers i no provoqui impactes visuals.
+g) Les agressions al medi ambient i al paisatge urbà són motiu de sanció administrativa sense menystenir les accions penals que hi puguin correspondre.
+h) No es permet cap instal·lació de bombes per generar electricitat per usos que no siguin estrictament agrícoles.
+i) Queda prohibida tota encesa de foc i crema no autoritzada d’acord amb l’Ordinació reguladora de la higiene pública, i amb el Reglament de Govern del 14 d’agost del 1996, de modificació del Reglament del 20 d’abril del 1988 i relatiu a l’Ordinació del 13 de juliol del 1987.

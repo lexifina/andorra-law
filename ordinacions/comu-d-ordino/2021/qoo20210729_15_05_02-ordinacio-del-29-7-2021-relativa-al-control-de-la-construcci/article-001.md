@@ -1,0 +1,3 @@
+# Article 1. Objecte
+L’objecte d’aquesta ordinació és establir les condicions específiques per adequar a l’entorn paisatgístic les casetes de camp i elements d’horticultura periurbans, minimitzant al màxim l’impacte visual que provoca la seva activitat, i afavorint i restablint la salubritat en aquests espais.
+Aquesta ordinació també regula l’obligació dels propietaris i usuaris d’aquests coberts, a adaptar-se a la normativa i al correcte manteniment del terreny, instal·lacions accessòries (hivernacles, dipòsits d’aigua, tanques, xarxes d’aigua, etc.) i de l’activitat que es desenvolupi a la parcel·la en general.

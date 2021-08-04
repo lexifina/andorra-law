@@ -1,0 +1,7 @@
+Ordinació
+Ordinació del 29-7-2021 relativa al control de la construcció i manteniment de parcel·les d’ús agrícola i casetes de camp.
+Exposició de motius
+La present normativa sorgeix arran de la denominació de la parròquia d’Ordino com a Reserva de la Biosfera i els Objectius de desenvolupament sostenible amb la voluntat de conservació de paisatges i la lògica d’una política de gestió conservadora d’una vall amb un ric patrimoni natural i cultural per garantir a les generacions futures espais de vida de qualitat amb un bon potencial econòmic en el context del desenvolupament sostenible i reforçant l’esperit d’identitat en estreta relació amb el medi natural.
+La candidatura realitzada a través de consultes ciutadanes valida la voluntat dels usuaris finals del territori de preservar els valors naturals i culturals de la reserva de la biosfera, sabent que serà necessari conciliar-la i fer-la compatible amb els requisits de creixement i de desenvolupament econòmic i social, amb vista a la sostenibilitat.
+Tenint en compte totes les consideracions anteriors, a nivell normatiu, la planificació i la gestió del territori passen per diversos instruments vinculants que regulen l’ús de la terra i el desplegament d’activitats, com el pla urbanístic de la parròquia d’Ordino o el pla tècnic de gestió i millora forestal d’Ordino, entre d’altres.
+La present normativa s’acull al conjunt d’aquestes eines que condicionen el desenvolupament i l’explotació dels recursos sobre la base de criteris tècnics de desenvolupament sostenible.
