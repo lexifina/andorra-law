@@ -1,0 +1,2 @@
+# Disposició transitòria
+Fins que el ministeri responsable en matèria d’energia actualitzi els canals i les eines per al registre de la qualificació segueix vigent la metodologia per al càlcul de la qualificació de l’eficiència energètica en l’edificació del Reglament de la qualificació de l’eficiència energètica en l’edificació del 29 de gener del 2020. A partir d’aquesta actualització entrarà en vigor la metodologia establerta per l’annex d’aquest Reglament, quedant derogada l’anterior.
