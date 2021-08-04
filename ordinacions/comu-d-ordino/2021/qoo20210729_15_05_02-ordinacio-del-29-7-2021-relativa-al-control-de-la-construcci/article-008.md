@@ -1,0 +1,3 @@
+# Article 8. Regularització de les casetes de camp
+1. Aquelles construccions que no hagin estat regularitzades i que siguin susceptibles de ser-ho, es regularitzaran d’acord amb aquesta ordinació, les ordinacions del POUP d’Ordino i la normativa urbanística aplicable als usos provisionals.
+2. La sol·licitud de regularització serà presentada pel propietari del terreny o persona degudament facultada, al Servei de Tràmits del Comú d’Ordino. Conjuntament s’adjuntarà un plànol de situació a escala 1:200, en què han de figurar els límits del terreny i l’emplaçament de la caseta de camp, així com les mesures, característiques tècniques i condicions estètiques.
