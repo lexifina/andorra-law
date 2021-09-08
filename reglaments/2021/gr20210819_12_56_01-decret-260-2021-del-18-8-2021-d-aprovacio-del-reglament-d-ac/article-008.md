@@ -1,0 +1,4 @@
+# Article 8. Activitats professionals que poden afectar la fauna salvatge autòctona
+Les activitats professionals al medi natural establertes a l’article 3 d’aquest Reglament que puguin afectar la fauna salvatge autòctona i que siguin desenvolupades per professionals que disposin del reconeixement en protecció i conservació del medi natural d’Andorra previst a l’article 5 d’aquest Reglament queden autoritzades pel ministeri responsable del medi ambient als efectes previstos a l’apartat 4 de l’article 29 de la Llei 11/2016, del 28 de juny, de tinença i de protecció d’animals, o la que sigui vigent.
+Article 9. Infraccions i sancions
+Les infraccions de les disposicions d’aquest Reglament se sancionen d’acord amb la Llei 7/2019, del 7 de febrer, de conservació del medi natural, de la biodiversitat i del paisatge i d’acord amb la Llei 11/2016, del 28 de juny, de tinença i de protecció d’animals, o la que sigui vigent.

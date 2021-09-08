@@ -1,0 +1,3 @@
+# Disposició addicional
+Els professionals que han exercit durant més de deu anys les activitats definides a l’article 3 d’aquest Reglament poden obtenir la convalidació del reconeixement en protecció i conservació del medi natural d’Andorra prop del Departament de Medi Ambient i Sostenibilitat, acreditant la seva experiència i assistint prèviament a una sessió informativa impartida pel mateix Departament.
+Els professionals formats per l’Escola de Formació de Professions Esportives i de Muntanya (EFPEM) que hagin superat el Mòdul general d’activitats en el medi natural es consideren aptes i obtenen directament el reconeixement en protecció i conservació del medi natural d’Andorra prop de l’EFPEM.
