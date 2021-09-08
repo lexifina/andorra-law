@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. Aquest Reglament és aplicable als membres del Cos de Bombers, sense perjudici de les disposicions concretes relatives als membres del Cos de Bombers jubilats, i als funcionaris o treballadors públics que pertanyen al Cos General i que estan adscrits al Departament de Prevenció i Extinció d’Incendis i Salvaments.
+2. Aquest Reglament també és aplicable, si escau, als membres del Cos de Bombers i als funcionaris o treballadors públics que pertanyen al Cos General i que estan adscrits al Departament de Prevenció i Extinció d’Incendis i Salvaments en període de formació o de prova.

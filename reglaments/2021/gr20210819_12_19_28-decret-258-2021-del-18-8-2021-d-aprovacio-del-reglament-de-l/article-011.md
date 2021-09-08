@@ -1,0 +1,2 @@
+# Article 11. Distintius de les unitats, els grups o les seccions
+Els distintius de les unitats, els grups o les seccions consisteixen en un triangle emmarcat amb una línia daurada i amb la sigla de la unitat, el grup o la secció. En el cas dels responsables del grup o la secció, en la part central superior hi apareix una estrella de set puntes de color groc. La forma i el disseny dels distintius de les unitats, els grups o les seccions figuren en l’annex 3 d’aquest Reglament.
