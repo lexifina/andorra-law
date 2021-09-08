@@ -1,0 +1,8 @@
+# Article 18. Mesures aplicables per l’ús indegut del servei de transport públic de viatgers
+1. A l’usuari que fa un ús indegut del servei de transport públic regular de viatgers se li aplica el que preveu la Llei 4/2015, del 15 de gener, dels transports per carretera.
+2. En cas que l’usuari sigui beneficiari d’un títol de transport reconegut pel Govern i faci un ús indegut del servei de transport públic, se li apliquen les mesures establertes en la normativa específica del servei i del títol de transport corresponent i subsidiàriament les sancions establertes en la Llei 4/2015, del 15 de gener, dels transports per carretera.
+3. En cas que l’usuari causi desperfectes materials intencionadament per un mal ús, per desatendre les ordres del personal de l’empresa o per una mala actitud o un mal comportament a l’autobús o l’autocar, ja siguin interiors o exteriors, aquests danys són al seu càrrec, tal com preveu el punt 5 de l’article 14 de la Llei 4/2015, del 15 de gener, dels transports per carretera. L’usuari ha d’abonar a l’empresa prestatària del servei la factura de reparació o de reposició.
+Article 19. Règim sancionador i incompliments
+1. El procediment sancionador aplicable és el que determina el vigent Codi de l’Administració, del 29 de març de 1989.
+2. L’incompliment de les obligacions establertes en aquest Reglament se sanciona d’acord amb el que està previst a la Llei 4/2015, del 15 de gener, dels transports per carretera o d’acord amb la normativa sectorial específica corresponent (títols de transport reconeguts, control d’animals, control en matèria de tabaquisme o altres).
+Cosa que es fa pública per a coneixement general.
