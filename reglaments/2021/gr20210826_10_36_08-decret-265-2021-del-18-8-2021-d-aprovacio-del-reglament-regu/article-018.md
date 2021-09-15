@@ -1,0 +1,3 @@
+# Article 18. Placa de matrícula per a moto de neu
+1. El fons de les plaques és retroreflector, de color blanc. El bordó i els caràcters del número de la matrícula estampats en relleu es pinten de color vermell (Pantone 485). Al costat esquerre superior hi figura l’escut nacional del Principat d’Andorra. A la part superior hi ha la llegenda “MOTO DE NEU” amb lletres de color blau (Pantone 300). A la part inferior s’hi troba la llegenda “PRINCIPAT D’ANDORRA” amb lletres de color blau (Pantone 300). A les plaques de matrícula s’hi inscriu un grup de quatre caràcters numèrics que va des del 0000 fins al 9999.
+2. La placa de matrícula és de 225 x 115 mm. La tolerància de les mides és de +- 0,5 mm. Les llegendes per a aquesta matrícula s’indiquen en l’annex, a la figura 16.

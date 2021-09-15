@@ -1,0 +1,4 @@
+# Article 11. Placa de matrícula per al cos consular
+1. El fons de les plaques és de color blau fosc (fons Pantone 2945). Els caràcters estampats en relleu es pinten de color blanc. Al costat esquerre superior hi figura l’escut nacional del Principat d’Andorra. Al costat esquerre inferior, sota de l’escut, hi ha el distintiu nacional “AND” amb lletres de color blanc. A la part inferior s’hi troba la llegenda “PRINCIPAT D’ANDORRA” amb lletres de color blanc.
+2. A les plaques de matrícula s’hi inscriuen tres grups de caràcters: el primer grup el formen les lletres CC (cos consular); el segon grup el formen tres caràcters numèrics que van des del 000 fins al 999, i el tercer grup, una lletra que identifica l’Estat al qual pertany la missió, que assigna el ministeri competent en matèria d’afers exteriors.
+3. La placa de matrícula és de 340 x 120 mm. La tolerància de les mides és de +- 0,5 mm. Les llegendes per a aquesta matrícula s’indiquen en l’annex, a la figura 8.
