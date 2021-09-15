@@ -1,0 +1,4 @@
+# Article 28. Suspensió cautelar de la vigència del permís de conduir
+1. En el curs del procediment de declaració de nul·litat, d’anul·labilitat o de declaració de pèrdua de la vigència de l’autorització administrativa, s’acorda la suspensió cautelar de la vigència de l’autorització quan el manteniment comporta un perill greu per a la seguretat viària o perjudica de manera notòria l’interès públic.
+En aquest cas, la intervenció de l’autorització la fa un agent encarregat de la vigilància i de la disciplina, que retira l’autorització al mateix temps que notifica al titular la resolució per la qual s’ha acordat la retirada. Una vegada retirada, l’autorització és tramesa al Registre de Permisos de Conduir, que ho anota.
+2. La conducció durant el període de suspensió cautelar de l’autorització es considera com conduir sense l’autorització corresponent suspesa per sanció.

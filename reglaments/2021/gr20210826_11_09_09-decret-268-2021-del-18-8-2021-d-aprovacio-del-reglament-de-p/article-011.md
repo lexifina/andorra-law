@@ -1,0 +1,8 @@
+# Article 11. Vigència del permís de conduir
+1. El permís de les categories B2, B2+E, C1, C1+E, C, C+E, D1, D1+E, D i D+E té un període de vigència de cinc anys mentre el titular no compleixi els cinquanta anys d’edat; de tres anys a partir d’aquesta edat fins als seixanta anys, i de dos anys a partir d’aquesta edat fins als setanta anys. A partir dels setanta anys no té validesa.
+En cas que el titular disposi de la categoria C1 vigent quan compleixi els setanta anys i vulgui conduir exclusivament una autocaravana amb una massa màxima autoritzada de 7.500 kg, es pot allargar el termini de validesa d’aquesta categoria amb la menció autocaravana, renovant-la d’any en any.
+2. El permís de les categories restants té un període de vigència de deu anys mentre el titular no compleixi els setanta anys i de dos anys a partir d’aquesta edat.
+3. El permís de la categoria J té un període de vigència màxima de tres anys, no prorrogable.
+4. El període de vigència normal indicat en els apartats 1, 2 i 3 anteriors pot reduir-se si es comprova en el moment de la concessió o de la pròrroga de la vigència que el titular presenta una malaltia o deficiència que, si bé en aquell moment no impedeix la conducció, és susceptible d’empitjorar.
+5. El permís amb una vigència caducada no autoritza el titular a conduir i la seva utilització dona lloc a la intervenció immediata per part dels agents encarregats de la vigilància i de la disciplina, que el remeten al Registre de Permisos de Conduir.
+6. Així mateix, amb independència del que es disposa en els apartats anteriors, la vigència del permís està subordinada a què el titular mantingui els requisits exigits per a l’atorgament.
