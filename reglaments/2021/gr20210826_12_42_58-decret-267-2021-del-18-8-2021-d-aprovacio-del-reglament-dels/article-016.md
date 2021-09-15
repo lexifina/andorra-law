@@ -1,0 +1,8 @@
+# Article 16. Renovació i reciclatge de l’autorització per exercir com a monitor d’autoescola i com a monitor de teòrica
+1. La renovació de l’autorització per exercir com a monitor d’autoescola i com a monitor de teòrica es fa cada cinc anys.
+2. La renovació se sol·licita al departament competent en matèria de permisos de conduir presentant al Servei de Tràmits del Govern la sol·licitud oficial degudament omplerta i signada per la persona interessada, acompanyada dels documents que s’hi indiquen.
+3. En cas de no haver treballat com a monitor d’autoescola o com a monitor de teòrica els últims tres anys anteriors a la renovació, l’interessat ha de fer un reciclatge fent la sol·licitud oficial al departament competent en matèria de permisos de conduir. El reciclatge es fa seguint el procediment dels articles 12.1 i 13.1, segons l’autorització que es vulgui renovar. La sol·licitud oficial degudament omplerta i signada per la persona interessada, acompanyada dels documents que s’hi indiquen, s’ha de presentar al Servei de Tràmits.
+4. En cas de no disposar del títol B2 de català, el monitor que per renovar l’autorització ha de superar el reciclatge també ha de passar l’examen per obtenir-lo.
+5. Un cop superat el reciclatge, la persona interessada presenta la sol·licitud oficial al Servei de Tràmits per renovar l’autorització, com s’indica en l’apartat 2.
+6. Si la sol·licitud és correcta, el departament competent en matèria de permisos de conduir lliura a la persona interessada l’autorització pertinent.
+7. L’autorització per exercir com a monitor d’autoescola es pot renovar fins als setanta anys.

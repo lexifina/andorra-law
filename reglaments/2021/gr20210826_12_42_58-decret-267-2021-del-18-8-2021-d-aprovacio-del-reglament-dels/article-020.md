@@ -1,0 +1,3 @@
+# Article 20. Extinció i revocació de l’autorització administrativa per exercir l’activitat d’autoescola
+1. L’autorització és vàlida per un temps indefinit, sempre que es respectin les condicions amb les quals es va atorgar. L’autorització pot ser revocada quan falti durant un termini superior a dos mesos algun dels mitjans humans o dels mitjans materials mínims als quals fa referència el Reglament.
+2. El titular de l’autorització, o en el seu nom el director de l’autoescola, està obligat a comunicar qualsevol mancança dels mitjans humans o materials als tècnics del departament competent en matèria de permisos de conduir en el termini màxim de deu dies des que en tingui coneixement.
