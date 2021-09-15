@@ -1,0 +1,6 @@
+# Article 51. Qualificació i vigència de les proves escrites i dels exercicis pràctics
+1. Les proves escrites de coneixements, tant la comuna com cada una de les específiques, i els exercicis pràctics individuals són qualificats com a aptes o no aptes, amb subjecció al que preveu l’annex V, A A.5 i B B.2.
+2. Les proves escrites de coneixements per obtenir o ampliar l’autorització especial són controlades i qualificades pels tècnics del departament competent en matèria de transport.
+3. Els exercicis pràctics individuals són qualificats pel personal que ha impartit la formació pràctica, si bé els tècnics del departament competent en matèria de transport poden presenciar el desenvolupament dels mateixos exercicis i intervenir en la valoració i qualificació.
+4. La declaració d’aptitud en les proves escrites de coneixements o en els exercicis pràctics individuals per obtenir o ampliar l’autorització especial té un període de vigència de sis mesos, des del dia següent en què el candidat és declarat apte en la prova o l’exercici corresponent.
+La declaració d’aptitud en les proves o en els exercicis pràctics individuals per prorrogar la vigència de l’autorització especial caduca en la mateixa data que l’autorització que es vol prorrogar.

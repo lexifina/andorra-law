@@ -1,0 +1,3 @@
+# Disposició final quarta. Entrada en vigor de les noves proves teòriques i pràctiques
+Les proves teòriques i pràctiques previstes en el Reglament s’han de començar a fer tres mesos després de l’entrada en vigor del Reglament. Els candidats que facin les proves previstes en el Reglament i les aprovin han de tenir en el permís de conduir reflectides les categories existents fins ara, fins que entrin en vigor les noves categories previstes en el Reglament. Aleshores, la persona titular del permís de conduir es pot adreçar al Registre de Permisos de Conduir, presentant al Servei de Tràmits la sol·licitud per al canvi del permís de conduir per un de nou amb les categories segons aquest Reglament.
+Cosa que es fa pública per a coneixement general.

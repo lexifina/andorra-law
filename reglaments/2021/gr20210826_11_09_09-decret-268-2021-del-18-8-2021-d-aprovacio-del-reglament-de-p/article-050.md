@@ -1,0 +1,4 @@
+# Article 50. Manera de fer les proves escrites i els exercicis pràctics
+1. Les proves escrites de coneixements es fan de manera escrita o per un procediment que permet el tractament automatitzat dels resultats. Per fer la prova, el departament competent en matèria de transport facilita als candidats els qüestionaris, que són contestats per escrit en els fulls per consignar les respostes que es consideren correctes entre les propostes de cada pregunta.
+El nombre de preguntes dels qüestionaris és el que s’indica en l’annex V, A.4.
+2. Els exercicis pràctics individuals es fan en instal·lacions adequades, amb els mitjans i equips adequats i amb el personal qualificat que requereix la prova. En el desenvolupament i la realització de la prova és necessària la participació activa de tots i cada un dels candidats.

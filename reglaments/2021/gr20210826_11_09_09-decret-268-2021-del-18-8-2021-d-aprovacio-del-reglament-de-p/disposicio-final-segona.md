@@ -1,0 +1,2 @@
+# Disposició final segona. Entrada en vigor de l’apartat 7 de l’article 4 del Reglament
+Fins que el Govern no aprovi el Reglament que desenvolupi la Directiva 2003/59/CE del Parlament Europeu i del Consell, del 15 de juliol del 2003, i les seves modificacions posteriors, relativa a la qualificació inicial i la formació contínua dels conductors de determinats vehicles destinats al transport de mercaderies o de viatgers per carretera, la conducció s’ha de fer amb les categories amb l’edat i l’antiguitat indicades en l’apartat 3 de l’article 4 del Reglament.

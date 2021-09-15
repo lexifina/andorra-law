@@ -1,0 +1,2 @@
+# Article 9. Canvi en les dades que figuren en el permís de conduir
+Qualsevol canvi de les dades que figuren en el permís de conduir, així com el canvi del domicili, ha de ser comunicat pel titular al Registre de Permisos de Conduir en el termini màxim de quinze dies naturals comptats des de la data en què es produeix el canvi, presentant al Servei de Tràmits del Govern la sol·licitud oficial degudament omplerta i signada per la persona interessada, acompanyada dels documents que s’indiquen en l’annex II, B.
