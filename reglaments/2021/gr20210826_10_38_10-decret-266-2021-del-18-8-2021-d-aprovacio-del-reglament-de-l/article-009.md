@@ -1,0 +1,5 @@
+# Article 9. Dispositiu aerodinàmic
+1. Amb la finalitat de millorar l’eficiència energètica, el vehicle o el conjunt de vehicles pot estar equipat amb un dispositiu aerodinàmic a la part davantera i posterior del vehicle, que pot sobrepassar la seva llargada màxima. En tots els casos, el dispositiu ha de respectar el que preveu l’article 8.4 d’aquest Reglament.
+2. El dispositiu aerodinàmic instal·lat en el vehicle ha de ser conforme al que preveu la Directiva 2007/46/CE i les seves modificacions posteriors.
+3. El conductor del vehicle o conjunt de vehicles que disposa d’un dispositiu aerodinàmic, per seguretat seva o d’altres usuaris de la via pública o en zones on la circulació està limitada a 50 km/h, ha de poder plegar, replegar o desmuntar el dispositiu esmentat.
+4. En una operació de transport intermodal, en el moment que el dispositiu aerodinàmic estigui plegat o replegat, aquest dispositiu no pot excedir en més de 20 centímetres la llargada màxima autoritzada del conjunt de vehicles.
