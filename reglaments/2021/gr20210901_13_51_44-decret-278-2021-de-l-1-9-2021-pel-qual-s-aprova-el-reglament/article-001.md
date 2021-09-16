@@ -1,0 +1,4 @@
+# Article 1. Objecte del Reglament.
+El Reglament de les marques viàries (d’ara endavant “Reglament”) té com a objecte definir les condicions tècniques per dur a terme els treballs d’execució i manteniment de la senyalització horitzontal de la xarxa de carreteres generals i secundàries del Principat d’Andorra determinant els aspectes bàsics següents:
+• Definir el marc normatiu vigent, tant a escala europea com espanyola i francesa, que complementa aquest document i serveix com a documentació principal, (clàusules generals), de referència en tots els punts relacionats amb el disseny, la producció i l’execució dels productes que configuren la senyalització horitzontal emprats en l’àmbit del Principat d’Andorra.
+• Fixar les característiques i les proporcions dels materials que s’han d’emprar en els diferents tipus de marques viàries descrits al llarg del document d’acord amb el marc normatiu.
