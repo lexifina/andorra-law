@@ -1,0 +1,10 @@
+Decret 276/2021, de l’1 de setembre del 2021
+Decret 276/2021, de l’1-9-2021, pel qual s’aprova el Reglament dels tipus i significat dels senyals i de les ordres dels agents encarregats de la vigilància i la disciplina del trànsit.
+Exposició de motius
+La Llei 12/2021, del 13 de maig, del Codi de la circulació, publicada al Butlletí Oficial del Principat d’Andorra del 2 de juny del 2021, revoca en la disposició derogatòria la Llei del Codi de la circulació del 10 de juny de 1999, així com les modificacions posteriors.
+El Codi de la circulació del 10 de juny de 1999 derogat definia en l’article105C els tipus de senyals dels agents de circulació.
+L’article 85 de la Llei 12/2021 preveu que reglamentàriament, el Govern determina els tipus i el significat dels senyals i de les ordres dels agents encarregats de la vigilància i la disciplina del trànsit
+La disposició final primera de la Llei 12/2021, del 13 de maig, del Codi de la circulació preveu que el Govern ha d’aprovar les disposicions reglamentàries necessàries per aplicar aquest Codi en el termini màxim de tres mesos a comptar de l’endemà de la publicació al Butlletí Oficial del Principat d’Andorra.
+Aquest Reglament actualitza els tipus de senyals i les ordres dels agents encarregats de la vigilància i la disciplina dels trànsit.
+A banda de regular els aspectes que es regulaven en el Codi de la circulació derogat, el Reglament també autoritza, en absència dels agents de la circulació o per auxiliar-los, al personal de les obres en la via, al d’acompanyament dels vehicles en règim de transport especial i a les patrulles escolars a regular el pas de vehicles. A més, quan l’autoritat competent autoritzi la celebració d’activitats esportives o actes que aconsellin establir limitacions per a la circulació en vies urbanes o interurbanes, l’autoritat responsable de la circulació pot habilitar el personal de l’organització responsable per impedir l’accés de vehicles o vianants a la zona o l’itinerari afectat.
+Ateses les consideracions esmentades, a proposta del ministre de Territori i Habitatge, el Govern en la sessió de l’1 de setembre del 2021, aprova aquest Decret amb el contingut següent:
