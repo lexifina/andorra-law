@@ -1,0 +1,5 @@
+# Article 2. Àmbit d’aplicació del Reglament
+L’àmbit d’aplicació d’aquest document comprèn l’execució i el manteniment de la senyalització horitzontal existent a les calçades de les carreteres generals i secundàries, incloses les zones urbanes, d’acord amb la Llei 2/2005 de designació de carreteres.
+Aquestes actuacions es diferenciaran segons l’àmbit d’aplicació i actuació amb dos grans grups:
+a) Treballs de repintat de marques viàries existents. Són els treballs encaminats a mantenir la senyalització horitzontal formada per les marques viàries de pintura existents, els quals es definiran i programaran a l’inici de cada campanya.
+b) Treballs de nova senyalització de marques viàries en trams de carretera objecte de nova pavimentació. Són els treballs encaminats a pintar noves bandes de pintura en els trams de carretera que han estat objecte de refecció del ferm o d’obres de millora, els quals requeriran accions de premarcatge així com un disseny específic. Aquestes seccions es programaran a l’inici de la campanya, i l’execució coincidirà amb la finalització de les obres relatives a la pavimentació amb aglomerat asfàltic.
