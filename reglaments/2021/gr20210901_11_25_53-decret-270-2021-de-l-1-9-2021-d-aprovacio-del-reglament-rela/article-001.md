@@ -1,0 +1,2 @@
+# Article 1. Objecte del Reglament
+El Reglament relatiu a la matriculació i al Registre de Vehicles (d’ara endavant, el “Reglament”) té per objecte regular el Registre de Vehicles, les assegurances, les autoritzacions relatives a la matriculació dels vehicles i el procediment relatiu a la matriculació de tots els tipus de vehicles, especificant les condicions tècniques i administratives que han de complir els vehicles per poder ser matriculats.

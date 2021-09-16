@@ -1,0 +1,4 @@
+# Article 12. Matriculació de motocicletes de trial, d’enduro o similars
+1. Les motocicletes de trial, d’enduro o similars s’han de matricular obligatòriament al Registre de Vehicles.
+2. Els documents que s’han de lliurar al Registre de Vehicles per a la matriculació d’aquests vehicles són els mateixos que per als vehicles nous o d’ocasió, segons escaigui.
+3. Quan presenta la sol·licitud al Servei de Tràmits, el propietari del vehicle comunica al Registre de Vehicles si el vehicle s’adquireix amb els accessoris originals (intermitents, retrovisors, velocímetre i altres accessoris) perquè al certificat de matriculació del vehicle hi figuri “Apte per a la via pública” o si no s’adquireix amb els accessoris originals, i aleshores al certificat de matriculació hi figura la menció “No apte per a la via pública”.
