@@ -1,0 +1,4 @@
+# Article 11. Infraccions i sancions
+1. És competència del Cos de Banders i del ministeri responsable de l’agricultura vetllar pel compliment d’aquest Reglament.
+2. Qualsevol incompliment de les disposicions establertes en aquest Reglament se sanciona d’acord amb la Llei 11/2016, del 28 de juny, de tinença i de protecció d’animals vigent i la Llei 2/2021, del 4 de febrer, de modificació de la Llei 32/2008, del 18 de desembre, del Cos de Banders.
+3. Els propietaris de gossos que hagin incomplert alguna de les mesures definides en aquest Reglament i els propietaris dels gossos que passin a ser gossos considerats perillosos, segons el que s’estableix en el punt 2 de l’article 3 d’aquest Reglament, estan obligats a superar la formació específica per a la tinença de gossos potencialment perillosos d’acord amb el que s’estableix als articles 9 i 10 d’aquest Reglament, i seran convocats a aquest efecte, havent-se de fer càrrec del cost íntegre de la formació.
