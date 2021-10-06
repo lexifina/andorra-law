@@ -1,0 +1,3 @@
+# Article 12. Publicitat de la subvenció
+En rebre la subvenció, i si el Comú no ho indica d’una altra manera, els receptors dels ajuts queden obligats a fer constar, en qualsevol publicitat, comunicació pública, vestimenta i equipaments, el logotip institucional. Pel que fa a l’esport de base que competeix fora del país, hi haurà de dur la marca turística d’Encamp i El Pas de la Casa. Aquestes mesures seran supervisades pel Departament de Comunicació.
+Les subvencions atorgades pel Comú d’Encamp seran publicades al Butlletí Oficial del Principat d’Andorra, amb l’expressió de la partida pressupostària, el beneficiari, la quantitat concedida i la finalitat de la subvenció.

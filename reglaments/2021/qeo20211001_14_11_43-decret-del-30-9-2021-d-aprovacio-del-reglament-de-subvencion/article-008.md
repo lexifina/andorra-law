@@ -1,0 +1,5 @@
+# Article 8. Aprovació de les demandes
+1. El Comú, mitjançant el personal tècnic del Departament de Joventut i Esports, estudiarà les demandes presentades en el termini establert i, en el supòsit que una demanda no reuneixi els requisits indicats en l’article cinquè o estigui incomplerta, ha de requerir a la persona interessada que l’esmeni en el termini de 10 dies hàbils, a comptar de l’endemà de la mateixa notificació, indicant-li que en cas contrari la demanda quedarà desestimada i arxivada sense cap més tràmit.
+2. Les sol·licituds són avaluades pel Departament de Joventut i Esports, que és l’encarregat d’elaborar les propostes de resolució motivades que sotmet a la Junta de Govern i especifica els criteris de valoració tinguts en compte per atorgar o rebutjar l’ajut.
+3. El Comú, mitjançant la Comissió que correspongui, també podrà demanar complements d’informació si ho considera oportú, atorgant nous terminis per presentar la informació requerida.
+4. La Junta de Govern és l’òrgan competent per atorgar els ajuts. L’atorgament de la subvenció serà ferm en el moment que ho notifiqui fefaentment el Comú d’Encamp.
