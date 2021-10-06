@@ -1,0 +1,3 @@
+# Article 61. Mobilitat funcional
+1. El cap o superior jeràrquic, de manera raonada i en interès del servei, pot encomanar al treballador públic qualsevol de les funcions que corresponen als llocs de treball que s’integren en la mateixa família professional de la plaça a la qual està adscrit, comunicant prèviament al Departament de Recursos Humans aquesta situació, el qual validarà, si escau, l’atribució de funcions proposada.
+2. Quan el Comú requereixi atendre els serveis públics mitjançant la mobilitat prevista en aquest article, aquesta circumstància és valorada com a desenvolupament professional dels treballadors públics concernits.

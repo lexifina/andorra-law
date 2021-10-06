@@ -1,0 +1,2 @@
+# Article 44. Nomenament definitiu
+Conclòs satisfactòriament el període de prova, el director o responsable del Departament de Recursos Humans ho ha de comunicar a la Junta de Govern per a sotmetre-ho a la seva aprovació i procedir a la inscripció al Registre de personal. Pel que fa als treballadors públics de caràcter indefinit, Secretaria General tramita endemés la publicació del nomenament definitiu al Butlletí Oficial del Principat d’Andorra.

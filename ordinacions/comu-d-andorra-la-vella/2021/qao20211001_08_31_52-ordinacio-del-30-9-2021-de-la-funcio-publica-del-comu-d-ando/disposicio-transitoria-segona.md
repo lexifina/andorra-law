@@ -1,0 +1,3 @@
+# Disposició transitòria segona. Complement d’absorció
+Els treballadors públics de caràcter indefinit que perceben un complement d’absorció, per raó de les diferències retributives a favor seu derivades de l’aplicació del sistema anterior, mantindran aquest complement.
+El complement d’absorció, per la seva naturalesa, és compensable i absorbible, conforme als criteris que, d’acord amb els intervals retributius i el grau d’absorció, estableixi l’Ordinació pressupostària per a cada exercici. La compensació i l’absorció esmentades es faran efectives amb els increments futurs quan es promocioni a places de llocs de treball de nivell superior al de la plaça de què cada persona sigui titular.
