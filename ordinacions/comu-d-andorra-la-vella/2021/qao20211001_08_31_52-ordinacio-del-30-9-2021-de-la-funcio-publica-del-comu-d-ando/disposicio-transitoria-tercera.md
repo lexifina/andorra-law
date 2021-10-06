@@ -1,0 +1,2 @@
+# Disposició transitòria tercera. Complement d’antiguitat de les persones en prolongació de la relació laboral
+Els treballadors públics de caràcter indefinit, que hagin complert els seixanta-cinc anys i es trobin en actiu en el moment d’entrada en vigor d’aquesta Ordinació, tenen dret a percebre el complement d’antiguitat consolidat al moment de complir els seixanta-cinc anys, a partir de la nòmina corresponent al mes en què entra en vigor aquesta norma.
