@@ -1,0 +1,7 @@
+# Article 7. Funcionament del mercat nacional de compensació
+1. El promotor elabora i inscriu el projecte de compensació al registre del mercat nacional de compensació d’emissions de GEH, d’acord amb els requisits de l’article 5 i amb el contingut mínim de l’annex I i el lliura al cos certificador mitjançant els canals que estableixi l’OECC.
+2. El cos certificador avalua la proposta de projecte de compensació, en base a l’annex II d’aquest Reglament i proposa accions correctives, si escau, per a que el promotor les inclogui a la proposta de projecte. Aquestes accions hauran de ser portades a terme en un termini màxim de 30 dies a comptar de l’endemà de la revisió del cos certificador. El cos certificador valida l’oferta de crèdits.
+3. L’OECC centralitza i publica l’oferta de crèdits carboni validats de manera individualitzada per a cada projecte mitjançant una pàgina web. La publicació de l’oferta s’acompanya de la informació descriptiva del projecte, així com dels possibles cobeneficis associats.
+4. L’adquirent de crèdits sol·licita la compra de crèdits pels canals que defineixi l’OECC.
+5. El Govern per mitjà de l’OECC, emet un certificat de compensació d’emissions de GEH a nom de l’adquirent que acredita la compra dels crèdits amb la informació mínima de l’annex III.
+6. Qualsevol modificació sobre la informació del projecte de compensació, serà sotmesa al mateix procediment exposat al present article.
