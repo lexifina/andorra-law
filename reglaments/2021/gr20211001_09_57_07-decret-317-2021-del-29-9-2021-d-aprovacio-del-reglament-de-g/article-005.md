@@ -1,0 +1,2 @@
+# Article 5. Grans esdeveniments que afectin espais naturals protegits o espècies amenaçades
+Els grans esdeveniments que puguin afectar espais naturals protegits o espècies amenaçades, sense perjudici del compliment dels requisits generals establerts en l’article 3, s’han de sotmetre al procediment d’avaluació ambiental, tal com es determina en l’article 6 de la Llei 7/2019, de conservació del medi natural, de la biodiversitat i del paisatge.
