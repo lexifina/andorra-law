@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament de quota especial de les autoritzacions d’immigració temporals per a les activitats de la temporada d’hivern 2021-2022 en els sectors dels comerços en general, inclòs el de lloguer de material esportiu, i de les activitats immobiliàries, que entrarà en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament de quota especial de les autoritzacions d’immigració temporals per a les activitats de la temporada d’hivern 2021-2022 en els sectors dels comerços en general, inclòs el de lloguer de material esportiu, i de les activitats immobiliàries
