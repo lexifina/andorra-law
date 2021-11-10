@@ -1,0 +1,3 @@
+# Disposició final primera. Modificació del Reglament relatiu a l’adopció de normes tècniques de la Unió Europea aplicables en matèria de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+S’afegeix la lletra a.bis a l’article 8 del Reglament relatiu a l’adopció de normes tècniques de la Unió Europea aplicables en matèria de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, que queda redactada de la manera següent:
+“a.bis) les exposicions enfront d’administracions centrals previstes en la lletra d de l’apartat 1 de l’article 10 del Reglament delegat (UE) 2015/61.”
