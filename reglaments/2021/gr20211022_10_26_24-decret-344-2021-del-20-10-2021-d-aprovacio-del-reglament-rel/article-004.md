@@ -1,0 +1,5 @@
+# Article 4. Requisits que han de complir els beneficiaris
+Sense perjudici del que s’estableix a la normativa vigent en matèria de procediment per a la concessió i el control de les subvencions i transferències públiques, poden beneficiar-se dels ajuts esmentats a l’article 3 els titulars de les explotacions agràries i els titulars de les empreses que compleixin els requisits següents:
+a) Les explotacions agràries, han d’estar degudament inscrites al Registre d’Explotacions Agràries del ministeri encarregat de l’agricultura; en el cas de les empreses que únicament desenvolupin activitats de transformació de productes agraris ecològics, han d’estar degudament inscrites al Registre de Comerç del ministeri encarregat de l’economia.
+b) Endemés, en el cas de les explotacions agràries, si la producció ecològica té com a objecte obtenir productes agraris i alimentaris derivats de la producció, la cria i l’engreix d’animals de renda, els animals han de constar degudament inscrits al Padral.
+c) Han d’aplicar mètodes de producció, transformació i comercialització dels productes d’acord amb el que s’estableix a la normativa vigent en matèria de producció ecològica.
