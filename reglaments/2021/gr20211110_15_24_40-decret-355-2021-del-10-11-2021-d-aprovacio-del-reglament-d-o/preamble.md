@@ -1,0 +1,8 @@
+Decret 355/2021, del 10 de novembre del 2021
+Decret 355/2021, del 10-11-2021, d’aprovació del Reglament d’organització i funcionament de l’Institut Nacional de l’Habitatge.
+L’Institut Nacional de l’Habitatge, creat mitjançant la Llei 15/2021, del 17 de juny, és un organisme autònom amb personalitat jurídica pròpia, plena capacitat d’obrar i patrimoni propi, amb independència de l’Administració general, per desenvolupar les funcions que li són atribuïdes d’acord amb el que estableix la Llei esmentada i la legislació vigent.
+Els objectius, les funcions i les competències de l’Institut Nacional de l’Habitatge, així com la seva organització, estan establerts al capítol segon i al tercer de la Llei 15/2021, sense perjudici que la disposició final primera encomana al Govern el desenvolupament reglamentari de la Llei i, en concret, l’aprovació del reglament d’organització i funcionament de l’Institut Nacional de l’Habitatge.
+En compliment d’aquest manament legal, es promou aquest Reglament, que es desglossa en deu articles, que en defineixen l’objecte i desenvolupen o completen la regulació legal pel que fa a l’organització i al funcionament intern.
+Tot plegat amb l’objectiu de dotar-se d’un òrgan eficaç en matèria d’habitatge que exerceixi la missió que té encomanada amb la col·laboració del Govern, mitjançant el ministeri responsable de l’habitatge, que té atribuïdes, entre altres funcions, la definició de les polítiques públiques d’habitatge, d’acord amb el Decret 175/2021, del 26 de maig del 2021, d’estructuració del Ministeri de Territori i Habitatge.
+Ateses les consideracions esmentades, a proposta del ministre de Territori i Habitatge, el Govern, en la sessió del 10 de novembre del 2021,
+Decreta
