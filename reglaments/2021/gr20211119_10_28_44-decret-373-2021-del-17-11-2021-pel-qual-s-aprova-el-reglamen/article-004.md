@@ -1,0 +1,4 @@
+# Article 4. Dret al port de l’arma
+1. El dret al port de l’arma està reservat als funcionaris de duana que es troben en l’exercici de les seves funcions. El dret al port d’arma no implica l’obligatorietat de portar-la en tots els serveis, i és el director qui determina en quins serveis els agents han d’anar armats.
+Es considera que un funcionari de duana està en exercici de les seves funcions quan actua per motiu o raó del seu càrrec, quan segueix un curs de formació o quan assisteix a un acte professional o social, tant en territori nacional com a l’estranger, en representació del Cos de Duana. S’entén per funcions les que els agents exerceixen o puguin exercir en les condicions previstes per les lleis i els reglaments referents a la Duana.
+2. Els candidats a agents de duana en període de formació disposen només d’aquest dret en les instal·lacions on s’imparteix la formació.
