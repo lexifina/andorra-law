@@ -1,0 +1,5 @@
+# Disposició addicional segona. Tramitació electrònica
+Si en la data d’entrada en vigor d’aquest Decret no estan habilitats els mecanismes que permeten tramitar el procediment per mitjans electrònics de tots o d’algun dels actes objecte de dipòsit, aquests actes s’efectuaran en paper, a través de l’Oficina de Tràmits del Govern, fins que el procediment electrònic en permeti la realització.
+En el termini d’un any des de l’entrada en vigor d’aquest Decret, el Registre d’Organitzacions Empresarials passarà al procediment electrònic de tramitació i registre i incorporarà les dades identificadores de les organitzacions empresarials els estatuts de les quals estan en el seu poder, així com la referència de les actuacions efectuades fins llavors i l’últim text dipositat.
+Si en aquest procés es detecta el dipòsit dels estatuts d’organitzacions empresarials que no compleixen els requisits previstos per la Llei i el Reglament, l’oficina del Registre n’ha de sol·licitar l’adaptació de conformitat amb el que preveu l’article 7.
+Cosa que es fa pública per a coneixement general.

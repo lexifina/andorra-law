@@ -1,0 +1,2 @@
+# Article 21. Contingut comú dels assentaments
+En tots els assentaments es fa constar la data en què es va sol·licitar la inscripció, el número de registre de la sol·licitud, la data, el número i el tipus de resolució que decideix la inscripció, així com la data en què es practica. També s’hi fan constar els documents en virtut dels quals es practica l’assentament d’inscripció, i l’expressió que queden dipositats i arxivats al Registre.

@@ -1,0 +1,3 @@
+# Disposició addicional primera. Suport informàtic de la base de dades d’estatuts de les organitzacions empresarials
+El ministeri competent en matèria de treball desenvolupa una aplicació informàtica que dona cobertura a una base de dades d’estatuts de les organitzacions empresarials i que ha d’estar en funcionament en el termini màxim de sis mesos des de l’entrada en vigor d’aquest Decret.
+Aquesta aplicació informàtica constitueix, a més, el suport informàtic del dipòsit d’estatuts d’organitzacions empresarials amb funcionament a través de mitjans electrònics, adscrit al departament encarregat del treball.
