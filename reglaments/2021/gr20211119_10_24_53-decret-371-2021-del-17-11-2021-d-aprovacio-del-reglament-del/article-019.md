@@ -1,0 +1,5 @@
+# Article 19. Assentaments de rectificació
+1. Els assentaments de rectificació són els que modifiquen els assentaments que s’han fet constar prèviament a l’efecte de corregir els errors que s’hi hagin advertit.
+2. El responsable o el responsable suplent del Registre d’Organitzacions Empresarials pot corregir d’ofici els errors materials que adverteixi en els assentaments efectuats. S’entén per error material tota discrepància entre l’assentament i la documentació en virtut de la qual es va fer constar l’assentament.
+3. Les organitzacions empresarials i altres persones que acreditin un interès legítim poden instar el responsable o el responsable suplent del Registre a corregir els errors que s’adverteixin en els assentaments que les afecten.
+4. Quan la rectificació de l’assentament al Registre que se sol·licita no es correspongui amb les dades que figuren a la documentació en virtut de la qual es va fer constar l’assentament, cal rectificar prèviament o modificar els documents corresponents i aportar-los al Registre, d’acord amb els mateixos requisits exigibles en relació amb els documents aportats inicialment.
