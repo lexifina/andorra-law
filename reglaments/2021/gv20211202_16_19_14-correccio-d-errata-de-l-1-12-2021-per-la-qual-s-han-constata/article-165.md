@@ -1,0 +1,9 @@
+# Article 165. Posicions preferents en titulitzacions de pimes
+Les entitats originadores poden calcular els imports de les exposicions ponderades per risc respecte a una posició de titulització conforme al que es disposa en els articles 159 o 161, segons el cas, quan es compleixin les condicions següents:
+a) Que la titulització reuneixi els requisits aplicables a les titulitzacions STS establerts en el capítol 4 del Reglament (UE) 2017/2402, segons sigui procedent, excepte per als apartats 1 a 6 de l’article 20.
+b) Que la posició sigui admissible com a posició de titulització preferent;
+c) Que la titulització estigui emparada per un conjunt d’exposicions enfront d’empreses, sempre que almenys el 70% d’elles es consideri una petita i mitjana empresa (pime) pel saldo de la seva cartera, d’acord amb el punt 95 de l’apartat 1 de l’article 4, en el moment de l’emissió de la titulització o, en el cas de les titulitzacions renovables, en el moment en què a la titulització s’hi afegeixi una exposició;
+d) Que el risc de crèdit associat a les posicions que no manté l’entitat originadora es transfereixi per mitjà d’una garantia o d’una contragarantia que compleixi els requisits de cobertura del risc de crèdit mitjançant garanties personals establerts en la secció tercera;
+e) Que el tercer al qual es transfereixi el risc de crèdit sigui un o diversos dels organismes següents:
+i. L’Administració central andorrana o l’Administració central o el banc central d’un estat membre de la UE, un banc multilateral de desenvolupament, una organització internacional o un ens de foment, sempre que les exposicions enfront del garant o el contragarant admetin una ponderació de risc del 0% conforme al que està estipulat en la secció segona,
+ii. Un inversor institucional tal com es defineix en el punt 5 de l’article 149, sempre que la garantia o la contragarantia estigui plenament coberta per efectiu en dipòsit en l’entitat originadora.
