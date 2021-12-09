@@ -1,0 +1,4 @@
+# Disposició transitòria primera
+Pel que fa a les titulitzacions els valors de les quals s’hagin emès abans de l’1 de març del 2022, les entitats han de continuar aplicant les disposicions establertes en la secció quarta del capítol tercer del títol III del Decret del 6 de març del 2019, pel qual s’aprova el Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial de les entitats bancàries i les empreses d’inversió fins al 28 de febrer del 2022, en la seva versió aplicable a 28 de febrer del 2021.
+Als efectes d’aquesta disposició transitòria, en el cas de titulitzacions que no impliquen l’emissió de valors, la referència a les “titulitzacions els valors de les quals s’hagin emès” s’ha d’entendre com una referència a les “titulitzacions les posicions de titulització inicials de les quals s’hagin creat”.
+Disposicións finals

@@ -1,0 +1,4 @@
+# Article 162. Ponderació de risc màxima per a posicions de titulització preferents: enfocament de transparència
+1. Les entitats que tinguin coneixement en tot moment de la composició de les exposicions subjacents poden assignar a la posició de titulització preferent una ponderació de risc màxima igual a la ponderació de risc mitjana ponderada per exposició que s’aplicaria a les exposicions subjacents si no s’haguessin titulitzat.
+2. La ponderació de risc màxima de la posició de titulització preferent ha de ser igual a la ponderació de risc mitjana ponderada per exposició que s’aplicaria a les exposicions subjacents en la secció segona, com si no s’haguessin titulitzat.
+3. Quan la ponderació de risc màxima calculada d’acord amb l’apartat 1 sigui més baixa que les ponderacions de risc mínimes establertes en els articles 158 a 161, segons el cas, s’ha d’utilitzar la primera.

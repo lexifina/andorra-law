@@ -1,0 +1,16 @@
+# Article 155. Suport implícit
+1. Les entitats patrocinadores, o les entitats originadores que, respecte a una titulització, hagin aplicat els apartats 1 i 2 de l’article 152, en calcular els imports de les exposicions ponderades per risc, o que hagin venut instruments de les seves carteres de negociació, de tal manera que ja no se’ls exigeixi disposar de fons propis enfront dels riscos d’aquests instruments, no poden donar suport a la titulització, ni directament ni indirectament, més enllà de les seves obligacions contractuals, a fi de reduir les pèrdues potencials o reals per als inversors.
+2. No es considera suport als efectes de l’apartat 1 cap operació que s’hagi tingut degudament en compte en l’avaluació de la transferència significativa del risc de crèdit i que hagi estat executada per totes dos parts en el seu propi interès amb total llibertat i independència (en condicions d’independència mútua). A aquest efecte, l’entitat ha de procedir a un examen íntegre del risc de crèdit de l’operació i, com a mínim, ha de tenir en compte tots els paràmetres següents:
+a) El preu de recompra;
+b) La situació de capital i liquiditat de l’entitat abans i després de la recompra;
+c) L’evolució de les exposicions subjacents;
+d) L’evolució de les posicions de titulització;
+e) La incidència del suport en les pèrdues en les quals previsiblement incorrerà l’originadora respecte als inversors.
+3. Les entitats originadora i patrocinadora han de notificar a l’AFA qualsevol operació formalitzada relacionada amb la titulització de conformitat amb l’apartat 2.
+4. L’AFA pot emetre un comunicat tècnic per determinar quines condicions constitueixen “condicions d’independència mútua” als efectes d’aquest article i en quines circumstàncies no està estructurada una operació per donar suport.
+5. Quan una entitat originadora o una entitat patrocinadora no compleixi el que es disposa en l’apartat 1 respecte a una titulització, aquesta entitat ha d’incloure totes les exposicions subjacents d’aquesta titulització en calcular els imports de les exposicions ponderades per risc com si no s’haguessin titulitzat, així com comunicar:
+a) Que ha donat suport a la titulització infringint l’apartat 1, i;
+b) L’impacte del suport prestat quant a requisits de fons.
+Article 155 bis. Càlcul per les entitats originadores dels imports de les exposicions ponderades per risc en una titulització sintètica
+1. Per calcular les exposicions ponderades per risc dels imports de les exposicions subjacents, l’entitat originadora d’una titulització sintètica ha d’utilitzar els mètodes de càlcul establerts en els articles 152 a 161, quan escaigui, i no els establerts en la secció segona.
+2. Els requisits establerts en l’apartat 1 s’apliquen a tot el conjunt d’exposicions que empara la titulització. A reserva del que es disposa en l’article 155 tris, l’entitat originadora ha de calcular els imports de les exposicions ponderades per risc respecte a tots els trams de la titulització de conformitat amb els articles 151 a 161, incloses les posicions respecte a les quals l’entitat pugui reconèixer una reducció del risc de crèdit d’acord amb l’article 154. La ponderació per risc aplicable a les posicions que es beneficiïn de la reducció del risc de crèdit pot modificar-se de conformitat amb la secció tercera.
