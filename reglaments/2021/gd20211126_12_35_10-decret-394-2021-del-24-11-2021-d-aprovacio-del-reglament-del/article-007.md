@@ -1,0 +1,4 @@
+# Article 7. Dret d’accés
+1. El membre del Cos Penitenciari interessat té dret a sol·licitar i a obtenir del responsable del Registre tota informació relativa a les seves dades que figuri al Registre de Membres del Cos Penitenciari. El responsable del registre ha de facilitar a la persona interessada aquesta informació sense dilació indeguda, i en tot cas en el termini màxim d’un mes a comptar de l’endemà de la data de la recepció de la sol·licitud.
+2. Aquesta sol·licitud és personal i s’ha d’efectuar mitjançant un escrit adreçat a la Direcció del Departament d’Institucions Penitenciàries.
+3. El responsable del Registre ha de facilitar aquesta informació a través de qualsevol mitjà vàlid, ja sigui mitjançant la visualització directa de les dades, la còpia de l’arxiu en format de paper o la còpia de l’arxiu en format electrònic.

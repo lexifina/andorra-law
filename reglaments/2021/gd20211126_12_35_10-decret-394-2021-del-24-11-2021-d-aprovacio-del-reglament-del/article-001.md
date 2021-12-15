@@ -1,0 +1,2 @@
+# Article 1. Objecte i finalitat
+El Registre de Membres del Cos Penitenciari és un fitxer informàtic que té per finalitat centralitzar les dades personals i de vinculació a l’Administració de tots els membres del Cos Penitenciari, d’acord amb les característiques que es descriuen en el Decret del 31 de maig del 2006 que regula el fitxer de dades personals del Registre de Membres del Cos Penitenciari, i subjecte a la normativa vigent en matèria de protecció de dades.
