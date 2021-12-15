@@ -1,0 +1,7 @@
+Decret 418/2021, del 16 desembre del 2021
+Decret 418/2021, del 16-12-2021, de modificació del Decret 408/2021, del 9-12-2021, d’aprovació del Reglament del permís retribuït per absència laboral per tenir cura de menors o persones amb discapacitat a càrrec durant el període de mesures excepcionals i urgents per la situació d’emergència sanitària causada per la pandèmia del SARS-CoV-2.
+Exposició de motius
+El Govern ha aprovat el Decret 408/2021, del 9-12-2021, a fi de regular el permís retribuït per absència laboral per tenir cura de menors o persones amb discapacitat a càrrec durant el període de mesures excepcionals i urgents per la situació d’emergència sanitària causada per la pandèmia del SARS-CoV-2.
+Per poder ser beneficiari d’aquest permís es requereix, entre d’altres, que el menor de catorze anys o la persona discapacitada no disposi de cap familiar fins al segon grau de consanguinitat o d’afinitat que pugui fer-se’n càrrec raonablement.
+Ara, vista la incidència del virus i l’elevat nombre de casos actius, per tal de minimitzar al màxim les interaccions entre les diferents unitats de convivència i intentar doblegar la corba de contagis, es creu oportú modificar el Decret 408/2021.
+Per tot el que s’ha exposat, a proposta de la ministra d’Afers Socials, Joventut i Igualtat, el Govern, en la sessió de data 16 de desembre del 2021, aprova aquest Decret amb el contingut següent:
