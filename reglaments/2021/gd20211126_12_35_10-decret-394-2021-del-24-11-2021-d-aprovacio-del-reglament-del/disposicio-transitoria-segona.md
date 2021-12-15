@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Els drets d’accés, rectificació, supressió i oposició regulats per aquest Reglament es regeixen de conformitat amb les disposicions de la Llei 15/2003, del 18 de desembre, qualificada de protecció de dades personals fins a l’entrada en vigor de la Llei 29/2021, del 28 d’octubre, qualificada de protecció de dades personals, moment en què es regiran d’acord amb aquesta última.

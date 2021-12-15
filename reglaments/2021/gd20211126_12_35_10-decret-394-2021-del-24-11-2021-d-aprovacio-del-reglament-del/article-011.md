@@ -1,0 +1,3 @@
+# Article 11. Dret d’oposició
+1. El membre del Cos Penitenciari té dret a oposar-se al fet que les seves dades siguin objecte de tractament per part del responsable del Registre, per motius relacionats amb la seva situació particular i quan aquestes dades no hagin estat obtingudes directament de l’interessat.
+2. En cas d’oposició, el responsable del registre ha de deixar de tractar les dades personals de l’interessat, o acreditar motius legítims imperiosos per al tractament que prevalguin sobre els interessos i els drets i les llibertats de l’interessat, sense dilació indeguda, i en tot cas en el termini màxim d’un mes a comptar de l’endemà de la data de la recepció de la seva sol·licitud.
