@@ -1,0 +1,12 @@
+# Article 5. Condicions de manteniment dels nivells d’especialitat
+1. Els membres del Cos de Duana als quals s’hagi reconegut un nivell d’especialitat han de respectar els períodes de permanència mínima establerts a l’annex 1 d’aquest Reglament, definits en funció de l’especialitat de què es tracti.
+Els períodes de permanència mínima previstos a l’annex 1 es computen a partir de la data en què es faci efectiva l’adscripció al nivell corresponent.
+2. Els membres del Cos de Duana als quals s’hagi reconegut un nivell d’especialitat han de seguir la formació continuada i específica que es determini en cada moment, en el temps i la forma que el director del Cos aprovi.
+3. Els membres del Cos que no compleixen el temps mínim de permanència requerit ni la formació exigida perden el nivell d’especialitat i han de retornar l’import de les retribucions percebudes fins al moment de perdre l’especialitat.
+4. No s’exigeix el retorn de les retribucions en concepte d’especialitat quan l’incompliment del temps mínim de permanència està motivat per un canvi en l’organització del Cos o per un cas fortuït o de força major.
+Article 6. Retribucions de les especialitats
+1. Els membres del Cos de Duana que desenvolupen una especialitat reben una prima no consolidable pel temps que la duguin a terme. Aquesta prima es retribueix en tretze pagues: dotze pagues mensuals, més una paga extraordinària el mes de desembre. La tretzena paga es prorrateja, si escau, en funció del temps de servei en actiu de l’anualitat.
+2. La prima es determina en funció del nivell d’especialitat i d’acord amb els imports mensuals que es fixen a la taula establerta a l’annex 2 d’aquest Reglament.
+3. La prima no es computa a l’efecte de calcular l’import de les hores extraordinàries que s’hagin de retribuir als membres del Cos de Duana, llevat que s’hagin fet de forma excepcional i justificada per acomplir les tasques i les funcions inherents a l’especialitat.
+4. La percepció de la prima corresponent a l’especialització de guia caní s’entén sense perjudici de la compensació per tenir cura d’un gos. Aquesta compensació, a diferència de l’especialitat, es percep només durant el període en què el membre del Cos de Duana tingui atribuïda la cura del gos i es retribueix en dotze pagues. La compensació per tenir cura del gos en cap cas no és computable per calcular l’import de les hores extraordinàries.
+5. Els membres del Cos de Duana que desenvolupin les funcions de director, director adjunt o sotsdirector estan exclosos de les previsions d’aquest Reglament.

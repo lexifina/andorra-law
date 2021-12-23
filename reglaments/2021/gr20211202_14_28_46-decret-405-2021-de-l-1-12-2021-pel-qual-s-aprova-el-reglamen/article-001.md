@@ -1,0 +1,3 @@
+# Article 1. Àmbit d’aplicació
+1. Aquest Reglament té per objecte regular les especialitats que poden desenvolupar els membres del Cos de Duana, la seva classificació i les condicions per accedir-hi i per mantenir-les, la retribució que en dimana i les especificitats en matèria de sistemes de compensació, en compliment del que s’estableix a l’apartat 9 de l’article 2 de la Llei 17/2020, del 4 de desembre, del text consolidat del Codi de Duana.
+2. El desenvolupament de les especialitats per part dels membres del Cos de Duana està vinculat a l’adscripció als serveis i les estructures funcionals en què s’estructura orgànicament el Cos.
