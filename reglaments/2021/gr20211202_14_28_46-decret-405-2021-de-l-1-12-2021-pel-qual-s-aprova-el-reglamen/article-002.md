@@ -1,0 +1,8 @@
+# Article 2. Concepte d’especialitat i classificació
+1. A partir de les funcions duaneres bàsiques, es defineix com a especialitat un conjunt de tasques de naturalesa homogènia que requereixen per executar-les correctament, atesa la dificultat tècnica que comporten, un nivell superior tant de competències com de formació inicial i continuada de les persones que les han d’efectuar.
+2. El nivell ve determinat pel contingut organitzatiu de la tasca, els requisits formatius exigits, les competències necessàries per desenvolupar les funcions de què es tracti i la responsabilitat consegüent.
+3. Les especialitats que poden obtenir els membres del Cos de Duana es classifiquen en quatre nivells, en funció del grau d’especialització i responsabilitat requerit per desenvolupar-les:
+a) Nivell I, que correspon a les especialitats de nivell bàsic que els membres del Cos de Duana que les desenvolupin integren en la seva tasca habitual.
+b) Nivell II, que correspon a les especialitats de nivell alt o avançat que els membres del Cos de Duana que les desenvolupin no integren en la seva tasca habitual però que es requereix que duguin a terme de manera puntual.
+c) Nivell III, que correspon a les especialitats de nivell alt o avançat que els membres del Cos de Duana que les desenvolupin no integren en la seva tasca habitual però que es requereix que duguin a terme de manera puntual, i que comporten el desplaçament a l’estranger per participar en reunions internacionals o bé que es desenvolupin en favor d’altres cossos especials, ja siguin nacionals o estrangers.
+d) Nivell IV, que correspon a les especialitats de nivell superior que els membres del Cos de Duana que les desenvolupin fan de manera permanent en un lloc de treball especialitzat.
