@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament del permís retribuït per absència laboral per tenir cura de menors o persones amb discapacitat a càrrec durant el període de mesures excepcionals i urgents per la situació d’emergència sanitària causada per la pandèmia del SARS-CoV-2, que entrarà en vigor el mateix dia que es publiqui al Butlletí Oficial del Principat d’Andorra.
+Reglament del permís retribuït per absència laboral per tenir cura de menors o persones amb discapacitat a càrrec durant el període de mesures excepcionals i urgents per la situació d’emergència sanitària causada per la pandèmia del SARS-CoV-2
