@@ -1,0 +1,3 @@
+# Article 6. Procediment administratiu
+Per a la construcció d’una cabana és imprescindible obtenir prèviament l’autorització del Comú d’Encamp, després que els interessats hagin omplert i presentat al Servei de Tràmits d’aquesta Corporació la sol·licitud corresponent.
+L’autorització de construcció l’ha de sol·licitar el titular del terreny o persona que el representi degudament facultada, adjuntant a la sol·licitud un plànol amb la referència cadastral on han de figurar els límits del terreny, l’emplaçament i característiques de la/es cabana/es i/o instal·lacions accessòries, així com la informació referent als animals que s’hi guardin, si escau. Aquesta autorització no requereix llicència urbanística.

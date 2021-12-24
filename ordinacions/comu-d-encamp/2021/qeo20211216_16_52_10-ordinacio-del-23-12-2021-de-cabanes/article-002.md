@@ -1,0 +1,5 @@
+# Article 2. Definició
+S’entén per cabana tota construcció d’ús temporal “a precari”, efectuada amb la finalitat de guardar eines i estris d’ús agrícola i/o per servir d’aixopluc, lligades a un terreny destinat a cultiu o explotació agrícola, així com per a la guarda de bestiar menut no destinat a la comercialització; o animals de companyia. Aquestes cabanes han de respectar les condicions descrites en aquesta Ordinació.
+La construcció de cabanes no genera aprofitament urbanístic ni està subjecta a cessió urbanística obligatòria establerta en les disposicions en matèria d’ordenació del territori i urbanisme.
+S’entenen com a Centres de detenció d’animals de companyia (CDAC) les instal·lacions i en general tots aquells espais en els que s’alberguin, sigui de forma temporal o permanent, menys de cinc exemplars d’animals domèstics de companyia.
+S’entenen com a Nuclis zoològics d’animals de companyia (NZAC) les instal·lacions i en general tots aquells espais en els que s’alberguin, cinc o més exemplars d’animals domèstics de companyia.
