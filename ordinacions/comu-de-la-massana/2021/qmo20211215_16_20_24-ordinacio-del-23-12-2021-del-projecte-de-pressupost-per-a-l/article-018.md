@@ -1,0 +1,2 @@
+# Article 18. Sistema de gestió i avaluació de l’acompliment
+El sistema de gestió i avaluació de l’acompliment queda totalment suspès, tant pel que fa a la gestió com a la retribució, fins a l’aprovació del reglament sobre processos, sistemes i instruments de l’avaluació de l’acompliment que determina l’article 63.7 de l’Ordinació de la funció pública del Comú de la Massana, de 28 de desembre de 2019.
