@@ -1,0 +1,4 @@
+# Article 3
+Es modifica el punt 3 de l’article 26 de l’Ordinació del Comú d’Encamp d’organització i funcionament dels Comuns, que queda amb el redactat següent:
+“3. L’acta de les sessions del Consell de Comú és publica, a excepció del supòsit previst a l’article 24.3 d’aquesta ordinació en què la sessió és a porta tancada i el propi Consell de Comú en decideix la publicitat dels acords.
+Per altra banda, en els casos en què en una sessió de Consell de Comú es decideix d’acord amb el previst a l’article 24.3 que el debat i la votació són secrets, els consellers assistents s’aixequen i es retiren a una sala per debatre i votar en relació amb aquell punt. Un cop s’hagi pres la decisió que correspongui, els cònsols i consellers retornen a la sala del Consell on el secretari comunica el sentit de la votació. No obstant l’anterior, la gravació continua realitzant-se en la sala del Consell per acreditar la continuïtat i integritat de la sessió.”
