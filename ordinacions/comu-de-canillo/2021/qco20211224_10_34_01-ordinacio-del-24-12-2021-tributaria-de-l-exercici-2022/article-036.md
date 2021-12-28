@@ -1,0 +1,3 @@
+## Secció segona: pagament
+# Article 36. Modalitats de pagament
+Amb caràcter general, el deute tributari es farà efectiu mitjançant càrrec domiciliat al compte corrent d’una entitat financera que estigui autoritzada a operar en el Principat d’Andorra. En aquest cas, es demanarà la signatura de la ordre de domiciliació conforme a la normativa SEPA en vigor; alternativament, el deute es pot fer efectiu mitjançant transferència bancària, xec o taló conformat, targeta de crèdit i dèbit o bé en efectiu a les oficines comunals o per qualsevol mitjà de pagament electrònic autoritzat al Principat d’Andorra i acceptat pel Comú de Canillo.
