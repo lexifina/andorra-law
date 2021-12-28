@@ -1,0 +1,4 @@
+# Article segon
+S’addiciona a l’article 24 de l’Ordinació del Comú de Canillo d’organització i funcionament dels Comuns un nou punt 4 amb el següent redactat:
+“4. Amb la finalitat d’assegurar la difusió auditiva i visual de les sessions, es procedirà a la gravació de la imatge i el so; així com a la seva difusió en directe (streaming) mitjançant tecnologia que permeti veure i escoltar les mateixes, via internet o altra xarxa, sense tenir que descarregar prèviament les dades al dispositiu des del que es visualitzi.
+El sistema per a la gravació de les sessions haurà de permetre enregistrar simultàniament la imatge i el so, i visualitzar i escoltar amb claredat el transcurs de la sessió amb el seguiment dels torns de paraula, el debat de les qüestions i la votació dels punts de la sessió. El sistema o gravació ha de permetre certificar la integritat i autenticitat de la imatge i el so continguda en el document digital.”

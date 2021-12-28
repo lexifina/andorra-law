@@ -1,0 +1,12 @@
+Ordinació
+Ordinació del 24-12-2021 de modificació de l’Ordinació del Comú de Canillo d’organització i funcionament dels Comuns, del 24 de novembre de 2011.
+Exposició de motius
+Vist l’article 79 de la Constitució del Principat d’Andorra, que reconeix i garanteix el principi d’autogovern sota el qual funcionen els Comuns;
+Vist l’article 5.1 de la Llei qualificada de delimitació de competències dels Comuns, del 4 de novembre de 1993, i posteriors modificacions, de conformitat amb el qual els Comuns exerceixen les competències que els són pròpies mitjançant ordinacions, reglaments i decrets, com a manifestacions de llur potestat normativa;
+Vist l’article 4.14 de la Llei qualificada de delimitació de competències dels Comuns, del 4 de novembre de 1993, i posteriors modificacions, que identifica com a competència dels Comuns, en el terme de la respectiva parròquia, l’organització institucional dels seus òrgans, formes i procediments d’actuació dins el marc assenyalat per la Constitució, la Llei i els usos i costums;
+Vista l’Ordinació del Comú de Canillo d’organització i funcionament dels Comuns, en especial l’apartat 3 del seu article 24, que indica que les sessions del Consell de Comú són públiques;
+Vist que del dret aplicable al Principat, així com de conformitat amb els estàndards propis de la legislació del nostre entorn, en ressurt clarament la subjecció de l’Administració pública al principi de transparència, estretament vinculat al principi de publicitat, que imposa la posada a disposició del ciutadà de tota aquella informació que pugui tenir interès per al mateix, amb les limitacions que es tingui a bé establir, sempre proporcionades i justificades en ares a servir a un interès públic superior i amb la finalitat de protegir el dret a la intimitat;
+Atès que actualment hi ha Comuns que, en ares al principi de transparència i publicitat, retransmeten en directe i graven les sessions de Consell de Comú;
+Vist que el Comú de Canillo, amb la finalitat de preservar al màxim aquests principis de transparència i publicitat, ha constatat la necessitat de regular el procediment de gravació i publicació de les sessions del Consell de Comú,
+Ateses les consideracions esmentades, el Consell del Comú de Canillo, en la seva sessió de data 23 de desembre de 2021, ha aprovat la següent
+Ordinació de modificació de l’Ordinació del Comú de Canillo d’organització i funcionament dels Comuns, del 24 de novembre de 2011, amb el contingut següent:
