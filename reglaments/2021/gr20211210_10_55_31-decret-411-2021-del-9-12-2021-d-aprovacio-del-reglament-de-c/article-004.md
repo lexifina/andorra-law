@@ -1,0 +1,3 @@
+# Article 4. Informació sobre la possibilitat de seguiment del Programa
+1. Un cop el Cos de Policia constata la infracció, i en el moment de notificar-la al representant legal del menor expedientat, la Policia informa sobre la possibilitat de seguir el Programa alternatiu de rehabilitació per a persones menors d’edat com a alternativa a la sanció de multa.
+2. La Policia entrega al representant legal del menor expedientat un full informatiu que ha de contenir, com a mínim, una breu descripció del Programa alternatiu de rehabilitació per a persones menors d’edat i el procediment que cal seguir per sol·licitar l’accés al Programa.
