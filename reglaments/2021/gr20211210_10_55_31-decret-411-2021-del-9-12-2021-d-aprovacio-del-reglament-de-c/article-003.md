@@ -1,0 +1,3 @@
+# Article 3. Destinataris del Programa
+1. Es poden acollir al Programa les persones que hagin comès alguna de les infraccions previstes a l’apartat 11 de l’article 59 de la Llei qualificada de seguretat pública vigent, i que siguin menors d’edat a la data de la comissió de la infracció.
+2. No es poden acollir al Programa les persones reincidents. Als efectes d’aquest Reglament, s’entén que hi ha reincidència quan en el moment de cometre la infracció la persona interessada ha estat sancionada mitjançant una resolució ferma per una acció o una omissió constitutiva de la mateixa infracció durant els sis mesos anteriors.
