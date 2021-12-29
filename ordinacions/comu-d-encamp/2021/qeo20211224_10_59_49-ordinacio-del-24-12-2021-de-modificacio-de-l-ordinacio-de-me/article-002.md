@@ -1,0 +1,8 @@
+# Article 2. Modificació de l’article 8
+Es modifica l’apartat 8.2 de l’Ordinació de Medi Ambient i Via Pública, que queda redactat en els termes següents:
+8.2 Retirada de vehicles per treta de neu
+El Comú es reserva el dret de prohibir a tota la parròquia l’estacionament de vehicles a la via pública i aparcaments, a fi de procedir a la neteja de la treta de neu. Els vehicles han de traslladar-se als aparcaments particulars o als aparcaments amb barreres un cop hagin estat habilitats.
+La prohibició d’estacionament en tota la vila s’anuncia per mitjà d’una crida amb megafonia amb una antelació mínima de 12 hores. Així mateix, se senyalitza les entrades dels carrers amb la corresponent senyalització vertical indicant la prohibició d’estacionar en tot el carrer.
+Un cop senyalitzat i anunciat, el Servei de Circulació col·loca avisos als vehicles que s’hi troben estacionats, en els quals s’hi fa constar la matrícula i l’hora. Tot vehicle estacionat posteriorment a la col·locació de la senyalització o a la col·locació dels avisos és sancionat i retirat amb la grua, si escau.
+Així mateix, a partir de la notificació i transcorregut el termini esmentat, els vehicles que hi romanguin estacionats són sancionats i retirats de la via pública pel Servei de Circulació i les despeses ocasionades van a càrrec del propietari.
+En cas d’estacionar l’infractor serà sancionat d’acord amb les sancions establertes en l’annex 1 d’aquesta ordinació, i en el cas de retirada del vehicle o immobilització l’infractor serà sancionat amb la tarifa i el pupil·latge que correspongui d’acord amb l’Ordinació de preus públics de l’any en curs.
