@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els ajornaments autoritzats abans de la data d’entrada en vigor de la present Ordinació, quedaran sense efecte a la data del seu venciment final, procedint a l’anul·lació dels imports pendents de liquidar, quan s’escaigui, i sense donar dret a cap compensació o reclamació, ni per part de les empreses o persones físiques titulars de l’autorització d’ajornament, ni per part del Comú.
