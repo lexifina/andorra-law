@@ -1,0 +1,32 @@
+## Capítol segon. Activitats per a infants i adults
+# Article 24. Activitats
+1. Els imports corresponents a aquest preu públic es determinen en funció del tipus d’activitat i es distribueix pels diferents centres o activitats que el generen: Servei a la Infància (Casal d’Infants El Llamp i Ludoteca de Santa Coloma), Servei a la Gent Gran (Projectes Gent Gran Activa i Casal Calones), Institut de Música, Escola d’Art, Aula de Teatre i Dansa, Departament d’Esports (Centre Esportiu dels Serradells, Estadi Comunal i Sala Polivalent), El Rusc, espai d’informació i dinamització de joves.
+2. Els preus aplicables figuren a l’annex 10.
+3. El pagament de l’import per la prestació dels diferents serveis s’efectua com segueix:
+A) Servei a la Infància (Casal d’Infants El Llamp i Ludoteca de Santa Coloma)
+Per al curs escolar (setembre a juny, inclòs el servei de matí), es realitza per mensualitats anticipades a l’inici de cada mes.
+Les baixes han de ser comunicades a la persona responsable, sense dret a retorn, i efectives a partir del mes següent de la recepció de la comunicació de baixa.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi.
+Per a les vacances escolars (Carnaval, Setmana Santa, Primavera, Tots Sants i Nadal), s’abona en efectiu o mitjançant targeta en el moment de la inscripció.
+Es preveuen descomptes del 20% a partir del segon germà, inscrits al mateix torn i residents a la parròquia.
+Per a les activitats d’estiu, el pagament de la quota resultant s’efectua a l’inici de cada mes. Es descompta de la quota resultant, l’import abonat en concepte de prereserva.
+Es preveuen descomptes del 20% a partir del segon germà, inscrits al mateix torn i residents a la parròquia.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi.
+Per a l’activitat de colònies, es realitza a l’inici de cada mes. Es descompta de la quota resultant, l’import abonat en concepte de prereserva.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi.
+B) Servei a la Gent Gran (Projectes Gent Gran Activa i Casal Calones)
+Per als cursos i tallers de Projectes Gent Gran Activa, es realitza a l’inici de cada trimestre, en efectiu, targeta o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi, en el moment de la inscripció.
+Les baixes han de ser comunicades a la persona responsable, sense dret a retorn, i efectives a partir del dia de la comunicació.
+El servei de menjador del Casal Calones es paga per mes vençut a l’inici de cada mes.
+El pagament de la quota resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi.
+Les baixes han de ser comunicades a la persona responsable, sense dret a retorn, i efectives a partir del mes següent de la recepció de la comunicació de baixa.
+Per als pisos per a gent gran del Comú d’Andorra la Vella, el pagament del lloguer per l’arrendatari s’efectua per mesos anticipats a l’inici de cada mes.
+El pagament de la mensualitat resultant s’efectua directament a les oficines del Comú d’Andorra la Vella, o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi
+C) Escoles artístiques La Llacuna
+La matrícula de l’Institut de Música, de l’Aula de Teatre i Dansa i de l’Escola d’Art es cobrarà directament des de les oficines del Centre Cultural La Llacuna, en el moment de formalitzar la inscripció en efectiu, online o mitjançant targeta de crèdit.
+El pagament de l’import de les mensualitats es realitza per mensualitats anticipades, directament a les oficines del Centre Cultural La Llacuna, online o per càrrec domiciliat al compte que el beneficiari designi en una entitat bancària legalment autoritzada a Andorra.
+El pagament del material de l’Escola d’Art s’afegeix a la mensualitat del mes següent d’haver estat utilitzat i s’efectua directament a les oficines del Centre Cultural La Llacuna, online o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi en el full d’inscripció. El pagament del material utilitzat el mes de juny es pagarà directament a les oficines del Centre Cultural La Llacuna o online.
+El pagament del material de l’Institut de Música s’afegeix a la mensualitat del mes de novembre i s’efectua directament a les oficines del Centre Cultural La Llacuna, online o per càrrec domiciliat al compte d’una entitat bancària legalment autoritzada a Andorra que el beneficiari designi en el full d’inscripció.
+D) Departament d’Esports
+El pagament de les activitats es realitzarà en efectiu o mitjançant targeta de crèdit o domiciliació bancària o transferència de crèdit, d’acord amb el que s’estableixi per a cada activitat.
+Depenent del tipus d’activitat, es podrà requerir un primer pagament en efectiu o mitjançant targeta bancària d’un percentatge del preu de l’activitat segons s’estableixi en cada cas; el segon pagament de l’import pendent a pagar es realitzarà en efectiu o mitjançant targeta de crèdit o domiciliació bancària o transferència de crèdit d’acord amb el que s’estableixi per a cada activitat.
