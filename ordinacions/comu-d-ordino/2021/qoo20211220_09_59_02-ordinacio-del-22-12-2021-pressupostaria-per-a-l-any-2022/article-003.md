@@ -1,0 +1,6 @@
+# Article 3. Finançament i principi de suficiència
+Atesa la Llei 18/2017, del 20 d’octubre, qualificada de transferències al comuns.
+Atesa la Llei 10/2003, del 27 de juny, de les finances comunals, i les seves modificacions.
+L’article 3 de la Llei 18/2017 estableix que els comuns destinen les transferències a atendre les despeses corrents previstes en el pressupost inicial comunal i les que s’habilitin, si escau, mitjançant les modificacions de crèdit oportunes, les despeses de capital o la reducció de l’endeutament, d’acord amb les facultats i sense cap més limitació que les establertes en la normativa aplicable.
+En aquest sentit, s’aplica, per aquest exercici, al capítol 4 de transferències corrents la quantitat de 5.473.787,95 € de la quantitat rebuda en concepte de Llei de transferències, com a import necessari per assolir el principi de suficiència (art.11 LFC), és a dir, l’equilibri entre ingressos corrents i despesa corrent i que correspon al 82,09 % de la transferència rebuda.
+D’acord amb l’article 5 “Revisió”, de la Llei 18/2017, l’import total anual de les transferències per als exercicis 2022 i posteriors s’incrementa anualment, o disminueix, si escau, a raó de la taxa de variació de l’avanç del producte interior brut anual respecte l’import anual establert per l’any anterior.
