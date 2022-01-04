@@ -1,0 +1,3 @@
+# Article 15. Retribucions del personal
+1. Per a l’exercici 2022 es preveu que l’índex de preus al consum (IPC) sigui del 3% sobre l’estructura retributiva dels funcionaris, agents de l’administració, personal eventual, personal de relació especial, conselleres i cònsols.
+2. L’aplicació del sistema de gestió i avaluació de l’acompliment al personal del Comú d’Escaldes-Engordany queda totalment suspès, tant pel que fa a la seva gestió com a la retribució, tal com s’estableixi en l’article 7 i segons la disposició addicional quarta de la Llei 2/2012, del 15 de març, de mesures de contenció de la despesa pública en matèria de personal.
