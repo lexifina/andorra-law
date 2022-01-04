@@ -1,0 +1,54 @@
+# Annex 1
+Impost de radicació d’activitats comercials, empresarials i professionals: relació de categories de carrers de la parròquia als efectes de la base de tributació de l’impost
+- Categoria 1
+- Av. Carlemany, des de l’encreuament del C/ Unió i C/ del Valira fins C/ Pare Enric Graner i C/ Constitució, amb els edificis de les quatre cantonades, exceptuant el número 95.
+- Categoria 2
+- Av Consell de la Terra
+- Av Nacions Unides
+- Av. Carlemany, des de Pare Enric Graner i C/ Constitució, exceptuant els edificis de les cantonades, fins Av. Escoles i C del Picó, i inclòs el número 95.
+- Carrer Copríncep F. Mitterand
+- Carrer de la Constitució, des de l’encreuament de l’Av. Carlemany fins l’encreuament de Nacions Unides.
+- Carrer de la Unió
+- Carrer del Valira
+- Carrer dels Paraires
+- Carrer dels Veedors
+- Passatge Antònia Font Caminal
+- Passatge Bra. Mora Munt
+- Passeig de l’Arnaldeta de Caboet
+- Plaça Coprinceps
+- Plaça Sant Jordi
+- Categoria 3
+- Av Esteve Albert
+- Av. Fiter i Rossell,des de l’inici fins a l’encreuament carrer dels Escalls.
+- Carrer Ciutat de Sabadell,des de l’encreuament d’Av. Carlemany fins a l’encreuament d’Av. del Fener.
+- Carrer de la Constitució, des de l’encreuament de Nacions Unides a l’encreuament de l’Av. Josep Viladomat.
+- Carrer Isabelle Sandy
+- Carrer Josep Viladomat
+- Carrer Manel Cerqueda Escaler
+- Carrer Pare Enric Graner
+- Carrer Sant Antoni
+- Categoria 4
+- Av de les Escoles, des de l’encreuament amb Av. Josep Viladomat fins a l’encreuament Av. Carlemany (inclòs número 18).
+- Carrer Ciutat de Sabadell, des de l’encreuament d’Av. del Fener fins al final.
+- Av. Carlemany,des de l’encreuament Escoles i C/ Picó fins Av Copríncep de Gaulle (incloent Edifici Hotel Valira).
+- Av. del Fener
+- Carrer Batlle Tomàs
+- Carrer de les Boïgues
+- Carrer del Parnal
+- Carrer del Picó
+- Carrer dels Escalls
+- Carrer Nou
+- Carrer Prat Gran
+- Parc de la Mola
+- Passeig del Valira
+- Plaça de l’Esglèsia
+- Plaça Lalin
+- Categoria 5
+- Av Carlemany, des de Av.Corpíncep de Gaulle fins Av.Pont de la Tosca.
+- Av del Pessebre
+- Av de les Escoles, des de l’encreuament amb Av. Pessebre fins a l’encreuament Av. Josep Viladomat (Av.de les Escoles número 20 inclòs).
+- Av. Copríncep de Gaulle
+- Av. Fiter i Rossell, des del carrer dels Escalls fins al final de l’Av. Fiter i Rossell.
+- Av. Pont de la Tosca
+- Av. Sant Jaume
+- I la resta de carrers de la Parròquia.
