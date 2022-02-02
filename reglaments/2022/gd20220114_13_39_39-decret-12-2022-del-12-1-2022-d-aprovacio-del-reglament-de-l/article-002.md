@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. Aquest Reglament és aplicable en la construcció i l’explotació de les instal·lacions de producció elèctrica a partir de fonts d’energia renovable connectades a la xarxa elèctrica que, d’acord amb el que preveu el Pla sectorial d’infraestructures energètiques (PSIE) i per als emplaçaments que aquest Pla determina, s’han de gestionar en règim de gestió indirecta per concessió administrativa, atès l’interès nacional de les dites instal·lacions i per garantir-ne unes condicions administratives, tècniques i econòmiques singulars.
+2. El procediment per atorgar aquestes concessions es regeix pels principis bàsics de llibertat d’accés a les convocatòries, concurrència, publicitat, transparència, igualtat, integritat i eficiència.

@@ -1,0 +1,7 @@
+# Article 11. Efectes de la inscripció definitiva al Registre
+1. A partir de la inscripció definitiva al Registre, la concessió administrativa desplega tots els seus efectes, d’acord amb les seves condicions.
+2. El promotor disposa d’un termini de sis mesos des de la inscripció definitiva en el Registre per iniciar les obres de construcció de la instal·lació, i de dotze mesos per finalitzar-les, llevat que la convocatòria o les bases fixin un altre termini.
+3. Les obres s’executen a risc i ventura del concessionari, que, a més, assumeix el risc operacional de la concessió.
+4. La concessió autoritza a iniciar les obres de construcció de la instal·lació per a la posada en funcionament posterior.
+5. No s’admeten ampliacions de potència d’instal·lacions que ja estiguin inscrites al Registre. Les ampliacions de potència d’aquestes instal·lacions a iniciativa del concessionari han de seguir, a tots els efectes, el procediment d’inscripció d’una planta nova.
+6. Tanmateix, les concessions administratives es poden modificar en els supòsits previstos expressament en les bases de la convocatòria o per raons d’interès públic degudament justificades, en els termes establerts en la legislació sobre contractació pública. Les modificacions acordades per l’òrgan administratiu competent són obligatòries per al concessionari, sens perjudici de la possibilitat d’instar la pròrroga del període de la concessió establerta a l’article 20.
