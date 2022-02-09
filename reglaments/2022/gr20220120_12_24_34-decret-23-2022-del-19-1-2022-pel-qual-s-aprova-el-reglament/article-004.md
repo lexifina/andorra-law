@@ -1,0 +1,6 @@
+# Article 4. Destinataris del Programa
+Poden ser persones destinatàries de les accions previstes en el Programa les persones usuàries del SOA que reuneixin cumulativament els requisits següents:
+a) Ser de nacionalitat andorrana o estrangeres i legalment residents a Andorra, o ser estrangeres amb una autorització de treball vigent o de residència per raó de reagrupament familiar, i ser més grans de 16 anys i menors de 25 anys en el moment de la intermediació amb l’oferta de treball presentada pel Programa.
+b) Constar inscrites al SOA i estar adherides a l’itinerari d’orientació específic per a joves actius de 16 a 25 anys.
+c) Acreditar, mitjançant el certificat corresponent, haver superat satisfactòriament algun dels programes d’inserció laboral que porten a terme organismes públics o assimilats, o disposar d’un informe favorable d’alguna de les àrees que atenen adolescents i joves del ministeri competent en matèria d’afers socials o de l’orientador de referència del SOA.
+d) Signar, conjuntament amb els pares o tutors legals en el supòsit de ser menors d’edat, el compromís d’inserció activa, mitjançant el qual el jove treballador es compromet a participar de forma efectiva en les accions d’informació, orientació, formació i capacitació pràctica adreçades a augmentar la seva ocupabilitat.
