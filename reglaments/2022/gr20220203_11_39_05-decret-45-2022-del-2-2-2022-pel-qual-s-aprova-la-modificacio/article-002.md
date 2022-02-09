@@ -1,0 +1,3 @@
+# Article 2
+Es modifica l’apartat 1 de l’article 8 (Resolució d’atorgament de la llicència) del Reglament del joc del bingo, del 28 de desembre del 2016, que queda redactat com segueix:
+“1. La llicència es concedeix un cop adjudicat el concurs, presentada la sol·licitud de llicència de classe B davant del CRAJ i finalitzada la instrucció, després de requerir els informes de la Unitat d’Intel·ligència Financera d’Andorra (UIFAND), de l’Autoritat Financera Andorrana (AFA), de l’Agència Andorrana de Protecció de Dades (APDA) o d’Andorra Telecom, SAU, segons correspongui, de conformitat amb l’article 79 de la Llei.”

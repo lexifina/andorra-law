@@ -1,0 +1,7 @@
+# Article 12
+Es modifica la lletra b de l’apartat 1 de l’article 4 (Avisadors i comptadors) de l’Annex I (Màquines recreatives amb premi programat) del Reglament del joc del bingo, del 28 de desembre del 2016, que queda redactat com segueix:
+“1. Les màquines recreatives amb premi programat han d’incorporar comptadors que compleixin els requisits següents:
+b) El registre ha de ser permanent, des del moment en què es fa la instal·lació en operació de la màquina de joc, i ha de permetre visualitzar i comptabilitzar amb precisió la informació indicada a l’apartat a. En les màquines multi posició aquesta informació s’ha de mostrar de manera individual per a cada terminal.
+Cada màquina o terminal de joc ha de permetre l’accés directe al regulador, ja sigui presencialment o telemàticament. Com a part de la documentació lliurada per a l’aprovació del model, l’operador ha d’incloure la descripció del procés d’accés a aquesta informació, el qual ha de quedar subjecte a l’aprovació per part del CRAJ.
+Quan es constati una incidència que tingui una afectació directa en el registre dels comptadors, l’operador ho ha de comunicar immediatament al CRAJ, indicant en què consisteix l’acció i facilitant les dades comptables enregistrades fins a aquell moment. Aquesta comunicació pot ser objecte de comprovació per part del regulador.
+L’omissió de la dita comunicació pot significar una infracció greu de les tipificades en l’article 98.6 de la Llei 4/2021, del 22 de març, de text consolidat de regulació dels jocs d’atzar.”
