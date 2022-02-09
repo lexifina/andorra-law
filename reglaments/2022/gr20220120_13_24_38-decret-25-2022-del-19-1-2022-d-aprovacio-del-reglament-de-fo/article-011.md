@@ -1,0 +1,6 @@
+# Article 11. Cursos de capacitació per a ascensos
+1. Els cursos de capacitació per als ascensos tenen per finalitat la capacitació personal dins del Cos de Policia per a l’ascens als diferents graus i escales.
+2. La promoció professional en els diferents graus i escales requereix la superació d’un pla de formació específic. La durada de la formació ha de seguir uns criteris mínims iguals en totes les promocions, i s’ha d’alterar únicament tot allò que hagi canviat legislativament i s’han d’adaptar els continguts al moment actual, afegint-hi el contingut que s’hagi creat de nou.
+3. La superació d’aquests cursos s’obté amb la declaració d’apte o una nota mínima de 5 sobre 10 en la qualificació final, segons les condicions que fixi la convocatòria corresponent, acreditada mitjançant un diploma.
+4. Els comandaments del Cos de Policia, si escau, han de seguir formacions de llarga durada obligatòries fora del Principat per assolir el seu grau. D’aquestes formacions se n’ha d’haver informat en el plec de bases de la convocatòria.
+5. La Direcció del Cos de Policia ha de vetllar per la formació continuada dels seus comandaments, formant i reciclant el personal en la seva especialitat de manera periòdica i continuada.

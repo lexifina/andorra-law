@@ -1,0 +1,18 @@
+# Article 21. Finançament segons la tipologia formativa
+1. Formació inicial i continuada general i formació inicial i continuada específica: el 100% del cost d’aquestes accions formatives queda a càrrec del Cos de Policia.
+2. Autoformació:
+a) Formació acadèmica reglada: la persona interessada assumeix íntegrament el cost d’aquesta formació.
+En acabar el curs, la persona interessada, mitjançant una factura desglossada i detallada, té la possibilitat que el Cos de Policia li reemborsi un percentatge de les despeses de la matrícula/mensualitat de cada assignatura/mòdul/curs superat, segons les condicions següents: el 80% si està directament relacionada amb el seu lloc de treball i el 60% si no està relacionada amb el seu lloc de treball.
+El Cos de Policia no es fa càrrec del cost addicional del material, així com tampoc de les dietes ni de les taxes, excepte les derivades per matriculació.
+El Cos de Policia no es fa càrrec del percentatge que s’ha de reemborsar durant la interrupció temporal de l’activitat professional per motiu de malaltia o accident, i aplica una reducció del 10% per cada mes d’atur. De manera excepcional se’n fa càrrec en els casos que l’atur sigui conseqüència d’un accident laboral o d’un descans per maternitat.
+Formació en màsters, cursos d’alta especialització i postgraus: perquè les despeses d’aquestes accions formatives siguin finançades, cal que siguin d’interès per al Cos de Policia o l’Administració general i aportin una millora substancial en el desenvolupament habitual de les funcions pròpies del lloc de treball. Si es tracta de formació continuada específica de lliure elecció relacionada amb el lloc de treball, s’estableix una subvenció per als costos d’inscripció (matrícula) i mensualitats que cobreix el 70% dels primers 3.000 € i el 50% de la resta del cost.
+b) Formació en idiomes:
+Llengua catalana: el 100% del cost d’aquestes accions formatives impartides per formadors interns de l’Administració general va a càrrec del Cos de Policia.
+Llengües estrangeres: la formació en llengües estrangeres s’ha de fer sempre en acadèmies legalment autoritzades, amb la finalitat d’obtenir un títol oficial reconegut (A1, A2, B1, B2, C1 i C2 o els seus equivalents). El cost de la matrícula i les mensualitats van a càrrec del Cos de Policia en el 100%.
+c) Tecnologies de la informació: el 100% del cost total d’aquestes accions formatives va a càrrec del Cos de Policia.
+d) El finançament de les autoformacions queda condicionat al fet que el curs estigui prèviament autoritzat; la persona interessada superi el curs i presenti el certificat, el diploma o el títol del nivell oficial assolit, i la persona interessada presti un servei/assessorament quan se la requereixi, sempre que es trobi en horari laboral, en funció del nivell obtingut o l’àmbit de competències adquirit, i la persona interessada ha de demostrar una progressió adequada.
+Davant de la negativa a prestar un servei, la persona interessada ha de retornar el finançament percebut.
+S’ha de crear una llista de les persones qualificades en matèria de llengua estrangera per dur a terme el servei esmentat. Aquesta llista ha d’estar a disposició dels comandaments a la intranet del Cos de Policia.
+El Cos de Policia no es fa càrrec del material ni de les dietes.
+En el cas que la formació es faci en classes particulars o a l’estranger, el Cos de Policia es fa càrrec del preu per hora de classe corresponent a la mitjana estipulada per les acadèmies andorranes per a les classes en grup.
+En el cas que la formació acadèmica reglada es dugui a terme en centres privats, el Cos de Policia es fa càrrec del preu corresponent al centre públic equivalent.
