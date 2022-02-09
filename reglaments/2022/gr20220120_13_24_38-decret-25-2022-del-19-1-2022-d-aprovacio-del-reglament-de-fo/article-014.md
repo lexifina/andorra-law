@@ -1,0 +1,6 @@
+# Article 14. Sistema de formació continuada
+1. El grup responsable de la formació desenvolupa un sistema de formació general continuada, en els termes establerts en l’article 7, apartats del 9 al 13. El sistema de formació continuada recau sobre tot el personal del Cos de Policia. Aquest sistema de formació busca la millora dels processos de desenvolupament i perfeccionament tècnic per augmentar l’efectivitat i el rendiment, així com garantir el nivell adequat del funcionari pel que fa a la utilització de les armes i els mitjans coercitius i de defensa personal.
+2. Els cursos de formació específica continuada, d’actualització i/o ampliació de coneixements o aptituds requerides per a l’exercici professional, inclosos dins de les activitats de formació continuada, tenen per finalitat la preparació del funcionari en l’àrea d’interès dins del Cos.
+3. El sistema de formació general i específica continuada es realitza a través d’una adequada planificació anyal d’activitats inclosa al PIF, tal com s’estableix en l’article 6.
+4. La superació d’aquests cursos s’ha d’acreditar obligatòriament mitjançant un diploma o un certificat.
+5. La gestió de les corresponents convocatòries correspon al cap del grup responsable de la formació.

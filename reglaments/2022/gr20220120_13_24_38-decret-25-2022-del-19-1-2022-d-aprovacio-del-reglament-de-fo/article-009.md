@@ -1,0 +1,8 @@
+# Article 9. Catàleg de cursos del Cos de Policia
+1. Es crea un catàleg de cursos del Cos de Policia, instrument del sistema d’ensenyament del Cos que ordena les qualificacions existents en funció de les competències i les aptituds apropiades al lloc de treball, aprovat pel director de la Policia.
+2. El catàleg de cursos ha de preveure els cursos que configuren la formació general inicial de l’escala bàsica, la formació general continuada i la formació específica inicial i continuada, tant de capacitació com d’especialització.
+3. El catàleg de formacions del Cos de Policia ha de contenir les competències que han de tenir en compte els plans de formació dels diferents cursos d’especialització que comportin l’adquisició d’una especialitat. L’elaboració, definició i actualització anyal del catàleg són responsabilitat del grup responsable de la formació, amb les observacions i els suggeriments dels responsables dels grups dels diferents nivells d’especialitats.
+4. L’adscripció d’un nivell d’especialitat:
+L’accés als nivells I a IV d’especialitat queda subjecte al compliment de les condicions de formació establertes a l’annex 1 d’aquest Reglament, definides en funció de l’especialitat de què es tracti.
+5. Les condicions de manteniment d’un nivell d’especialitat:
+Els membres del Cos de Policia als quals s’hagi reconegut un nivell d’especialitat han de seguir i superar la formació específica continuada que es determini en cada moment mitjançant el PIF, segons el que està previst en el punt 1 de l’article 6 del Reglament regulador de les especialitats que desenvolupen els membres del Cos de Policia.
