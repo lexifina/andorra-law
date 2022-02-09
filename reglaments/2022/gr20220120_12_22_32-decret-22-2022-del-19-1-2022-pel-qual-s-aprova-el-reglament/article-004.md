@@ -1,0 +1,6 @@
+# Article 4. Persones que es poden beneficiar del Programa
+Es poden beneficiar de les accions previstes en el Programa les persones demandants d’ocupació que reuneixin els requisits següents:
+a) Ser de nacionalitat andorrana o estrangeres, estar en edat de treballar, ser legalment residents a Andorra o ser estrangeres amb una autorització de treball vigent.
+b) Constar inscrites al SOA com a demandants d’ocupació en recerca de feina en el moment de la intermediació amb l’oferta de feina presentada per al Programa.
+c) No haver refusat cap oferta de treball adequada proposada pel SOA en els tres mesos anteriors a la intermediació amb l’oferta presentada per al Programa.
+d) Formar part d’un dels següents col·lectius de persones amb dificultats d’inclusió al mercat laboral en el moment de la intermediació amb l’oferta de treball presentada per al programa: persones més grans de 45 anys, persones de 16 a 25 anys, persones aturades de llarga durada amb més de sis mesos d’inscripció consecutius al SOA previs a la intermediació, persones beneficiàries de l’ajut per desocupació involuntària mentre aquest ajut estigui vigent, persones amb discapacitat i persones que es troben en situació de vulnerabilitat en la modalitat d’intervenció de treball amb suport, segons el que estableix l’article 26.2 del Decret del 12-2-2020 d’aprovació del Reglament de l’ocupació.
