@@ -1,0 +1,3 @@
+# Article 5
+S’addiciona un nou apartat 8 a l’article 18 (Personal al servei de les sales de bingo (llicència de classe I)) del Reglament del joc del bingo, del 28 de desembre del 2016, que queda redactat com segueix:
+“8. Tota persona que vulgui obtenir la llicència de classe I per poder exercir qualsevol activitat professional relacionada directament amb l’explotació dels jocs d’atzar regulats amb la llicència de classe B no pot haver estat inscrita en el Registre General d’Interdiccions d’Accés al Joc d’Atzar en els darrers tres anys abans de la sol·licitud, ja sigui de forma voluntària o per resolució judicial.”
