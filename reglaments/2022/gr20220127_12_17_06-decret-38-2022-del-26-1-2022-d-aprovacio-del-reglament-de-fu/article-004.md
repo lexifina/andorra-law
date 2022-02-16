@@ -1,0 +1,4 @@
+# Article 4. Procediment per al nomenament del metge per part de l’Àrea de Medicina Legal i Forense
+1. Els metges especialistes en valoració de dany corporal que desitgin dur a terme les funcions previstes en aquest Reglament com a metge del Tribunal Mèdic nomenat per l’Àrea de Medicina Legal i Forense ho han de sol·licitar per escrit al Ministeri de Justícia i Interior juntament amb l’acreditació de la seva formació i experiència en valoració de dany corporal.
+2. El Ministeri de Justícia i Interior publica al Butlletí Oficial del Principat d’Andorra el nom dels metges que poden ser nomenats per l’Àrea de Medicina Legal i Forense per formar part del Tribunal Mèdic.
+3. L’Àrea de Medicina Legal i Forense pot designar un metge especialista en valoració del dany corporal que no estigui establert al Principat d’Andorra, per formar part del Tribunal Mèdic.

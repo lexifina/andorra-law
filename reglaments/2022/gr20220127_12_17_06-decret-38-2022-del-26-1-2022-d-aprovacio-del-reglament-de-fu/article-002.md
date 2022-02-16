@@ -1,0 +1,2 @@
+# Article 2. Funció del Tribunal Mèdic
+El Tribunal Mèdic és un òrgan col·legiat que té encomanada la funció de valorar l’estat de salut i el grau de menyscabament d’una persona assegurada, en el marc de la resolució d’un recurs administratiu presentat al Consell d’Administració de la Caixa Andorrana de Seguretat Social (CASS), prèvia petició de la persona assegurada o bé del mateix Consell d’Administració.
