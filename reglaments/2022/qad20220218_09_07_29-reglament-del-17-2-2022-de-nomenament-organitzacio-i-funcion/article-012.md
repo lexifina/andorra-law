@@ -1,0 +1,6 @@
+# Article 12. Assistència i representació
+1. Els representants titulars de cada grup funcional tenen el deure d’assistir a la reunió de la Comissió Consultiva, excepte per necessitats del servei o en cas de força major.
+2. El membre de la Comissió Consultiva es pot fer representar pel seu suplent. En cas que no tingui suplent o aquest no pugui assistir a la reunió, el titular podrà designar una altra persona, encara que no sigui membre de la Comissió Consultiva.
+3. La designació per a la representació s’ha d’informar per escrit i de forma específica per a cada reunió o bé per un període de temps concret en què el titular no pugui exercir les seves funcions per causa justificada, com és trobar-se en situació d’excedència inferior a sis mesos, de permís administratiu, de baixa laboral o en altres situacions anàlogues.
+4. Les reunions de la Comissió Consultiva es duran a terme en horari administratiu i es consideren hores treballades a tots els efectes; si les reunions es duen a terme fora de l’horari laboral, aquestes seran considerades hores ordinàries.
+5. La Comissió Consultiva té la potestat de convidar a les reunions experts per tractar temàtiques relatives a la seva competència, els quals tenen veu, però no ostenten dret a vot.
