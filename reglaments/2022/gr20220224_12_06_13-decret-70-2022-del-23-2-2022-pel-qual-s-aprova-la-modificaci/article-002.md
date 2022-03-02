@@ -1,0 +1,5 @@
+# Article 2. Addició de l’article 21 bis
+S’introdueix l’article 21 bis al Reglament d’aplicació de la Llei 5/2004, del 14 d’abril, del Codi de Duana - Elements a partir dels quals s’apliquen els drets a la importació i exportació i les altres mesures previstes en el marc dels intercanvis de mercaderies, amb el redactat següent:
+“Article 21 bis. Preferència unilateral per a certs productes del tabac
+1. L’aplicació de la preferència corresponent al 60% del tipus normal aplicable als productes del tabac codificats sota la sotsposició 240411 queda supeditada al fet que els productes hagin estat manufacturats a la Unió Europea a partir de tabac brut de la Unió Europea o prèviament posat en lliure pràctica.
+2. Aquesta preferència s’acredita amb el document previst a l’annex núm. 9, degudament diligenciat per les autoritats duaneres del país d’exportació, i queda supeditada a la condició que aquestes darreres assegurin un nivell de cooperació adequat amb les autoritats duaneres andorranes en el marc de les eventuals sol·licituds de control a posteriori.”
