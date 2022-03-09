@@ -1,0 +1,14 @@
+## Capítol cinquè. Mesures de control intern en matèria de blanqueig de diners o valors i finançament del terrorisme
+# Article 15. Òrgans de control intern i de comunicació
+1. L’òrgan de control intern i de comunicació, la designació del qual requereix l’apartat 2 de l’article 40 de la Llei, ha de verificar el compliment permanent i eficaç de les obligacions de l’entitat, els seus administradors, la direcció general i el seu personal, d’acord amb la legislació andorrana de prevenció i lluita contra el blanqueig i el finançament del terrorisme.
+A aquest efecte, els subjectes obligats han d’adoptar les mesures necessàries perquè l’òrgan referit disposi dels mitjans humans, formatius, materials, tècnics i organitzatius adequats per complir les seves funcions.
+2. L’òrgan de control intern i de comunicació pot ser unipersonal o col·legiat i els seus membres han de complir, com a mínim, els requisits següents previs al nomenament:
+- Ésser designats per l’òrgan de govern o per la direcció general.
+- Disposar de la professionalitat necessària per desenvolupar les seves funcions amb integritat.
+- Disposar de l’experiència, el coneixement del marc legislatiu andorrà en matèria de prevenció del blanqueig de capitals i finançament del terrorisme, la disponibilitat i l’autoritat en el si de l’entitat necessaris per dur a terme les seves funcions dins de l’òrgan de control intern de manera efectiva.
+- Disposar de la potestat per proposar, per iniciativa pròpia, a l’alta direcció, totes les mesures i els mitjans necessaris per garantir el compliment i l’eficàcia de les mesures internes de prevenció del blanqueig de capitals i el finançament del terrorisme.
+No obstant això, la composició de l’òrgan de control intern i comunicació ha d’estar adaptada a l’estructura, la complexitat i la grandària del negoci.
+3. L’òrgan de control intern i de comunicació ha de tenir accés immediat a tota la documentació relativa a la identificació de clients, a la resta de la documentació relativa al compliment de les obligacions de diligència deguda, als registres de les transaccions i a qualsevol altra informació rellevant.
+4. Els subjectes obligats que siguin entitats jurídiques han de trametre per escrit a la Uifand informació completa sobre l’estructura de l’òrgan de control intern i comunicació, i també el nom i el càrrec que exerceixen a l’empresa les persones que l’integren. Els subjectes obligats han d’informar la Uifand dels canvis dins de l’òrgan de control intern en un termini màxim de quinze dies.
+La Uifand pot proposar als subjectes obligats mesures que contribueixin a millorar el funcionament dels seus òrgans interns.
+5. En el cas de subjectes obligats pertanyents a un grup, el compliment de les obligacions contingudes en aquest article es pot assolir en l’àmbit del grup.

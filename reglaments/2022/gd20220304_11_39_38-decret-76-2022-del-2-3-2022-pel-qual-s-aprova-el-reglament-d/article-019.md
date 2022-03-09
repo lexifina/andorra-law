@@ -1,0 +1,3 @@
+## Capítol sisè. Mesures addicionals dels subjectes obligats financers amb sucursals o filials en què tinguin participació majoritària en altres països que no permetin l’aplicació de les polítiques i els procediments de grup
+# Article 19. Objecte i àmbit d’aplicació
+Aquest capítol estableix les mesures addicionals, incloses mesures mínimes, que els subjectes obligats financers han d’adoptar per fer front eficaçment al risc de blanqueig de diners o valors i finançament del terrorisme en els casos en què la normativa d’un altre país no permeti l’aplicació de les polítiques i els procediments de grup a les sucursals o filials amb participació majoritària que formen part del grup en altres països, en els termes que estableix l’article 41 de la Llei.
