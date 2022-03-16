@@ -1,0 +1,6 @@
+Decret 68/2022, del 23 de febrer del 2022
+Decret 68/2022, del 23-2-2022, pel qual s’aprova la modificació del Reglament de l’Agència de Qualitat de l’Ensenyament Superior d’Andorra (AQUA).
+Exposició de motius
+El dia 24 de febrer del 2021 el Govern va aprovar el Decret 63/2021, del 24-2-2021, pel qual s’aprova el Reglament de l’Agència de Qualitat de l’Ensenyament Superior d’Andorra (AQUA), en compliment de la disposició final segona de la Llei 14/2020, del 12 de novembre, de modificació de la Llei 9/2016, del 28 de juny, de creació de l’Agència de Qualitat de l’Ensenyament Superior d’Andorra (AQUA), que n’encomanava el desplegament reglamentari.
+El Reglament de l’Agència de Qualitat de l’Ensenyament Superior d’Andorra (AQUA) regula la Comissió d’Avaluacions, i en concret les seves funcions, els membres, les funcions de la persona que ocupa la presidència, la convocatòria i el funcionament i la remuneració dels seus membres. Havent posat en pràctica la Comissió d’Avaluacions, s’ha copsat la necessitat d’adequar alguns aspectes al funcionament actual.
+Pels motius exposats, i a proposta de la ministra d’Educació i Ensenyament Superior, el Govern, en la sessió del 23 de febrer del 2022, aprova aquest Decret amb el contingut següent:
