@@ -1,0 +1,4 @@
+# Disposició transitòria
+Els aspectes continguts en els convenis de col·laboració subscrits entre les entitats col·laboradores del sistema de serveis socials i sociosanitaris, el Govern i la CASS per concertar places sociosanitàries per a persones grans en situació de dependència i persones amb discapacitat majors de 65 anys que siguin vigents en el moment de l’entrada en vigor d’aquest Reglament, tenen plena validesa fins que se signi un nou conveni, amb les especificitats següents:
+- Respecte les tarifes del servei de dia, l’entitat col·laboradora ha d’aplicar les tarifes establertes en aquest Reglament.
+- Respecte les tarifes del servei de residència assistida, les persones que ja disposen d’una plaça en aquest servei abans de l’entrada en vigor d’aquest Reglament han d’abonar la tarifa vigent del moment en què van accedir, amb les actualitzacions que corresponguin.
