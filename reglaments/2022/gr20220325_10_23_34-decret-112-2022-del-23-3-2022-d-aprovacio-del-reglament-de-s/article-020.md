@@ -1,0 +1,4 @@
+# Article 20. Implantació de tecnologies de la informació i comunicació a les escoles
+1. La implantació de les noves tecnologies de la informació i la comunicació a les escoles té per objectiu impulsar l’ús de les tecnologies de la informació i la comunicació en els centres escolars del sistema educatiu andorrà i es compensa segons el que s’estableix en l’annex I.
+2. Les persones que perceben aquesta compensació desenvolupen funcions pedagògiques i tècniques. D’una banda, han d’assessorar el professorat per implantar les TIC al centre, així com orientar-lo sobre la formació en TIC que cal rebre d’acord amb l’assessorament de l’Àrea de Desenvolupament Tecnològic Educatiu (ADTE). D’altra banda, han de vetllar pel manteniment de les instal·lacions i els equipaments informàtics del centre en coordinació amb l’ADTE.
+3. Aquesta compensació es percep mensualment de setembre a juny.
