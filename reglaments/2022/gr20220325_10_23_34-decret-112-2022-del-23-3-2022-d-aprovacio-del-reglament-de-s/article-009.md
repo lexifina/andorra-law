@@ -1,0 +1,4 @@
+# Article 9. Complement de responsabilitat addicional (CRA)
+1. La responsabilitat addicional és la circumstància per la qual un funcionari o treballador públic indefinit assumeix provisionalment i transitòriament unes funcions de nivell superior o quan s’és nomenat per a un lloc de direcció o de secretari d’un membre del Govern per al temps que sigui necessari i mentre dura l’assumpció de les funcions esmentades.
+2. La responsabilitat addicional ha de ser aprovada pel Govern a proposta del director o responsable del Departament de Funció Pública i es compensa amb un complement retributiu mensual segons el nivell del lloc de treball que assumeixi el funcionari o treballador públic indefinit, que es determina segons el càlcul que s’estableix en l’annex I.
+3. Aquest complement retributiu es deixa de percebre quan les funcions esmentades es deixen de realitzar.
