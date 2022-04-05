@@ -1,0 +1,2 @@
+# Article 2. Finançament
+Tal i com es preveu en els articles 79 i següents de la Llei de les finances comunals, relatius a la modificació i ampliació de crèdits pressupostaris, aquesta incorporació de crèdits de despesa es podrà finançar, en la mesura de les possibilitats que presenti l’execució del pressupost 2022, mitjançant més endeutament, baixa de crèdits del pressupost en curs o generació de crèdits per nous ingressos.
