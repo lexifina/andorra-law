@@ -1,0 +1,6 @@
+# Article 3
+La present ordinació entrarà en vigor el mateix dia de la seva publicació integra en el Butlletí Oficial del Principat d’Andorra.
+Cosa que es fa pública per a coneixement general.
+La Massana, 31 de març de 2022
+La cònsol major
+Olga Molné Soldevila
