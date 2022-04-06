@@ -1,0 +1,4 @@
+# Article 2. Naturalesa i adscripció
+1. L’Observatori COVID es constitueix com un òrgan col·legiat específic del Govern de caràcter tècnic i assessor amb la finalitat de contribuir al coneixement, des d’una visió holística, integral i multidisciplinària, de les seqüeles principals, l’impacte i els determinants relacionats amb la COVID.
+2. L’Observatori és un òrgan que s’adscriu orgànicament al ministeri competent en matèria de salut a través de la Secretaria d’Estat de Salut.
+3. L’Observatori COVID desenvolupa les seves funcions com un òrgan autònom de la Secretaria d’Estat de Salut. L’Observatori, en l’exercici de les seves funcions, col·labora amb l’Oficina COVID, amb la Fundació Privada del Sector Públic Andorra Recerca i Innovació i amb la resta d’agents implicats en les seves funcions, els quals podran facilitar el suport tècnic i els mitjans necessaris per acomplir les funcions encomanades.
