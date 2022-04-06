@@ -1,0 +1,3 @@
+# Article 1. Objecte
+Aquest Reglament desenvolupa el Sistema nacional d’etiquetatge energètic i d’emissions dels vehicles i en regula les condicions tècniques i administratives de funcionament, per permetre l’homologació dels vehicles registrats al Principat d’Andorra amb els sistemes d’etiquetatge que fan servir els països membres de la Unió Europea.
+Complementàriament, el Reglament instrumenta el distintiu ambiental com a mecanisme d’homologació i de garantia d’informació objectiva i transparent per als usuaris, en relació amb les emissions i l’eficiència energètica dels vehicles, i en reforça la protecció.

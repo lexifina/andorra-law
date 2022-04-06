@@ -1,0 +1,8 @@
+# Article 5. Sistema nacional d’etiquetatge energètic i d’emissions dels vehicles
+1. El Sistema nacional d’etiquetatge energètic i d’emissions dels vehicles és el registre a través del qual s’assegura el control i la vigilància de l’activitat objecte d’aquest Reglament. També garanteix la veracitat, la publicitat i el control de la classificació dels vehicles en funció de les seves emissions.
+2. El Sistema homologa els vehicles inscrits al Registre de Vehicles amb els sistemes d’etiquetatge seguits pels països de la Unió Europea, d’acord amb el sistema d’equivalències descrit a l’Annex III d’aquest Reglament.
+3. Els vehicles es classifiquen d’acord amb les categories següents:
+a) Zero emissions (Z): ciclomotors, tricicles, quadricicles i motocicletes de tipus BEV i turismes, furgonetes lleugeres, vehicles de més de vuit places i vehicles de transport de mercaderies de tipus BEV, REEV, FCEV o PHEV amb una autonomia mínima de 40 quilòmetres, o vehicles elèctrics de pila de combustible.
+b) ECO: vehicles de les categories L, M i N de tipus HEV, LPG, CNG o LNG.
+c) Per als vehicles de les categories L, M, i N de tipus ICE s’estableix un sistema de classificació numèrica entera i superior o igual a la unitat, correlacionada amb la categoria de vehicle, el tipus de combustible i nivell d’emissions EURO, d’acord amb l’establert per l’annex II d’aquest Reglament.
+4. El ministeri competent en matèria de vehicles classifica d’ofici els vehicles inscrits al Registre de Vehicles, segons a les informacions que conté el Registre. Aquesta classificació es revisa en el moment de l’emissió del distintiu ambiental corresponent.
