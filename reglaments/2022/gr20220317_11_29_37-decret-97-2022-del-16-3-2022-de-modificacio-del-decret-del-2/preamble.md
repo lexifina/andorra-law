@@ -1,0 +1,7 @@
+Decret 97/2022, del 16 de març del 2022
+Decret 97/2022, del 16-3-2022, de modificació del Decret del 22-7-2020 d’aprovació del Reglament de les activitats de lleure.
+Exposició de motius
+El 22 de juliol del 2020, el Govern va aprovar el Reglament de les activitats de lleure, que es va desenvolupar per mandat legislatiu en virtut de la disposició final novena de la Llei 14/2019, del 15 de febrer, qualificada dels drets dels infants i els adolescents.
+Aquest text pretenia regular i unificar, per primera vegada al Principat, els requisits mínims per dur a terme les activitats de lleure, amb la finalitat de dotar aquest àmbit d’un marc normatiu i alhora garantir la igualtat d’oportunitats, la seguretat, la salut i la integritat física dels infants i els adolescents que hi prenen part.
+Des de l’entrada en vigor del Reglament, s’ha copsat la necessitat d’adequar alguns aspectes a les circumstàncies específiques del sector. En aquest sentit, es modifica, d’una banda, la disposició addicional, de manera que els infants menors de tres anys poden accedir a les activitats de lleure sempre que estiguin escolaritzats, sense que hagin d’haver-los complert a l’inici de l’activitat. D’altra banda, es modifica la disposició transitòria, de manera que s’amplia el període d’adaptació als requisits establerts a tres anys.
+Ateses les consideracions esmentades, a proposta de la ministra d’Afers Socials, Joventut i Igualtat, el Govern, en la sessió del dia 16 de març del 2022, aprova aquest Decret amb el contingut següent:
