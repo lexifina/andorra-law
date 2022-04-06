@@ -1,0 +1,3 @@
+# Disposició transitòria primera
+Els vehicles inscrits al Registre de Vehicles a l’entrada en vigor d’aquest Reglament, que es mantinguin en una mateixa titularitat poden circular sense el distintiu ambiental fins a la data de la propera Inspecció Tècnica de Vehicles (ITV). En el moment que el vehicle se sotmet a la ITV el tècnic que fa la inspecció li subministra el distintiu ambiental corresponent. En aquest moment el titular, d’acord a l’establert per l’article 6, té l’obligació de dur-lo col·locat en els termes i condicions que estableix aquest Reglament.
+El tècnic que fa de la ITV verifica i, si escau, complementa la informació necessària per a l’emissió del distintiu ambiental pels canals i mitjans que estableixi el ministeri competent en matèria de vehicles.
