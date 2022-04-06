@@ -1,0 +1,9 @@
+## Capítol tercer. Punt de venda adherit al programa
+# Article 12. Adhesió del punt de venda al programa
+1. L’ajut per a l’adquisició d’un vehicle nou de mobilitat elèctrica, l’ajut per al desballestament complementari a l’adquisició d’un vehicle nou de mobilitat elèctrica i l’ajut per al desballestament associat a l’adquisició d’un vehicle nou eficient energèticament es tramiten obligatòriament a través del punt de venda adherit al programa.
+2. El punt de venda que vulgui participar en el programa ha de constar al Registre de Comerç i Indústria del Govern d’Andorra amb l’activitat comercial de venda de vehicles.
+3. L’adhesió al programa es formalitza mitjançant un contracte establert entre el punt de venda i el Govern, d’acord amb el model que estableix el ministeri competent en matèria de transport.
+4. L’import total dels ajuts per a l’adquisició i per al desballestament el lliura íntegrament el Govern al punt de venda adherit al programa, el qual té l’obligació d’aplicar-lo a la factura de venda corresponent.
+5. El punt de venda adherit al programa ha d’afixar de manera visible en el seu establiment el cartell amb el logotip del programa que acrediti que hi està adherit, de manera que el client comprador el pugui distingir de manera fàcil i fiable.
+6. El punt de venda adherit al programa ha de gestionar el desballestament del vehicle a través d’una empresa autoritzada per fer aquesta activitat.
+7. En el cas que el punt de venda adherit al programa estigui interessat a recuperar les peces del vehicle per desballestar, no ha de lliurar el certificat de desballestament, però ha d’aportar la carta groga signada del vehicle que s’ha de desballestar, el rebut de lliurament de les plaques de matrícula a l’Automòbil Club d’Andorra i el retall del xassís al departament competent en matèria de transport.
