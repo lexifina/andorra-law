@@ -1,0 +1,7 @@
+# Article 24. Permís administratiu de reducció de la jornada laboral de fins a vuit-centes hores
+1. Els membres del Cos Penitenciari amb més de cinc anys de servei actiu continuat poden sol·licitar un permís administratiu de reducció de la jornada laboral, de fins a vuit-centes hores en un període de vint-i-quatre mesos, sempre que les necessitats del servei ho permetin, en els supòsits següents:
+a) Per raons familiars greus.
+b) Per raó d’estudis.
+2. En el cas del permís establert a l’apartat 1.a, en la sol·licitud prèvia adreçada al director del Cos Penitenciari, el membre del Cos interessat ha de fer-hi constar el nom i el parentiu que l’uneix amb el familiar, així com els fets o les circumstàncies que justifiquen l’atenció i el certificat mèdic corresponent.
+3. En el cas del permís establert a l’apartat 1.b, el permís serà pel temps necessari per assistir a les classes presencials, exàmens i altres esdeveniments en què sigui indispensable la presència de l’alumne per poder aprovar els estudis. En la sol·licitud prèvia adreçada al director del Cos Penitenciari, el membre del Cos interessat ha d’adjuntar-hi tota la documentació relativa a la inscripció, la matrícula, el tipus de formació, la carrera o el pla d’estudis corresponent.
+4. Per poder sol·licitar un nou permís a l’empara de la lletra b de l’apartat 1, ha d’haver transcorregut un mínim de dos anys a comptar de l’acabament del darrer permís administratiu no retribuït obtingut.
