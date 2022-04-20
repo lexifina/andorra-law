@@ -1,0 +1,3 @@
+# Article 10. Finançament dels productes i serveis inclosos en la CSPS
+1. La CASS finança als seus beneficiaris part o la totalitat del cost de les prestacions relacionades amb els serveis inclosos en la CSPS, excepte els serveis de salut pública que finança el Govern, en les condicions que estableix aquest Reglament, segons les tarifes de responsabilitats i els percentatges de reemborsament establerts per la normativa vigent.
+2. El finançament públic de les prestacions incloses en la CSPS està condicionat al compliment dels requisits que estableix aquest Reglament i altra normativa aplicable.
