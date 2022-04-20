@@ -1,0 +1,2 @@
+# Disposició transitòria quarta
+Fins a l’habilitació de la presentació dels comptes anuals mitjançant l’oficina virtual de l’Administració Tributària, els empresaris persones físiques que, a partir de l’entrada en vigor d’aquest Decret, presentin o hagin presentat l’impost sobre la renda de les persones físiques corresponents als exercicis comptables finalitzats a partir del 31 de desembre del 2021 han de presentar els comptes anuals, tal com estableix l’article 2 d’aquest Decret.
