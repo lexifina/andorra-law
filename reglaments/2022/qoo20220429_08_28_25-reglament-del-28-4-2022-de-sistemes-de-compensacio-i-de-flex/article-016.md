@@ -1,0 +1,6 @@
+# Article 16. Dietes per àpats a l’interior
+1. El personal tindrà dret a percebre dietes per àpats realitzats a l’interior en cas de permanència ininterrompuda al lloc de treball. Els àpats efectuats per motiu de permanència ininterrompuda en el lloc de treball tenen lloc, de forma habitual o ocasional quan el personal ha de romandre al seu lloc de treball dintre de la seva jornada laboral, durant un mínim d’hores de permanència ininterrompuda i, per tant, també durant les hores dels àpats. Són les següents:
+a) La permanència ininterrompuda en el lloc de treball per necessitats de servei i a petició del cap del departament és superior a 8 hores, en aquest cas, dona dret a una dieta.
+b) La permanència ininterrompuda en el lloc de treball per necessitats de servei i a petició del cap del departament és de mínim 12 hores seguides, en aquest cas, dona dret a dos dietes.
+c) La permanència ininterrompuda en el lloc de treball per necessitats de servei i a petició del cap del departament és mínim de 24 hores seguides, en aquest cas, genera el dret a tres dietes (esmorzar, dinar i sopar).
+2. Aquests àpats es reemborsen amb l’abonament de la dieta corresponent, els imports de les quals estan establerts en l’annex 1.
