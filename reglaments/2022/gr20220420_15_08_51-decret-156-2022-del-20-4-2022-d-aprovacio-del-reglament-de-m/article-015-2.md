@@ -1,0 +1,5 @@
+# Article 15. Justificació dels mitjans econòmics suficients
+[…]
+3. Per justificar els mitjans econòmics suficients per viure a Andorra en compliment dels articles 103 i 106 de la Llei qualificada d’immigració vigents, cal adjuntar:
+a) Els documents acreditatius dels mitjans econòmics del sol·licitant. Aquests mitjans han de representar el 100% del salari mínim d’Andorra, i s’han de demostrar amb una còpia dels tres darrers butlletins de salari i l’extracte de punts de la CASS si es tracta d’un assalariat, o bé amb un certificat bancari de solvència i una declaració jurada d’ingressos en els altres casos. Així mateix, cal acreditar que la suma dels ingressos representa, per a cada una de les persones majors d’edat que conviuen a la mateixa llar, un import igual o superior al 70% del salari mínim d’Andorra i, per a cada un dels menors d’edat, un import igual o superior al 40% del salari mínim d’Andorra.
+b) Els documents acreditatius dels ingressos de la persona que es vol reagrupar, si en té, o d’aquells dels quals sigui la beneficiària.
