@@ -1,0 +1,4 @@
+# Article 15. Justificació dels mitjans econòmics suficients
+1. Per justificar els mitjans econòmics suficients per viure a Andorra en compliment de l’article 30 de la Llei qualificada d’immigració vigent, en cas que el sol·licitant sigui major d’edat cal que acrediti que la suma dels seus mitjans econòmics és d’un import igual o superior al salari mínim del Principat d’Andorra durant el període d’estudis, de la pràctica formativa, dels entrenaments esportius o de la recerca corresponent. En cas que el sol·licitant sigui menor d’edat, els seus progenitors o tutors legals han d’acreditar que la suma dels seus mitjans econòmics és la mateixa que la que està prevista a l’article 15.3.
+Article 2. Modificació dels apartats 3.a i b de l’article 15 del Reglament regulador del Servei d’Immigració
+Es modifiquen els apartats 3.a i b de l’article 15 del Decret d’aprovació del Reglament regulador del Servei d’Immigració del 19-2-2014, que queda redactat com segueix:
