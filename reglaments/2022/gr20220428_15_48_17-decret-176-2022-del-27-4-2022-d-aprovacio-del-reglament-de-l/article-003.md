@@ -1,0 +1,3 @@
+# Article 3. Denominació comercial i rètol d’establiment
+1. Es prohibeix la utilització de les denominacions comercials definides en l’article 2 d’aquest Reglament sense el compliment previ dels requisits establerts en aquest Reglament per a l’exercici de l’activitat comercial, ja sigui com a publicitat, com a rètol d’establiment o en qualsevol altra forma.
+2. En tot cas, els establiments s’han d’ajustar sempre al que està establert en aquest Reglament, qualsevol que sigui l’activitat que desenvolupin, d’acord amb les seves característiques i qualsevol que sigui el nom comercial que utilitzin.
