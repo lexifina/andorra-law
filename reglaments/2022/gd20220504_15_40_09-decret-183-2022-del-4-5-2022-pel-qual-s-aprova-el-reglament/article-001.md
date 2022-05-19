@@ -1,0 +1,4 @@
+## Capítol primer. Disposicions generals
+# Article 1. Objecte
+Aquest Reglament regula el procediment per a la sol·licitud, la tramitació i la resolució de l’expedient per a la creació d’universitats i altres institucions d’ensenyament superior, amb indicació dels terminis i els recursos.
+A més, estableix els criteris i els estàndards de l’avaluació per a la posada en marxa d’una universitat privada o d’altres institucions d’ensenyament superior al Principat d’Andorra tant pel que fa als promotors com als requisits mínims exigibles del projecte, en relació amb la garantia de viabilitat econòmica, els ensenyaments a impartir, els requisits d’índole personal referits al personal docent i investigador i al personal administratiu i tècnic i, finalment, la determinació dels requisits materials relatius a les instal·lacions i els equipaments exigibles.

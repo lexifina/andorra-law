@@ -1,0 +1,2 @@
+# Disposició addicional primera. Universitats o altres institucions d’ensenyament superior privades creades de conformitat amb la normativa anterior
+Les disposicions contingudes en aquest Reglament, així com en les normes que es dictin en el seu desenvolupament, no afectaran les universitats o les altres institucions d’ensenyament superior privades, creades i en funcionament abans de l’entrada en vigor d’aquest Reglament.

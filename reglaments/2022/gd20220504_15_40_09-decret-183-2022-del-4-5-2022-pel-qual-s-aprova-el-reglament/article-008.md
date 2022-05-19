@@ -1,0 +1,6 @@
+# Article 8. Seguiment de la implantació del projecte
+1.- El seguiment de la implantació del projecte presentat serà realitzat anualment per l’òrgan competent adscrit al ministeri encarregat de l’ensenyament superior.
+2.- L’Administració podrà sol·licitar tota aquella informació i documentació que requereixi per al degut seguiment del projecte i la comprovació del compliment dels requisits establerts.
+3.- En cas de constatar deficiències o incompliments, l’Administració emetrà un informe desfavorable, en què atorgarà a l’interessat un termini de dos mesos per esmenar les deficiències o els incompliments constatats.
+L’Administració, prèvia petició de l’interessat, pot concedir una pròrroga per esmenar les deficiències o els incompliments constatats, que no podrà excedir la meitat del referit termini, si les circumstàncies ho aconsellen i si amb aquesta pròrroga no es perjudiquen drets de tercers.
+4.- En tot cas, l’autorització atorgada caducarà si, en el termini de dos anys, la universitat o la institució d’ensenyament superior privat no ha iniciat la seva activitat amb conformitat amb el Pla estratègic presentat i l’objecte d’aprovació, el que implicarà el tancament de la universitat o de la institució d’ensenyament superior privat.
