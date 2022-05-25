@@ -1,0 +1,5 @@
+# Article 16. Responsabilitat de la persona mediadora
+1. L’acceptació de la mediació obliga la persona mediadora a complir fidelment l’encàrrec que se li fa. En cas contrari incorre en responsabilitat pels danys i perjudicis que pugui ocasionar, sense perjudici de la responsabilitat disciplinària corresponent.
+2. No pot imposar cap solució ni cap mesura concreta. La funció de la persona mediadora consisteix a acompanyar les parts amb imparcialitat i neutralitat per tal que arribin a un acord beneficiós per a totes.
+3. La persona mediadora ha de disposar d’una assegurança o garantia equivalent que cobreixi la responsabilitat civil derivada de la seva actuació en els procediments en què intervingui, de conformitat amb el que s’estableix en la legislació vigent en matèria de mediació.
+4. La persona mediadora que incompleixi les obligacions que es deriven d’aquest Reglament pot ser advertida per la Cambra, sense perjudici de la reclamació de responsabilitat pels danys i perjudicis que hagi pogut causar el seu incompliment a les parts, a terceres persones o a la Cambra.

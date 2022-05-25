@@ -1,0 +1,3 @@
+# Article 9. Les parts
+1. A l’efecte d’aquest Reglament, les persones que se sotmeten a la mediació amb poder de decisió es denominen parts.
+2. A títol enunciatiu i no limitatiu, poden ser part en el procediment de mediació les persones físiques i jurídiques, així com les agrupacions d’interès econòmic que es trobin en una situació de desacord, conflicte o controvèrsia tant en l’àmbit intraorganitzacional com en l’àmbit de la seva activitat o de les seves relacions empresarials, professionals o economicopatrimonials.
