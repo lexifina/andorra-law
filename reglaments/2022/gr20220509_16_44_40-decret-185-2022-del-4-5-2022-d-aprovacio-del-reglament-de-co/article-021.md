@@ -1,0 +1,7 @@
+# Article 21. Reunions de conciliació
+1. La conciliació es desenvolupa sota la direcció de la persona conciliadora. Les reunions de conciliació poden ser conjuntes o individuals a criteri de la persona conciliadora, i s’hi han de salvaguardar els principis de l’article 5.
+2. Les parts poden assistir a les reunions acompanyades per advocats, altres assessors, experts o altres persones quan tinguin una relació amb la causa o l’objecte de la conciliació.
+3. La conciliació té lloc a les dependències de la Cambra o als espais que la Cambra determini. A elecció de les parts i atenent a les seves circumstàncies, les reunions poden ser presencials o realitzades amb mitjans electrònics.
+4. Quan alguna part o la persona conciliadora proposen un peritatge extrajudicial, si totes les parts hi estan d’acord, han de sol·licitar al CRCE de la Cambra que nomeni un pèrit, d’acord amb el procediment de peritatge extrajudicial o fact finding. Correspon a les parts fer-se càrrec de les despeses del pèrit a parts iguals excepte si pacten una altra cosa.
+5. La persona conciliadora, escoltades les parts, decideix la distribució i el nombre de reunions tenint en compte la naturalesa i la complexitat de l’objecte del conflicte. Excepte si les parts amb el vistiplau de la Cambra ho acorden altrament, es poden fer un màxim de set reunions per part.
+6. La durada del procediment és de tres mesos com a màxim, a comptar de la celebració de la reunió inicial constitutiva, però es pot prorrogar per acord entre les parts amb el vistiplau de la Cambra.

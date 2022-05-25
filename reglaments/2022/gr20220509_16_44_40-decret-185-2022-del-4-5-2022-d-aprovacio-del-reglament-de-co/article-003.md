@@ -1,0 +1,2 @@
+# Article 3. Objecte
+El Reglament té l’objectiu de regular tant les conciliacions sobre conflictes, controvèrsies o desacords intraorganitzacionals com les conciliacions sobre conflictes, controvèrsies o desacords en què una part sigui una empresa, una organització o una agrupació d’interès econòmic, o bé treballadors per compte propi, inclosos els transfronterers, sempre que el conflicte no afecti drets ni obligacions no disponibles per a les parts, d’acord amb la legislació aplicable.
