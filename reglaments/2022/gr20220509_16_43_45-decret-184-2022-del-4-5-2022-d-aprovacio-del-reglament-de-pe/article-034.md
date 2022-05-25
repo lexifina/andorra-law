@@ -1,0 +1,3 @@
+# Article 34. Aplicació telemàtica i protecció de dades personals
+1. El Registre de Tècnics, Pèrits o Experts Imparcials es constitueix en suport informàtic mitjançant un programa propi de la Cambra. Correspon a la Cambra adoptar les mesures necessàries per establir-lo i incorporar-hi la tecnologia corresponent.
+2. Les dades del Registre de Tècnics, Pèrits o Experts Imparcials que es tractin informàticament se subjecten a la normativa andorrana de protecció de dades, i el titular de l’aplicació telemàtica ha d’adoptar les mesures tècniques, de gestió i organitzatives necessàries per garantir-ne la seguretat i la integritat, així com totes les altres mesures adreçades a fer efectius els drets de les persones afectades reconeguts en la normativa de protecció de dades.

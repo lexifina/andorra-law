@@ -1,0 +1,2 @@
+# Article 32. Exactitud i publicitat de les dades del Registre de Tècnics, Pèrits o Experts Imparcials
+Les dades inscrites al Registre de Tècnics, Pèrits o Experts Imparcials del CRCE de la Cambra es consideren exactes. Les dades objecte d’inscripció són públiques, excepte les notes marginals a què fa referència l’article 30 i també les dades en relació amb les quals el professional hagi manifestat la voluntat de reserva.

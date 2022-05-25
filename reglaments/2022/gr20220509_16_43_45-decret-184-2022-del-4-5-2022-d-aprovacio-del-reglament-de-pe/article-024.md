@@ -1,0 +1,5 @@
+# Article 24. L’informe o dictamen del tècnic, pèrit o expert imparcial
+1. La tasca principal del tècnic, pèrit o expert imparcial consisteix a emetre les conclusions del peritatge extrajudicial o fact finding en un informe o dictamen escrit, dins dels límits establerts en la seva missió i després que cadascuna de les parts hagi pogut exposar el seu cas. Excepte si totes les parts ho acorden altrament, l’informe o dictamen ha de justificar les conclusions formulades.
+2. Les parts poden, per acord mutu, sol·licitar al tècnic, pèrit o expert imparcial que emeti una proposta o una recomanació, d’acord amb el resultat de l’informe o dictamen.
+3. Les conclusions del tècnic, pèrit o expert imparcial no són vinculants per a les parts, excepte si totes acorden expressament per escrit que hi queden vinculades contractualment.
+4. Excepte si hi ha un acord contrari de totes, les parts poden presentar l’informe del tècnic, pèrit o expert imparcial en qualsevol procediment judicial o arbitral del qual siguin part.

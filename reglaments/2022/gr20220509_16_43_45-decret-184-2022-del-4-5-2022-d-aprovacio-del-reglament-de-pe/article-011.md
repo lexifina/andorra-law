@@ -1,0 +1,5 @@
+# Article 11. El tècnic, pèrit o expert imparcial
+1. El tècnic, pèrit o expert imparcial, que designen les parts per acord mutu o el CRCE de la Cambra, és la tercera persona imparcial experta en la matèria o en el sector concret segons les necessitats de cada procediment, que es manté neutral, independent, objectiu i imparcial durant tot el procediment de peritatge extrajudicial o fact finding.
+2. El tècnic, pèrit o expert imparcial emet un informe no vinculant per a les parts, d’acord amb els seus coneixements específics en la matèria, però les parts poden pactar per acord mutu que l’informe sigui vinculant.
+3. La condició de tècnic, pèrit o expert del CRCE de la Cambra s’adquireix mitjançant la inscripció al Registre de Tècnics, Pèrits o Experts Imparcials regulat en aquest Reglament.
+4. Quan les característiques de l’assumpte ho aconsellin, les parts per acord mutu o el CRCE de la Cambra poden designar més d’un tècnic, pèrit o expert imparcial, i en aquest cas els professionals actuen de manera coordinada.

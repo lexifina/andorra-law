@@ -1,0 +1,4 @@
+# Article 15. Responsabilitat i assegurança del tècnic, pèrit o expert imparcial
+1. L’acceptació del procediment obliga el tècnic, pèrit o expert imparcial a complir fidelment l’encàrrec que se li fa. En cas contrari, incorre en responsabilitat pels danys i perjudicis que pugui ocasionar, sense perjudici de la responsabilitat disciplinària corresponent.
+2. El tècnic, pèrit o expert imparcial ha de disposar d’una assegurança o garantia equivalent que cobreixi la responsabilitat civil d’acord amb l’article 13 d’aquest Reglament.
+3. El tècnic, pèrit o expert imparcial que incompleixi les obligacions que es deriven d’aquest Reglament pot ser advertit per la Cambra, sense perjudici de la reclamació de responsabilitat per danys i perjudicis que el seu incompliment hagi pogut causar a les parts, a terceres persones o a la Cambra.
