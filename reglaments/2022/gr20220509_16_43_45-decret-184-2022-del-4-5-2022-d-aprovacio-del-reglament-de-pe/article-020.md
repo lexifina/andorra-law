@@ -1,0 +1,13 @@
+# Article 20. Designació del tècnic, pèrit o expert imparcial
+1. Si les parts no han designat un professional inscrit al Registre de Tècnics, Pèrits o Experts Imparcials, el CRCE de la Cambra, en el termini de tres dies hàbils des de l’acceptació de la sol·licitud, designa el professional d’acord amb l’article 12 del Reglament del servei CRCE i amb aquest Reglament, i li lliura l’expedient.
+2. El tècnic, pèrit o expert imparcial ha de comunicar al CRCE de la Cambra, en el termini màxim de tres dies hàbils, si accepta el peritatge i els honoraris que cobra per reunió, per la investigació dels aspectes fàctics i tècnics presentats per les parts i per l’elaboració d’un dictamen o informe i la presentació d’una recomanació o proposta, segons el que les parts hagin pactat per acord mutu.
+3. Si el tècnic, pèrit o expert imparcial no accepta la designació, cas en què n’ha de manifestar la causa, o no ho fa en el termini esmentat, el CRCE de la Cambra ho comunica a les parts en un termini de dos dies hàbils i designa un nou tècnic, pèrit o expert imparcial.
+4. Si el tècnic, pèrit o expert imparcial designat accepta, el CRCE de la Cambra comunica a les parts en un termini màxim de tres dies hàbils la informació següent:
+a) Les dades del professional designat.
+b) El pressupost dels honoraris visat per la Cambra.
+c) La sol·licitud de provisió de fons, que inclou:
+- Si escau, la tarifa de gestió establerta a l’article 19 del Reglament del servei CRCE.
+- Els honoraris del tècnic, pèrit o expert imparcial han d’incloure l’estudi del cas i de la documentació –amb un mínim de dues hores–, així com dues hores en concepte de reunions amb cada una de les parts i l’elaboració del dictamen o informe, amb la proposta o recomanació, si és el cas.
+- I, si escau, una provisió de fons per les despeses. La provisió de fons s’ha d’abonar en un termini de tres dies hàbils. Si no es presenta el justificant del pagament en el termini indicat, el CRCE de la Cambra arxiva l’expedient. La provisió de fons, excepte si les parts ho pacten altrament, es divideix en parts iguals entre les parts.
+5. Un cop el CRCE comunica la designació a les parts, el tècnic, pèrit o expert imparcial s’hi posa en contacte en un termini de tres dies hàbils per convocar-les a una reunió inicial.
+6. Si, transcorregut el termini, una o algunes de les parts no han abonat la provisió de fons, el professional ho comunica a les parts que ja han abonat la provisió de fons a l’efecte que puguin suplir l’abonament no satisfet en el termini de tres dies hàbils. Si no supleixen l’abonament, el CRCE de la Cambra entén que les parts desisteixen del procediment, retorna la provisió de fons a la part o les parts que l’havien abonat i arxiva l’expedient.

@@ -1,0 +1,3 @@
+# Article 37. Reconeixement de l’experiència professional
+1. Correspon a la Cambra establir els requisits i les condicions necessàries per inscriure al Registre de Tècnics, Pèrits o Experts Imparcials del CRCE de la Cambra les persones que, no posseint una formació homologada, la poden acreditar amb els seus coneixements i una experiència mínima de cinc anys d’activitat professional en l’àmbit del peritatge extrajudicial o fact finding.
+2. Els coneixements i l’experiència s’han de justificar mitjançant certificacions expedides per les entitats públiques o privades en què hagin prestat servei de peritatge judicial o fact finding, i amb una formació suficient, que ha de ser valorada pel CRCE de la Cambra.
