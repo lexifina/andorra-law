@@ -1,0 +1,9 @@
+## Capítol cinquè. Formació
+# Article 34. Formació específica inicial homologada
+1. Per obtenir la inscripció com a persona conciliadora del CRCE de la Cambra, la persona interessada ha d’acreditar una formació específica regulada a l’article 33.1.c) i d) d’aquest Reglament, impartida per la Cambra, per centres docents universitaris, pels col·legis professionals o per altres corporacions de dret públic, i cursar la part general i almenys una de les especialitzacions.
+2. Correspon a la Cambra establir l’estructura i el contingut de la formació especialitzada en conciliació.
+3. La Cambra determina les matèries necessàries per homologar el programa de la formació externa especialitzada en conciliació de conflictes empresarials. El programa ha de definir, com a mínim, les competències de la persona conciliadora, els continguts formatius, el tipus de matèria presencial o pràctica, les metodologies docents i les formes d’avaluació.
+4. La formació s’acredita mitjançant un mínim de 80% d’assistència efectiva als cursos, la realització de pràctiques i la superació de l’avaluació corresponent.
+5. La Cambra pot exigir a les persones conciliadores que participin en una formació específica en matèria de conciliació empresarial per garantir la qualitat en l’exercici de la conciliació, entre empreses i intraempreses.
+6. Es poden exceptuar del compliment de la formació específica esmentada al paràgraf anterior els conciliadors que acreditin una experiència mínima de cinc anys d’activitat professional en l’àmbit de la conciliació o la negociació empresarial, justificada mitjançant certificacions expedides per les entitats públiques o privades en les quals hagin prestat serveis de conciliació, o bé que acreditin una formació suficient, que ha de ser valorada per la Cambra.
+7. La formació en mediació establerta a l’article 33.1.c) d’aquest Reglament, es regula d’acord amb l’article 35 del Reglament de mediació del servei CRCE de la Cambra.

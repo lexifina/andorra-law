@@ -1,0 +1,8 @@
+# Article 12. Procediment per declarar la capacitació de la persona conciliadora
+1. Correspon al CRCE de la Cambra, a proposta de la Comissió Tècnica, declarar la capacitació per exercir la conciliació i efectuar la inscripció corresponent al Registre de Persones Conciliadores.
+2. Anualment es fan públiques dues convocatòries perquè els professionals puguin accedir a la inscripció al Registre de Persones Conciliadores del CRCE de la Cambra. El termini per resoldre i notificar la resposta a una sol·licitud d’inscripció al Registre és de dos mesos, des de la data d’entrada de la sol·licitud. Transcorregut el termini esmentat sense que s’hagi dictat i notificat la resolució, la sol·licitud s’entén desestimada.
+3. Si la Cambra té constància de defectes esmenables en la documentació presentada, el responsable del CRCE insta les persones interessades a esmenar-los en un període de deu dies. A falta d’esmena, arxiva la sol·licitud.
+4. El CRCE de la Cambra comunica a la persona sol·licitant la inclusió al Registre de Persones Conciliadores de l’entitat o la denegació de la sol·licitud.
+5. La inscripció al Registre de Persones Conciliadores del CRCE de la Cambra permet actuar com a conciliador en els procediments de conciliació administrats pel servei CRCE.
+6. La inscripció al Registre no exclou la responsabilitat de la persona conciliadora pel que fa al compliment dels requisits que li són exigibles ni la que li correspongui en l’exercici de la seva activitat.
+7. La Cambra facilita a qui ho sol·liciti un certificat de la seva inscripció al Registre de Persones Conciliadores del CRCE.
