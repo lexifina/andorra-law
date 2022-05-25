@@ -1,0 +1,2 @@
+# Article 3. Objecte
+El Reglament de mediació té l’objectiu de regular tant mediacions sobre conflictes, controvèrsies o desacords intraorganitzacionals com mediacions sobre conflictes, controvèrsies o desacords en què una part sigui una empresa, una organització o una agrupació d’interès econòmic, o bé de treballadors per compte propi, inclosos els transfronterers, sempre que el conflicte no afecti drets ni obligacions no disponibles per a les parts, d’acord amb la legislació aplicable.

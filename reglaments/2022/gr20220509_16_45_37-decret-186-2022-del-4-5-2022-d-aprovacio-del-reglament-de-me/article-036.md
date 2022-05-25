@@ -1,0 +1,2 @@
+# Article 36. Mediació amb component formatiu
+Les persones mediadores designades per dirigir una mediació del CRCE de la Cambra poden actuar acompanyades d’una persona mediadora en pràctiques si les parts hi donen el consentiment. La persona mediadora en pràctiques està subjecta als principis de la mediació, en especial al deure de confidencialitat, i ha de complir totes les obligacions d’aquest Reglament.

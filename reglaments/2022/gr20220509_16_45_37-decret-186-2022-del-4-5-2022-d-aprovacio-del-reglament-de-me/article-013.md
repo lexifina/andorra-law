@@ -1,0 +1,6 @@
+# Article 13. Procediment per a la declaració de capacitació de la persona mediadora
+1. Correspon al CRCE de la Cambra, a proposta de la Comissió Tècnica, declarar la capacitació per exercir la mediació i efectuar la inscripció corresponent al Registre de Persones Mediadores de la Cambra.
+2. Cada any es fan públiques dues convocatòries perquè els professionals que estiguin inscrits en el Registre de Mediadors del ministeri competent puguin accedir a la inscripció al Registre de Persones Mediadores del CRCE de la Cambra. El termini de resolució i notificació de les sol·licituds d’inscripció al Registre del CRCE és de dos mesos, des de l’entrada de la sol·licitud. Transcorregut el termini esmentat sense que s’hagi dictat i notificat la resolució, la sol·licitud s’entén desestimada.
+3. Si s’observen defectes esmenables en la documentació presentada de conformitat amb l’annex II, el CRCE de la Cambra insta les persones interessades a esmenar-los en un període de deu dies hàbils. A falta d’esmena, s’arxiva la sol·licitud.
+4. El CRCE de la Cambra comunica a la persona sol·licitant la inscripció al seu Registre de Persones Mediadores o la denegació de la sol·licitud.
+5. La inscripció al Registre no exclou la responsabilitat del mediador pel que fa al compliment dels requisits que li són exigibles ni la que li correspongui en l’exercici de la seva activitat.
