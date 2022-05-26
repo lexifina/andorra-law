@@ -1,0 +1,6 @@
+# Article 2. Llindars
+1. Als imports de la devolució parcial de l’impost especial sobre els hidrocarburs previstos a l’article 23 del Reglament d’impostos especials se’ls addiciona la devolució dels 0,07 euros/l establerts en l’article 1 d’aquest Reglament per a les diferents categories previstes.
+2. Els mitjans de transport establerts en la lletra a de l’article 1 d’aquest Reglament es poden beneficiar, com a màxim, de la devolució corresponent a 3.000 litres per any o la part proporcional per dies de vigència de les disposicions d’aquest Reglament.
+3. Els mitjans de transport establerts en les lletres b i c de l’article 1 d’aquest Reglament es poden beneficiar de la devolució corresponent a 3.000 litres per any o la part proporcional per dies de vigència de les disposicions d’aquest Reglament.
+Article 3. Exoneració de la inscripció al Registre de beneficiaris
+Els empresaris i professionals que utilitzin els mitjans de transport establerts en l’article 1 d’aquest Reglament poden obtenir la devolució parcial de les quotes suportades de l’impost especial sobre els hidrocarburs sense haver d’estar prèviament inscrits en el Registre de beneficiaris, però els són aplicables les obligacions establertes en el Reglament d’impostos especials, del 27 de maig del 2010, i la seva modificació del 5 de desembre del 2018.
