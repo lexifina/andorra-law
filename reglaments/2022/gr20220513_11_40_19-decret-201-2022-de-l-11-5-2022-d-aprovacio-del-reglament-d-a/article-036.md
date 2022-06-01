@@ -1,0 +1,5 @@
+# Article 36. Nomenament com a treballador públic indefinit
+1. Una vegada finalitzat el procés selectiu d’ingrés, el Comitè Tècnic de Selecció ha de comunicar al ministre competent en matèria d’educació el candidat o els candidats que han obtingut la millor qualificació global, en nombre igual al de les places que s’han de cobrir. El ministre competent en matèria d’educació ha d’elevar al Govern la proposta de nomenament dels candidats presentats pel Comitè Tècnic de Selecció, perquè els nomeni membres del Cos d’Educació en període de prova.
+2. El procés selectiu d’ingrés es dona per finalitzat amb l’acord de Govern que n’aprova els resultats.
+3. Conclòs satisfactòriament el període de prova, el director o responsable del departament al qual estigui adscrit el treballador públic indefinit ho ha de comunicar al ministre competent en matèria d’educació perquè certifiqui el caràcter definitiu del nomenament, que es notifica a la persona interessada i es publica al Butlletí Oficial del Principat d’Andorra.
+4. Els nomenaments s’han d’inscriure al Registre del Cos d’Educació i s’han de comunicar al Departament de la Funció Pública.
