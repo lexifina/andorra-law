@@ -1,0 +1,2 @@
+# Article 5. Vinculació dels crèdits pressupostaris
+Als efectes de l’article 72 de la Llei 36/2021 de les finances comunals, els crèdits consignats en l’estat de despeses, tenen un abast limitat i vinculant a nivell de concepte per a la generalitat de les despeses, i a nivell de programa per a les despeses d’inversió i, per consegüent, no es poden autoritzar despeses l’import de les quals excedeixi els crèdits pressupostaris d’acord amb la vinculació respectiva.
