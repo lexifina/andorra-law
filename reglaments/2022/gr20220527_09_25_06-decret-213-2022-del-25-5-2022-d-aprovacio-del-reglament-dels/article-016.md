@@ -1,0 +1,3 @@
+# Article 16. Limitació de velocitat
+1. El senyal de limitació de velocitat és un disc blanc amb un bordó negre, de 30 cm de diàmetre. A l’interior del disc hi figura la limitació en dos xifres de color negre de 20 cm d’alçària. El senyal ha d’estar col·locat al darrere del vehicle i ser visible en tot moment. Aquest senyal es troba a la figura 5 de l’annex.
+2. El senyal de limitació de velocitat limita la velocitat amb la qual ha de circular un vehicle per la seva condició de vehicle especial o pel transport que duu a terme. En cas d’un conjunt de vehicles, prevaldrà la limitació de velocitat del vehicle més restrictiu.

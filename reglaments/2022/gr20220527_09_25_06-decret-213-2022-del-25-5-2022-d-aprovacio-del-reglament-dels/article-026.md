@@ -1,0 +1,3 @@
+# Article 26. Rètol informatiu d’acompanyament de transport o de vehicle especial
+1. El rètol informatiu d’acompanyament de transport o de vehicle especial és un senyal rectangular de fons blanc reflectant, que pot tenir un bordó negre, en el qual figura la llegenda “ESPECIAL” en lletres negres. Aquest senyal es troba a la figura 15 de l’annex.
+2. El rètol indica que s’està fent un acompanyament a un vehicle de motor, o a un conjunt de vehicles, que per les seves condicions de dimensions, massa o velocitat ha de circular a una velocitat inferior a la que s’estableix en la via. La resta de conductors i d’usuaris de la via pública han de prendre les precaucions necessàries per evitar incidents o accidents.

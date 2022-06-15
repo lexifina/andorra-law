@@ -1,0 +1,3 @@
+# Article 6. Combinació de colors en la senyalització òptica
+1. Durant la circulació d’un vehicle en situació d’urgència no es permet la combinació de colors en la senyalització òptica amb altres colors del servei. Només es permet la combinació del color blau amb el color groc auto quan el vehicle està parat per senyalitzar un perill en la via pública.
+2. En el moment que l’agent encarregat de la vigilància i de la disciplina en carretera circula amb un vehicle de servei i ha de donar senyal d’aturada a un vehicle que es troba davant seu en el mateix sentit de la marxa, pot donar indicacions visuals combinant el senyal òptic de color blau amb un altre de color groc auto.

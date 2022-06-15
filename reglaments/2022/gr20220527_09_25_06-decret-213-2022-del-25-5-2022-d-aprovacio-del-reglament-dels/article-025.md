@@ -1,0 +1,6 @@
+# Article 25. Distintiu de vehicle de transport de mercaderies
+1. El distintiu de vehicle de transport de mercaderies és un marcador lineal reflectant que senyalitza el contorn d’un vehicle llarg i pesat. La seva ubicació està regulada pel Reglament CEPE/ONU 48 i la tipologia del material pel Reglament CEPE/ONU 104.
+2. El marcador lineal reflectant que està muntat al perímetre lateral del vehicle és blanc o groc, i quan està muntat al perímetre del darrere del vehicle és vermell o groc. Aquest senyal es troba a la figura 14 de l’annex.
+3. Ha de portar el distintiu de vehicle de transport de mercaderies el vehicle de motor d’una amplada superior a 2,10 m o una llargada superior a 6 m, i el remolc o semiremolc d’una massa màxima admissible superior a 3,50 t.
+4. Ha de portar el distintiu de vehicle de transport de mercaderies el vehicle matriculat a partir del 10 de juliol del 2011. En el vehicle matriculat abans d’aquesta data, aquest distintiu es pot posar de manera voluntària.
+5. El marcador lineal reflectant ha d’estar col·locat el més a prop possible de les línies horitzontal i vertical del marge del vehicle. El senyal és compatible amb la forma, l’estructura i els requisits de funcionament del vehicle. En cas que no es pugui respectar la linealitat del marcador, aquest darrer es pot espaiar de manera regular.
