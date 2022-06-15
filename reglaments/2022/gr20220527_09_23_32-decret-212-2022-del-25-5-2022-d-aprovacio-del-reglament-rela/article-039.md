@@ -1,0 +1,9 @@
+# Article 39. Tarifes de les inspeccions tècniques
+Les tarifes per als diferents tipus d’inspeccions que aplica el servei competent són publicades per edicte al Butlletí Oficial del Principat d’Andorra en compliment del que disposa el contracte d’adjudicació de la gestió del servei públic de la Inspecció Tècnica de Vehicles d’Andorra.
+En les inspeccions previstes en el punt 10 de l’article 33, no s’aplica tarifa a aquest servei si, com a conseqüència de la inspecció, no s’aprecien deficiències en el vehicle. A petició de l’interessat, són vàlides com a inspeccions periòdiques.
+El període en què es pot efectuar la inspecció periòdica dintre de termini comprèn el mes en què s’ha de fer la inspecció i el mes anterior. Aquest termini finalitza el darrer dia hàbil del mes en què s’ha de fer la inspecció.
+A les inspeccions periòdiques efectuades els primers quinze dies naturals del mes següent en el qual s’havia de fer la inspecció, tot i ser fora de termini se’ls aplica la tarifa dintre de termini. A les efectuades a partir del setzè dia, se’ls aplica la tarifa fora de termini.
+En els preus públics hi està inclòs l’impost general indirecte (IGI) sobre la prestació de serveis professionals i empresarials, que tributa a un tipus de gravamen del 4,5% i que ha de satisfer l’usuari al final del servei.
+## Capítol sisè. Règim sancionador
+Article 40. Infraccions i sancions
+Les infraccions d’aquest Reglament i les sancions a què poden donar lloc es regulen pel que disposa el títol V de la Llei 12/2021, del 13 de maig, del Codi de la circulació, i en les matèries pròpies de seguretat industrial, pel que disposa el títol V de la Llei de seguretat i qualitat industrial, del 22 de juny del 2000, i subsidiàriament pel que preveuen la Llei del Codi de l’Administració i el Reglament regulador del procediment sancionador que el desenvolupa.

@@ -1,0 +1,3 @@
+# Disposició transitòria primera
+1. Els propietaris dels vehicles matriculats i donats d’alta al Registre de Vehicles abans de l’entrada en vigor del Reglament que encara no hagin passat la primera inspecció tècnica periòdica obligatòria la poden efectuar en la data que consta en el permís de circulació. Un cop feta aquesta revisió, s’han d’acollir a les periodicitats que fixa l’article 34 del Reglament.
+2. Els vehicles matriculats i donats d’alta al Registre de Vehicles abans de l’entrada en vigor del Reglament que encara no hagin passat la primera inspecció tècnica periòdica obligatòria s’han d’acollir a les periodicitats que fixa l’article 34 del Reglament quan siguin objecte de traspàs.

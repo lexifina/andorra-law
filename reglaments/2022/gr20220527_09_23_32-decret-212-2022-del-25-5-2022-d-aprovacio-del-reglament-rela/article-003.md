@@ -1,0 +1,2 @@
+# Article 3. Departament i servei competent
+A l’efecte d’aplicar aquest Reglament, es considera departament competent el departament que assumeix les competències en matèria de seguretat dels vehicles, i servei competent, el servei de la inspecció tècnica de vehicles (ITV) que assumeix l’execució material de les inspeccions tècniques que s’hagin de fer en els vehicles i els seus components i accessoris.

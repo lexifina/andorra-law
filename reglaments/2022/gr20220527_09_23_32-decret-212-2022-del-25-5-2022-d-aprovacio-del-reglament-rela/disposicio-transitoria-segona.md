@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Els propietaris dels vehicles matriculats abans de l’entrada en vigor del Reglament que han efectuat com a mínim la primera inspecció tècnica periòdica obligatòria i que hagin o no estat traspassats s’han d’acollir a les periodicitats que fixa l’article 34 del Reglament quan hagin d’efectuar la següent inspecció tècnica periòdica en el termini de validesa que consta en l’informe de revisió de la inspecció tècnica periòdica anterior.
