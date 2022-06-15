@@ -1,0 +1,6 @@
+# Article 5. Identificació dels vehicles
+Tot vehicle ha de portar, a efectes d’identificació, el número de bastidor (o número de xassís, també conegut per “vehicle identification number”, VIN) gravat, encunyat o inscrit de forma indeleble en un lloc visible i fàcilment accessible de l’estructura autoportant o qualsevol altra estructura anàloga. El lloc concret on el fabricant ha gravat el número de bastidor està expressament indicat en el certificat UE de conformitat.
+En els casos en què el bastidor o l’estructura autoportant no siguin de metall, el número de bastidor pot anar encunyat sobre plàstic o similar. Si pel tipus de material del bastidor no és possible efectuar l’encunyació, també és acceptable el número de bastidor encunyat en una placa.
+No està permès efectuar modificacions en el número de bastidor sense autorització del departament competent, que, en cas que fos necessari, seria l’únic organisme per autoritzar-ne la regravació.
+Altrament, el vehicle també ha de dur una placa fixada pel fabricant amb indicació de les principals característiques tècniques necessàries per identificar-lo i de les masses màximes en càrrega admissibles.
+Els requisits tècnics del número de bastidor i de la placa del fabricant, així com la seva ubicació en el vehicle són els que preveu la legislació europea aplicable en el moment de fabricar el vehicle.

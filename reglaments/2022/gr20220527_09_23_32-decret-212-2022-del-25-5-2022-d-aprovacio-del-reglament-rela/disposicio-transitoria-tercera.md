@@ -1,0 +1,2 @@
+# Disposició transitòria tercera
+Als vehicles matriculats i donats d’alta al Registre de Vehicles que fins ara estaven exempts de passar la inspecció tècnica periòdica obligatòria i que l’han d’efectuar en un termini màxim de sis mesos a comptar de l’entrada en vigor de la Llei 12/2021, tal com preveu la disposició transitòria primera, se’ls dona una validesa d’un any a comptar del dia de la inspecció. Una vegada vençuda la vigència d’aquesta inspecció, els vehicles concernits han d’acollir-se a les periodicitats que preveu l’article 34 del Reglament.

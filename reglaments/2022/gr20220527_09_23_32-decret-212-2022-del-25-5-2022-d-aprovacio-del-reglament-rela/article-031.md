@@ -1,0 +1,4 @@
+# Article 31. Desballestament o exportació d’un vehicle greument accidentat
+Quan l’estat d’un vehicle greument accidentat no permet reparar-lo amb garanties de seguretat, el vehicle ha de ser donat de baixa definitiva del Registre de vehicles, per a desballestament o per a peces.
+Quan un vehicle greument accidentat hagi estat declarat sinistre total per l’empresa asseguradora encara que el vehicle es pugui reparar amb garanties de seguretat, el vehicle pot ser donat de baixa definitiva del Registre de vehicles, per a desballestament, per a peces o per a exportació.
+En el supòsit que el vehicle greument accidentat es doni de baixa definitiva per exportació, el Registre de vehicles lliura al titular del vehicle el certificat de matriculació amb l’anotació “Vehicle greument accidentat. No apte per circular”.

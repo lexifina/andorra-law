@@ -1,0 +1,2 @@
+# Article 7. Certificacions i presumpció de conformitat
+Per poder matricular els vehicles especials, altres que els vehicles agrícoles, aquests vehicles han de disposar obligatòriament de la declaració UE de conformitat i del marcatge de conformitat CE. Es presumeix que aquests vehicles són segurs si han estat dissenyats i fabricats segons els requisits tècnics que preveu la Directiva 2006/42/CE, del Parlament Europeu i del Consell, del 17 de maig del 2006, relativa a les màquines, i les modificacions successives en el moment de fabricar-los.
