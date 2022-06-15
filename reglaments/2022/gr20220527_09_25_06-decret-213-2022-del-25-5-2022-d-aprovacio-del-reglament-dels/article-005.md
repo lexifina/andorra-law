@@ -1,0 +1,5 @@
+# Article 5. Senyalització òptica de color groc auto
+1. La senyalització òptica de color groc auto amb l’enllumenat amb centelleig o giratori senyalitza un obstacle en la via pública que pot ser perillós. Aquest obstacle pot estar aturat o circulant. Aquesta senyalització no pot anar acompanyada de senyalització acústica.
+2. Excepcionalment, el vehicle d’urgència matriculat a l’estranger pot portar la senyalització òptica de color groc auto i aquest senyal pot anar acompanyat de senyalització acústica d’acord amb el que s’estableix en la normativa del país on està matriculat.
+3. Un vehicle que està aturat a la via pública fent un treball ha de senyalitzar la seva ubicació encenent el senyal de color groc auto amb centelleig o giratori. Un cop acabat el treball i quan el vehicle deixa de ser un perill en la via pública, aquest senyal òptic s’ha d’apagar.
+4. Un vehicle que per la seva condició de vehicle o de transport especial ha de portar sempre un senyal òptic de color groc auto, l’ha de portar sempre encès amb centelleig o giratori.

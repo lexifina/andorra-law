@@ -1,0 +1,4 @@
+# Article 24. Panell de senyalització de càrrega que sobresurt d’un vehicle
+1. El panell de senyalització de càrrega que sobresurt d’un vehicle és quadrat, de 500 x 500 mm, amb tres franges diagonals vermelles i amb fons blanc reflectant. Aquest senyal es troba a la figura 13 de l’annex.
+2. El panell senyalitza una càrrega que sobresurt per la part posterior del vehicle. Aquest panell ha d’estar col·locat a la part més externa de la càrrega i ha de quedar sempre perpendicular a l’eix del vehicle, de manera que la resta de conductors i usuaris de la via pública el puguin veure perfectament.
+3. Si la càrrega que sobresurt del vehicle és més ampla que el vehicle, cal col·locar transversalment dos panells. Cada panell ha d’estar col·locat a la part més extrema i externa de la càrrega. Ambdós panells han de quedar perpendiculars a l’eix del vehicle i han de col·locar-se de manera que formin una V invertida.

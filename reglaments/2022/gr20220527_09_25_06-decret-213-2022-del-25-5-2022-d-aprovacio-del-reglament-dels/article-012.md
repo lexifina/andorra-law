@@ -1,0 +1,4 @@
+## Capítol segon. Senyalització condicionada al conductor
+# Article 12. Conductor amb permís de conduir de la categoria J
+1. El conductor amb permís de conduir de la categoria J (que permet conduir a un jove de setze anys complerts, acompanyat) ha de portar un senyal en la part esquerra del darrere del vehicle que indica que és titular de la categoria J. Aquest senyal ha de ser visible des de l’exterior del vehicle. Els altres conductors i usuaris de la via pública han de mostrar un comportament de comprensió, ajuda i col·laboració en el moment que distingeixen aquest senyal en un vehicle.
+2. El senyal és rectangular, en la part superior hi figura la lletra “A” de color vermell amb fons blanc i en la part inferior la llegenda “PERMÍS J” amb lletres vermelles amb fons blanc. Aquest senyal es troba a la figura 1 de l’annex.
