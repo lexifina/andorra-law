@@ -1,0 +1,8 @@
+# Article únic
+Es modifica l’article 11 del Reglament relatiu a la identificació, el registre, les normes zoosanitàries i el moviment no comercial dels animals de companyia, que queda redactat de la manera següent:
+“Article 11. Procediment de registre
+1. El veterinari responsable d’identificar l’animal de companyia de les espècies considerades en la part A de l’annex I lliura al propietari de l’animal el document d’identificació d’acord amb el procediment establert a l’article 6 i introdueix, en un termini màxim de dos dies laborables, la informació corresponent al RAC mitjançant l’aplicació informàtica escaient.
+2. En el cas d’un animal identificat fora d’Andorra, el propietari s’adreça a un veterinari legalment establert a l’efecte que verifiqui la identificació correcta de l’animal i introdueixi, en un termini màxim de dos dies laborables, la informació corresponent al RAC mitjançant l’aplicació informàtica escaient.
+3. La introducció de les dades per part d’un veterinari legalment establert genera la inscripció i el registre definitiu dels animals domèstics de companyia al RAC.
+4. En el moment en què el veterinari legalment establert lliura el document d’identificació al propietari de l’animal, aquest últim ha de pagar els actes i serveis que li han estat prestats, incloent-hi l’import de la taxa corresponent de registre de l’animal fixada per llei. A aquest efecte, el Departament d’Agricultura factura posteriorment i de forma mensual a cada veterinari legalment establert l’import vigent de la taxa pels serveis de registre dels animals en funció del nombre d’animals que hagi inscrit al RAC al llarg d’aquest període.”
+Cosa que es fa pública per a coneixement general.
