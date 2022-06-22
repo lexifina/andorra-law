@@ -1,0 +1,12 @@
+# Article 29. Premi de pot de bingo
+1. El premi de pot de bingo és un premi especial de caràcter suplementari al premi de bingo que s’atorga al jugador o als jugadors que aconsegueixen un bingo amb un nombre de boles cantades entre 40, 41 i 42 boles, sempre que l’operador hagi establert el dit premi per a una partida determinada i ho comuniqui al CRAJ. L’import del premi del pot acumulat no pot ser mai superior a 15.000 euros.
+2. És potestat del director de sala determinar en quina partida o en quines partides hi ha un premi de pot de bingo, sense cap altra condició que anunciar-ho prèviament als jugadors.
+3. El fons que ha de constituir el premi del pot de bingo es nodreix de l’aportació del 10% de l’import total dels cartrons venuts en cada partida.
+4. De la quantitat recaptada per al fons del premi de pot de bingo, el 70% del seu valor es destina a la creació d’un pot acumulat i el 30% restant s’ha de destinar a la creació d’un pot de reserva. Quan la quantitat del pot acumulat iguali el valor de 15.000 euros, el 100% de la quantitat que es recapti s’ha de destinar a incrementar el pot de reserva.
+5. En el moment en què hi hagi un guanyador del premi de pot de bingo, se li entrega l’import del pot acumulat que estigui enregistrat en aquell moment.
+6. A continuació, l’empresa traspassa del pot de reserva al pot acumulat una quantitat de fins a un valor igual al 70% del disponible en el fons de reserva, i com a màxim 15.000 euros, i resta la quantitat sobrant com a fons del pot de reserva.
+7. Durant la sessió, la sala explotadora, amb la comunicació prèvia als jugadors, pot destinar com a màxim un 30% de l’import del premi del pot de reserva, i afegir-lo als premis restants que s’han d’atorgar, en qualsevol cas durant la mateixa sessió.
+8. La deducció del 10% del valor recaptat en cada partida únicament es pot destinar al premi de pot de bingo, i s’han de respectar els límits màxims establerts en aquest article.
+9. L’operador pot efectuar aportacions voluntàries al pot de bingo que pot recuperar en el termini màxim d’un any natural a comptar de l’endemà de la data en què s’hagi fet l’aportació. Aquestes aportacions voluntàries no poden ser superiors a 15.000 euros mensuals.
+10. El funcionament, la recaptació i la distribució del premi del pot de bingo es controlen per suport informàtic, que ha de contenir el registre corresponent de boles sortides.
+11. L’operador ha d’ingressar diàriament l’import corresponent al premi de pot de bingo en un compte bancari especial, del qual es disposa per fer els pagaments d’aquest premi.
