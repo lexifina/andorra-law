@@ -1,0 +1,4 @@
+# Article 27. Excepcions a l’expedició de la targeta d’entrada
+1. No és exigible l’expedició de targetes d’entrada per a l’accés a la sala de joc i altres dependències del casino als funcionaris inspectors, inspectors del CRAJ, batlles i fiscals, membres del Cos de Policia i agents de l’Administració que, en compliment de les seves funcions, hi compareguin i tinguin relació amb les actuacions i activitats que es desenvolupin al casino.
+2. Les persones esmentades en l’apartat anterior han d’acreditar la seva identitat al servei d’admissió del casino i tenen lliure accés a totes les dependències, d’acord amb les seves funcions. No poden participar, però, en els jocs, ni gaudir dels serveis complementaris del casino en la mesura que no ho exigeixi el compliment de les funcions que hagin de desenvolupar.
+3. El CRAJ ha de determinar els requisits de protocol i, si escau, d’identificació per a l’entrada o visita al casino d’autoritats, personalitats i acompanyants.

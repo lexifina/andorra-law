@@ -1,0 +1,2 @@
+# Article 39. Bestretes mínimes a les taules
+Les taules dedicades a jocs de contrapartida reben de la caixa central del casino, en el moment de començar la partida, una bestreta en fitxes i plaques per respondre dels guanys dels jugadors. La caixa central del casino ha de reposar aquesta bestreta tantes vegades com calgui durant la partida, sense que la quantia de les bestretes noves hagi de coincidir amb la quantia de la bestreta inicial.
