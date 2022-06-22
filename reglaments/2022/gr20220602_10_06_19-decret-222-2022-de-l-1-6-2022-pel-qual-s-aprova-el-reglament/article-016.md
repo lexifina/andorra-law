@@ -1,0 +1,6 @@
+# Article 16. Llibre d’actes i de cartrons
+1. Les actes s’estenen mitjançant el sistema informàtic i s’hi ha de fer constar la diligència d’inici de sessió, la data i la signatura dels components de la taula de control, i cal afegir-hi a continuació, per cada partida, les dades següents: número d’ordre de la partida, valor facial dels cartrons, sèries, numeració dels cartrons venuts, quantitat total recaptada, quantitat corresponent als premis, els premis lliurats amb indicació dels números dels cartrons premiats en les combinacions guanyadores, valor del bingo acumulat i quantitat acumulada per al bingo acumulat, així com el nombre d’extraccions efectuades en cada partida.
+En acabar la sessió s’estén la diligència de tancament, que han de firmar els components de la taula de control, un administrador o una persona delegada de la societat explotadora i el cap de sala.
+2. Les incidències que es produeixen en relació amb l’admissió de jugadors han de recollir-se, amb els màxims detalls, al llibre d’actes i de cartrons de la sessió corresponent.
+3. El llibre d’actes i de cartrons ha d’estar obligatòriament al dia i permanentment a disposició dels agents designats pel CRAJ encarregats de la inspecció i el control del joc.
+4. L’operador ha de trametre mensualment al CRAJ una llista en què s’indiqui el nombre de cartrons físics i virtuals venuts.
