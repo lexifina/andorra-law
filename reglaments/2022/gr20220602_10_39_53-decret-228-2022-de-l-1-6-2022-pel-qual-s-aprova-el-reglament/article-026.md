@@ -1,0 +1,2 @@
+# Article 26. Baixa voluntària definitiva de les borses de personal o de les llistes
+Les persones candidates que vulguin donar-se de baixa de manera definitiva de les borses de personal o de les llistes han de lliurar a l’àrea responsable dels recursos humans del ministeri encarregat de l’educació una sol·licitud de baixa definitiva en què s’indiqui la data d’inici d’aquesta situació, que sempre ha de ser posterior a la data de presentació de la sol·licitud.
