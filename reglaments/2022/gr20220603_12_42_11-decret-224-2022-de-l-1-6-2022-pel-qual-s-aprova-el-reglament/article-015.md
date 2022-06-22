@@ -1,0 +1,3 @@
+# Article 15. Notificació de la resolució
+1. La resolució s’ha de notificar a la societat titular de la llicència i al comú de la parròquia on s’ubiqui el casino.
+2. Si l’autorització introdueix modificacions respecte del que s’ha sol·licitat, la societat titular de la llicència de classe A ha de manifestar la seva conformitat o les objeccions en el termini de deu dies hàbils des de la notificació. En el segon cas, el CRAJ ha de resoldre sobre les objeccions i ho ha de notificar al titular per tal que manifesti la seva acceptació en el termini que s’assenyali. En cas contrari, l’autorització queda caducada, i s’ha de sol·licitar novament l’autorització d’obertura i funcionament escaient.

@@ -1,0 +1,3 @@
+# Article 43. Llibres registre de bestretes i resultats en els jocs de contrapartida
+1. En cadascuna de les taules dedicades a jocs de contrapartida hi ha d’haver un llibre registre de bestretes i resultats. Aquest llibre ha de portar un número, que ha de ser el mateix de la taula a què es refereix.
+2. En els llibres registre de bestretes i resultats s’han d’anotar l’import de la bestreta inicial i, si escau, el de les bestretes complementàries, així com el recompte final de les existències de plaques, fitxes, bitllets i monedes a les caixes corresponents a cada taula de joc, al final de cada sessió, i s’hi ha d’anotar l’import del resultat final de la taula.

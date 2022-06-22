@@ -1,0 +1,11 @@
+# Article 7. Sol·licituds
+Les societats mercantils que compleixin els requisits especificats a l’article 5 d’aquest Reglament, o les persones que actuïn per compte de la societat projectada corresponent, i que estiguin interessades a obtenir una llicència de classe A per a l’explotació del casino de joc, poden prendre part en el concurs convocat a aquest efecte presentant una sol·licitud que ha de recollir totes les precisions contingudes en el plec de bases corresponent i, entre altres aspectes:
+a) La identificació del representant de la societat sol·licitant i la qualitat en què actua en nom de la societat interessada, o bé la identificació de qui actuï per compte de la societat en projecte.
+b) La denominació, la durada i el domicili de la societat constituïda o, si la societat no està constituïda, la denominació, la durada i el domicili previstos per la societat en constitució.
+c) El nom comercial previst per al casino i la situació geogràfica de l’edifici o solar on pretén instal·lar-se, amb l’especificació de les dimensions i les característiques generals.
+d) La identificació dels socis, i de tota l’estructura de control de la societat sol·licitant, incorporant-hi alhora la documentació acreditativa de suport d’aquesta estructura (escriptures públiques de constitució de la societat i altra documentació concernent), i especificant-hi la quota de participació respectiva, i dels membres dels òrgans d’administració de la societat i apoderats. Si la societat no s’ha constituït s’han d’identificar els promotors o futurs socis fundadors i els òrgans d’administració previstos.
+També s’han de determinar els beneficiaris efectius de la societat sol·licitant, incloent-hi la identitat de la persona o les persones físiques que en últim terme posseeixin o controlin la societat sol·licitant, ja sigui de forma directa o indirecta o a través de la participació o el control en una altra persona jurídica o instrument similar.
+e) El termini previst per obrir el casino comptat des de la data d’atorgament de la llicència de classe A.
+f) Els jocs per als quals se sol·licita l’autorització, dins dels inclosos en els articles 3 i 4 d’aquest Reglament.
+g) Els períodes anuals de funcionament del casino.
+h) L’acreditació de la procedència del capital per efectuar la inversió.

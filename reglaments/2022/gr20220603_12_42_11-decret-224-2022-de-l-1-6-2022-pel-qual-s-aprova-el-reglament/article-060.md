@@ -1,0 +1,3 @@
+# Article 60. Registre especial d’observacions
+Al casino, es requereix un registre especial de les observacions, signat, rubricat i segellat pel CRAJ.
+Els inspectors nomenats pel CRAJ responsables de la vigilància demanen aquest registre especial cada vegada que visiten el casino de joc per dur a terme qualsevol operació de verificació o d’auditoria. Mostren el dia i l’hora de la seva visita i la naturalesa de les operacions efectuades, i en el document detallen, si escau, les observacions, les instruccions o les ordres que han fet. El director de joc ha d’esmenar, en el termini de vuit dies, amb referència a aquestes observacions, el seguiment que li ha estat reservat.
