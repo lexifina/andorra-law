@@ -1,0 +1,7 @@
+# Article 20. Resolució de l’homologació i inscripció en el Registre de models
+1. La sol·licitud d’homologació d’equipaments de jocs d’atzar i la inscripció en el Registre de models les ha de tramitar el CRAJ, que pot reclamar al sol·licitant tota la documentació i informació addicional que sigui necessària. La tramitació s’ha de cloure amb la resolució d’homologació del model, amb la realització prèvia de l’assaig previst a l’article 19 d’aquest Reglament, sempre que reuneixi els requisits reglamentàriament establerts.
+L’entitat reguladora del joc lliura un certificat d’homologació de conformitat amb les disposicions de l’article 63 de la Llei.
+2. Un cop notificada al sol·licitant la resolució d’homologació, s’efectua la inscripció del model en el Registre i se li assigna un número.
+3. Qualsevol canvi executat sobre un model ja aprovat ha de ser objecte d’un procés de modificació substancial i s’ha de seguir el procés habitual d’homologació i aprovació establert per als models nous, tenint en compte la regulació que sigui aplicable en el moment de presentar la modificació.
+El CRAJ emet una autorització en què es decreta l’aprovació de la modificació del model existent i addiciona una nova referència al codi del model aprovat inicialment, que permet identificar-lo.
+Quan es tracti d’un canvi de joc prèviament homologat i autoritzat, aquest canvi únicament ha de ser aprovat pel CRAJ, que emet una autorització en què es decreta l’aprovació per al canvi del joc.

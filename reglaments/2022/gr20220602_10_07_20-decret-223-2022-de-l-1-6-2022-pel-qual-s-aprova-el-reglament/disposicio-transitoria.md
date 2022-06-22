@@ -1,0 +1,2 @@
+# Disposició transitòria
+Aquest Reglament és aplicable l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra. Tanmateix, tant per als titulars de llicències de classe I com per als operadors de llicències de classe J, lliurades a l’empara del Reglament regulador de les llicències de les classes I i J per a l’operador de categoria 2: bingo, aquestes llicències segueixen vigents fins que vencin.

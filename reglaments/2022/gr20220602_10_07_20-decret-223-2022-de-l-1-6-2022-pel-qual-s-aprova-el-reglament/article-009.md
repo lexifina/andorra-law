@@ -1,0 +1,2 @@
+# Article 9. Extinció de la llicència
+L’extinció de la llicència es produeix amb el cessament de l’activitat professional desenvolupada pel seu titular, que és preceptiu que l’operador comuniqui davant del CRAJ dins el termini de cinc dies hàbils a comptar del darrer dia d’exercici de l’activitat. Amb aquesta comunicació l’operador ha de procedir a la devolució de la targeta d’identificació prop de l’organisme regulador que l’ha lliurada.

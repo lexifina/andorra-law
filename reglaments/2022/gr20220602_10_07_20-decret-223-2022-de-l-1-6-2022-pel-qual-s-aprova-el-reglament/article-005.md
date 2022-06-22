@@ -1,0 +1,6 @@
+# Article 5. Resolució i atorgament de la llicència
+1. La llicència és personal i intransferible i la seva durada es determina a l’article 7 d’aquest Reglament.
+2. En la resolució d’autorització de la llicència hi ha de constar el nom i els cognoms de la persona sol·licitant, el seu número de passaport, el document nacional d’identitat o el document equivalent en vigor i la modalitat de llicència que s’atorga identificada amb el número respectiu, així com la seva durada en funció de l’activitat desenvolupada per la persona sol·licitant. La decisió de concedir la llicència es comunica directament a l’operador de manera fefaent.
+3. Si es refusa l’atorgament de la llicència que se sol·licita, a la resolució cal que hi constin els motius d’aquesta decisió, que s’han de fonamentar exclusivament en els previstos a l’article 14 de la Llei.
+4. Qualsevol modificació de les dades que figurin a la sol·licitud que s’hagi produït abans d’obtenir la resolució s’ha de notificar al CRAJ immediatament, i en tot cas dins dels cinc dies hàbils següents als fets que la motiven.
+Les modificacions sobrevingudes amb posterioritat a l’obtenció de la llicència s’han de comunicar al regulador del joc en el termini màxim de cinc dies hàbils a comptar del fet sobrevingut.
