@@ -1,0 +1,5 @@
+# Article 2. Adscripció i integració
+1. El Cos de Banders està adscrit funcionalment, orgànicament i pressupostàriament al Departament de Banders, adscrit al seu torn al ministeri que té atribuïdes les competències en matèria de medi ambient.
+2. El Departament de Banders està integrat pels funcionaris que hi estan adscrits específicament i pels treballadors públics que pertanyen al Cos General i que duen a terme funcions administratives, tècniques o de suport no reservades als membres del Cos de Banders.
+3. Les disposicions d’aquest Reglament s’apliquen només als membres del Cos de Banders, llevat que s’estableixi altrament de forma expressa.
+4. Els treballadors públics que pertanyen al Cos General i que estan adscrits al Departament de Banders es regeixen per les disposicions de la Llei de la funció pública i de les normes que la desenvolupen, sense perjudici que es puguin tenir en compte, mitjançant les disposicions oportunes d’aquest Reglament, les especificitats derivades de la seva adscripció a aquest Departament.

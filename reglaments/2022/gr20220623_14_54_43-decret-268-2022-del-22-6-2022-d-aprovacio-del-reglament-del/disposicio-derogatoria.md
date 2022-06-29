@@ -1,0 +1,2 @@
+# Disposició derogatòria
+Es deroguen el Decret del 7-1-2017 d’aprovació del Reglament del Cos de Banders i el Decret del 25-10-2017 pel qual s’afegeix un punt 5 a l’article 52 del Reglament del Cos de Banders, en relació amb la tasca d’observació nivometeorològica, així com qualsevol altra disposició anterior de rang igual o inferior a aquest Reglament en tot el que s’oposi al que s’hi estableix, el contradigui o hi resulti incompatible.
