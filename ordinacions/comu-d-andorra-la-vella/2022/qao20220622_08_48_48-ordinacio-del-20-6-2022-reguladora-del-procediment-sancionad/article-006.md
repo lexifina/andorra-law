@@ -1,0 +1,3 @@
+# Article 6. Vinculacions amb la jurisdicció penal
+1. Si durant la tramitació del procediment sancionador queda acreditat que ha estat obert un procés penal pels mateixos fets, el procediment administratiu queda automàticament suspès fins que recaigui una resolució ferma en la via penal. La suspensió del procediment administratiu sancionador no impedeix el manteniment de les mesures cautelars adoptades, sempre que no siguin incompatibles amb les que s’adoptin en el procés penal.
+2. En tot cas els fets declarats provats per una resolució judicial penal ferma vinculen l’Administració comunal respecte dels procediments sancionadors administratius que es tramitin.
