@@ -1,0 +1,2 @@
+# Article 16. Ocupacions professionals
+En l’àmbit específic de les especialitats, els membres del Cos de Prevenció i Extinció d’Incendis i Salvaments adscrits a cada unitat, i eventualment a cada secció o grup, s’organitzen en les ocupacions professionals necessàries per al seu funcionament, d’acord amb el que s’estableix en el punt 3 de l’article 3 del Reglament d’accés i promoció al Cos de Prevenció i Extinció d’Incendis i Salvaments.
