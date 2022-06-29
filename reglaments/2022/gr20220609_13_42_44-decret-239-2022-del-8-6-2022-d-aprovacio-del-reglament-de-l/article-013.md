@@ -1,0 +1,5 @@
+# Article 13. Comitè Avaluador
+1. El Comitè Avaluador s’encarrega de garantir el desenvolupament adequat de les tasques i les funcions dels membres del Cos de Prevenció i Extinció d’Incendis i Salvaments adscrits a les unitats i, eventualment, a les seccions o els grups, i avaluar que aquestes tasques i funcions es duguin a terme d’acord amb les premisses establertes en les guies de referència i acomplint els objectius que s’hi estableixen anyalment.
+2. A l’efecte d’avaluar les tasques i les funcions desenvolupades pels membres caps d’unitat, el Comitè està compost pel director i el director adjunt del Cos.
+A l’efecte d’avaluar les tasques i les funcions desenvolupades pels altres membres adscrits a les unitats i, eventualment, a les seccions o els grups, el Comitè està compost pel director i el director adjunt del Cos, i pel membre cap de la unitat corresponent.
+3. A petició del director o el director adjunt del Cos, poden formar part del Comitè Avaluador el responsable del Departament de Funció Pública o el cap d’àrea de la Secretaria d’Estat de Funció Pública en qui delegui aquesta funció.
