@@ -1,0 +1,3 @@
+# Article 12. L’STE comunica als usuaris i a les empreses de serveis la informació de canvis necessaris
+1. El Servei de Transport Escolar informa les empreses de serveis corresponents de les parades complementàries i de les demandes puntuals acceptades i els períodes de cadascuna.
+2. Un cop autoritzada qualsevol alta, baixa, modificació o modalitat de sol·licitud de transport escolar durant el curs escolar, el Servei de Transport Escolar informa, si escau, les companyies de transport i d’acompanyament. El Servei de Transport Escolar també facilita a l’usuari un carnet nou o un document escrit d’autorització puntual segons correspongui.

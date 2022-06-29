@@ -1,0 +1,3 @@
+# Article 54. Planificació i organització de l’empresa que efectua les inspeccions
+1. És responsabilitat de l’empresa contractada de les inspeccions del transport escolar organitzar, planificar i coordinar els serveis que sol·liciti el ministeri encarregat de l’educació.
+2. Per efectuar les inspeccions del Servei de Transport Escolar, l’empresa ha de crear unes fitxes tècniques per lliurar-les al ministeri encarregat de l’educació amb la informació general de la inspecció (vehicle, usuaris, centre escolar, horaris, etc.), i ha de preveure un apartat específic en què es marqui per escrit la informació específica que el ministeri necessita de la inspecció encomanada.

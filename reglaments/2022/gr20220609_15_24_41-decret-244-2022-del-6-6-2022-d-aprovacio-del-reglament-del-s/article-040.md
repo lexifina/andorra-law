@@ -1,0 +1,5 @@
+## Capítol onzè. Obligacions dels usuaris del transport escolar
+# Article 40. Responsabilitat dels pares o tutors de l’alumne dins de l’autobús
+1. Els pares són responsables del comportament dels seus fills menors d’edat durant el trajecte del servei. Són responsables dels danys i perjudicis derivats del comportament o les accions dels seus fills.
+2. Queda sota la responsabilitat dels pares l’obligació de contractar anualment una assegurança extraescolar per als seus fills que cobreixi el risc dels trajectes efectuats pels vehicles contractats pel Servei de Transport Escolar, per la durada íntegra del curs escolar o durant el període puntual en què utilitzin el servei de transport escolar. Aquesta assegurança també ha de preveure la responsabilitat civil de l’alumne.
+3. Si un usuari de transport escolar causa algun desperfecte a l’autobús de transport escolar, els pares o tutors han d’efectuar les gestions que corresponguin per fer la declaració a l’assegurança contractada i cobrir els danys ocasionats. En cas que l’assegurança no es faci càrrec d’aquests danys, els pares o tutors o els usuaris majors d’edat han de sufragar-los.

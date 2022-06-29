@@ -1,0 +1,3 @@
+## Capítol primer. Disposicions generals
+# Article 1. Drets d’ús dels alumnes del transport escolar
+El Servei de Transport Escolar és un servei optatiu ofert pel Govern que comprèn les demandes dels estudiants d’ensenyament preobligatori i obligatori (maternal, primera i segona ensenyança -a partir d’un radi d’un quilòmetre del centre escolar-) i d’ensenyament postobligatori (batxillerat i formació professional -la residència dels quals no tingui accés al transport públic-). Els trajectes del transport escolar s’estableixen entre la parada sol·licitada per l’usuari i validada pel Servei i el centre escolar de l’alumne i viceversa.

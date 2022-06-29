@@ -1,0 +1,4 @@
+# Article 15. Formes de presentar les sol·licituds
+1. Amb caràcter general dins del termini regular, per sol·licitar el transport escolar els pares o tutors dels usuaris menors d’edat, o el mateix usuari si és major d’edat, han d’omplir la nova sol·licitud o la renovació corresponent per via telemàtica a través del portal web www.infoeducacio.ad. Excepcionalment, les famílies que no puguin fer-ho per via telemàtica han d’omplir i lliurar la sol·licitud impresa al Servei de Tràmits de la parròquia que vulguin.
+2. Fora del termini regular, les sol·licituds de transport escolar i les seves modalitats s’han de presentar únicament de forma presencial i s’accepten sempre que hi hagi places disponibles en els recorreguts sol·licitats.
+3. Per aconseguir la sol·licitud impresa, els usuaris la poden descarregar en qualsevol moment al lloc web www.tramits.ad o poden adreçar-se directament a qualsevol servei de tràmits.

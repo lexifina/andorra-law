@@ -1,0 +1,2 @@
+# Article 39. Modificació o cancel·lació dels trajectes per raons justificades
+Excepcionalment es pot modificar o cancel·lar un trajecte de transport escolar per situacions meteorològiques o per altres circumstàncies. Aquestes cancel·lacions es poden fer a criteri del Comitè d’Emergències de Nevades, del Servei de Transport Escolar, dels centres escolars i de les empreses de transport afectades, i per una raó justificada. En cas de desacord, la decisió final correspon al ministeri encarregat de l’educació.

@@ -1,0 +1,2 @@
+# Article 11. Baixa del transport escolar per no utilitzar-lo
+Els alumnes que adquireixin el Servei de Transport Escolar han d’utilitzar obligatòriament aquest transport de forma regular durant tot el curs escolar. Si el Servei detecta usuaris que no utilitzen el servei -places sense ocupar dins dels autobusos-, ho ha de comunicar a aquests usuaris i donar-los de baixa a fi de poder oferir aquestes places a altres usuaris que ho necessitin. En aquestes circumstàncies no es retorna l’import del servei abonat si no s’està dins dels terminis establerts en aquest Reglament.
