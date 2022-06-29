@@ -1,0 +1,2 @@
+# Article 9. Suggeriments i informació
+Els membres del Cos de Banders tenen dret a fer suggeriments i a sol·licitar informació sobre els serveis, els horaris o qualsevol altre aspecte relacionat amb les seves funcions. Aquest dret s’ha d’exercir mitjançant l’exposició, verbal o escrita, dels suggeriments o la petició al comandament immediatament superior, i aquest comandament està obligat a trametre la resposta al destinatari.

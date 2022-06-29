@@ -1,0 +1,2 @@
+# Article 3. Emblema
+L’emblema del Cos de Banders consisteix en l’escut d’Andorra al centre, al costat esquerre un mufló i al costat dret un isard, a la part inferior una flor (grandalla) de set pètals, un escrit a la part superior amb majúscules (“COS DE BANDERS”) i a la part inferior, amb majúscules, la inscripció “PRINCIPAT D’ANDORRA”. El fons és de color blau. L’emblema del Cos de Banders es reprodueix a l’annex 1.

@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els membres del Cos de Banders que a l’entrada en vigor d’aquest Reglament compleixin les condicions d’adquisició dels nivells d’especialitat previstes a l’article 58 d’aquest Reglament i, en particular, que hagin superat els períodes de permanència mínima previstos per a cada especialitat, així com les formacions específiques obligatòries, tenen dret a percebre la compensació prevista en l’annex d’aquest aquest Reglament a partir de la data en què entri en vigor.

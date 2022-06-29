@@ -1,0 +1,5 @@
+# Article 54. Bander en període de prova
+1. Conclosos el procés selectiu i el procés formatiu, els candidats proposats per ocupar les places vacants o de nova creació són nomenats pel Govern com a funcionaris en període de prova. Aquest període és de sis mesos de duració per als funcionaris d’ingrés.
+2. En el transcurs d’aquest període, el director del Departament, juntament amb el Departament de Funció Pública, han d’avaluar la capacitat, la dedicació, les aptituds, l’adaptació i les competències del funcionari en relació amb el lloc.
+3. Si dins del període de prova el funcionari no és avaluat favorablement o hi ha una causa justificada per al cessament, la Secretaria d’Estat de Funció Pública ha de notificar per escrit a la persona interessada l’acabament de la seva relació de treball sense més responsabilitat que liquidar-li les remuneracions corresponents al temps treballat.
+4. La missió, les funcions i les facultats del lloc de treball de bander en període de prova són les mateixes que les del lloc de treball de bander, previstes en els articles 6, 7 i 22 de la Llei 28/2021, del 25 d’octubre, de text consolidat del Cos de Banders.

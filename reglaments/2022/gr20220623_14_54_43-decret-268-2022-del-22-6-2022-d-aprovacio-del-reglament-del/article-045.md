@@ -1,0 +1,8 @@
+# Article 45. Procediment de lliurament
+Els responsables de lliurar l’armament i els mitjans coercitius d’ús col·lectiu i els que els reben han d’omplir el llibre de registre previst a aquest efecte, en el qual consten:
+1. El número d’ordre, la data i l’hora en què es lliura l’armament o el mitjà coercitiu.
+2. L’efectiu que rep l’armament o el mitjà coercitiu.
+3. El tipus d’armament (model, número d’identificació) o el mitjà coercitiu.
+4. El tipus i la quantitat de munició.
+5. Altre material accessori que es lliura.
+6. La signatura del responsable del lliurament i de l’efectiu que el rep.

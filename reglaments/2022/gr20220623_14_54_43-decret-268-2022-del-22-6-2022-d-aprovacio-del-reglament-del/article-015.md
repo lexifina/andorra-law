@@ -1,0 +1,5 @@
+# Article 15. Actitud en el servei
+1. Sempre que es vesteixi l’uniforme reglamentari, i en tot cas des de l’inici del servei fins que s’acaba de manera ordinària o extraordinària, els membres del Cos de Banders s’han de comportar amb la dignitat i la diligència que corresponen a la seva funció, i han d’abstenir-se d’efectuar cap acte que perjudiqui la seva imatge individual o col·lectiva.
+2. Durant del servei, els membres del Cos de Banders han de tenir una actitud atenta i vigilant per adonar-se de les incidències i poder resoldre-les per si mateixos o, en cas contrari, informar-ne a qui correspongui.
+3. La informació sobre les incidències en el servei es fa al comandament immediatament superior de la manera que s’estableixi. Els fets de naturalesa rellevant s’han de comunicar de forma immediata.
+4. En tot cas, la informació ha de reflectir fidelment els fets i aportar totes les dades objectives que siguin necessàries per a una comprensió clara. En cas de manifestar la seva opinió personal, els membres del Cos de Banders ho han de fer remarcant-ho expressament.
