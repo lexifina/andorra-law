@@ -1,0 +1,2 @@
+# Article 5. Obligació d’escolarització dels usuaris per sol·licitar l’STE
+Per ser beneficiaris del Servei de Transport Escolar és imprescindible estar escolaritzat. És per això que en cas que un alumne abandoni els estudis durant el curs escolar no pot continuar utilitzant el transport escolar i ha de retornar el carnet corresponent al Servei de Transport Escolar. El transport escolar no cobreix el transport als centres situats fora de la parròquia de residència de l’alumne si hi ha un altre centre del mateix sistema educatiu i nivell a la parròquia de residència.

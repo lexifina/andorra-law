@@ -1,0 +1,3 @@
+# Article 36. Transbordaments
+1. El Servei de Transport Escolar pot preveure cada any parades de transbordament per al transport escolar, que s’han de fer en les parades que designi el Servei de Transport Escolar. Es poden fer transbordaments a les parades d’autobús situades en pobles on l’accés amb autobusos grans no és possible o és perillós i en els casos en què el Servei de Transport Escolar, per motius de seguretat dels alumnes i per optimitzar trajectes, ho cregui convenient o necessari.
+2. Les parades de transbordament en què els alumnes baixen del primer autobús i les parades per pujar a l’autobús que els porta fins a la parada de destinació han de ser les mateixes.

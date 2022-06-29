@@ -1,0 +1,2 @@
+# Article 6. Usuaris que poden sol·licitar l’STE
+Poden sol·licitar el carnet de transport escolar els alumnes que cursin estudis preobligatoris i obligatoris de maternal i primera ensenyança, els alumnes que cursin estudis obligatoris de segona ensenyança i que resideixin més lluny d’un radi de 1.000 m del centre escolar, i els alumnes que cursin estudis postobligatoris de batxillerat i formació professional la residència dels quals es trobi fora del nucli urbà de qualsevol parròquia o no tingui accés al transport públic nacional.
