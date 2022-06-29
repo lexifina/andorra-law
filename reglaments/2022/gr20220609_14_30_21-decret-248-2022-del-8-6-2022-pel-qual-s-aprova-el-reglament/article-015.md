@@ -1,0 +1,4 @@
+# Article 15. Deure de confidencialitat dels vocals
+Els membres de la Comissió Gestora i el seu personal, així com totes les persones que exerceixin o hagin exercit una funció al Sistema de garantia d’inversions, inclosos els experts que siguin contractats, tenen el deure de confidencialitat respecte de tota la informació obtinguda en l’exercici de les seves funcions, fins i tot després del seu cessament o de la seva separació.
+A aquest efecte, els vocals han de mantenir la confidencialitat d’acord amb els termes que en cada moment estableixi la normativa reguladora del règim administratiu de les entitats operatives del sistema financer i tota altra normativa vigent al Principat.
+El lletrat assessor de la Comissió Gestora, el secretari substitut nomenat per a una reunió concreta i les persones que assisteixen puntualment a les reunions de la Comissió Gestora també estan sotmesos al mateix deure de confidencialitat que els vocals.
