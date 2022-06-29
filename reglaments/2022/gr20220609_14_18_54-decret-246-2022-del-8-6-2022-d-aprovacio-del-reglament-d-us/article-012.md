@@ -1,0 +1,5 @@
+# Article 12. Publicitat
+En cas que el Govern, a través del Ministeri encarregat de la Cultura, col·labori amb l’organitzador/a, aquest últim ha de fer constar o mencionar en tots els suports o mitjans emprats per a la difusió de l’acte, el logotip del Govern d’Andorra i de l’Auditori Nacional d’Andorra com a col·laboradors.
+Si l’organitzador/a utilitza o reprodueix imatges de l’Auditori en qualsevol format conegut, ja sigui amb finalitat de lucre o sense, ha de disposar de l’autorització pertinent, a més de fer constar el nom de l’espai i els logotips del Govern d’Andorra i de l’Auditori Nacional d’Andorra.
+Article 13. Condicions especials
+L’organitzador/a es compromet a no alterar l’ordre, a respectar les persones i les coses i a fer cas dels advertiments relatius als sorolls i a altres disposicions que el personal de l’Àrea d’Acció Cultural del Ministeri de Cultura faci en cada cas. També ha de respectar sempre les decisions que prengui el personal de l’Auditori pel que fa a les pautes de comportament que s’han de seguir. A l’Annex I d’aquest Reglament s’especifiquen les normes d’ús de l’Auditori.
