@@ -1,0 +1,5 @@
+# Article 9. Sancions imposades a persones no residents
+1. Les persones contra les quals s’incoï l’expedient sancionador que no constin com a residents al Principat d’Andorra han de constituir un dipòsit equivalent a l’import de la sanció aplicable des del mateix moment en què s’emet la constatació de la infracció.
+2. Si la persona en qüestió no pot dipositar aquest import, s’autoritza la presentació d’una caució o un aval suficient emès per qualsevol entitat bancària del Principat d’Andorra o per qualsevol altra persona solvent a criteri del Comú.
+3. En cas contrari, es poden adoptar les mesures cautelars adequades que s’escaiguin en dret per garantir l’eficàcia de la resolució que pugui recaure.
+4. En el supòsit en què la persona sancionada vulgui fer ús del règim previst a l’apartat 1 de l’article anterior, ha d’indicar-ho expressament, i pot gaudir -si així ho fa- de la reducció que s’hi regula. En aquest cas, la liquidació de l’import reduït es fa en concepte de pagament de la sanció ferma.
