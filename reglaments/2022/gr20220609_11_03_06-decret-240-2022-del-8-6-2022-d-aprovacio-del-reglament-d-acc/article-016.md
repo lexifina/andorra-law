@@ -1,0 +1,4 @@
+# Article 16. Actes i custòdia de la documentació
+1. De totes les reunions del Comitè se n’ha d’estendre l’acta corresponent, que ha d’estar signada per tots els membres. A l’acta hi han de constar els criteris de valoració de les proves, els acords adoptats, la resolució del procés selectiu i, si escau, els vots particulars dels membres, així com altres aspectes relacionats amb el procés de selecció, com ara la documentació generada.
+2. La custòdia de les actes de les reunions, la documentació i la informació que puguin generar-se en els processos selectius és competència de la Secretaria d’Estat de Funció Pública, tot i que el Departament de Prevenció i Extinció d’Incendis i Salvaments n’ha de custodiar una còpia.
+3. El Comitè Tècnic de Selecció, en l’exercici de les seves funcions, ha de garantir el dret a la intimitat i el respecte de les persones aspirants, i ha de vetllar per la confidencialitat de la informació que fa referència al procés de selecció.
