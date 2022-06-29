@@ -1,0 +1,5 @@
+# Article 9. Lletrat assessor
+1. La Comissió Gestora designa un lletrat assessor que assisteix a les reunions amb veu però sense vot i que assessora en totes les qüestions jurídiques necessàries per al desenvolupament de les funcions de la Comissió Gestora.
+2. El lletrat assessor actua a les reunions com a secretari. En cas d’absència, impossibilitat o vacant del lletrat assessor, assumeix la seva funció com a secretari el vocal o una altra persona que designi la mateixa Comissió Gestora.
+3. Com a secretari, garanteix la legalitat formal i material de les actuacions de la Comissió Gestora i garanteix que es respectin els seus procediments i les seves regles de govern i expedeix, amb el vistiplau del president o de la persona que el substitueixi, els certificats que corresponguin.
+4. Així mateix, en qualitat de secretari, proporciona als vocals la informació necessària en relació amb els assumptes tractats en sessions anteriors o que calgui tractar segons l’ordre del dia previst per a la propera reunió, reflecteix fidelment a les actes el desenvolupament de les sessions, signa les actes juntament amb el president i dona fe dels acords de la Comissió Gestora.
