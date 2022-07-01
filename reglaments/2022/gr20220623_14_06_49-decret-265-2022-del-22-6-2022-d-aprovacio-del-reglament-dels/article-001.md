@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquest Reglament té per objecte la creació d’un registre administratiu de sol·licitants d’habitatges de protecció pública i regula els requisits d’accés i de selecció de les persones beneficiàries dels habitatges de protecció pública, el procediment i les condicions per accedir-hi i per deixar de tenir-hi dret, així com les situacions d’urgència que donen lloc a l’accés de forma temporal a un habitatge de protecció pública.

@@ -1,0 +1,3 @@
+# Article 7. Comunicació de variació de dades
+1. Les persones inscrites han de comunicar al Registre de sol·licitants d’habitatges de protecció pública qualsevol modificació de les dades demanades en el procediment d’inscripció. L’incompliment del deure establert en aquest apartat pot donar lloc, si escau, a la baixa de la inscripció de la persona o unitat de convivència, amb la notificació prèvia oportuna.
+2. La variació eventual en els ingressos de la unitat de convivència només ha de ser comunicada en el que cas que faci que se superi el llindar econòmic de cohesió social personal o familiar, segons correspongui.

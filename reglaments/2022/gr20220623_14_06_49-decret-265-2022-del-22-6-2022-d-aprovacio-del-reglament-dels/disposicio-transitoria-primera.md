@@ -1,0 +1,2 @@
+# Disposició transitòria primera. Designació de professionals de l’àmbit social
+S’encomana que, en el termini de dos mesos, el ministeri responsable dels afers socials designi els professionals de l’àmbit social necessaris per portar a terme la intervenció social intensiva derivada de la implementació del model Primer la llar, fins que s’adjudiqui la gestió social dels habitatges de protecció pública d’acord amb el que estableix l’apartat 3 de l’article 14. Aquesta designació té com a màxim una durada de sis mesos.
