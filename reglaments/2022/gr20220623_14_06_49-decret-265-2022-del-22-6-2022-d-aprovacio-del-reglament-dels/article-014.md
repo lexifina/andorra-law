@@ -1,0 +1,4 @@
+# Article 14. Gestió dels habitatges de protecció pública
+1. La gestió dels habitatges de protecció pública abasta la vessant econòmica i la vessant social i és responsabilitat de l’INH.
+2. L’INH gestiona de forma directa les responsabilitats derivades de la vessant econòmica dels habitatges de protecció pública. Aquesta gestió inclou, entre d’altres, el cobrament dels rebuts de les rendes pactades amb les persones adjudicatàries i el manteniment dels habitatges de protecció pública. ´
+3. L’INH executa la gestió social dels habitatges de protecció pública mitjançant la implementació del model d’intervenció Primer la llar a través de gestió indirecta. A aquest efecte, l’INH licita mitjançant concurs la gestió social dels habitatges de protecció pública entre les entitats socials l’objecte social de les quals sigui l’atenció social a persones vulnerables.
