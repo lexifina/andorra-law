@@ -1,0 +1,3 @@
+## Capítol tercer. Tràmits, control, taxes i infraccions
+# Article 15. Tràmits
+Els tràmits es sol·liciten a Govern d’acord amb les modalitats previstes pel Servei de tràmits. Pel que fa a les sol·licituds amb finalitat primordialment comercial que compleixin els requisits establerts en els articles 9, 10, 12, 13 i 17, el Departament emet, si escau, el permís o certificat corresponent en el termini de tres dies hàbils des de la data de recepció de la sol·licitud. Les empreses, els comerços i els nuclis zoològics establerts legalment al Principat d’Andorra han de sol·licitar els tràmits mitjançant l’aplicació habilitada amb aquesta finalitat.
