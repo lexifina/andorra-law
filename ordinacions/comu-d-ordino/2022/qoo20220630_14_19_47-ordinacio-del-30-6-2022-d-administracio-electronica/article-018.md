@@ -1,0 +1,5 @@
+# Article 18. Mecanismes d’identificació i signatura per a l’autenticació de la competència i la signatura dels empleats del Comú
+1. L’autoritat o el personal al servei del Comú, per a l’execució dels actes administratius que els competeixin, ha d’identificar-se i signar els documents mitjançant la utilització de:
+a) Sistemes d’identificació basats en certificats electrònics reconeguts o qualificats.
+b) Sistemes d’identificació basats en usuari i contrasenya, quan l’anàlisi de riscos sobre el risc de rebuig determini que aquest mecanisme pot ser suficient.
+2. En els casos d’actuació administrativa automatitzada, el funcionament dels sistemes informàtics ha de deixar constància de la seva actuació mitjançant l’ús d’un segell electrònic basat en un certificat electrònic reconegut o qualificat que reuneixi els requisits exigits per la legislació de signatura electrònica, emès a nom del Comú. La informació sobre els segells electrònics vigents, així com la dels què han estat usats en el passat, estarà disponible a la seu electrònica.
