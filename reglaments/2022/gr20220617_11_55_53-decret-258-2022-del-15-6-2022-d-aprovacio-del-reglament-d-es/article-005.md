@@ -1,0 +1,3 @@
+# Article 5. Exempcions
+Les disposicions dels punts 1 i 3 de l’article anterior no s’apliquen, prèvia autorització del ministeri competent en matèria de medi ambient, als espècimens d’espècies exòtiques invasores vius o els seus propàguls per raons d’investigació, de salut o de seguretat de les persones o amb fins de control o erradicació en el marc dels plans de control que s’estableixin.
+La disposició tercera de l’article anterior no s’aplica per als animals pertanyents a espècies o grup d’espècies exòtiques invasores de l’annex I, que hagin complert amb la disposició transitòria d’aquest Reglament.

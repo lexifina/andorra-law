@@ -1,0 +1,4 @@
+# Disposició transitòria
+Els propietaris que a l’entrada en vigor d’aquest Reglament tinguin animals d’espècimens pertanyents a espècies o un grup d’espècies exòtiques invasores de l’annex I, disposen d’un any des de la data de publicació d’aquest Reglament, per registrar al Departament de Medi Ambient i Sostenibilitat, identificar i esterilitzar els animals per què no es reprodueixin, sempre que sigui possible segons el criteri justificat d’un veterinari legalment establert a Andorra.
+Els propietaris que a l’entrada en vigor d’aquest Reglament, tinguin espècimens de flora pertanyents a espècies o un grup d’espècies exòtiques invasores de l’annex II, disposen d’un any des de la data de publicació d’aquest Reglament per erradicar-los mitjançant mètodes preventius per evitar-ne la dispersió.
+Cosa que es fa pública per a coneixement general.
