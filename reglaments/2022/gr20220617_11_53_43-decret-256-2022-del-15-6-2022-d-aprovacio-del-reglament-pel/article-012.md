@@ -1,0 +1,5 @@
+# Article 12. Procediment per a la importació d’animals morts o productes d’origen animal de fauna salvatge
+1. La importació d’espècies incloses als apèndixs I i II del Conveni CITES, o d’espècies protegides al Principat d’Andorra, queda sotmesa a l’emissió d’un permís d’importació del Departament. El permís d’importació és vàlid per als espècimens que hi figurin i per un període de sis mesos a comptar de la seva data d’emissió.
+2. La sol·licitud d’importació ha d’anar acompanyada de la documentació següent:
+a) Per als espècimens inclosos als apèndixs I i II del Conveni CITES, un permís d’exportació o un certificat de reexportació lliurat per l’autoritat administrativa de l’Estat on es troben els espècimens;
+b) Per als espècimens d’espècies protegides al Principat d’Andorra, un document acreditatiu de l’origen legal dels espècimens. Són vàlids una factura de compra, un document de cessió o un certificat d’origen. El sol·licitant ha d’informar del lloc de destí dels espècimens d’espècies protegides al Principat d’Andorra.
