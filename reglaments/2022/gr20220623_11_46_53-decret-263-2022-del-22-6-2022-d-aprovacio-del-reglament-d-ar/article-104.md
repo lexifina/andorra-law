@@ -1,0 +1,6 @@
+# Article 104. Sol·licitud específica en matèria de conservació d’armes
+1. En cas que una empresa o un particular sol·liciti autoritzacions per adquirir i posseir armes de foc curtes de manera que resultin obligatòries les mesures de seguretat especials en aplicació de l’article 103, les sol·licituds han d’anar acompanyades dels documents següents:
+a) En el supòsit de l’apartat 1 de l’article 103, de les factures o els documents que evidenciïn l’adquisició i la instal·lació en el lloc de conservació de la caixa forta requerida, amb indicació de les seves característiques i, en especial, del seu pes.
+b) En el supòsit de l’apartat 2 de l’article 103, dels plànols i de la memòria previstos a l’article 16.
+2. L’execució de les obres relatives a les instal·lacions de seguretat s’ha d’efectuar abans de la concessió de les autoritzacions d’adquisició de les armes i pot ser comprovada en tot moment pel Cos de Policia en presència de la persona interessada i amb la seva autorització prèvia.
+3. Si la persona interessada s’oposa a la inspecció del Cos de Policia, el director del Cos de Policia pot acordar la confiscació de totes o de part de les armes i de la munició posseïdes per la persona mencionada.

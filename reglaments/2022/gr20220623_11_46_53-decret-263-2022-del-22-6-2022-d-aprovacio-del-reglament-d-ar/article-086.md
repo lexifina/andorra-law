@@ -1,0 +1,4 @@
+# Article 86. Obligatorietat de les proves de capacitació
+1. Les persones que vulguin obtenir un permís inicial d’arma A2, B, C, D i E i el permís especial d’ús d’armes de col·lecció han de sotmetre’s a les proves d’aptitud físiques i psicològiques, a les exploracions necessàries i a les proves pràctiques per acreditar que reuneixen les condicions exigides.
+2. Les persones que vulguin obtenir el permís inicial d’arma F o el permís de col·leccionista han de sotmetre’s únicament a les proves d’aptitud físiques i psicològiques i a les exploracions necessàries.
+3. Excepte pel que respecta al permís de col·leccionista d’armes antigues, per renovar qualsevol permís d’arma, les persones sol·licitants han de sotmetre’s a les proves d’aptitud físiques i psicològiques i a les exploracions necessàries.

@@ -1,0 +1,3 @@
+# Disposició transitòria cinquena. Camps i galeries de tir d’armes reglamentades
+1. Les persones titulars d’establiments de camps de tir, permanents o eventuals, i de galeries de tir d’armes que passen a classificar-se com a reglamentades de conformitat amb aquest Reglament, disposen d’un termini d’un any a partir de l’entrada en vigor del Reglament per sol·licitar l’autorització prevista a l’apartat 2 de l’article 19.
+2. Els camps i les galeries de tir autoritzats a la data en vigor d’aquest Reglament que vulguin oferir els cursos de formació previstos a l’article 24 han de presentar una sol·licitud a aquest efecte, acompanyada de la documentació mencionada a l’apartat 4 del mateix article.

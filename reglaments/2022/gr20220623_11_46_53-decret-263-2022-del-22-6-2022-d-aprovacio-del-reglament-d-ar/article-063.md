@@ -1,0 +1,5 @@
+## Secció segona. Recàrrega de munició
+# Article 63. Recàrrega de munició
+1. La recàrrega de munició únicament la poden efectuar les persones titulars dels permisos d’armes B, D o E o del permís especial d’ús d’armes de col·lecció que tinguin degudament documentades les armes del calibre de la munició que es pretén recarregar, o les persones titulars d’autoritzacions d’explotació de camps de tir permanents o de galeries de tir per als tipus d’armes que s’hi poden utilitzar de conformitat amb l’autorització corresponent.
+2. Per a la recàrrega de munició es poden tenir emmagatzemats fins a dos quilograms de pólvora. Aquest límit no és aplicable a les armeries. En tot cas, s’ha de respectar la normativa aplicable en matèria de dipòsit de substàncies explosives.
+3. La suma dels cartutxos recarregats i dels adquirits no pot superar els límits previstos a la secció segona del capítol sisè per a les persones titulars dels permisos d’armes corresponents o els límits fixats a l’autorització d’obertura corresponent per als camps i les galeries de tir.
