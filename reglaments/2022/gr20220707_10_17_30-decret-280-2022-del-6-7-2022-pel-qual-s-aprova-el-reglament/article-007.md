@@ -1,0 +1,6 @@
+# Article 7. Composició i competències del Consell d’Administració
+1. L’administració i la representació del Fons d’Habitatge són exercides pel Consell d’Administració.
+2. L’òrgan de contractació del Fons d’Habitatge és el Consell d’Administració.
+3. El Consell d’Administració està format –com a mínim– per cinc membres, que actuen de forma col·legiada, designats per la Junta General. Entre els membres, la majoria són representants de l’Institut de l’Habitatge, que els proposa a la Junta General per nomenar-los.
+4. Són competències del Consell d’Administració totes les qüestions relatives a la gestió, l’administració i la representació del Fons d’Habitatge i la direcció dels afers socials, exceptuant les que són indelegables per la Junta General d’acord amb la normativa vigent aplicable a les societats anònimes. Els estatuts del Fons d’Habitatge regulen i desenvolupen les seves competències.
+5. La selecció i contractació de la societat gestora, el dipositari i altres proveïdors de serveis s’efectuen d’acord amb les normes de dret privat. No obstant l’anterior, i sempre que sigui possible i de manera justificada, es convidarà que concorrin a la contractació un mínim de tres oferents per contractar amb el Fons d’Habitatge.
