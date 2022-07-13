@@ -1,0 +1,2 @@
+# Article 68. Aptituds psicofísiques
+En cap cas no poden adquirir, tenir, portar ni usar armes, ni ser titulars dels permisos d’armes corresponents, les persones que tinguin unes condicions psicofísiques que els impedeixin utilitzar-ne, i especialment les persones en relació amb les quals la possessió i l’ús d’armes representin un risc per a elles mateixes o per als altres, per a l’ordre públic o per a la seguretat pública. El fet d’haver tingut una condemna per un delicte dolós violent es considera indicatiu d’aquest risc.

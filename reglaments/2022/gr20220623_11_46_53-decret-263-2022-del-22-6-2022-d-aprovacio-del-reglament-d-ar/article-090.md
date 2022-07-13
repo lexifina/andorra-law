@@ -1,0 +1,6 @@
+## Secció cinquena. Defunció de la persona titular d’una arma
+# Article 90. Defunció de la persona titular d’una arma
+1. En el supòsit de la defunció de la persona titular d’un permís d’arma de qualsevol categoria, els seus hereus tenen l’obligació de lliurar al Cos de Policia les armes, els components essencials i la munició, així com el permís d’arma i la guia de tinença o llibre de col·leccionista corresponent, en el termini màxim de tres mesos a partir de la data de defunció de la persona titular, llevat que siguin autoritzats a mantenir les armes emparades pels permisos d’arma dels quals ja són titulars o pels permisos d’arma que sol·licitin amb aquesta finalitat abans de la finalització del termini mencionat. El termini de tres mesos es pot ampliar a un any comptat a partir de la data de defunció de la persona titular en cas que no s’hagi pogut determinar la identitat de l’hereu.
+2. S’ha de seguir el mateix procediment en cas de defunció de la persona titular d’una guia de tinença d’una arma no sotmesa a permís d’arma.
+3. La defunció de la persona titular d’una arma de la categoria 9a i el consegüent canvi de titularitat han de ser declarats al Cos de Policia en el termini màxim de tres mesos a partir de la defunció.
+4. Els canvis de titularitat operats en virtut d’aquest article han de ser inscrits al RIAPA.

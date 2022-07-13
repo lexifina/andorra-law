@@ -1,0 +1,2 @@
+# Article 92. Efectes de la revocació, la retirada i la no renovació dels permisos d’armes
+En el supòsit de la retirada per part de l’autoritat competent, de la no renovació o de la revocació d’un permís d’arma de qualsevol categoria, la persona titular té l’obligació de lliurar al Cos de Policia les armes, els components essencials i les municions, així com el permís d’arma i la guia de tinença o el llibre de col·leccionista corresponent, de forma immediata.

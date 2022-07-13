@@ -1,0 +1,2 @@
+# Article 94. Destrucció o subhasta
+Transcorregut el termini previst a l’article anterior, el ministre competent en matèria d’interior, a proposta del director del Cos de Policia, o l’òrgan competent de la jurisdicció penal, pot disposar de les armes, els components essencials i les municions, sigui ordenant-ne la destrucció, sigui venent-los en subhasta pública, sempre que no es tracti d’una arma prohibida, i lliurant-ne l’import als hereus o als antics titulars, segons el cas.

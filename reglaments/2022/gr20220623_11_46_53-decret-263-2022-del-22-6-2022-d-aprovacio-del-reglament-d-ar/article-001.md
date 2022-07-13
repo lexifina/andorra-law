@@ -1,0 +1,11 @@
+## Capítol primer. Disposicions generals
+## Secció primera. Objecte, àmbit d’aplicació i definicions
+# Article 1. Objecte i àmbit d’aplicació
+1. De conformitat amb els articles 28 i 29 de la Llei qualificada de seguretat pública, aquest Reglament regula:
+a) Les condicions d’obertura i explotació d’armeries, tallers de reparació d’armes, camps i galeries de tir.
+b) La classificació de les armes i, en concret, quines són les armes prohibides o el port de les quals està prohibit i les categories de les armes reglamentades.
+c) Els requisits aplicables a la fabricació, la importació, l’exportació, la circulació, l’adquisició, la comercialització, la intermediació, la cessió, la reparació, la tinença, l’emmagatzematge, la venda, l’ús i el transport d’armes, components essencials i municions.
+d) Els fitxers de dades en matèria d’armes.
+2. Així mateix, de conformitat amb l’article 27 de la Llei qualificada de seguretat pública, aquest Reglament estableix les mesures de protecció de les quals han de disposar les fàbriques d’armes, les armeries, els tallers de reparació d’armes, els camps i les galeries de tir, a l’efecte de prevenir la comissió d’actes delictius contra aquests establiments o instal·lacions i les persones que hi treballen o s’hi troben, o per evitar que generin riscos pel que fa a aquestes persones o terceres persones.
+3. Als efectes d’aquest Reglament, els components essencials de les armes de foc, considerats com a objectes separats, tenen el mateix règim jurídic que les armes de les quals formin part i queden inclosos en la categoria en què s’hagi classificat l’arma de foc en la qual es muntin o hagin de ser muntats. Igualment, el règim de fabricació, importació, exportació, circulació, adquisició, comercialització, intermediació, cessió, reparació, tinença, emmagatzematge, venda, ús i transport de municions per a armes de foc és, de manera general i sense perjudici de les normes especials que el regulin, l’aplicable a les armes de foc corresponents. S’assimilen a la munició per a arma de foc els projectils, les càpsules i els pistons, que queden sotmesos a la mateixa reglamentació.
+4. Els membres dels cossos especials legalment habilitats per a l’ús d’armes es regeixen per les seves normes particulars quant a la possessió, el port i l’ús d’armes i de mitjans de subjecció i coercitius.

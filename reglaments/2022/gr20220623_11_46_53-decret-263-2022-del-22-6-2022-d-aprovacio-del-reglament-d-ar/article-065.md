@@ -1,0 +1,2 @@
+# Article 65. Tinença d’armes per part de museus
+Els museus poden ser autoritzats a adquirir i tenir armes, sempre que disposin d’una autorització específica del director del Cos de Policia, en la qual s’han de determinar les mesures de seguretat aplicables a la possessió i l’exposició en funció del nombre d’armes i de la seva categoria, i d’un inventari, visat pel Cos de Policia, en què s’han d’inscriure totes les armes de la seva propietat.

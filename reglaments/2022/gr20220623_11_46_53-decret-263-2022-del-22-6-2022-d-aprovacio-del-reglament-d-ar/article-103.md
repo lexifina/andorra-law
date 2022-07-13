@@ -1,0 +1,3 @@
+# Article 103. Normes específiques de conservació de les armes de foc curtes
+1. En tots els locals i els domicilis particulars en els quals estigui autoritzada la conservació de més de tres i menys de disset armes de foc curtes i la munició de les categories 1a i 2a, aquestes armes i la munició han de guardar-se en una caixa forta encastada a l’immoble o en una caixa forta d’un pes superior a dos-cents quilograms.
+2. Tots els locals en els quals estigui autoritzada la conservació de disset armes de foc curtes o més han de reunir les mateixes normes de seguretat contra els furts i els robatoris que les armeries.

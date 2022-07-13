@@ -1,0 +1,2 @@
+# Article 35. Destrucció o inutilització de les armes de foc
+El ministre competent en matèria d’interior, a proposta del director del Cos de Policia, ha d’acordar la destrucció o la inutilització de les armes de foc i dels components essencials que no compleixin amb les condicions de marcatge previstes a l’article 34, i de les armes de foc que, per les seves característiques o el seu estat de conservació, presentin un perill per als usuaris o per a terceres persones.
