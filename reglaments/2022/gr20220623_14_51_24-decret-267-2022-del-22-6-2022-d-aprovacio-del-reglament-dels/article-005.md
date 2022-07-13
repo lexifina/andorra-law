@@ -1,0 +1,4 @@
+# Article 5. Règim econòmic
+1. Es retribueix el promotor per l’energia produïda i venuda a l’entitat distribuïdora propietària de la xarxa elèctrica a la qual es connecta la instal·lació de producció, d’acord amb el règim econòmic establert pel Reglament de la generació d’energia elèctrica vigent i per l’article 20.3, apartat b de la Llei 21/2018, del 13 de setembre, d’impuls de la transició energètica i del canvi climàtic (Litecc).
+2. La presència de les instal·lacions de producció d’energia elèctrica, objecte d’aquest Reglament no pot penalitzar econòmicament les entitats distribuïdores pels eventuals costos d’operació, manteniment i reparació, imputables directament a la connexió de les instal·lacions de producció.
+3. L’energia elèctrica que no sigui injectada a la xarxa elèctrica i venuda a l’entitat distribuïdora corresponent pot ser autoconsumida.
