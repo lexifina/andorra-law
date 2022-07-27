@@ -1,0 +1,3 @@
+# Article 22. Informació sobre mesures preparatòries
+1. Tot pla de recuperació ha d’incloure una avaluació de les mesures preparatòries que l’entitat o les entitats afectades hagin adoptat o que resultin necessàries per facilitar-ne l’aplicació o per millorar-ne l’eficàcia, juntament amb un termini per aplicar aquestes mesures, incloent-hi les necessàries per permetre la recapitalització interna de l’entitat en el moment oportú.
+2. Les mesures preparatòries han d’incorporar totes les mesures necessàries per superar els obstacles per a la implementació efectiva de les opcions de recuperació que s’hagin definit en el pla de recuperació.
