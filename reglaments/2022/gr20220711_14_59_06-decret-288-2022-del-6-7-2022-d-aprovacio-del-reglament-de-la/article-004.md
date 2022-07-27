@@ -1,0 +1,2 @@
+# Article 4. Uniforme dels funcionaris o treballadors públics de l’Administració que pertanyen al Cos General adscrits al Departament d’Institucions Penitenciàries
+El director del Departament d’Institucions Penitenciàries estableix, mitjançant un protocol, una circular, una ordre de servei o qualsevol altre mitjà de comunicació escrita, els llocs de treball i les circumstàncies en virtut de les quals els funcionaris o treballadors públics que pertanyen al Cos General i estan adscrits al Departament d’Institucions Penitenciàries han de vestir l’uniforme de treball.

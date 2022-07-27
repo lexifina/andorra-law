@@ -1,0 +1,7 @@
+# Article 8. Carnet distintiu i placa emblema dels membres jubilats
+1. El Departament d’Institucions Penitenciàries pot lliurar als membres del Cos i als funcionaris i treballadors públics que han assolit la jubilació un carnet distintiu, que no incorpora fotografia del titular, en què consta la condició de jubilat, la funció, el número de carnet professional i, en el cas dels membres del Cos, el grau.
+El carnet distintiu és personal i intransferible, i no atorga cap condició o prerrogativa inherent als membres del Cos Penitenciari en servei actiu.
+2. El Departament d’Institucions Penitenciàries també pot lliurar als membres del Cos que han assolit la jubilació la placa emblema, sotmesa a un procés d’oclusió.
+3. L’obtenció del carnet distintiu i l’entrega de la placa-emblema, queden supeditades al compliment dels requisits següents:
+a) Que el membre jubilat del Cos penitenciari i el funcionari o treballador públic no hagi estat sancionat arran de la comissió d’una falta disciplinària, o en cas que hagi estat sancionat, que les anotacions de les sancions imposades hagin prescrits en els termes previstos en la Llei 3/2007 o en la vigent Llei de la funció pública.
+b) Que el membre jubilat del Cos i el funcionari o treballador públic no hagi estat condemnat per la comissió d’una infracció penal mitjançant una sentència ferma, llevat que hagi transcorregut el termini establert legalment per a la cancel·lació dels antecedents penals.
