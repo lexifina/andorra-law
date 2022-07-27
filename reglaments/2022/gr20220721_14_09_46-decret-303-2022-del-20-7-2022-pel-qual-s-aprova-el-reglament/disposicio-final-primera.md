@@ -1,0 +1,2 @@
+# Disposició final primera. Desenvolupament del Reglament relatiu a l’adopció de normes tècniques de la Unió Europea aplicables en matèria de recuperació i resolució d’entitats bancàries i empreses d’inversió
+Es faculta el Ministeri de Finances per redactar, adaptar o actualitzar, segons escaigui, els reglaments necessaris per a l’adopció de normes tècniques de regulació i d’execució de la Unió Europea aplicables en matèria de recuperació i resolució d’entitats bancàries i empreses d’inversió.

@@ -1,0 +1,8 @@
+## Capítol quart. Instruments de resolució
+# Article 29. Funcionament de l’entitat pont
+1. Correspon a l’AREB constituir l’entitat pont a què fa referència l’article 27 de la Llei 7/2021, en particular, aprovar el següent:
+a) Els documents constitutius de l’entitat pont.
+b) El nomenament de l’òrgan d’administració de l’entitat pont, que s’ha formular amb subjecció en tot cas la seva estructura de capital.
+c) Les remuneracions i les responsabilitats dels membres de l’òrgan d’administració de l’entitat pont.
+d) L’estratègia i el perfil de risc de l’entitat pont.
+2. L’entitat pont ha de complir els requisits necessaris per obtenir i mantenir l’autorització, en particular els requisits que estableix la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió i la seva normativa de desenvolupament, així com la Llei 7/2013, del 9 de maig, sobre el règim jurídic de les entitats operatives del sistema financer andorrà i altres disposicions que regulen l’exercici de les activitats financeres al Principat d’Andorra i la Llei 8/2013, del 9 de maig, sobre els requisits organitzatius i les condicions de funcionament de les entitats operatives del sistema financer, la protecció de l’inversor, l’abús de mercats i els acords de garantia financera, i ha d’estar subjecta a la supervisió de l’AFA, excepte en els casos en els quals l’AREB hagi sol·licitat, d’acord amb l’apartat 2 de l’article 27 de la Llei 7/2021, i obtingut una exempció temporal per complir els requisits per obtenir i mantenir l’autorització preceptiva, i d’acord amb els termes i el termini de l’exempció atorgada per l’AFA.

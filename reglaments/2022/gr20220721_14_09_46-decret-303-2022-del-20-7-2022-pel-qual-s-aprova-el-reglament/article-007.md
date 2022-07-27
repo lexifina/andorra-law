@@ -1,0 +1,8 @@
+# Article 7. Contingut de l’expedient de valoració d’entitats
+1. La valoració s’ha d’acompanyar de la informació següent segons figuri en la comptabilitat i els registres comptables de l’entitat, de l’entitat financera o de la societat de cartera:
+a) Un balanç actualitzat i un informe de la seva situació financera.
+b) Una anàlisi i una estimació del valor comptable dels actius.
+c) La llista dels passius pendents de reflectir en el balanç, així com els de fora del balanç que figuren en la comptabilitat i els seus registres, indicant els crèdits corresponents i el seu ordre de prelació d’acord amb la normativa concursal.
+2. Quan pertoqui, amb l’objectiu de fonamentar les decisions a què es refereixen les lletres e i f de l’apartat 3 de l’article 6, la informació prevista en la lletra b de l’apartat 1 pot ser complementada amb una anàlisi i una estimació del valor dels actius i passius de l’entitat, de l’entitat financera o de societat de cartera, segons el valor de mercat.
+3. La valoració ha de recollir la subdivisió dels creditors per categories segons la normativa concursal, així com l’estimació del tracte que caldria esperar per a cada categoria d’accionistes i creditors si l’entitat, l’entitat financera o la societat de cartera estigués sotmesa a un procediment de liquidació concursal, d’acord amb el que s’estableix a la disposició addicional segona de la Llei 7/2021.
+Aquesta estimació no ha d’impedir l’aplicació del principi recollit en la lletra d de l’apartat 1 de l’article 4 de la Llei 7/2021 segons el qual cap accionista ni creditor no ha de suportar pèrdues superiors a les que hauria suportat si l’entitat hagués estat liquidada en el marc d’un procediment concursal ordinari.
