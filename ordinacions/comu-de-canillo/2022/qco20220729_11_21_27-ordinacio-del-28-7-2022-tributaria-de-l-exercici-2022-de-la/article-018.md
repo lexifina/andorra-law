@@ -1,0 +1,16 @@
+# Article 18. Itineraris d’iniciativa privada
+1. Naturalesa jurídica i fet generador
+La taxa per itineraris d’iniciativa privada és un tribut el fet generador de la qual és la instal·lació de senyalitzacions d’itineraris d’iniciativa privada regulats a l’Ordinació de senyalització d’itineraris d’iniciativa privada (BOPA núm. 72, de 24.11.2011).
+2. Obligats tributaris
+L’obligat tributari d’aquesta taxa és la persona física o jurídica que sol·licita la senyalització d’un itinerari d’iniciativa privada.
+3. Quota tributària
+Els imports són els següents:
+a) Instal·lació de plaques i fites: 13,9 euros / hora
+b) Subministrament de la placa: 3,6 euros
+c) Subministrament de la fita: 47,9 euros
+d) Ocupació del sòl: 10,3 euros any per senyal
+4. Període impositiu i meritament
+El meritament d’aquesta taxa es produeix el dia de la instal·lació i subministrament de la fita o placa, i per l’ocupació del sòl, inicialment el dia d’obtenció de l’autorització, i posteriorment de forma anual.
+Per l’ocupació de sol, en cas que l’autorització inicial sigui posterior a l’1 de gener, la taxa es calcula proporcionalment als mesos restants per finalitzar l’any, inclòs el de la mateixa autorització.
+5. Gestió, declaració i liquidació
+El pagament de la quota resultant s’efectua davant les oficines comunals.
