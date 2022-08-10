@@ -1,0 +1,2 @@
+# Article 6. Deure de confidencialitat
+Tots els membres de les comissions, titulars i suplents, així com les persones que assisteixen ocasionalment a les sessions ordinàries i extraordinàries de les comissions, han de respectar la intimitat de les persones ateses i les seves famílies, i mantenir la confidencialitat de totes les dades i la informació que constin en els seus expedients, d’acord amb el que estableix la normativa vigent en matèria de protecció de dades.

@@ -1,0 +1,3 @@
+# Article 1. Objecte
+Aquest Reglament crea les comissions sociosanitàries de seguiment de persones en situacions d’elevada complexitat (en endavant, “les comissions”), una centrada en infants i adolescents i l’altra en els joves i adults.
+El conjunt d’aquestes comissions ha de regular i establir les bases d’un pla d’acció i intervenció holística i conjunta per part dels diferents àmbits concernits, amb l’objectiu d’avaluar i efectuar el seguiment i les propostes d’intervenció respecte a les situacions de les persones que presenten greus problemàtiques relacionades amb els àmbits socials, de salut mental i addiccions.

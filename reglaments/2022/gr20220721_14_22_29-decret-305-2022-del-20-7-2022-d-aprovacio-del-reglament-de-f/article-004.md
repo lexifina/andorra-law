@@ -1,0 +1,9 @@
+# Article 4. Funcions
+Les comissions són competents per desenvolupar les funcions següents:
+a) Valorar els casos de persones que presenten situacions d’elevada complexitat en els àmbits social o de salut mental o addiccions, quan la gravetat d’aquestes situacions no s’hagi pogut reconduir mitjançant els recursos ordinaris, i que afecti notablement el desenvolupament correcte i benestar de la seva vida quotidiana en els àmbits familiar, escolar, laboral o judicial.
+b) Valorar la intervenció de les persones que es trobin ingressades en centres terapèutics i residencials i que, per l’elevada complexitat de la seva situació, requereixin la coordinació efectiva entre els ministeris i institucions vinculats, així com la implementació de recursos o intervencions extraordinaris.
+c) Coordinar i acordar les intervencions conjuntes, així com els recursos necessaris i específics, per cadascun dels ministeris o administracions vinculats, per reconduir la situació detectada d’acord amb un model d’atenció centrada en la persona. A aquest efecte, les comissions poden requerir els informes i les coordinacions necessaris.
+d) Vetllar perquè es garanteixi l’atenció continuada de les persones que es troben en seguiment per part de les comissions i assegurar les coordinacions escaients amb les institucions o comissions tècniques corresponents.
+e) Analitzar la informació relativa a les necessitats específiques d’aquest col·lectiu i traslladar-la als poders públics perquè valorin la implementació de recursos o legislacions específics.
+f) Mantenir reunions periòdiques amb les associacions o professionals vinculats per identificar les mancances detectades i propostes de millora relacionades amb reglaments, decrets o actuacions administratives.
+g) Qualsevol altra actuació que es consideri escaient en l’àmbit competencial de les comissions.
