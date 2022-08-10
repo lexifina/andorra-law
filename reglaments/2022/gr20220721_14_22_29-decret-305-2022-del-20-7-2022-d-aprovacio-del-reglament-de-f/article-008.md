@@ -1,0 +1,6 @@
+# Article 8. Funcionament
+1. Les comissions es reuneixen en sessió ordinària almenys trimestralment. Aquesta comissió es pot celebrar de forma telemàtica.
+2. En casos d’urgència, quan sigui necessari estudiar i avaluar la situació d’una persona que per les seves circumstàncies personals, socials o de salut requereixi una resposta immediata, la presidència, a iniciativa pròpia o a petició de qualsevol dels membres, pot decidir celebrar una sessió extraordinària, que pot ser telemàtica.
+3. Els membres de les comissions poden proposar a la secretaria les persones en seguiment per part de les àrees o els serveis concernits respecte de les quals les comissions respectives han de fer una valoració. Aquesta sol·licitud ha d’anar acompanyada de la informació tècnica requerida per conèixer la seva situació i dels recursos que pot necessitar.
+4. Els membres de les comissions han d’informar igualment de les persones que han invertit la situació que va comportar la intervenció aprovada per la comissió respectiva, per valorar la finalització dels recursos i intervencions extraordinaris i mantenir els circuits d’actuació ordinaris si escau.
+5. Les comissions han d’informar els professionals i serveis concernits dels acords que prenen.
