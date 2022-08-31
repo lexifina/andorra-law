@@ -1,0 +1,8 @@
+# Article 9
+Després del nou article 12 s’hi afegeix un nou article amb la redacció següent:
+«Article 13
+1. Per actualitzar la llista dels tractats esmentats a l’apartat 1 de l’article 1, les esmenes poden ser proposades per qualsevol estat contractant o pel Comitè de Ministres. Aquestes propostes d’esmena només poden ser relatives a tractats conclosos en el si de l’Organització de les Nacions Unides específicament relacionats amb el terrorisme internacional i que hagin entrat en vigor. El secretari general del Consell d’Europa les comunica als estats contractants.
+2. Després d’haver consultat els estats contractants no membres i si fos necessari el CDPC, el Comitè de Ministres pot adoptar una esmena proposada amb la majoria establerta a la lletra d de l’article 20 de l’Estatut del Consell d’Europa. Aquesta esmena entra en vigor a l’expiració d’un període d’un any a comptar de la data en què hagi estat tramesa als estats contractants. Durant aquest termini, qualsevol estat contractant pot notificar al secretari general una objecció a l’entrada en vigor de l’esmena.
+3. Si un terç dels estats contractants ha notificat al secretari general del Consell d’Europa una objecció a l’entrada en vigor de l’esmena, l’esmena no entra en vigor.
+4. Si menys d’un terç dels estats contractants ha notificat una objecció, l’esmena entra en vigor per als estats contractants que no han formulat cap objecció.
+5. Quan una esmena ha entrat en vigor de conformitat amb l’apartat 2 d’aquest article i un estat contractant havia formulat una objecció a aquesta esmena, l’esmena entra en vigor en aquest estat el primer dia del mes següent a la data en què hagi notificat la seva acceptació al secretari general del Consell d’Europa.»
