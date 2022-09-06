@@ -1,0 +1,7 @@
+Ordinació
+Ordinació del 29-8-2022 per la qual s’aprova un suplement de crèdit a la comissió d’Obres i Urbanisme.
+Vist l’article 80 de la Llei 36/2021 de les Finances Comunals.
+Vist l’expedient de modificació pressupostària.
+Vist l’informe favorable de l’Interventor Comunal.
+El Comú d’Ordino, en sessió de Consell de Comú de data 29 d’agost de 2022 ha acordat aprovar la següent:
+Ordinació
