@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquest Reglament té per objecte desenvolupar el concepte d’“instal·lacions de mineria de criptoactius” i establir les condicions administratives i tècniques d’aquestes activitats per a la seva inscripció al Registre administratiu d’instal·lacions de mineria de criptoactius, en aplicació de disposició addicional tercera de la Llei 24/2022, del 30 de juny, de la representació digital d’actius mitjançant l’ús de la criptografia i de la tecnologia de llibre registre distribuït i blockchain.
