@@ -1,0 +1,8 @@
+# Article 8. Tramitació de les sol·licituds, resolució dels ajuts, publicitat i recursos
+1. El procediment per a la concessió dels ajuts es regeix pel capítol segon del Reglament del procediment per a la concessió i el control de les subvencions i les transferències públiques.
+2. La presentació és mitjançant una sol·licitud acompanyada dels documents i les informacions adjuntes que es demanin a la convocatòria dels ajuts.
+3. Els terminis per formular la sol·licitud, per a la instrucció i la resolució dels ajuts es determinen a la convocatòria corresponent.
+4. Les actuacions presentades es valoraran d’acord amb els criteris establerts en l’article 10 d’aquest Reglament i els ajuts s’atorguen per ordre d’entrada si es compleixen els criteris definits, fins que s’esgoti el pressupost o es tanqui la convocatòria. A la convocatòria es podrà establir un límit d’ajuts per tipologia de projectes.
+5. Un cop aprovades les sol·licituds, si la sol·licitud és favorable es notifica al beneficiari i es publica al Butlletí Oficial del Principat d’Andorra, d’acord amb el que disposa el Reglament del procediment per a la concessió i el control de les subvencions i les transferències públiques vigent. La resolució informa del beneficiari, la quantitat atorgada i la tipologia de l’ajut. Si la resolució és denegatòria, es notifica de forma motivada al sol·licitant.
+6. Contra la resolució dictada, es pot interposar recurs en els termes previstos en el Codi de l’Administració vigent.
+7. Hi ha la possibilitat de modificar l’ajuda atorgada en el cas de qualsevol canvi en les condicions necessàries per a la concessió, així com l’obtenció concurrent d’ajudes.
