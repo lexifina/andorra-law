@@ -1,0 +1,2 @@
+# Article 2. Àmbit d’aplicació
+Aquest Reglament és aplicable únicament als membres del Cos Penitenciari que, en l’exercici de les funcions que els són pròpies, siguin portadors i puguin fer ús de les armes de foc i dels mitjans coercitius de control, seguretat i defensa autoritzats, d’acord amb les disposicions de les lletres d i e de l’apartat tercer de l’article 7, i dels articles 41 a 44 del text refós de la Llei 3/2007, del 22 de març, del Cos Penitenciari.
