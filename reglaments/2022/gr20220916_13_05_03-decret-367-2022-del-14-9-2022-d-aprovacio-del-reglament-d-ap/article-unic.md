@@ -1,0 +1,3 @@
+# Article únic. Aprovació del Reglament
+A l’empara del que estableix la disposició addicional de la Llei 29/2021, del 28 d’octubre, qualificada de protecció de dades personals, s’aprova el Reglament d’aplicació de la Llei 29/2021, del 28 d’octubre, qualificada de protecció de dades personals, en virtut del qual s’estableix un règim específic per als responsables de tractament obligats a la normativa andorrana de protecció de dades, que entra en vigor l’endemà de la seva publicació al Butlletí Oficial del Principat d’Andorra.
+Reglament d’aplicació de la Llei 29/2021, del 28 d’octubre, qualificada de protecció de dades personals.
