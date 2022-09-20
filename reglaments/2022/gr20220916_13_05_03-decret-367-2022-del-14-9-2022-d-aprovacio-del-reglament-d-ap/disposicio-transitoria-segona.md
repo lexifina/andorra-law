@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Els responsables del tractament que tinguin declarats un o més fitxers al Registre públic d’inscripció de fitxers de dades personals disposen del termini de dos mesos des de la publicació d’aquest Reglament per suprimir els fitxers del registre esmentat i recollir la còpia original de l’expedient a les dependències de l’Agència Andorrana de Protecció de Dades. Passat aquest termini, l’Agència destrueix la documentació en suport paper i només en conserva una versió digitalitzada.

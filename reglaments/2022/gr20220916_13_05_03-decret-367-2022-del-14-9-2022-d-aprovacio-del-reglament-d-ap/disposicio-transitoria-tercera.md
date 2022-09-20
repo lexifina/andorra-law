@@ -1,0 +1,2 @@
+# Disposició transitòria tercera
+Els contractes d’encarregat del tractament subscrits abans del 17 de maig del 2022 d’acord amb la Llei 23/2003 mantenen la vigència fins a la data de venciment que s’hi assenyala i, en cas d’haver-se pactat de forma indefinida, fins al 17 de maig del 2024. Durant aquests terminis qualsevol de les parts pot exigir a l’altra la modificació del contracte a fi que resulti conforme al que disposa la Llei 29/2021.
