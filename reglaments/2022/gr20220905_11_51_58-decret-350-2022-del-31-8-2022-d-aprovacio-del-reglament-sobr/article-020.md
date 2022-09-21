@@ -1,0 +1,4 @@
+# Article 20. Condicions de maneig i salut animals
+1. Pel que fa a la salut apícola, els tractaments contra les plagues, paràsits o malalties que afectin les abelles i el material apícola es duen a terme d’acord amb les indicacions del Departament d’Agricultura.
+2. L’alimentació artificial de les abelles està prohibida en l’època d’entrada de nèctar a les arnes i fora d’aquesta època només es permet quan la supervivència del rusc estigui amenaçada a causa de les condicions climàtiques; aquesta alimentació s’efectua mitjançant mel, pol·len, xarop de sucre o sucre.
+3. La cera de les bresques s’ha de renovar gradualment, de manera que com a mínim cada deu anys s’hagi renovat la totalitat de les bresques d’una arna i com a mínim cada cinc anys en el cas d’arnes amb bresques de cria. La cera ha de ser d’origen i qualitat controlats i documentats.
