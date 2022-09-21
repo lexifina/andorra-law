@@ -1,0 +1,5 @@
+# Article 11. Comercialització de la carn
+1. Un cop qualificada la carn com a apta per ser comercialitzada sota el règim de qualitat controlada d’Andorra, s’expedeix la fitxa de traçabilitat que acompanya el producte en tot el procés de comercialització i fins a la venda o degustació pel consumidor final.
+2. Tots els operadors que intervenen en la comercialització del producte tenen l’obligació de tenir actualitzada i a disposició la informació continguda en la fitxa de traçabilitat i han de conservar aquesta documentació durant un període mínim de dos anys.
+3. La informació de la fitxa de traçabilitat ha d’estar visible i a disposició dels consumidors en els punts finals de comercialització.
+4. Sense perjudici dels requisits generals establerts en la normativa vigent en matèria d’informació alimentària que s’ha de facilitar als consumidors i altra normativa vigent en matèria d’etiquetatge dels productes alimentaris, l’etiquetatge de la carn amb el segell distintiu s’ha de fer de conformitat amb l’annex IX i les normes establertes al Llibre d’estil.

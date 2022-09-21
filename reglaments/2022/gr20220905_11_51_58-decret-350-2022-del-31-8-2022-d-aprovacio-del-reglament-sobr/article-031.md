@@ -1,0 +1,6 @@
+## Títol III. Sistema de control de la producció sota el règim de qualitat controlada d’Andorra
+# Article 31. Sistema de control oficial
+1. El ministeri encarregat de l’agricultura i la ramaderia, que actua com a autoritat competent de conformitat amb la Llei 18/2018, és el responsable de l’organització i la supervisió del sistema de control.
+2. Sense perjudici dels controls tècnics i sanitaris relatius al sacrifici dels animals i a la manipulació, transformació o condicionament dels productes agraris o alimentaris, el control oficial de la producció sotmesa al règim de qualitat controlada d’Andorra consisteix en la verificació del compliment de les disposicions d’aquest Reglament i abasta totes les etapes de la producció, la comercialització, l’etiquetatge i la publicitat.
+3. Els controls oficials es basen en inspeccions de les explotacions i de les instal·lacions, la revisió documental i l’anàlisi de la matèria primera i del producte final.
+4. Els operadors a qui s’ha autoritzat l’ús de la marca Qualitat Controlada d’Andorra per a un producte determinat estan obligats a sotmetre’s al procés de certificació del producte, tret dels operadors que comercialitzin o ofereixin productes preenvasats directament al consumidor o usuari final.
