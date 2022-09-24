@@ -1,0 +1,4 @@
+# Article 43. Sortides a peu
+En el cas que s’efectuïn desplaçaments a peu a llocs propers al centre escolar, per als alumnes dels nivells de maternal cal dos acompanyants per a 25 alumnes; per a primera ensenyança, un acompanyant per a 25 alumnes; per a segona ensenyança i per a les activitats no regulars de batxillerat i formació professional es permet la presència de només un acompanyant per a un grup de 30 alumnes com a màxim. Tanmateix, sempre que sigui possible hi han de ser presents dos acompanyants.
+El temps destinat a efectuar el desplaçament (anada i tornada) per dur a terme les activitats objecte de la sortida no pot ser superior a una quarta part del temps assignat a la mateixa activitat.
+En cap cas el temps destinat al desplaçament (anada i tornada) no pot ser superior a 20 minuts per hora.
