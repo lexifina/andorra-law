@@ -1,0 +1,5 @@
+# Article 42 bis. Activitats formatives regulars dels alumnes dels centres de batxillerat i de formació professional
+En el cas dels centres amb nivell de batxillerat i de formació professional o Lycée i LEP, per al sistema educatiu francès, de conformitat amb l’establert a l’article 55, en els desplaçaments interns al país i amb autorització escrita prèvia de pares o tutors, per als joves menors, els alumnes podran autogestionar els seus desplaçaments fins al punt de trobada per fer les activitats formatives regulars escaients i, en cas necessari, dirigir-se des d’allí fins al centre escolar de nou, o fins al punt de trobada de l’activitat següent.
+Aquests desplaçaments autogestionats poden tenir lloc en diversos moments de la jornada escolar.
+En el cas d’alumnes menors, sense l’autorització escrita prèvia de pares o tutors, s’aplicarà la mateixa ràtio prevista a l’article 43.
+Així mateix, i en el cas dels estudiants de formació professional, durant els períodes d’estades formatives, els alumnes autogestionen els seus desplaçaments per assistir a la formació a l’empresa amb els horaris que cada un estipula amb el seu tutor d’empresa i el vistiplau del centre.

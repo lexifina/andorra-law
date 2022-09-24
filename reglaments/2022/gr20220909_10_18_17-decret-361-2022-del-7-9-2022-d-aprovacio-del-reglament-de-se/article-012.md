@@ -1,0 +1,3 @@
+# Article 12. Exercicis d’evacuació
+Per tal que les evacuacions es duguin a terme correctament, cal que es facin dos exercicis cada curs escolar per als centres escolars de nivell maternal o de primera ensenyança; el primer ha de ser dins dels dos primers mesos del curs escolar. En els centres de segona ensenyança o batxillerat, formació professional i de formació al llarg de la vida, cal que es faci un simulacre d’evacuació un cop cada curs escolar en el primer trimestre.
+En els centres que disposin d’internat, cal que es faci un simulacre d’evacuació durant la nit, un cop cada curs escolar. Cal que el Cos de Prevenció i Extinció d’Incendis i Salvaments assisteixi a un d’aquests simulacres un cop l’any.
