@@ -1,0 +1,6 @@
+Ordinació
+Ordinació del 21-9-2022 pel qual s’aprova un crèdit extraordinari per finançar la realització d’una pista multi ús al Centre esportiu.
+Vist l’article 79 de la Llei 36/2021 de les finances comunals;
+Vist l’informe favorable de la Interventora comunal;
+El Comú de Sant Julià de Lòria, en la sessió Ordinària del Consell de Comú del 21 de setembre del 2022, ha aprovat la següent:
+Ordinació
