@@ -1,0 +1,18 @@
+# Article 6. Funcions
+L’Agència Andorrana de Protecció de Dades té les funcions generals següents, sense perjudici de les que li atribueixi la legislació vigent:
+a) Controlar i garantir l’aplicació de la Llei i els reglaments vigents sobre protecció de dades personals i proposar millores en aquesta normativa.
+b) Promoure la sensibilització del públic i la comprensió dels riscos dictant les instruccions i les recomanacions necessàries per adequar els tractaments de dades personals als principis de la legislació vigent en matèria de protecció de dades personals; són objecte d’una atenció especial les activitats adreçades específicament als menors d’edat.
+c) Emetre informes, amb caràcter consultiu, en el cas de ser sol·licitats, sobre projectes de llei, projectes de disposicions normatives que elabora el Govern en virtut de delegació legislativa, projectes de reglaments o disposicions de caràcter general que afecten la protecció de dades de caràcter personal.
+d) Emetre, per iniciativa pròpia o a petició de les persones o els organismes interessats, dictàmens destinats al Consell General, al Govern o a altres institucions i organismes, així com al públic, sobre qualsevol assumpte relacionat amb la protecció de les dades personals.
+e) Emetre opinions entorn d’altres lleis o normes que afecten la privacitat de les persones físiques i els tractaments i la seguretat de les dades de caràcter personal.
+f) Respondre per escrit, en el termini màxim de quinze dies hàbils, les consultes que hi formulen les administracions públiques, les entitats públiques i privades i la ciutadania sobre l’aplicació de la legislació de protecció de dades de caràcter personal, i cooperar amb altres autoritats de control. Aquestes consultes han de ser adreçades per escrit o per via telemàtica i han de contenir com a mínim la informació següent:
+- La identificació de l’Administració pública, l’entitat pública o privada o la persona sol·licitant.
+- La consulta plantejada.
+g) Atendre les peticions que li formulen les persones interessades.
+h) Proporcionar informació sobre els drets de les persones en matèria de protecció de dades personals; en particular, mitjançant les campanyes de difusió, i, a aquest efecte, establir les previsions pressupostàries corresponents.
+i) Publicar la llista de països i d’organitzacions internacionals que disposen d’una protecció adequada en matèria de dades personals.
+j) Atendre les consultes relatives a les comunicacions internacionals de dades personals a països o organitzacions internacionals que no ofereixen un nivell de protecció adequat.
+k) Assessorar els responsables i els encarregats del tractament de dades personals i instar-los a adoptar les mesures necessàries per adequar el tractament de dades personals a la legislació vigent.
+l) Tractar les reclamacions rebudes; investigar, en la mesura oportuna, el motiu de la reclamació i informar la persona reclamant sobre el curs i el resultat de la investigació en un termini raonable, en particular en cas de ser necessàries noves investigacions. L’Agència facilita la presentació de les reclamacions mitjançant un formulari de presentació de reclamacions, també per mitjans electrònics, sense excloure altres mitjans de reclamació.
+m) Incoar, instruir i resoldre expedients.
+n) Instar judicialment, si escau, el cessament dels tractaments, com a mesura cautelar o mesura definitiva. Elaborar i publicar una memòria anual relativa a la seva activitat, que és accessible de forma gratuïta. Aquesta memòria ha de contenir com a mínim una descripció de l’activitat anual de l’Agència amb els resultats de l’actuació i les tasques efectuades tant pel cap de l’Agència com pels inspectors.

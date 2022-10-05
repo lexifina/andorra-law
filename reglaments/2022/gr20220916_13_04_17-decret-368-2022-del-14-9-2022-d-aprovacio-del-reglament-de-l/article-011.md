@@ -1,0 +1,3 @@
+# Article 11. Règim del personal
+1. El règim aplicable al personal adscrit a l’Agència Andorrana de Protecció de Dades, llevat del cap i dels inspectors, és el que estableix la normativa vigent en matèria laboral. L’Agència pot dotar-se d’un reglament intern que reguli la seva organització i gestió diària. El cap i els inspectors poden adherir-se a les disposicions del Reglament intern per regular condicions bàsiques organitzatives, amb l’objectiu que l’Agència pugui dur a terme les tasques que legalment té encomanades.
+2. Els llocs de treball de les persones diferents dels inspectors i el cap adscrites a l’Agència amb durada indeterminada es proveeixen mitjançant una convocatòria pública i d’acord amb els principis d’igualtat, mèrit i capacitat.
