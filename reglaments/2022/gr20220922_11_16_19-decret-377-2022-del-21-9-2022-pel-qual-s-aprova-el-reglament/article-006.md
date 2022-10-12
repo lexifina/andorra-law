@@ -1,0 +1,4 @@
+# Article 6. Lloc i forma de presentació de la declaració de diners en efectiu no acompanyats
+1. Els obligats a informar els diners en efectiu no acompanyats, els han de declarar al Cos de Duana dins del termini de trenta dies anteriors al moviment no acompanyat, en els termes que estableix l’article 43 bis de la Llei 14/2017, del 22 de juny, de prevenció i lluita contra el blanqueig de diners o valors i el finançament del terrorisme.
+2. El Cos de Duana, després de comprovar la identitat del declarant i que s’ha emplenat correctament el formulari de declaració, pot verificar, si ho estima convenient, l’autenticitat de les dades consignades. A continuació, el Cos de Duana ha de diligenciar el formulari de declaració amb indicació expressa de la data de presentació i lliurar-ne una còpia diligenciada al declarant.
+3. La Duana pot regular la presentació telemàtica de la declaració.
