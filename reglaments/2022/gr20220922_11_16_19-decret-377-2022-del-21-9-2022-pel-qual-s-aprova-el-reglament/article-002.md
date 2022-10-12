@@ -1,0 +1,4 @@
+# Article 2. Definicions
+De conformitat amb l’article 3.16 de la Llei 14/2017, del 22 de juny, de prevenció i lluita contra el blanqueig de diners o valors i el finançament del terrorisme, també tenen la consideració de diners en efectiu:
+a) Matèries primeres utilitzades com a depòsits de valor de gran liquiditat: béns que presentin una ràtio valor/volum elevada que puguin convertir-se fàcilment en diners en metàl·lic a través de mercats de negociació accessibles amb uns costos de transacció reduïts.
+b) Targetes de prepagament: targetes no nominatives que emmagatzemen o atorguen accés a valors monetaris o fons que puguin utilitzar-se per efectuar pagaments, adquirir béns o serveis, o per obtenir diners en metàl·lic, quan aquestes targetes no estiguin vinculades a un compte bancari, pro memoria.

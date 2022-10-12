@@ -1,0 +1,6 @@
+# Article 3. Formulari de declaració de diners en efectiu acompanyats
+1. Tot portador que entri o surti del Principat d’Andorra amb una suma de diners en efectiu igual o superior a 10.000 euros, o el seu contravalor en moneda estrangera, l’ha de declarar a la Duana mitjançant el formulari de declaració que figura com a annex 1 d’aquest Reglament.
+2. El formulari de declaració s’obté a les dependències de la Duana i al seu lloc web. Aquest formulari consta d’un exemplar per a la Duana i d’un exemplar per al declarant.
+3. El formulari de declaració és únic i vàlid per fer una única operació de transport transfronterer de diners en efectiu. Qualsevol variació en les dades contingudes en el formulari s’ha de comunicar a la Duana amb caràcter previ al transport dels diners en efectiu mitjançant la presentació d’un nou formulari.
+4. Quan l’espai disponible al formulari de declaració no sigui suficient, cal utilitzar el full addicional d’acord amb el model establert en l’annex 3, el qual s’incorpora al formulari de declaració.
+5. Els serveis de transport transfronterer de fons en euros o en moneda estrangera efectuats de conformitat amb el Reglament relatiu al transport fronterer per carretera de fons en euros, del 7 d’octubre del 2015, també estan obligats a declarar els diners en efectiu acompanyats.
