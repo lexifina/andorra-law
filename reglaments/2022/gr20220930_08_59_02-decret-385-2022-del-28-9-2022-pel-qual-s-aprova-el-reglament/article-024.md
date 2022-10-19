@@ -1,0 +1,3 @@
+# Article 24. Abstenció i recusació
+1. L’instructor en el qual es doni alguna de les circumstàncies o motius recollits en les disposicions dels articles 115 i 116 del Codi de l’Administració s’ha d’abstenir d’intervenir en el procediment i ho ha de comunicar al seu superior immediat, el qual resol allò que sigui adient.
+2. En aquests casos pot promoure’s recusació en qualsevol moment de la tramitació de procediment davant el mateix instructor o el seu superior immediat. La recusació es planteja mitjançant un escrit en el qual es detalla la causa o les causes en què es fonamenta i segons com s’estableix al Codi de l’Administració vigent.

@@ -1,0 +1,4 @@
+# Article 21. Pressupost
+1. El Consell remet al Govern cada any l’avantprojecte de pressupost, en el qual han de constar les despeses i els ingressos ordinaris i extraordinaris d’inversió i explotació, perquè siguin considerats. En el pressupost hi han de figurar també les assignacions necessàries per incloure-les, si escau, dins el projecte de pressupostos generals de l’Estat.
+2. Els pressupostos, la comptabilitat i el control financer de l’entitat se sotmeten a les previsions de la Llei general de finances públiques i a les disposicions concordants i de desplegament.
+3. El director general, sota les directrius establertes pel president del Consell i assistit del personal tècnic, assumeix l’execució i la liquidació del pressupost de l’entitat reguladora del joc i n’informa trimestralment el ple del Consell.
