@@ -1,0 +1,8 @@
+## Secció quarta. Òrgan de gestió i administració
+# Article 14. Direcció General
+1. La Direcció General és l’òrgan de gestió, administració i execució dels acords i decisions adoptats pel Consell i es compon del director general i d’un equip tècnic i administratiu, destinat a donar resposta a les activitats i tasques pròpies de l’entitat per al seu bon funcionament.
+2. El director general pot ser un funcionari de l’Administració adscrit temporalment o ser contractat sobre la base d’un contracte de durada definida o indefinida sotmès al dret laboral andorrà. Sense perjudici de l’adscripció temporal d’un funcionari per exercir el càrrec en els termes i les condicions que la Llei de la funció pública pugui autoritzar, el règim jurídic de la relació de treball del director general és contractual, regulat per la normativa laboral general i les particularitats derivades del seu contracte de treball de direcció o càrrec de confiança, el qual, per la seva pròpia naturalesa, no pot estar subjecte a una estricta limitació de la jornada de treball.
+3. El càrrec de director general és retribuït en la quantia que determini el president del Consell, d’acord amb el nivell tècnic i les responsabilitats que se’n derivin.
+4. Salvat decisió contrària del president, el director general assisteix a les reunions del Consell, amb veu i sense vot.
+5. El director general és designat pel president del Consell. Per ser nomenat i exercir les seves funcions, ha de complir els requisits establerts a l’article 80 de la Llei.
+6. La presa de possessió del director general s’ha de fer mitjançant el corresponent jurament o promesa davant el president del Consell.

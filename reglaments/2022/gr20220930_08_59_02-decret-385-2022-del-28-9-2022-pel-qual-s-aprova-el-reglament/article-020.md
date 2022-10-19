@@ -1,0 +1,4 @@
+## Capítol tercer. Règim econòmic
+# Article 20. Finançament
+1. El CRAJ es finança, entre altres maneres, amb els ingressos obtinguts de la liquidació de les taxes que preveu la Llei; amb els béns i drets que constitueixen el seu patrimoni, així com els productes i les rendes d’aquest patrimoni; amb els ingressos obtinguts per la contraprestació econòmica dels operadors que hagin signat un conveni amb el CRAJ, per la venda i la comercialització de les seves loteries al Principat d’Andorra, de conformitat amb la disposició addicional segona de la Llei; si escau, mitjançant assignacions consignades als pressupostos generals de l’Estat, i qualssevol altres que legalment se li puguin atribuir.
+2. Els ingressos obtinguts per l’entitat reguladora i de control del joc, per qualsevol concepte, després de deduir-ne totes les despeses i amortitzacions, s’han de transferir al Govern.
