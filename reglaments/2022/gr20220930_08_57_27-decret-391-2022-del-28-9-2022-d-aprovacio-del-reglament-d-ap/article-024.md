@@ -1,0 +1,4 @@
+# Article 24. Relació entre el delegat de protecció de dades i l’Agència Andorrana de Protecció de Dades
+1. En compliment de la funció de cooperació amb l’autoritat de control que té atribuïda legalment, el delegat de protecció de dades li facilita l’accés als documents i la informació necessaris per dur a terme les seves funcions en l’exercici de les seves competències. L’obligació de secret i confidencialitat no suposa una incompatibilitat amb la possibilitat de consultar l’autoritat de control i contactar-hi.
+2. El delegat de protecció de dades, amb ajuda d’un equip, si cal, també ha d’estar en condicions de comunicar-se eficaçment amb els interessats i cooperar amb les autoritats de control que corresponguin.
+3. Abans de resoldre sobre l’admissió a tràmit d’una reclamació, l’Agència Andorrana de Protecció de Dades pot remetre-la al delegat de protecció de dades, si n’hi ha.
