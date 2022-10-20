@@ -1,0 +1,7 @@
+# Article únic
+Es modifica l’article 12 del Reglament del servei de transport sanitari terrestre aprovat pel Decret del 10-3-2021, intitulat Prestació de serveis de transport sanitari, que queda redactat com segueix:
+“Article 12. Prestació de serveis de transport sanitari
+1. El SAAS és el responsable de la prestació de serveis de transport sanitari assistit finançats públicament.
+2. Aquests serveis són efectuats pel SAAS, amb els seus propis mitjans o bé amb mitjans d’altres empreses amb les quals s’estableix la concessió d’una part o la totalitat del servei. La concessió d’aquest servei s’ha de fer seguint el que determina la Llei de contractació pública.
+3. El transport sanitari no assistit finançat públicament pot ser efectuat, per raons d’eficiència, per un únic prestador degudament autoritzat seguint les directrius del Pla director quan així ho prevegin les bases corresponents. El Ministeri de Salut estableix els criteris per prestar aquest servei.
+4. Els plecs de clàusules administratives particulars o les bases reguladores d’aquests serveis poden establir la subrogació dels treballadors al nou adjudicatari. Els treballadors conserven les mateixes condicions de treball, l’antiguitat i la resta de drets laborals en els termes de l’article 12 de la Llei 31/2018, del 6 de desembre, de relacions laborals. En aquests supòsits, els plecs han d’incloure les condicions d’accés dels treballadors de l’adjudicatari anterior, així com tota la informació necessària sobre les condicions contractuals dels treballadors afectats, inclòs el seu cost.”

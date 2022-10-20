@@ -1,0 +1,6 @@
+Decret 420/2022, del 19 d’octubre del 2022
+Decret 420/2022, del 19-10-2022, de modificació del Reglament del servei de transport sanitari terrestre.
+Exposició de motius
+En data 10-3-2021 es va aprovar el Decret 74/2021, del 10-3-2021, d’aprovació del Reglament del servei de transport sanitari terrestre. Aquest Reglament té per objecte regular l’organització, els requisits tècnics i sanitaris dels vehicles, el personal necessari i la seva formació, i les condicions de prestació del servei del transport sanitari terrestre, assistit i no assistit.
+Transcorregut un temps des que es va aprovar, escau efectuar-hi modificacions per adaptar la prestació del servei finançat públicament a condicions que en millorin l’eficiència i l’efectivitat. En aquests termes, l’article 12 incorpora la possibilitat de subrogació del personal en cas que les bases reguladores dels serveis així ho estableixin, per protegir els drets laborals dels treballadors afectats. Altrament, en el cas del transport sanitari no assistit finançat públicament, es preveu la possibilitat de l’exclusivitat de la prestació del servei per garantir-ne la viabilitat.
+Vist el que s’ha exposat, a proposta del ministre de Salut, el Govern, en la sessió del 19 d’octubre del 2022, aprova aquest Decret amb el contingut següent:
