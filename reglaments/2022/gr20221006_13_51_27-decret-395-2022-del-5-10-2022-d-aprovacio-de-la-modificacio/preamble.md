@@ -1,0 +1,9 @@
+Decret 395/2022, del 5 d’octubre del 2022
+Decret 395/2022, del 5-10-2022, d’aprovació de la modificació del Reglament del servei de la Cambra de Comerç, Indústria i Serveis d’Andorra anomenat Centre de Resolució de Conflictes Empresarials (CRCE), del 4 de maig del 2022.
+Exposició de motius
+En la sessió del 4 de maig del 2022, el Govern va aprovar el Decret 187/2022, del 4-5-2022, d’aprovació del Reglament del servei de la Cambra de Comerç, Indústria i Serveis d’Andorra anomenat Centre de Resolució de Conflictes Empresarials (CRCE).
+Amb la finalitat d’agilitzar les sol·licituds dels professionals que volen inscriure’s en els registres corresponents del servei CRCE de la Cambra, i atès que, de conformitat amb la Llei de la Cambra, el Comitè Executiu és l’òrgan permanent de gestió i administració, es considera necessari modificar l’òrgan de govern competent de la Cambra que analitza les sol·licituds, i atribuir així les funcions esmentades al Comitè Executiu de la Cambra.
+A proposta del Ple de la Cambra –per aplicació de l’article 7, apartat 1.h, de la Llei de la Cambra de Comerç, Indústria i Serveis d’Andorra, i en execució de l’acord del dia 27 de juliol del 2022–, i del Ministeri de Presidència, Economia i Empresa, en la sessió del 5 d’octubre del 2022, el Govern aprova aquest Decret amb el contingut següent:
+Article únic
+S’aprova el Reglament de modificació del Reglament del servei de la Cambra de Comerç, Indústria i Serveis d’Andorra anomenat Centre de Resolució de Conflictes Empresarials (CRCE), aprovat mitjançant el Decret 187/2022, del 4-5-2022, que entrarà en vigor l’endemà de publicar-se al Butlletí Oficial del Principat d’Andorra.
+Reglament de modificació del Reglament del servei de la Cambra de Comerç, Indústria i Serveis d’Andorra anomenat Centre de Resolució de Conflictes Empresarials (CRCE), del 4 de maig del 2022
