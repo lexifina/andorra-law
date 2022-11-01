@@ -1,0 +1,7 @@
+# Article 3. Dret a la participació
+1. El dret a la participació ciutadana s’exerceix en relació amb aquelles matèries que són competència del Govern o dels seus òrgans dependents.
+2. Les persones poden exercir aquest dret de forma individual i/o col·lectiva i de la manera següent:
+a) Persones físiques residents al Principat d’Andorra majors de 18 anys. Quan les característiques del procés participatiu ho prevegin, podran prendre-hi part les persones menors d’edat, tenint en compte les mesures de participació dels infants i els adolescents d’acord amb l’article 35 i concordants de la Llei 33/2021.
+b) Associacions, fundacions, sindicats, associacions empresarials, col·legis professionals, corporacions de dret públic o altres tipus d’entitats que, d’acord amb l’ordenament jurídic, tinguin atribuïda personalitat jurídica i que desenvolupin la seva activitat al Principat d’Andorra.
+c) Entitats o agrupacions de persones sense personalitat jurídica, constituïdes temporalment o permanent, com les plataformes, col·lectius, fòrums, xarxes o entitats ciutadanes, que prèviament s’hagin inscrit al Repertori de participació ciutadana del Govern, previst a l’article 20 del present reglament, i que desenvolupin la seva activitat al Principat d’Andorra.
+3. A l’efecte del que preveu l’article 29.1.c) de la Llei 33/2021, la participació ciutadana és el dret dels ciutadans a intervenir, de manera directa o indirecta, en les polítiques públiques a través de la deliberació i la cerca de consens, per mitjà de la presentació de propostes i suggeriments.

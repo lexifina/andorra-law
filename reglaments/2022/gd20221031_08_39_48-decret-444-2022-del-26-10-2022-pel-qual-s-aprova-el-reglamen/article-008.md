@@ -1,0 +1,4 @@
+# Article 8. La iniciativa ciutadana
+1. La iniciativa ciutadana és la forma de participació que s’inspira en els principis i els drets de petició i en la proposta ciutadana, per la qual els ciutadans i ciutadanes sol·liciten de forma raonada i motivada al Govern que porti a terme una determinada actuació de la seva competència que sigui d’interès públic i general.
+2. Qualsevol persona, entitat associativa o col·lectiu que respongui als criteris de l’article 3.2 d’aquest Reglament, pot formular peticions i propostes al Govern a través de sol·licitud genèrica o mitjançant la Plataforma digital de participació ciutadana (www.visc.ad) sobre una matèria de competència del Govern i, pot adherir-se o donar suport a altres propostes ciutadanes formulades.
+3. Els ciutadans tenen dret a presentar davant l’Administració pública iniciatives reglamentàries populars, en els termes establerts a l’article 33 i concordants de la Llei 33/2021.
