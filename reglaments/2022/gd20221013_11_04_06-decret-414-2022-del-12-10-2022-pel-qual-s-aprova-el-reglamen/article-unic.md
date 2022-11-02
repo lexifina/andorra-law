@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer, per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43, 44 i 98 i del grup primari 3320 de la Classificació nacional d’ocupacions (CNO), que entrarà en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer, per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43, 44 i 98 del grup primari 3320 de la Classificació nacional d’ocupacions (CNO)
