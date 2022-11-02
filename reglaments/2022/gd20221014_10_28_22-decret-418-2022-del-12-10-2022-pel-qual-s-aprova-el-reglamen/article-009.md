@@ -1,0 +1,9 @@
+# Article 9. Plans estratègics sectorials
+1. Els plans estratègics sectorials del Principat d’Andorra (en endavant, “els PES-AD”) descriuen, en cadascun dels sectors essencials de l’annex I de la Llei NIS-AD, quins són els serveis essencials proporcionats a la societat dins el sector que cobreix el PES-AD corresponent, el funcionament general d’aquests serveis, els seus riscos, les infraestructures crítiques per garantir la prestació de cada servei essencial amb la qualitat requerida, les conseqüències potencials de la materialització dels riscos identificats per a cada servei essencial i les mesures tècniques i organitzatives que, d’acord amb el PIC-AD i amb el que sigui específic del servei essencial corresponent, sigui necessari implantar per a la protecció i la resiliència de les infraestructures crítiques de les quals depenen.
+2. L’ANC-AD, amb la col·laboració de l’Autoritat Financera Andorrana pel que fa al seu àmbit competencial de conformitat amb el que s’estableix en la Llei NIS-AD, i tenint en compte l’avaluació de riscos que d’acord amb l’apartat 4.b de l’article 6 de la Llei NIS-AD ha de fer per a cada servei essencial, és responsable de:
+a) Crear sense dilació indeguda els PES-AD de cada sector essencial.
+b) Custodiar els documents que formen cada PES-AD i controlar-hi l’accés d’acord amb els nivells de seguretat associats als seus continguts, fins i tot mentre es creen o modifiquen.
+c) Executar els PES-AD.
+d) Monitorar i controlar l’execució de cada PES-AD.
+e) Adequar els PES-AD com correspongui a la realitat del sector corresponent en cada moment i als plans de seguretat de les infraestructures crítiques dels quals depengui cada sector.
+3. Per dur a terme els PES-AD, l’ANC-AD pot comptar amb la participació i l’assessorament tècnic de les entitats crítiques i les entitats equivalents a entitats crítiques.
