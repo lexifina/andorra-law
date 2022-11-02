@@ -1,0 +1,3 @@
+# Disposició addicional primera. Suport, orientació i exercicis
+L’ANC-AD, en col·laboració amb el CSIRT-AD i la Universitat d’Andorra, entre altres entitats, desenvolupa materials i metodologies d’orientació, dona suport a l’organització d’exercicis per comprovar la resiliència de les entitats crítiques i proporciona formació al seu personal.
+Addicionalment, l’ANC-AD, en col·laboració amb el CSIRT-AD, assessora les entitats crítiques en el compliment de les seves obligacions i ha d’emprendre, quan ho consideri necessari, activitats de suport destinades a facilitar el compliment d’aquestes obligacions.
