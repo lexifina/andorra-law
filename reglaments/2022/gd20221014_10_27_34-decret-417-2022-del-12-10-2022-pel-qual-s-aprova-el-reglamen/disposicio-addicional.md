@@ -1,0 +1,3 @@
+# Disposició addicional. Formació i conscienciació
+Les autoritats competents designades a l’article 6 de la Llei NIS-AD, en col·laboració amb el CSIRT-AD i la Universitat d’Andorra, entre altres, han de desenvolupar programes de sensibilització, conscienciació i formació, dirigits al personal i a l’òrgan de direcció de les entitats a les quals s’aplica la Llei NIS-AD, per assegurar una adequada implantació de l’ENS-AD i un adequat desplegament de la informació i les capacitats jurídiques, organitzatives i tècniques relacionades amb la ciberseguretat dels serveis essencials i els serveis importants, i per garantir el coneixement permanent de l’ENS-AD entre aquestes entitats.
+Cosa que es fa pública per a coneixement general.
