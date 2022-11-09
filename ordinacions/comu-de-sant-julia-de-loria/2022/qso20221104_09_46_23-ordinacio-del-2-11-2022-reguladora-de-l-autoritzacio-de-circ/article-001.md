@@ -1,0 +1,4 @@
+## Capítol primer. Disposicions generals
+# Article 1. Objecte i definició
+1. Aquesta Ordinació té per objecte establir les bases per a la circulació i pràctica de rollers a la parròquia de Sant Julià de Lòria, amb l’objectiu últim de garantir la convivència amb la resta d’usuaris de la via i la bona pràctica de l’esport a les carreteres secundàries i comunals de la parròquia.
+2. Roller: s’entén per activitat de roller o esquí sobre rodes, aquella disciplina de l’esport similar a l’esquí de fons o nòrdic, que es practica a carretera asfaltada i sobre dues taules de forma rectangular de fusta lleugera, fibra de vidre o fibra de carboni, d’una longitud d’entre 50 i 70 centímetres i amb una amplitud aproximada de 5 centímetres, amb dues rodes als extrems de la mateixa d’un diàmetre de 2 a 8 centímetres.
