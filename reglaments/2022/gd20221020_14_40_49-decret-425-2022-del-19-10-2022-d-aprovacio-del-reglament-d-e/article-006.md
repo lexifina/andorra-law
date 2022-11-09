@@ -1,0 +1,3 @@
+# Article 6. Docent tutor de referència
+1. El ministeri encarregat de l’educació ha de garantir la intervenció d’un docent tutor de referència com a responsable de realitzar l’acompanyament personal i acadèmic de l’alumne i d’implicar els responsables legals en el seu procés educatiu.
+2. El docent tutor de referència, a més, és la persona encarregada de centralitzar la informació relativa al procés d’aprenentatge i a l’avaluació de l’alumne, així com qualsevol altra informació d’interès per a la seva formació integral, i de comunicar-les periòdicament als responsables legals corresponents. També ha de centralitzar les necessitats de mitjans tècnics i materials per garantir les condicions adequades per desenvolupar el Pla d’intervenció educativa.
