@@ -1,0 +1,9 @@
+# Article 11. Resolució de la sol·licitud d’escolarització en format no presencial
+1. El departament encarregat de la inspecció educativa resol la sol·licitud d’escolarització en format no presencial en el termini màxim de 15 dies hàbils. Aquesta resolució ha d’especificar els termes de l’autorització d’aquest format d’escolarització i és vàlida com a màxim fins a la finalització del curs escolar.
+2. En el cas que la resolució sigui favorable i no requereixi l’activació ni la planificació de recursos específics, l’inici de l’escolarització en format no presencial és immediata.
+3. En el cas que la resolució sigui favorable i requereixi l’activació i la planificació de recursos específics per part del ministeri encarregat de l’educació, cal preveure un termini complementari per iniciar la intervenció educativa. Mentre no s’activi la totalitat dels recursos, el centre educatiu de referència de l’alumne ha de proposar un suport educatiu adaptat.
+4. En cas que la resolució sigui desfavorable ha d’estar motivada i l’alumne ha de reprendre de manera immediata l’assistència escolar presencial en el centre educatiu on està inscrit.
+Article 12. Notificació del retorn al format d’escolarització presencial
+1. Els responsables legals de l’alumne han d’informar la direcció del centre escolar, mitjançant el formulari que consta com a annex, quan la situació de l’alumne permet el seu retorn al format d’escolarització presencial.
+2. La direcció del centre ha de trametre una còpia del formulari a l’àrea encarregada de la inspecció educativa.
+3. Si la situació de l’alumne no canvia per al curs escolar següent, els responsables legals han de sol·licitar novament, abans de l’inici del curs escolar en qüestió, l’escolaritat en format no presencial, seguint el procediment establert a l’article 8.
