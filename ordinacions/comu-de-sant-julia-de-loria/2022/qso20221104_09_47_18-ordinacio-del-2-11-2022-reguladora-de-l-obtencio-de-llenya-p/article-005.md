@@ -1,0 +1,7 @@
+# Article 5. Sol·licitud i persones beneficiàries
+1. Per tal d’esdevenir beneficiari de l’obtenció de llenya, el sol·licitant haurà d’ésser una persona física, major d’edat i resident a la parròquia de Sant Julià de Lòria.
+2. El sol·licitant podrà efectuar fins a un màxim de tres sol·licituds, d’1m3 cada una, dins de l’any natural.
+3. Les persones que desitgen obtenir llenya i branques dels arbres indicats i senyalats conforme l’article anterior, hauran d’adreçar una sol·licitud reglada al Comú. Només podran procedir a la tala dels arbres un cop hagin obtingut l’autorització favorable emesa per resolució de la Junta de Govern de Comú.
+4.Una vegada el beneficiari hagi obtingut la resolució favorable, haurà de comunicar al Comú la voluntat d’inici dels treballs d’extracció de llenyes i el termini màxim en què acabarà dits treballs.
+5. El Comú comunicarà en un termini màxim de 10 dies naturals el lot assignat al beneficiari i aquest haurà de signar el Plec de condicions particulars del seu lot.
+6. Al Plec quedaran descrites les condicions d’autoconsum concretes d’aquell lot. Concretament, es detallaran dades de la forest, la pertinença de la forest, la localització de l’autoconsum, les coordenades i superfície afectada, la descripció de l’aprofitament (senyalament), el mètode de mesurament dels productes (cubicació pericial), la descripció i limitacions dels treballs, i el període d’extracció dels productes, entre les que es considerin.

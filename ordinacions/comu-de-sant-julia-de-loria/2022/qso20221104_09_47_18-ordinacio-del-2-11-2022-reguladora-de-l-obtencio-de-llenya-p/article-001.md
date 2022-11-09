@@ -1,0 +1,3 @@
+## Capítol primer. Disposicions generals
+# Article 1. Objecte
+Aquesta Ordinació té per objecte establir les normes de regulació de l’obtenció de llenya per a ús particular dels boscos comunals de la parròquia de Sant Julià de Lòria, amb l’objectiu últim de garantir la conservació i el bon ús del patrimoni natural de la parròquia de Sant Julià de Lòria. Permet així als residents lauredians tenir accés a la llenya i la brancada de forma ordenada i coherent per a ús domèstic, per escalfar les seves llars o per a altres usos no comercials. Per tant, es considera el consum propi com l’únic objectiu per l’obtenció de llenyes reglat en aquesta Ordinació.
