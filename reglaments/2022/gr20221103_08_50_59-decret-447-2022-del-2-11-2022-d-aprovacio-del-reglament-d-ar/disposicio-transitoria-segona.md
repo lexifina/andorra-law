@@ -1,0 +1,2 @@
+# Disposició transitòria segona. Inscripció de les armes de foc dels cossos especials
+En el termini màxim de sis mesos a partir de l’entrada en vigor del Decret 263/2022, del 22 de juny del 2022, d’aprovació del Reglament d’armes, s’han d’inscriure al RIAPA les armes de foc dels cossos especials legalment habilitats per fer-les servir, i en particular el tipus, la marca, el model, el calibre i el número de sèrie de cada arma de foc i, si és possible, el marcatge aplicat a la seva carcassa o al calaix de mecanismes com a marcatge únic de conformitat amb l’article 34.
