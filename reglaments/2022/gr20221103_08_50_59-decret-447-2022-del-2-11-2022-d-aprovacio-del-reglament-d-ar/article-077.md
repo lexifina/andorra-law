@@ -1,0 +1,6 @@
+# Article 77. Permisos d’armes C
+1. Els permisos d’armes C autoritzen els seus titulars a posseir armes de la categoria 1a i a posseir cent cartutxos de la categoria 1a per arma i del mateix calibre que aquesta arma, en un lloc prèviament determinat.
+2. Els permisos d’armes C poden ser concedits de forma restringida a les persones que justifiquin la necessitat de posseir l’arma de la categoria 1a en casos de risc especial i de necessitat. A aquest efecte, han d’acompanyar a la sol·licitud inicial de concessió del permís d’arma C la documentació que permeti justificar la necessitat de posseir l’arma, sense que la simple al·legació de defensa de persones o béns sigui, per si mateixa, justificativa per concedir el permís. Així mateix, es poden concedir en els supòsits previstos a l’apartat 2 de l’article 74.
+3. El director de Cos de Policia ha de valorar objectivament els antecedents, els fets i els criteris aportats per la persona sol·licitant i pot efectuar, a través del Cos de Policia, les comprovacions que consideri pertinents abans d’atorgar el permís d’arma C.
+4. Llevat de supòsits degudament motivats, s’autoritza la tinença d’una sola arma de la categoria 1a per permís.
+5. La renovació del permís d’arma C queda subjecta a la justificació de les circumstàncies previstes a l’apartat 2.

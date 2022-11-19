@@ -1,0 +1,2 @@
+# Disposició transitòria tretzena. Procediments de sol·licituds de permisos en curs
+Les persones que hagin presentat la sol·licitud d’obtenció de permisos d’armes amb anterioritat a l’entrada en vigor del Decret 263/2022, del 22 de juny del 2022, d’aprovació del Reglament d’armes han de fer les proves pràctiques de conformitat amb les disposicions d’aquest Reglament. No obstant això, els certificats mèdics aportats de conformitat amb la normativa anterior es consideren vàlids.

@@ -1,0 +1,6 @@
+# Article 11. Registre d’armes, components essencials i municions fabricats
+1. Les fàbriques autoritzades han de portar un registre, en el qual han d’anotar diàriament la producció, amb indicació de la categoria, el tipus, el model, el calibre i la numeració de cada arma i, en el cas de municions, el tipus i el calibre, així com del tipus i de les característiques dels components essencials, i del marcatge previst a l’article 34. Igualment, han d’anotar els enviaments i les vendes, la identitat i l’adreça de la persona compradora i, en el cas d’adquisició directa per particulars, els documents que hagi presentat la persona adquirent, en la forma establerta en aquest Reglament.
+2. Les fàbriques autoritzades han de transmetre mensualment al Cos de Policia una còpia exacta de les anotacions mencionades a l’apartat 1, amb el resum actualitzat de les seves existències.
+3. El Cos de Policia es troba facultat per controlar i verificar l’exactitud de les dades consignades al registre regulat a l’apartat 1.
+4. El registre ha de ser conservat durant un període mínim de deu anys després de la darrera inscripció.
+5. En cas de canvi de titularitat de la fàbrica, el registre ha de ser transmès al nou titular. En el supòsit de cessament de l’activitat, el registre ha de ser lliurat al Cos de Policia en el termini màxim de tres mesos.

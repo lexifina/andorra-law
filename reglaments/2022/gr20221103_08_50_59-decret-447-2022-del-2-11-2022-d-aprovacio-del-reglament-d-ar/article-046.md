@@ -1,0 +1,2 @@
+# Article 46. Autorització per al personal de seguretat d’autoritats estrangeres
+La importació temporal, el port i el transport d’armes, components essencials i municions per part del personal de seguretat d’autoritats estrangeres resten sotmesos a l’autorització del ministre competent en matèria d’interior, que es tramita a través del ministeri encarregat dels afers exteriors, i és susceptible de control per part del Cos de Policia en el moment d’entrada al territori nacional.
