@@ -1,0 +1,5 @@
+# Article 3. Presentació d’al·legacions
+1. En el cas d’haver-se presentat al·legacions dins del termini de vuit (8) dies hàbils, l’instructor incorpora a l’expedient les al·legacions i els documents eventualment presentats i, ho ha tramès a la Junta de Govern de Comú per a la seva resolució.
+2. En el cas d’acceptació de les al·legacions presentades, s’arxiva l’expedient i queda sense ulteriors efectes la proposta de sanció.
+3. En el cas de no acceptació de les al·legacions presentades, l’interessat disposa del termini d’un mes a comptar des de l’endemà de la data de notificació de la resolució, per a fer efectiu l’import de la sanció o sancions a les oficines del Comú.
+4. En els casos de no presentació d’al·legacions, en el termini de vuit (8) dies hàbils, es considerarà resolt l’expedient, i que la constatació de la infracció ha estat notificada degudament, de forma que l’import de la sanció esdevé ferm. La persona sancionada disposa del termini d’un mes per fer efectiu l’import davant del Servei de Circulació; en cas contrari, es procedeix per la via executiva. En aquest cas, l’import esmentat s’incrementa amb un recàrrec del 20%.
