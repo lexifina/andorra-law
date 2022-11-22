@@ -1,0 +1,3 @@
+# Article 3
+1. D’acord amb l’article 132 de la Llei 12/2021, del 13 de maig, del Codi de la circulació, s’ordenarà el trasllat del vehicle a un gestor de residus de vehicles autoritzat per desballestar-los transcorreguts més de dos mesos des de la immobilització o des de la retirada del vehicle de la via pública, amb la publicació prèvia de l’edicte corresponent al Butlletí Oficial del Principat d’Andorra.
+2. Es podrà alienar el vehicle pel procediment de pública subhasta, en substitució del desballestament, en els casos que el Comú estimi convenient, seguint el procediment establert en el Codi de l’administració i en la Llei d’embargament vigents.
