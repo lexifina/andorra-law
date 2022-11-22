@@ -1,0 +1,5 @@
+# Article 2. Forma d’iniciació i notificació
+1. El procediment s’inicia mitjançant la constatació d’infracció per part dels agents de circulació.
+2. La constatació ha d’ésser notificada a la persona afectada per l’òrgan instructor, conjuntament amb la providència d’incoació i la proposta de resolució, amb la indicació expressa que la persona expedientada disposarà d’un termini improrrogable de vuit (8) dies hàbils, comptats a partir de l’endemà de la notificació, per examinar l’expedient, formular les al·legacions i aportar els documents que tinguin per convenient, i proposar, eventualment, la pràctica d’altres proves.
+3. La notificació esmentada en l’apartat anterior es practica de conformitat amb els preceptes del Codi de l’administració, es podrà fer individualment per a cada constat o conjuntament amb altres denúncies o constats d’infracció quan afectin a la mateixa persona.
+4. La notificació haurà de contenir la data de la presumpta infracció, la matrícula del vehicle o dels vehicles, els preceptes infringits, així com l’import de les sancions que aquestes infraccions poden comportar.
