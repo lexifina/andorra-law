@@ -1,0 +1,2 @@
+# Article 20. Altres mesures d’instrucció
+La Comissió, d’ofici o a instància de l’òrgan governamental competent en matèria d’esports, pot requerir als esportistes federats, a les entitats esportives i als seus directius o a altres persones que hi estiguin vinculades que lliurin els documents o qualsevol tipus d’informació que consideri necessària per poder resoldre qualsevol acció o omissió que estimi oportú tractar per la seva transcendència en l’activitat esportiva.
