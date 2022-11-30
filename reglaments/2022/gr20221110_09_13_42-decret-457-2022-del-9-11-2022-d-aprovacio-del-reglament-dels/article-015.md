@@ -1,0 +1,4 @@
+# Article 15. Suspensió de l’autorització per exercir com a monitor d’autoescola i com a monitor de teòrica
+1. L’autorització pot ser suspesa en cas de pèrdua de qualsevol dels requisits que permeten obtenir-la, per acumulació d’amonestacions o per imposició de la Batllia. Abans de decretar-se la suspensió, es pot acordar que l’interessat se sotmeti a les proves que es considerin pertinents en el termini que s’estableixi per a aquest fi. Si l’interessat no es presenta a aquestes proves o no les supera, es decreta la suspensió de l’autorització fins que el titular demostri haver superat un curs de perfeccionament.
+2. La revocació o la suspensió de l’autorització impedeix al titular d’obtenir-ne una altra mentre no desapareguin les causes que van motivar aquella revocació o mentre no es compleixi el termini de la suspensió.
+3. La competència per suspendre o revocar l’autorització correspon al Govern.

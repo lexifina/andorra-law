@@ -1,0 +1,4 @@
+# Article 21. Suspensió de l’activitat d’autoescola
+1. Dins de cada any natural, les autoescoles poden suspendre la seva activitat durant un període no superior a trenta dies naturals.
+2. Per suspendre l’activitat durant un període superior a trenta dies naturals és necessària una autorització del departament competent en matèria de permisos de conduir, el qual la concedeix sempre que no sigui superior a sis mesos per any i sempre que no se’n derivin perjudicis per als alumnes inscrits a l’autoescola.
+3. La suspensió d’activitats durant un període superior a sis mesos per any s’ha de sol·licitar al departament competent en matèria de permisos de conduir, amb al·legació de les causes en les quals es pretén fonamentar. El departament competent en matèria de permisos de conduir estudia el cas considerant les causes al·legades i el possible perjudici a l’ensenyament; la resolució pot ser positiva o negativa, segons sigui procedent.
