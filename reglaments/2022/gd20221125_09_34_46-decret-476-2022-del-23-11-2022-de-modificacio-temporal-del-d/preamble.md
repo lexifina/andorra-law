@@ -1,0 +1,6 @@
+Decret 476/2022, del 23 de novembre del 2022
+Decret 476/2022, del 23-11-2022, de modificació temporal del Decret del 7-10-2020 d’aprovació del Reglament de les prestacions econòmiques dels serveis socials i sociosanitaris.
+Exposició de motius
+Els increments constants dels preus dels productes energètics repercuteixen directament en el poder adquisitiu de les persones i les famílies. Aquest fet, afegit a les condicions climatològiques d’Andorra, obliga la població a haver de fer front a despeses considerables en calefacció per pal·liar les temperatures fredes de l’hivern.
+Vista aquesta situació, el Govern té la voluntat de contribuir, de manera extraordinària i puntual durant l’hivern 2022-2023, a la despesa de la calefacció i és per aquest motiu que es promou la modificació del Decret del 7-10-2020 d’aprovació del Reglament de les prestacions econòmiques dels serveis socials i sociosanitaris, addicionant un nou article 19 bis, mitjançant el qual es regulen els ajuts per contribuir a la despesa de calefacció, que s’abonaran mitjançant en un únic pagament.
+Ateses les consideracions esmentades, a proposta del ministre de Finances i de la ministra d’Afers Socials, Joventut i Igualtat, el Govern, en la sessió del 23 de novembre del 2022, aprova aquest Decret amb el contingut següent:
