@@ -1,0 +1,7 @@
+## Secció segona. Coneixements, experiència i honorabilitat
+# Article 14. Coneixements i experiència
+1. Els veedors digitals han de reunir els requisits d’idoneïtat necessaris per exercir les seves funcions. En concret, han de tenir uns coneixements idonis i una experiència adequada.
+2. Posseeixen coneixements i experiència adequats per exercir les seves funcions els veedors digitals que acreditin formació específica en matèria de tecnologia de llibre registre distribuït o blockchain. S’han de tenir en compte formacions en les àrees de mercats, serveis financers i noves tecnologies, tant per coneixements adquirits en un entorn acadèmic com per l’experiència en el desenvolupament professional de funcions similars a les que s’han de desenvolupar.
+3. En la valoració de l’experiència pràctica i professional s’han de tenir en compte les seves ocupacions anteriors i s’ha de prestar una atenció especial a la naturalesa i complexitat dels llocs exercits, les competències i poders de decisió i responsabilitats assumits, així com el nombre de persones al seu càrrec, el coneixement tècnic aconseguit sobre tecnologia de llibre registre distribuït o cadena de blocs i els riscos que han de gestionar.
+4. Els veedors digitals han de seguir una formació continuada en matèria de tecnologia de llibre registre distribuït o cadena de blocs.
+5. Els requisits enumerats en aquest article s’apliquen als representants persones físiques dels veedors digitals que revesteixin la forma de societat.
