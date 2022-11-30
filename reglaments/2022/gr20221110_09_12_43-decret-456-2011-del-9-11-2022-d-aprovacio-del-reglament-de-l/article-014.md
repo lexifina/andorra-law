@@ -1,0 +1,4 @@
+# Article 14. Placa de matrícula per a vehicle històric que no ha superat la ITV (tipus I)
+1. El fons de les plaques és de color vermell (fons Pantone 485). Els caràcters estampats en relleu es pinten de color negre mat. Al costat esquerre superior hi figura l’escut nacional del Principat d’Andorra. A la part superior hi ha la llegenda “VEHICLE HISTÒRIC” amb lletres de color negre. A la part inferior s’hi troba la llegenda “PRINCIPAT D’ANDORRA” amb lletres de color negre.
+2. A les plaques de matrícula s’hi inscriuen dos grups de caràcters. El primer grup el forma una lletra de la A a la Z, sense utilitzar les lletres de l’alfabet que puguin crear confusió. El segon grup el formen un grup de dos caràcters numèrics que va des del 00 fins al 99.
+3. La placa de matrícula és de 330 x 140 mm. La tolerància de les mides és de +- 0,5 mm. Les llegendes per a aquesta matrícula s’indiquen en l’annex, a la figura 12.

@@ -1,0 +1,3 @@
+# Article 8. Placa de matrícula ordinària per a ciclomotor
+1. El fons de les plaques és retroreflector, de color blanc. Els caràcters es pinten de color negre mat. El bordó és de color blau mat. A la part superior hi figura la llegenda “ANDORRA” amb lletres blaves sobre un quadre amb fons groc. Al costat esquerre inferior hi ha un escut amb els colors de la bandera nacional del Principat d’Andorra. A les plaques de matrícula s’hi inscriu un grup de cinc caràcters numèrics que va des del 00000 fins al 99999.
+2. La placa de matrícula és de 106 x 66 mm. La tolerància de les mides és de +- 0,5 mm. Les llegendes per a aquesta matrícula s’indiquen en l’annex, a la figura 5.

@@ -1,0 +1,7 @@
+# Article 3. Plaques de matrícula
+1. L’Automòbil Club d’Andorra és l’encarregat de la fabricació i el lliurament de tots els tipus de plaques de matrícula oficials de tots els vehicles que es matriculen al Principat d’Andorra.
+2. No es poden utilitzar plaques de matrícula en vehicles matriculats al Registre de Vehicles del Govern d’Andorra que no siguin les lliurades per l’Automòbil Club d’Andorra.
+3. En les plaques de matrícula no s’hi poden inscriure o fixar ornaments o altres motius diferents dels establerts en aquest Reglament.
+4. Les plaques de matrícula lliurades per l’Automòbil Club d’Andorra s’han de portar obligatòriament al vehicle. Queda prohibit portar un altre distintiu nacional que no sigui l’andorrà, així com inscripcions a l’entorn immediat de les plaques de matrícula.
+5. Els caràcters que figuren en les matrícules, i els símbols d’Estat que han de portar els vehicles, són propietat del Govern, que cedeix en cada cas el dret a usar-los, d’acord amb les condicions que es determinen en la normativa vigent.
+6. Excepcionalment, el Govern pot autoritzar una placa de matrícula ordinària adhesiva o ordinària reduïda adhesiva, sempre que es compleixin les prescripcions de l’article 24 del Reglament, que també lliura l’Automòbil Club d’Andorra i que té les mateixes dimensions, colors i inscripcions que les plaques de matrícula metàl·liques ordinàries o ordinàries reduïdes, respectivament.

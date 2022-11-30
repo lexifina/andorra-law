@@ -1,0 +1,4 @@
+# Article 25. Placa de matrícula adhesiva
+1. Excepcionalment, als vehicles de la categoria M1 en què per construcció la placa davantera ordinària o ordinària reduïda no es pot fixar al vehicle, sempre que el vehicle en origen no disposi, de sèrie o com a opció, d’un suport portaplaca que permeti col·locar la placa de matrícula ordinària davantera, es pot autoritzar la placa davantera adhesiva.
+2. Es considera que la placa davantera no es pot fixar al vehicle quan la llargada en sentit horitzontal de la superfície que ha de suportar la placa de matrícula sigui inferior a 275 mm o la seva amplada en sentit vertical no sigui superior a 45 mm.
+3. Quan la placa davantera ordinària o ordinària reduïda no es pugui fixar al vehicle degut al fet que el material de la superfície no és l’adequat, es requerirà un certificat d’un laboratori d’assajos que ho corrobori per autoritzar la placa adhesiva.

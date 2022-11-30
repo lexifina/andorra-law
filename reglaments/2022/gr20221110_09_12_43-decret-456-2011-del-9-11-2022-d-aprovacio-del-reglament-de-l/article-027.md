@@ -1,0 +1,6 @@
+# Article 27. Placa de matrícula específica per a un esdeveniment concret
+1. En ocasions puntuals (visites de mandataris, reunions polítiques –cimeres–, esdeveniments culturals i esportius –Jocs dels Petits Estats– o altres actes), el Govern pot crear una matrícula específica per a l’esdeveniment.
+2. El Govern destina en exclusiva als vehicles que s’utilitzen en aquestes ocasions unes matrícules específiques que poden ser diferents per a cada esdeveniment, diferenciades de les que s’utilitzen per als vehicles actuals i que no tenen el tipus de numeració actual. Per a cada esdeveniment, el Govern pot dissenyar una placa de matrícula amb un logotip i un color de fons, amb caràcters alfabètics o numèrics en colors i les inscripcions que consideri necessàries.
+Article 28. Procediment sancionador i incompliments
+1. El procediment sancionador aplicable és el que determina el Codi de l’Administració vigent, del 29 de març de 1989, a l’excepció del procediment sancionador aplicable a les sancions imposades pel Cos de Policia o pels serveis de circulació comunals, que queden regulats per la Llei 12/2021, del 13 de maig, del Codi de la circulació.
+2. L’incompliment de les obligacions establertes en aquest Reglament se sanciona d’acord amb el que preveu la Llei 12/2021, del 13 de maig, del Codi de la circulació.
