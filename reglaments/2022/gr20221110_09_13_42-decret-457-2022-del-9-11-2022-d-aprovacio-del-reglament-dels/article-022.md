@@ -1,0 +1,4 @@
+# Article 22. Obligacions i drets de l’autoescola
+1. L’autoescola està obligada a portar els candidats preparats als exàmens, tant als teòrics com als pràctics.
+2. L’autoescola està obligada a impartir eficaçment l’ensenyament dins de l’àmbit de la seva autorització i d’acord amb les normes i els programes establerts i les disposicions que es dicten per desenvolupar-los. Es considera que l’ensenyament no s’ha impartit de manera eficaç quan el percentatge dels alumnes declarats aptes, sumant la teòrica i la pràctica, sigui inferior al 20% del resultat anual que hagi obtingut la millor autoescola.
+3. Per millorar els resultats, les autoescoles tenen dret a rebre informes trimestrals del departament competent en matèria de permisos de conduir sobre els seus resultats respecte als resultats de l’autoescola que hagi obtingut els millors.
