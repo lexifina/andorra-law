@@ -1,0 +1,5 @@
+# Article 3. Competències
+1. Són competència de la Comissió Jurídica Esportiva el coneixement i la resolució dels recursos interposats contra els acords dels òrgans directius de les entitats esportives, adoptats en exercici de les funcions públiques de caràcter administratiu que els corresponen legalment.
+2. La Comissió Jurídica Esportiva també té competència per conèixer i resoldre en qualsevol altra acció o omissió que, per la seva transcendència en l’activitat esportiva, estimi oportú tractar d’ofici o a instància de l’òrgan governamental competent en matèria d’esports.
+3. El règim disciplinari de les infraccions en matèria de dopatge queda fora de la regulació d’aquest Reglament i de les competències de la Comissió Jurídica Esportiva, i és el que estableixen les disposicions del capítol segon del títol IV de la Llei 37/2018, del 20 de desembre, de l’esport del Principat d’Andorra, i la normativa específica sobre el dopatge.
+4. La Comissió Jurídica Esportiva pot sol·licitar la col·laboració de qualsevol àrea o departament del Govern per a l’elaboració de dictàmens o informes, els quals hauran de ser lliurats al més aviat possible.

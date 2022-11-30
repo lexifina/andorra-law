@@ -1,0 +1,3 @@
+# Article 17. Informació i audiència a les parts
+1. D’acord amb el principi d’audiència, la Comissió, abans de dictar resolució, ha d’escoltar les altres parts que poden estar implicades en qualsevol procediment que tracti.
+2. En aquest cas, la Comissió Jurídica Esportiva dona trasllat de l’escrit de recurs interposat en temps i forma a l’òrgan o els òrgans directius de les federacions esportives i, si escau, a les entitats o les persones eventualment afectades contra la decisió dels quals s’ha interposat el recurs, perquè en el termini màxim de tretze dies hàbils presentin les seves al·legacions i sol·licitin al seu torn la pràctica, si escau, de les proves que estimin oportunes.
