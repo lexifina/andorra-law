@@ -1,0 +1,4 @@
+# Article 69. Permisos administratius
+1. L’obtenció dels permisos administratius queda condicionada al bon funcionament del Comú i del servei que correspongui.
+2. Els funcionaris i els treballadors públics interins tenen el dret d’obtenir els permisos administratius que s’assenyalin reglamentàriament, en les condicions que s’hi estableixin. L’atorgament i el refús dels permisos administratius correspon al cap o responsable del departament al qual està adscrit el funcionari o treballador públic interí o a la Junta de Govern.
+3. L’obtenció de permisos administratius implica la reserva de plaça per a les persones interessades; si transcorregut el període del permís el funcionari o el treballador públic interí no es reincorpora a la seva plaça, es considera que s’ha produït abandonament del servei.

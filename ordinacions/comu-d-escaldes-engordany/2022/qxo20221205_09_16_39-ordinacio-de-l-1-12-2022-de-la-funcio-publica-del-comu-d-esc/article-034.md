@@ -1,0 +1,10 @@
+# Article 34. Criteris de provisió de places
+1. La provisió de places vacants o de nova creació es fa d’acord amb l’ordre de prelació següent:
+- Reubicació
+- Trasllat
+- Reingrés d’excedència sense reserva de plaça
+- Reserva de plaça en el marc del procés de selecció corresponent a la plaça de què es tracti.
+- Concurs de mobilitat interna.
+- Procés selectiu d’ingrés en primera convocatòria.
+- Procés selectiu d’ingrés en segona convocatòria i següents, si escau.
+2. Amb caràcter excepcional, la Junta de Govern, pot acordar de manera motivada i justificada que la provisió de determinades places es porti a terme únicament mitjançant procés selectiu d’ingrés.
