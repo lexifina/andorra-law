@@ -1,0 +1,2 @@
+# Article 3. Definicions
+S’entenen per productes de proximitat els productes agraris i alimentaris produïts per productors adherits a la marca de Productes Agrícoles i Artesans d’Andorra i també els productes agraris i alimentaris procedents de les comarques i departaments dels territoris transfronterers veïns (Occitània i Catalunya) que estiguin preferentment produïts sota marques o segells reconeguts oficialment com a productes locals d’aquests territoris.
