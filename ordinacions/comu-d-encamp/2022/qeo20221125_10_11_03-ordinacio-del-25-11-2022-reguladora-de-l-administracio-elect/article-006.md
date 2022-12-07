@@ -1,0 +1,8 @@
+# Article 6. Obligació de relacionar-se electrònicament
+1. Estan obligats a relacionar-se per mitjans electrònics amb el Comú les persones o entitats que s’indiquen a continuació:
+a) Les persones físiques o jurídiques que exerceixin una activitat professional, mercantil, comercial, industrial o de naturalesa anàloga.
+b) Qualsevol persona física, jurídica o entitat amb persones assalariades a càrrec seu.
+2. Les persones físiques no obligades per l’apartat anterior, poden escollir en l’inici del procediment, la manera de relacionar-se amb el Comú.
+3. La persona que representi la persona interessada actua a través de mitjans electrònics si el seu representat ha triat aquesta opció com a mitjà de comunicació, o si és un subjecte obligat a comunicar-se amb mitjans electrònics. Així mateix, si el representant exerceix una activitat professional, actuarà per mitjans electrònics, amb independència de la condició de la persona que representa.
+4. El personal del Comú, en les relacions internes del Comú, actua únicament a través de mitjans electrònics, tret que es tracti de treballadors públics que no disposin de mitjans electrònics, els quals un cop acreditada aquesta circumstància podran optar per relacionar-se per mitjans no electrònics.
+5. Excepcionalment, els obligats a utilitzar mitjans electrònics poden sol·licitar a l’instructor de l’expedient la utilització d’altres mecanismes en la seva relació amb el Comú, i han d’acreditar la impossibilitat de comunicar-se electrònicament. La sol·licitud es resol en el termini de cinc dies, i contra aquesta decisió no es pot interposar recurs.
