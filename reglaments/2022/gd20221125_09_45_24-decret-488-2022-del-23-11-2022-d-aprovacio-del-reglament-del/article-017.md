@@ -1,0 +1,2 @@
+# Article 17. Actes de jutges o àrbitres
+Sense perjudici d’altres mitjans de prova, les actes dels jutges o àrbitres de la prova o competició constitueixen un mitjà documental necessari en el conjunt de la prova de les infraccions de les regles i normes esportives. També tenen aquest caràcter les ampliacions o els aclariments de les actes dels mateixos jutges o àrbitres, bé efectuats d’ofici, bé aportats a sol·licitud de qualsevol de les parts.
