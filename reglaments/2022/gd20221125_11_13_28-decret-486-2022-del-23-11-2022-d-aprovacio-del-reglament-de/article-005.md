@@ -1,0 +1,5 @@
+# Article 5
+Es modifica l’article 126 del Reglament de construcció, el qual queda redactat com segueix:
+“Article 126. Llicències de consolidació i regularització d’edificació
+1. Els propietaris d’edificacions i/o d’habitatges existents amb una antiguitat superior a quinze (15) anys que no disposin d’autorització d’edificació o en què l’edificació sigui diferent de la que consta en la documentació existent en l’autorització de l’edificació, i que compleixin íntegrament la normativa que era vigent en el moment de l’inici de la construcció de l’edifici, han de sol·licitar la llicència de consolidació d’edificació.
+2. Els propietaris d’edificacions i/o d’habitatges existents amb una antiguitat superior a quinze (15) anys que no disposin d’autorització d’edificació o en què l’edificació sigui diferent de la documentació existent en l’autorització de l’edificació, i que compleixen íntegrament tota la normativa actualment vigent, han de sol·licitar la llicència de regularització de l’edificació.”
