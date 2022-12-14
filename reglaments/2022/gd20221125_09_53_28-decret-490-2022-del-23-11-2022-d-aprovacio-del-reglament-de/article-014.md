@@ -1,0 +1,7 @@
+# Article 14. Règim econòmic i patrimonial
+Constitueixen els recursos de la federació les quotes i, si escau, les derrames que han de fer efectives tots els membres i que fixa l’Assemblea General, i també les quantitats recaptades per serveis especials, pels productes i les rendes dels béns i per les donacions, les subvencions i les aportacions que rebi, i qualsevol altre recurs que pugui obtenir d’acord amb la normativa vigent.
+Tots els recursos de l’entitat estan destinats al sosteniment de les finalitats d’acord amb l’objecte de la federació i dels serveis que ha de prestar als membres.
+El patrimoni de la federació està format per tots els béns i els drets que posseeixi en el moment en què es constitueixi i els que adquireixi en el futur.
+Els llibres d’inventari de béns, els llibres de comptabilitat i el llibre registre de beneficiaris efectius, que poden consultar tots els membres, els ha de diligenciar el Registre d’Associacions i els han de firmar el president i el secretari.
+En el marc del que estableixi la normativa d’ajudes públiques del Principat d’Andorra la federació posarà la documentació que li sigui exigida a la disposició de l’òrgan governamental competent en matèria d’esports que hagi de resoldre l’atorgament d’ajudes i fer-ne el seguiment i el control.
+Alhora, la federació posarà en coneixement de l’òrgan governamental competent en matèria d’esports el pressupost i el detall de la liquidació de cada exercici.
