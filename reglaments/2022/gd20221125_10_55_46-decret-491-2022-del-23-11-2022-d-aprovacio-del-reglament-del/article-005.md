@@ -1,0 +1,3 @@
+# Article 5
+El certificat oficial mèdic esportiu és el document que acredita, per als entrenaments i per a les competicions esportives organitzades per les federacions del Principat, que s’ha efectuat a l’esportista el reconeixement mèdic d’aptitud per a la pràctica de l’esport corresponent i que aquest reconeixement no ha evidenciat contraindicacions per a la pràctica esportiva de la modalitat o disciplina concernida.
+El certificat oficial mèdic esportiu ha d’estar lliurat i signat pel metge que ha efectuat el reconeixement mèdic d’aptitud, d’acord amb el model oficial que s’aprova com a annex número 1 en aquest Reglament, sense perjudici que les federacions d’altres estats puguin exigir que el facultatiu signi un model de certificat mèdic diferent.
