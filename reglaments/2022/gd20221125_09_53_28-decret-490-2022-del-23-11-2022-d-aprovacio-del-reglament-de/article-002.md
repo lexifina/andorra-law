@@ -1,0 +1,3 @@
+# Article 2. Domicili social
+La federació té el domicili social al Principat d’Andorra, a …, parròquia de ...
+La federació pot traslladar la seu social per acord de l’Assemblea General.
