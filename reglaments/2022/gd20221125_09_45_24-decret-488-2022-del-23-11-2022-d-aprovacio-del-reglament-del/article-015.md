@@ -1,0 +1,4 @@
+# Article 15. Instructor
+1. A l’instructor li són aplicables les causes d’abstenció i de recusació establertes al Codi de l’Administració.
+2. Les parts interessades poden exercir el dret de recusació contra l’instructor en el termini de tres dies hàbils, a comptar de l’endemà del dia en què tinguin coneixement de l’acord del nomenament corresponent. La sol·licitud de recusació es presenta davant del mateix òrgan que ha dictat el nomenament de la persona objecte de la recusació, i l’òrgan que l’ha nomenat disposa d’un termini de tres dies hàbils per resoldre-la.
+3. Contra la resolució adoptada per l’òrgan que ha nomenat la persona objecte de la recusació no es pot interposar recurs, sense perjudici de la possibilitat de reiterar-la en el moment d’interposar el recurs administratiu o jurisdiccional corresponent.
