@@ -1,0 +1,3 @@
+# Article 4
+El reconeixement mèdic d’aptitud per a la pràctica de l’esport l’efectuen els metges en les condicions definides en aquest Reglament.
+Com a mínim, ha d’incloure la pràctica d’una anamnesi exhaustiva i una exploració de l’esportista, així com la pràctica de totes les proves complementàries que, bé a criteri del facultatiu que les efectua, vista l’edat, el nivell de pràctica i la modalitat esportiva de l’esportista o vistes les troballes constatades en el reconeixement, bé per requeriment normatiu o bé d’una federació, permetin establir l’absència de contraindicació per a la pràctica de l’esport.
