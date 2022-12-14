@@ -1,0 +1,2 @@
+# Article 2. Règim jurídic
+L’explotació del joc d’apostes es regeix per la Llei, pel Reglament del Registre General del Consell Regulador Andorrà del Joc, pel Reglament regulador del Servei d’Inspecció i del procediment sancionador del Consell Regulador Andorrà del Joc, pel Reglament del casino de joc, pel Reglament de les llicències de les classes I i J per a l’operador del casino i per a l’operador del bingo i per aquest Reglament, així com per les disposicions que, amb caràcter general o complementari, siguin decretades o resultin aplicables.

@@ -1,0 +1,5 @@
+# Article 14. Fiança
+1. Atorgada l’autorització, l’operador de classe J ha de constituir una fiança de 250.000 euros davant d’una entitat bancària del Principat d’Andorra, a disposició del Consell Regulador Andorrà del Joc.
+2. La fiança ha de quedar afectada al pagament de les sancions pecuniàries que els òrgans de l’Administració imposin al titular de l’autorització, així com al pagament dels guanys a les persones jugadores premiades, o altra penalitat administrativa sobrevinguda.
+3. La fiança s’ha de mantenir actualitzada en la quantitat màxima de l’import exigible. Si es produeix una disminució de la seva quantitat, l’operador que l’ha constituït disposarà d’un termini màxim d’un mes per completar-la en la quantia obligatòria. L’incompliment d’aquesta obligació en el termini establert dona lloc a la incoació d’un expedient de suspensió de l’autorització, així com a la revocació de l’autorització atorgada, si escau.
+4. La fiança s’extingeix si desapareixen les causes que n’han motivat la constitució, sempre que no hi hagi responsabilitats pendents.
