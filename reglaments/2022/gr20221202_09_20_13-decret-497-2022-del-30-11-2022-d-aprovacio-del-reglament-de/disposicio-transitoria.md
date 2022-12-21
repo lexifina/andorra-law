@@ -1,0 +1,3 @@
+# Disposició transitòria. Empreses de lloguer de vehicle sense conductor
+La persona física o jurídica que sigui titular d’una empresa de lloguer amb l’activitat de vehicles sense conductor disposa d’un termini d’un mes per comunicar per escrit al departament competent en matèria de transport la llista dels vehicles dels quals disposa destinats al lloguer de vehicle sense conductor.
+Aquesta llista s’ha d’actualitzar sempre que es produeixi qualsevol modificació i s’ha de comunicar per escrit al departament competent en matèria de transport en un termini màxim de cinc dies hàbils a partir del moment en què es produeixi el canvi.
