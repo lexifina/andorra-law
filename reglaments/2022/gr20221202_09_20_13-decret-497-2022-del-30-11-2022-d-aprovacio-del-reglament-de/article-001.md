@@ -1,0 +1,5 @@
+## Capítol primer. Disposició general
+# Article 1. Objecte i àmbit d’aplicació
+1. El Reglament relatiu als vehicles destinats al servei del taxi i als vehicles de lloguer amb conductor i sense (d’ara endavant, el “Reglament”) té per objecte establir les característiques dels vehicles que es poden destinar al servei de taxi ordinari interurbà (TOI) i al servei de taxi discrecional (TD), així com dels vehicles destinats al lloguer amb conductor i sense, i regular les targetes de transport dels vehicles de lloguer amb conductor i sense.
+2. Les empreses del taxi o les empreses de lloguer de vehicles amb conductor i sense poden tenir vehicles amb contracte de lloguer financer (rènting o lísing). Aquest Reglament no s’aplica als vehicles amb contracte de lloguer financer, de tipus rènting o lísing, definits en el Reglament sobre la inscripció de contractes de lísing i de rènting en el Registre de Vehicles vigent, si no pertanyen a empreses del taxi o a empreses de lloguer de vehicles amb conductor i sense.
+3. L’àmbit d’aplicació d’aquest Reglament és la totalitat del territori del Principat d’Andorra.
