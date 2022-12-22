@@ -1,0 +1,6 @@
+# Article 6. Import
+L’import dels preus públics es determina de tal manera que cobreixi, com a mínim, el cost del servei o l’activitat que es presta i prenent en consideració el preu de mercat que correspongui per l’aprofitament d’aquest servei per part de la persona sol·licitant.
+Tanmateix, quan per raons de caire social, cultural, esportiu, turístic o d’interès públic s’aconselli i es justifiqui, el Comú podrà establir, mitjançant la present ordinació, preus públics per sota del límit previst en el paràgraf anterior, mitjançant bonificacions i/o descomptes.
+Les propostes per a l’establiment o modificació dels imports dels preus públics que s’exigeixin han d’anar acompanyades d’una memòria que en motivi i justifiqui la quantia.
+Els preus públics inclosos en l’Ordinació no comprenen l’Impost General Indirecte, que es repercutirà d’acord amb la normativa que el regula.
+Si la prestació d’aquests serveis o activitats comporten la destrucció o el deteriorament de tot o part dels elements comunals, el Comú pot exigir la consignació d’un dipòsit equivalent al cost estimat de la reconstrucció o de la reparació d’aquells elements, sense perjudici de la liquidació definitiva del cost real de la reconstrucció o de la reparació, que s’abonarà en el moment en que finalitza la prestació del servei.
