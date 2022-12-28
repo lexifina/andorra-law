@@ -1,0 +1,9 @@
+Decret 517/2022, del 7 de desembre del 2022
+Decret 517/2022, del 7-12-2022, d’aprovació del Reglament de modificació del Reglament regulador dels requisits per obtenir el certificat d’aptitud per a l’exercici de la professió d’advocat, del 13 de febrer del 2019.
+L’any 2015, el Govern va crear el títol estatal de màster en dret i la Universitat d’Andorra l’ha estat impartint des de la seva creació.
+L’any 2019, el Govern va aprovar el Reglament regulador dels requisits per obtenir el certificat d’aptitud per a l’exercici de la professió d’advocat, el qual preveia eximir de diverses proves a les persones posseïdores del títol oficial de màster en dret.
+Posteriorment, la Universitat d’Andorra va sol·licitar al Ministeri d’Educació i Ensenyament Superior modificar el títol de màster en dret per, d’una banda, actualitzar les competències dels titulats i, d’altra banda, despertar vocacions per a l’exercici de professions de l’àmbit judicial atesa la necessitat de professionals al país.
+Mitjançant el Decret 283/2021, de l’1-9-2021 pel qual es modifica el Decret del 21-1-2015 pel qual s’estableix el títol estatal de Màster en Dret, es produí aquesta modificació. Entre d’altres canvis, l’article 1 ofereix la possibilitat d’especialitzar-se en advocacia i en l’àmbit judicial mitjançant les mencions.
+Enguany, la Universitat d’Andorra ha presentat un nou pla d’estudis adequat a aquest decret i el Govern l’ha aprovat mitjançant el Decret 299/2022, del 13-7-2022, pel qual s’aprova el pla d’estudis del màster en dret de la Universitat d’Andorra.
+Ara es fa palesa la necessitat d’adequar la normativa que regula l’obtenció del certificat d’aptitud per a l’exercici de la professió d’advocat al nou títol de màster en dret i, per tant, s’escau la modificació d’aquesta normativa.
+D’acord amb aquestes consideracions, el Govern, en la sessió del 7 de desembre del 2022, a proposta del ministre de Justícia i Interior, aprova aquest Decret amb el contingut següent:
