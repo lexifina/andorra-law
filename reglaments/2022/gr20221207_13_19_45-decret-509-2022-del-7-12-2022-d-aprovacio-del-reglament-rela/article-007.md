@@ -1,0 +1,6 @@
+# Article 7. Controls en els locals de les empreses
+1. Els controls en els locals de les empreses s’organitzen en relació amb els diversos tipus de transport i d’empreses. També s’han de fer controls en els locals de les empreses quan en un control en carretera s’ha constatat un incompliment dels seus treballadors.
+2. Els controls en els locals de les empreses es fan sobre els elements enumerats en la part B de l’annex I.
+3. Als efectes d’aquest article, els controls fets en els locals de les empreses pels agents de l’autoritat, sobre la base dels documents o les dades pertinents lliurats per les empreses a demanda d’aquests agents, tenen el mateix valor que els controls fets en els locals de les empreses pel departament competent en matèria de transport.
+4. El departament competent en matèria de transport organitza almenys un control per any en els locals de les empreses.
+5. Si es constata una infracció, el departament competent en matèria de transport pot controlar la corresponsabilitat d’altres actors en la cadena del transport, com els carregadors o els subcontractats, i verificar que els contractes de serveis de transport són conformes amb el Reglament sobre les disposicions en matèria social en el sector del transport per carretera.
