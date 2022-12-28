@@ -1,0 +1,2 @@
+# Article 1. Adscripció, objecte i finalitat
+Són competències del departament encarregat del treball el seguiment del procés electoral per a delegats dels assalariats i comitès d’empresa, mitjançant l’obertura d’un expedient per a cada procés electoral que li sigui comunicat, així com el registre dels resultats electorals i garantir-ne la publicitat d’acord amb el que preveu el títol quart de la Llei 31/2018, del 6 de desembre, de relacions laborals.
