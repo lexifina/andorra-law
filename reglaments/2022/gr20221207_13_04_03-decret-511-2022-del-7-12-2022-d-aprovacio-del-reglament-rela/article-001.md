@@ -1,0 +1,2 @@
+# Article 1. Objecte del Reglament
+El Reglament relatiu al temps de treball, les pauses i els períodes de descans dels treballadors mòbils que participen en activitats de transport públic de viatgers i de mercaderies (d’ara endavant, “Reglament”) estableix les prescripcions mínimes relatives al temps de treball, les pauses i els períodes de descans per millorar la protecció de la seguretat i de la salut dels empleats mòbils que fan activitats del transport per carretera, per millorar la seguretat viària i harmonitzar les condicions de competència.
