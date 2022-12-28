@@ -1,0 +1,3 @@
+# Article 12. Exclusió de serveis o prestacions de la Cartera de serveis
+1. La Comissió de Cartera pot proposar a la persona titular del ministeri competent en matèria d’afers socials l’exclusió d’un servei o prestació previst a la Cartera de serveis, en cas que no s’hagi executat durant un període superior a dos anys, per cap centre, servei o establiment inscrit al Registre nacional de serveis socials i sociosanitaris.
+2. Per excloure serveis o prestacions a la Cartera s’ha de seguir el procediment establert a l’article 10 d’aquest Reglament, tenint en compte que si aquests serveis o prestacions són de naturalesa garantida, la Comissió de Cartera ha de promoure el projecte de llei corresponent, d’acord amb l’article 16, apartat 2, de la Llei 6/2014.
