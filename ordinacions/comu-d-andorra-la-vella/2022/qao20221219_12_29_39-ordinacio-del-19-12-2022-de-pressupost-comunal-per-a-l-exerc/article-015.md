@@ -1,0 +1,4 @@
+# Article 15. Excepcions al tràmit de fiscalització
+D’acord amb l’article 95 de la Llei 36/2021, del 16 de desembre, de les finances comunals, s’exceptuen del tràmit de fiscalització prèvia les despeses de material no inventariable, els contractes menors i els de caràcter periòdic i altres de tracte successiu, una vegada intervinguda la despesa corresponent al període inicial de l’acte o contracte del qual derivin.
+S’entenen per contractes menors les despeses d’imports inferiors a 24.000 euros per als contractes d’obra i inferiors a 15.000 euros per als contractes de subministrament i serveis.
+La Intervenció Comunal podrà, si ho estima escaient, efectuar una intervenció amb posterioritat, exercida sobre una mostra representativa dels actes, documents o expedients mitjançant tècniques de mostratge d’auditoria.

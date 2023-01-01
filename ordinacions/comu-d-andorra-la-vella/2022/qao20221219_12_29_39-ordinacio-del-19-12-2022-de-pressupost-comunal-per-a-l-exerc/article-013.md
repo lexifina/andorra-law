@@ -1,0 +1,7 @@
+# Article 13. Contractacions
+1. La Junta de Govern pot contractar sota la modalitat de contractació directa, les despeses corresponents a contractes d’obra fins a un màxim de 24.000 euros i les despeses corresponents a contractes de serveis i subministraments fins a un màxim de 15.000 euros, excepte pels casos previstos en la Llei 14/2022 de contractació pública.
+Així mateix, pot contractar sota la modalitat de contractació directa contractes d’obra de reconeguda urgència fins a un màxim de 40.000 euros, amb el corresponent informe justificatiu de la urgència.
+Totes les contractacions que superin l’import establert per als contractes menors hauran de publicar-se mitjançant edicte al BOPA i al perfil del contractant quan aquest estigui funcionant.
+2. La forma de contractació, per despeses superiors a 24.000 euros per als contractes d’obra o 15.000 euros per als contractes de serveis i subministraments, serà el concurs o la subhasta, excepte pels supòsits previstos en la Llei de contractació pública.
+3. Per despeses superiors a 1.000 euros es demanaran, en aquells casos en què sigui possible, com a mínim 3 pressupostos, amb l’excepció dels supòsits previstos en la Llei de contractació pública.
+4. Els contractes subministraments i serveis no poden tenir un termini de vigència superior a quatre anys. Si es preveuen en el contracte la modificació i la pròrroga per mutu acord, la durada del contracte, incloses les pròrrogues, no pot excedir els sis anys.
