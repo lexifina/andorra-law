@@ -1,0 +1,2 @@
+# Article 3 .Obligacions formals
+Si la utilització privativa o l’aprofitament especial del domini públic comunal comporten la destrucció o el deteriorament de tot o part dels seus elements, el Comú pot exigir la consignació d’un dipòsit equivalent al cost estimat de la reconstrucció o de la reparació d’aquells elements, sense perjudici de la liquidació definitiva del cost real de la reconstrucció o de la reparació, que s’abonarà en el moment en què finalitza la utilització privativa o l’aprofitament especial del domini públic comunal.
