@@ -1,0 +1,8 @@
+Decret 185/2023, del 26 d’abril del 2023
+Decret 185/2023, del 26-4-2023, d’aprovació del Reglament dels preus públics i del cost de referència dels serveis socials i sociosanitaris per a persones en situació de dependència majors de 65 anys.
+Exposició de motius
+El Decret 72/2022, del 23-2-2022, d’aprovació del Reglament dels preus públics i del cost de referència dels serveis socials i sociosanitaris per a persones grans en situació de dependència i persones amb discapacitat majors de 65 anys, corregit el 9-3-2022, estableix els costos de referència i els preus públics dels serveis sociosanitaris per a persones grans en situació de dependència i persones amb discapacitat majors de 65 anys.
+D’acord amb l’article 3 del Reglament, els preus públics i costos de referència són objecte d’actualització de conformitat amb l’índex de preus de consum, motiu pel qual es promou la modificació de l’annex del Decret 72/2022, del 23-2-2022. A aquest efecte, s’incrementen un 7,1% els costos de referència dels serveis que figuren a l’annex I. Aquest increment no repercuteix en les partides que són a càrrec de la persona usuària, diferència que és assumida pel Govern.
+Així mateix, les persones que tenien assignada una plaça a un servei de residència assistida abans del 23 de febrer del 2022 han d’abonar la tarifa vigent en el moment en què van accedir, amb les actualitzacions que corresponguin.
+Per motius de seguretat jurídica i per tal de facilitar la consulta de la norma, es torna a aprovar íntegrament el text.
+Ateses les consideracions esmentades, el Govern, a proposta de la ministra d’Afers Socials, Joventut i Igualtat en funcions, en la sessió del 26 d’abril del 2023, aprova aquest Decret amb el contingut següent:
