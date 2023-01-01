@@ -1,0 +1,4 @@
+## Capítol quart. De les operacions financeres
+# Article 20. Operacions d’endeutament
+Per l’exercici 2023 es preveu formalitzar pòlisses de crèdit a curt termini, amb venciment d’un any, amb uns límits que se situarien en 8.000.000 d’euros, dels quals, un milió correspon a la societat Funitel d’Encamp, SAU. Així mateix, aquest pressupost, preveu la contractació d’operacions d’endeutament a llarg termini per un import de 3.371.373,40 euros.
+Tanmateix, el Comú, podrà contractar altres operacions d’endeutament o ajustar les descrites anteriorment, si ho considera necessari pel bon funcionament de la corporació, respectant sempre els límits màxims d’endeutament establerts en la Llei de sostenibilitat de les finances públiques i d’estabilitat pressupostària i fiscal, calculats d’acord amb La Llei de les finances comunals.
