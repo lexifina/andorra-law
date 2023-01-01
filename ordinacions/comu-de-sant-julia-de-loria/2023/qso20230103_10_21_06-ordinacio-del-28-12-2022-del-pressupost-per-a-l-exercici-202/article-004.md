@@ -1,0 +1,3 @@
+# Article 4. Vinculació dels crèdits pressupostaris
+Les modificacions dels crèdits pressupostaris s’han d’ajustar al que disposa la Llei 36/2021, de 16 de desembre, de les finances comunals i pels preceptes establerts en la present Ordinació.
+Als efectes previstos en l’article 72 de la Llei de les finances comunals, els crèdits consignats en els estats de despeses, tenen un abast limitatiu i vinculant a nivell de concepte per a la generalitat de les despeses, i a nivell de programa per a les despeses d’inversió, encara que no siguin plurianuals, i, per consegüent, no es poden autoritzar despeses l’import de les quals excedeixi els crèdits pressupostaris d’acord amb la vinculació respectiva.
