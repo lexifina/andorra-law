@@ -1,0 +1,9 @@
+# Article 9. Contractes menors
+Es consideren contractes menors, els contractes d’imports inferiors a les quanties següents:
+a) Contractes d’obres import inferior a 24.000 Euros
+b) Contractes de subministrament i serveis import inferior a 15.000 Euros.
+En aquests contractes la factura corresponent ha de substituir el document contractual i l’acta de conformitat del subministrament, la recepció de les obres o dels serveis, segons correspongui.
+Aquests contractes no poden tenir una durada superior a un any, ni ser objecte de pròrroga ni de revisió de preus.
+Excepcionalment, en els contractes d’una durada superior a un any l’import dels quals -per tota la durada, incloses totes les pròrrogues i les revisions de preus- sigui igual o inferior als imports indicats en els punts a) i b) anteriors, la tramitació es fa mitjançant contractació directa, d’acord amb el que estableix aquest article. En aquests contractes, però, la tramitació de l’expedient requereix la formalització d’un contracte.
+Aquelles contractacions que excedeixin de les quanties indicades es tramitaran pel procediment corresponent, tenint en compte les característiques del contracte, segons les previsions de la Llei 14/2022, del 12 de maig, de contractació pública.
+No es pot alterar l’objecte del contracte per evitar l’aplicació de les regles generals de contractació, i no es poden subscriure amb un mateix contractista més contractes menors que individualment o conjuntament superin les xifres establertes anteriorment, durant l’anualitat, és a dir, el contracte haurà d’abastar la totalitat del seu objecte i els seus elements, no podent, en cap cas, fraccionar-se un contracte amb objecte de disminuir la quantia del mateix i eludir així els requisits de publicitat, el procediment o la forma d’adjudicació que correspongui.

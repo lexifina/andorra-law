@@ -1,0 +1,2 @@
+# Article 4. Vinculació dels crèdits pressupostaris
+D’acord amb l’article 72 de la Llei de finances comunals, els crèdits especificats en l’estat de despeses tenen un abast limitat i vinculat a nivell de concepte per la generalitat de les despeses, i a nivell de programa per a les despeses d’inversió, i per la consegüent, no es poden autoritzar despeses l’import de les quals excedeixi els crèdits pressupostaris d’acord amb la vinculació respectiva.
