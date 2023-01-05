@@ -1,0 +1,9 @@
+# Article 32. Informació o certificat d’inscripció al Registre de Vehicles
+1. Es pot donar informació o expedir certificats de la situació registral dels vehicles matriculats al Registre de Vehicles a la persona interessada que ho sol·licita. Com a persona interessada s’entén la persona física o jurídica a la qual corresponen les dades de caràcter personal objecte de tractament, segons la Llei qualificada de protecció de dades vigent.
+2. Per dur a terme campanyes tècniques o de seguretat del fabricant, les empreses concessionàries de marques de vehicles que ho sol·liciten poden rebre informació sobre el nom del propietari del vehicle, la marca i el model afectats per defectes de seguretat. També les empreses concessionàries de marques poden obtenir alguna dada de contacte si està disponible al Registre de Vehicles. Per fer aquesta demanda, l’empresa concessionària ha de documentar la campanya del fabricant.
+3. Es poden donar dades de les persones difuntes sempre que el sol·licitant compleixi l’article 3 de la Llei qualificada de protecció de dades vigent.
+4. Per fer la demanda, la persona interessada, física o jurídica, ha de presentar la sol·licitud oficial de petició d’informació.
+5. Les consultes s’han de fer via sol·licitud. El Registre de Vehicles no facilita cap dada via oral o telefònica, ni via correu electrònic.
+Article 33. Procediment sancionador i incompliments
+1. El procediment sancionador aplicable és el que determina el Codi de l’Administració vigent, del 29 de març de 1989, a excepció del procediment sancionador aplicable a les sancions imposades pel Cos de Policia o pels serveis de circulació comunals, que queden regulats per la Llei 12/2021, del 13 de maig, del Codi de la circulació.
+2. L’incompliment de les obligacions establertes en aquest Reglament se sanciona d’acord amb el que preveu la Llei 12/2021, del 13 de maig, del Codi de la circulació.
