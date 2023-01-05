@@ -1,0 +1,4 @@
+# Article 26. Matriculació d’un vehicle amb una matrícula temporal (MT) andorrana
+1. Quan una persona física o jurídica que reuneix les condicions indicades en l’apartat 7 de l’article 3 del Reglament vol matricular amb matrícula ordinària andorrana un vehicle amb una MT andorrana, el vehicle ha de complir les condicions del Reglament i en particular l’article 10, en cas de no haver estar mai matriculat a Andorra.
+2. En aquest cas, el Govern es reserva el dret de donar una matrícula amb un número que correspongui a l’antiguitat del vehicle.
+3. En cas d’haver estat matriculat a Andorra amb anterioritat a l’MT andorrana, el vehicle es pot matricular complint les condicions del Reglament excepte l’article 10. La persona interessada ha de presentar al Servei de Tràmits la sol·licitud oficial de matriculació, acompanyada dels documents que s’hi indiquen, degudament omplerta i signada.

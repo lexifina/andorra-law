@@ -1,0 +1,3 @@
+# Article 22. Matrícula temporal de trànsit per a vehicles industrials no carrossats
+1. Per demanar les plaques de matrícula temporal de trànsit per a vehicles industrials no carrossats, el concessionari de vehicles industrials ha de presentar al Servei de Tràmits la sol·licitud oficial, acompanyada de la factura proforma del vehicle, del CoC del vehicle i del certificat d’assegurança a nom del comprador i en les condicions previstes en l’article 7 del Reglament.
+2. El Govern pot destinar en exclusiva als vehicles indicats en aquest article unes matrícules específiques, diferenciades de les que s’utilitzen per als vehicles actuals. Aquestes matrícules no tenen el tipus de numeració actual i solament tenen número per identificar-les.
