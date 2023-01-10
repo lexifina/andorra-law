@@ -1,0 +1,3 @@
+# Article 15. Retribucions del personal
+1. Per a l’exercici 2023 es preveu l’aplicació d’índex de preus al consum general (IPC) aprovat pel Govern sobre l’estructura retributiva dels funcionaris, treballadors públics interins, personal de relació especial, consellers i cònsols. Així mateix, s’ha tingut en compte l’aplicació de la nova graella salarial i la reclassificació dels diferents llocs de treball.
+2. L’aplicació del sistema de gestió i avaluació de l’acompliment al personal del Comú d’Escaldes-Engordany queda totalment suspès, tant pel que fa a la seva gestió com a la retribució, tal com s’estableixi en l’article 7 i segons la disposició addicional quarta de la Llei 2/2012, del 15 de març, de mesures de contenció de la despesa pública en matèria de personal.
