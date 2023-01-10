@@ -1,0 +1,2 @@
+# Article 1. Àmbit del pressupost 2023
+D’acord amb l’article 69 de la Llei de Finances Comunals, en el pressupost del Comú s’integren les previsions d’ingressos i despeses corresponents a l’exercici econòmic 2023 i la memòria del pressupost, així com disposicions d’ordre general sobre l’execució pressupostària.
