@@ -1,0 +1,4 @@
+# Article 18. Neteja viària d’aigua i altres serveis ocasionals.
+Els serveis puntuals de neteja viària d’aigua tindran lloc una setmana laboral al mes de dilluns a divendres, de les 19.00h a les 22.00h i del mes de maig al mes de setembre. Aquest torn setmanal de treball de 15 hores és compensarà amb un import de 225 € per torn.
+Les hores extraordinàries treballades en el supòsits de jornades electorals o col·laboració en diferents actes o esdeveniments organitzats pel Comú podran ser compensades en temps de descans en les mateixes condicions previstes a l’apartat 4 de l’article 13 o ser retribuïdes, prèvia autorització de la Junta de Govern, al preu de 12 euros l’hora.
+La Junta de Govern establirà i determinarà les condicions retributives d’altres serveis ocasionals que es puguin produir durant l’any natural.
