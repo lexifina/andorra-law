@@ -1,0 +1,4 @@
+# Article 49. Convocatòries i dates de les proves escrites
+1. Cada sol·licitud per fer les proves escrites de coneixements per obtenir o ampliar l’autorització especial dona dret a dos convocatòries per fer totes les proves. Entre les dos convocatòries a les quals dona dret una sol·licitud no poden transcórrer més de dos mesos, llevat de casos de malaltia o altres situacions excepcionals degudament justificades.
+2. La data de la segona prova teòrica, en cas de suspendre la primera, és fixada, a petició de l’interessat, pel departament competent en matèria de transport tenint en compte les possibilitats del servei.
+3. La no presentació a qualsevol de les proves en les dates fixades dona lloc a la pèrdua de la convocatòria, llevat de casos de malaltia o altres situacions excepcionals degudament justificades.

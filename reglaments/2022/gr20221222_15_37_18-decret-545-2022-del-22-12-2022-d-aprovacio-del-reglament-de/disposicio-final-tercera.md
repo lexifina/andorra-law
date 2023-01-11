@@ -1,0 +1,2 @@
+# Disposició final tercera. Entrada en vigor de la convocatòria única
+L’apartat 2 de l’article 38 del Reglament en referència a la convocatòria única, en comptes de les tres convocatòries fins avui, s’ha de començar a aplicar en el termini de dotze mesos a comptar de l’entrada en vigor del Reglament, una vegada entri en funcionament la nova plataforma del programa Extranet de Permisos de Conduir. S’informarà per correu electrònic les autoescoles de l’entrada en funcionament d’aquesta nova plataforma.

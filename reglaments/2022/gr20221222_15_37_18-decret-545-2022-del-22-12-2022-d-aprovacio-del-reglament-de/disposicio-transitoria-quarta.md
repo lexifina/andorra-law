@@ -1,0 +1,5 @@
+# Disposició transitòria quarta. Requisits, experiència i edat requerida per obtenir la categoria D
+1. El permís de conduir de la categoria D autoritza a conduir automòbils dissenyats i construïts per al transport de més de nou (9) viatgers, incloent-hi el conductor. Aquests automòbils poden portar enganxat un remolc d’una massa màxima autoritzada inferior a 750 kg.
+2. L’edat mínima per obtenir el permís és de vint anys complerts i cal tenir quinze dies d’antiguitat del permís de la categoria D1.
+No obstant el paràgraf anterior, en tot el referent a la categoria D quant a l’equivalència entre les categories, els requisits per sol·licitar-la, obtenir-la i renovar-la i qualsevol altre tràmit que no estigui recollit en aquesta disposició transitòria és aplicable el que està previst en aquest Reglament.
+3. La vigència d’aquesta disposició transitòria és d’un any a comptar de la data d’entrada en vigor d’aquest Reglament. Transcorregut el termini d’un any, tornarà a ser aplicable l’article 4.3.o tal com està recollit en aquest Reglament.

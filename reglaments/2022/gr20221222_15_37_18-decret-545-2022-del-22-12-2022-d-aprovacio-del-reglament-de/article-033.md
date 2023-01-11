@@ -1,0 +1,5 @@
+## Capítol segon. Proves d’aptituds psicofísiques
+# Article 33. Persones que s’han de sotmetre a les proves
+1. S’han de sotmetre a les proves d’aptituds psicofísiques i les exploracions necessàries per determinar si reuneixen les condicions segures per conduir totes les persones que volen obtenir o prorrogar qualsevol categoria de permís. També tenen l’obligació de fer-se aquestes proves totes les persones relacionades amb les activitats o l’ensenyament de la conducció.
+2. Les aptituds psicofísiques necessàries per obtenir o prorrogar la vigència del permís són les que estableix l’annex III.
+3. Sense perjudici del que es disposa en l’apartat anterior, si el professional o l’organisme oficial que fa el reconeixement detecta que un sol·licitant no està en condicions perquè se li expedeixi un permís, o per prorrogar-ne la validesa, encara que no es tracti d’alguna de les malalties o deficiències relacionades en l’annex III, ho ha de comunicar al Registre de Permisos de Conduir perquè resolgui, previ informe complementari dels serveis mèdics competents, si escau, el que correspongui.
