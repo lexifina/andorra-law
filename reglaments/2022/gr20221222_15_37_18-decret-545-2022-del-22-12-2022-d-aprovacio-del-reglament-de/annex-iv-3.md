@@ -1,0 +1,6 @@
+# Annex IV - 2 ProvaB - 2.pdf
+3. Prova C: maniobra d’acceleració i frenada controlada
+El candidat augmenta progressivament la velocitat i canvia a segona marxa, en el cas que el vehicle tingui canvi de marxes. A continuació frena amb precisió de manera que la roda del davant ha de quedar aturada dintre de l’espai limitat.
+L’acceleració ha de ser àgil i sense estrebades, i ha d’arribar a una velocitat notable. Si el vehicle disposa de canvi de marxes, s’efectua un canvi de marxa, que s’ha de fer sense fregament i de manera efectiva, és a dir: s’ha de deixar anar per complet l’embragatge, i rodar amb la segona marxa completament engranada. La frenada s’ha de fer de manera lineal i progressiva, sense estrebades, accionant un sol cop els comandaments de frenada: no es pot deixar anar el fre un cop s’ha començat a accionar.
+El candidat no pot tocar cap línia, con o fitó que delimiti el circuit. Ha de mantenir el domini del vehicle i l’equilibri, i els peus només poden tocar a terra en el moment que el vehicle estigui completament aturat en la zona de frenada. L’aturada s’ha de fer sense calar el motor.
+Aquesta prova es pot fer en pla o preferentment fent que el candidat pugi una rampa amb la segona velocitat engranada i faci la frenada baixant-la.

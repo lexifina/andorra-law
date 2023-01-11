@@ -1,0 +1,4 @@
+# Article 29. Efectes de la declaració de nul·litat, d’anul·labilitat, de pèrdua de la vigència o de suspensió cautelar del permís de conduir
+1. La nul·litat, l’anul·labilitat, la declaració de pèrdua de la vigència, la suspensió cautelar i la intervenció del permís de conduir poden referir-se a una o més categories del permís. En tot cas, en el procediment que s’instrueix s’han d’indicar clarament les categories afectades.
+Si no queden totes afectades, el Registre de Permisos de Conduir lliura d’ofici al titular un nou document en el qual constin les categories no afectades.
+2. La nul·litat, l’anul·labilitat, la declaració de pèrdua de la vigència, la suspensió cautelar i la intervenció del permís de conduir també comporten la de qualsevol altre certificat, autorització administrativa o document l’atorgament del qual depengui de la vigència de les categories del permís objecte del procediment.

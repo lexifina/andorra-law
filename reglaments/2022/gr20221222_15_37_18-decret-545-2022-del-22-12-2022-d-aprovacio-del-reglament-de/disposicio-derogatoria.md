@@ -1,0 +1,2 @@
+# Disposició derogatòria. Derogació del Decret 268/2021, del 18-8-2021, d’aprovació del Reglament de permisos i de les autoritzacions administratives complementàries per conduir i del Registre de Permisos de Conduir
+A l’entrada en vigor d’aquest Reglament queda derogat el Decret 268/2021, del 18-8-2021, d’aprovació del Reglament de permisos i de les autoritzacions administratives complementàries per conduir i del Registre de Permisos de Conduir.
