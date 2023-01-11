@@ -1,0 +1,3 @@
+# Disposició transitòria
+Els conductors de vehicles llevaneu de l’Administració general que en el moment de l’entrada en vigor d’aquest Decret ja fan les tasques de neteja de vies públiques en època hivernal disposen d’un any per presentar i obtenir la capacitació sense necessitat de fer la formació i superar la prova descrita en el punt VII.5 de l’annex, mitjançant un certificat del departament de l’Administració general on han treballat o treballen fent tasques de conducció de vehicles de treta de neu que acrediti que com a mínim han desenvolupat aquesta tasca de manera ininterrompuda durant tres temporades hivernals consecutives.
+Cosa que es fa pública per a coneixement general.
