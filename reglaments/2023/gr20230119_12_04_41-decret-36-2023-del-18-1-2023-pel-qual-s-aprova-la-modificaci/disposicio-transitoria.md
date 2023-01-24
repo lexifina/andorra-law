@@ -1,0 +1,3 @@
+# Disposició transitòria
+Per derogació de l’article 4 del Reglament de mesures excepcionals per fer front a l’increment dels preus dels hidrocarburs i de modificació del Reglament d’impostos especials, del 27 de maig del 2010, i de la seva modificació del 5 de desembre del 2018, els empresaris i professionals que utilitzin els mitjans de transport establerts en l’article 1 d’aquest Reglament han de presentar presencialment a les autoritats duaneres o a través de la seu electrònica del Govern, abans de l’1 de març del 2023, la sol·licitud de devolució corresponent a la totalitat dels litres consumits l’any 2022 mitjançant el formulari “DU-204 – Sol·licitud de devolució parcial de l’IE sobre els hidrocarburs”.
+Cosa que es fa pública per a coneixement general.
