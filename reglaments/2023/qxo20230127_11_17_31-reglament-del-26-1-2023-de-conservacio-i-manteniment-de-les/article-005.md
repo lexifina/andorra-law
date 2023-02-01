@@ -1,0 +1,2 @@
+# Article 5. Obres de conservació, reparació o reposició.
+Els propietaris de les parcel·les d’ús públic de titularitat privada hauran de dur a terme les obres de conservació, reparació o reposició dels elements estructurals, paviment o xarxes privades de serveis que afecten les seves parcel·les d’acord amb el seu percentatge de participació “ob rem” en les esmentades parcel·les, i de conformitat amb l’ordenació urbanística i la resta de les normes que resultin aplicables.

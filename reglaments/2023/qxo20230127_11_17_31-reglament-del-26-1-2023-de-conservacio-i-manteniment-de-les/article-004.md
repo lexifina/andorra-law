@@ -1,0 +1,6 @@
+## Títol primer. Règim legal de conservació i manteniment de les parcel·les destinades pel planejament urbanístic a espais d’ús públic de titularitat privada
+## Capítol I. Deures dels propietaris de parcel·les
+# Article 4. Ús i utilització de les parcel·les conforme al seu destí urbanístic.
+1. De conformitat amb el Pla d’Ordenació i Urbanisme, les parcel·les d’espais d’ús públic, però de titularitat privada, no són edificables i es destinaran a ús públic de la ciutadania en els termes que estableix la regulació de la zona d’edificació respectiva en la qual s’hi integren d’acord amb l’esmentat Pla.
+2. Els propietaris d’aquestes parcel·les hauran de conservar-les en perfectes condicions, lliures d’ocupacions il·legals, adoptant quantes mesures siguin precises per a l’efectiu compliment de les obligacions previstes en la legislació urbanística i en el present Reglament.
+3. No serà possible cap ús privatiu o exclusiu de les parcel·les a favor d’algun o alguns dels propietaris, ni aquests podran realitzar-hi obres, tancaments o qualsevol altra actuació o activitat que impedeixi el lliure ús i gaudi dels ciutadans, tret que es tracti d’usos o activitats autoritzades pel planejament urbanístic i comptin amb els corresponents permisos i autoritzacions.

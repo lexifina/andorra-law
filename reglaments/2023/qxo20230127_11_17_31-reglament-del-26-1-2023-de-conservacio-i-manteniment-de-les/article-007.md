@@ -1,0 +1,6 @@
+## Capítol II. Obligacions i càrregues del Comú
+# Article 7. Manteniment i neteja de les parcel·les.
+1. El manteniment ordinari i neteja de les parcel·les d’ús públic de titularitat privada serà a càrrec del Comú, a través dels serveis públics comunals.
+2. Els treballs de manteniment i neteja es limitaran a la superfície sobre rasant de les parcel·les, i en cap cas s’estendran a les superfícies subterrànies o que es trobin en el subsol destinades a garatge-aparcament de vehicles o a altres usos permesos pel planejament urbanístic. La conservació, neteja i manteniment d’aquestes superfícies al subsol correspon en exclusiva als propietaris de les parcel·les on es situïn.
+3. Els treballs de manteniment a càrrec del Comú consistiran en els de neteja de les parcel·les, la cura, manteniment i reposició del mobiliari urbà, així com el manteniment dels jardins que poguessin existir sobre aquestes, inclòs el seu reg.
+4. El cost de la il·luminació de les parcel·les destinades a espais d’ús públic correspondrà al Comú, sense que pugui repercutir cap despesa per aquest concepte als seus propietaris, així com la reposició dels elements d’il·luminació que, per desgast, pas del temps o altres motius hagin de substituir-se.

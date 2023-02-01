@@ -1,0 +1,3 @@
+# Article 9. Danys derivats de l’ús de les parcel·les d’ús públic
+1. Els propietaris no seran responsables dels danys que es puguin produir a tercers com a conseqüència de l’ús públic de les parcel·les, sempre que aquests no derivin d’un incompliment del seu deure de conservació.
+2. El Comú respondrà del cost de reparació d’aquelles afeccions que es puguin produir en les plantes soterrànies dels espais d’ús públic que tinguin el seu origen en un deficient manteniment dels espais d’ús públic. Quan els danys siguin imputables a l’incompliment del deure de conservació per part dels propietaris, no es podrà exigir responsabilitat al Comú.
