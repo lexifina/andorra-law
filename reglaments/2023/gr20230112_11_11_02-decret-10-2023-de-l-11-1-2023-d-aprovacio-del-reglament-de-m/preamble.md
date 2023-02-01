@@ -1,0 +1,9 @@
+Decret 10/2023, de l’11 de gener del 2023
+Decret 10/2023, de l’11-1-2023, d’aprovació del Reglament de modificació del Reglament relatiu a la instal·lació de sistemes de videovigilància, del 9 de desembre del 2020.
+La Llei 30/2018, del 6 de desembre, qualificada de seguretat pública regula, al títol V, la utilització de sistemes de videovigilància i estableix les garanties dels drets fonamentals i les llibertats públiques dels ciutadans en les fases d’autorització, enregistrament i utilització de les imatges i dels sons obtinguts mitjançant aquests sistemes.
+En aquest sentit, el 17 de desembre del 2020, va entrar en vigor el Reglament relatiu a la instal·lació de sistemes de videovigilància per determinar els requisits, les condicions i els procediments que no estan previstos a la Llei, així com les normes d’organització i funcionament de la Comissió Nacional de Videovigilància.
+Tanmateix, la Comissió Nacional de Videovigilància, com a òrgan administratiu de caràcter deliberant, requereix un funcionament més àgil perquè es puguin tramitar les sol·licituds relatives als sistemes de videovigilància en els terminis establerts. Per aquest motiu, és convenient modificar el quòrum necessari per constituir vàlidament la Comissió.
+Consegüentment, ateses les consideracions esmentades, a proposta del ministre de Justícia i Interior, el Govern, en la sessió de l’11 de gener del 2023, aprova aquest Decret amb el contingut següent:
+Article únic
+S’aprova el Reglament de modificació del Reglament relatiu a la instal·lació de sistemes de videovigilància, de l’11 de gener del 2023, que entrarà en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament de modificació del Reglament relatiu a la instal·lació de sistemes de videovigilància, del 9 de desembre del 2020
