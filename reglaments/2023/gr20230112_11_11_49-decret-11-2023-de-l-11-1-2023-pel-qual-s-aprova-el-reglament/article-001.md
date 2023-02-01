@@ -1,0 +1,2 @@
+# Article 1. Objecte
+De conformitat amb el que preveuen els apartats 5 bis, 5 ter i 10 bis de l’article 23 i els articles 33 bis i 33 ter de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, el Govern fixa en aquest Reglament la quota general de les autoritzacions de residència per a nòmades digitals i de les autoritzacions de residència per a participants en el programa per a emprenedors impulsat pel ministeri encarregat de l’economia que s’esmenta a l’article següent.
