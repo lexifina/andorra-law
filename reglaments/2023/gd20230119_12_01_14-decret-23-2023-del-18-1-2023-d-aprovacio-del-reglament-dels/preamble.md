@@ -1,0 +1,11 @@
+Decret 23/2023, del 18 de gener del 2023
+Decret 23/2023, del 18-1-2023, d’aprovació del Reglament dels criteris de matriculació de les embarcacions d’esbarjo i esportives en el Registre d’Embarcacions d’Esbarjo i Esportives.
+Exposició de motius
+La Llei 12/2021, del 13 de maig, del Codi de la circulació, publicada al Butlletí Oficial del Principat d’Andorra del 2 de juny del 2021, deroga el Codi anterior, el Codi de la circulació del 10 de juny de 1999, i les seves modificacions posteriors, excepte l’article 209, que serà vigent fins al moment en què entri en vigor el Reglament previst a la disposició final quarta.
+Aquest article 209 del Codi antic és el que regula la matriculació d’embarcacions d’esbarjo i esportives.
+La disposició final quarta del nou Codi de la circulació habilita expressament el Govern per aprovar, entre altres, les disposicions reglamentàries necessàries per fixar els criteris de matriculació en el Registre d’Embarcacions d’Esbarjo i Esportives de les embarcacions d’esbarjo i esportives, enteses com les destinades exclusivament a un ús privat i no comercial.
+La disposició transitòria segona del nou Codi de la circulació preveu el règim jurídic aplicable a les embarcacions d’esbarjo i esportives, fins que no entri en vigor el Reglament previst a la disposició final quarta.
+Per tot el que s’ha exposat, el departament competent en matèria de transport ha elaborat el Reglament dels criteris de matriculació de les embarcacions d’esbarjo i esportives en el Registre d’Embarcacions d’Esbarjo i Esportives.
+En el Reglament es preveu el procediment de matriculació de les embarcacions, les persones físiques i jurídiques que les poden matricular, els documents que s’han d’aportar i la matrícula que han de dur. També es regulen el Registre d’Embarcacions d’Esbarjo i Esportives i el certificat de matriculació.
+La disposició final primera del nou Codi de la circulació preveu que el Govern ha d’aprovar les disposicions reglamentàries necessàries per aplicar aquest Codi.
+D’acord amb aquestes consideracions, a proposta del ministre de Presidència, Economia i Empresa, el Govern, en la sessió del 18 de gener del 2023, aprova aquest Decret amb el contingut següent:
