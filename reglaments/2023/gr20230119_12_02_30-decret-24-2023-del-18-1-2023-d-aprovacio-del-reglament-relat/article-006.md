@@ -1,0 +1,13 @@
+# Article 6. Funcions de la Comissió Avaluadora
+1. La Comissió Avaluadora vetlla pel bon funcionament de la prova d’aptituds i en garanteix la confidencialitat i la imparcialitat en totes les fases: la preparació, el desenvolupament i la correcció.
+2. La validació dels programes d’estudis sobre els coneixements tècnics, legals i administratius en matèria de navegació marítima, dels cursos i de les formacions pràctiques de la prova d’aptituds presentades pels clubs delegats pel Govern per impartir la formació, correspon a la Comissió Avaluadora, que té la potestat de decidir sobre qualsevol circumstància que es produeixi en el transcurs de la prova d’aptituds.
+3. L’anàlisi, la vigilància i la correcció de l’examen teòric de la prova d’aptituds corresponen a la Comissió Avaluadora.
+4. Com a mínim dos membres de la Comissió Avaluadora han de ser presents el dia de l’examen teòric de la prova d’aptituds i en tota la seva durada. Com a mínim un membre ha de ser del Govern i l’altre, del Club Nàutic d’Andorra, sense perjudici que n’hi pugui assistir un més d’algun dels altres clubs nàutics establerts legalment a Andorra.
+5. El departament competent en matèria de transport custodia tots els documents de la prova d’aptituds.
+6. La Comissió Avaluadora pot requerir els assessoraments que consideri convenients.
+7. La Comissió Avaluadora té com a missió l’homologació de la resta de títols o permisos que no queden inclosos en l’apartat 4 de l’article 14 d’aquest Reglament. Verifica que l’Estat que ha expedit el títol té una prova equivalent per obtenir-lo i que hi ha reciprocitat en els criteris d’homologació. No obstant això, la Comissió Avaluadora pot exigir a la persona interessada els documents i el compliment dels requisits següents:
+a) Aportació a l’expedient d’homologació de la traducció completa del text del títol segellada pel consolat de l’Estat corresponent.
+b) Aportació a l’expedient d’homologació d’un certificat d’autenticitat del títol lliurat per l’autoritat expedidora.
+c) Aportació a l’expedient d’homologació d’un certificat d’equivalència de categories del títol lliurat per l’autoritat expedidora.
+d) La realització d’un examen pràctic segons el programa oficial de proves de maniobres i seguretat.
+8. D’altra banda, la Comissió Avaluadora té com a missió revisar, avaluar i validar, o no, tots els títols o permisos que hagin estat emesos per qualsevol entitat, que no estiguin inclosos ni en l’apartat 7 anterior ni en l’apartat 4 de l’article 14, o que no s’hagin convalidat en del termini de dos anys a partir de l’entrada en vigor d’aquest Reglament, com preveu la disposició transitòria segona.

@@ -1,0 +1,12 @@
+# Article 3. Títols o permisos. Obtenció i renovació
+1. Per poder pilotar embarcacions andorranes d’esbarjo i esportives, el Govern reconeix un dels títols següents:
+a) Patró de navegació bàsica (PNB) fins a tres milles de la costa, i navegació diürna d’embarcacions (motor i vela) de fins a set metres d’eslora de buc. L’edat mínima per obtenir aquest títol és de setze anys complerts.
+b) Patró d’embarcació d’esbarjo (PER) fins a dotze milles de la costa, i navegació diürna i nocturna d’embarcacions (motor i vela) de fins a quinze metres d’eslora de buc. L’edat mínima per obtenir aquest títol és de setze anys complerts. El patró d’embarcació d’esbarjo que superi les pràctiques de navegació d’altura pot ampliar el límit de navegació fins a 60 milles de la costa.
+c) Capità de iot (CY) sense límit de distància de navegació, i navegació diürna i nocturna d’embarcacions de fins a 24 metres d’eslora de buc. Per obtenir aquest títol, s’ha de tenir el títol de patró de costa amb una antiguitat mínima de dos anys i s’ha de tenir l’edat de divuit anys complerts.
+2. Les pràctiques per obtenir els títols indicats en l’apartat anterior sempre es fan amb una embarcació de vela.
+3. El títol per pilotar embarcacions l’emet el departament competent en matèria de transport.
+4. El títol per pilotar embarcacions acredita que la persona és apta per pilotar embarcacions d’esbarjo i esportives del Principat d’Andorra i d’altres països en els quals el títol estigui reconegut.
+5. El títol per pilotar embarcacions obtingut autoritza el titular a pilotar en la categoria per a la qual s’ha examinat.
+6. Els títols tenen una validesa de deu anys. Per renovar-los, el titular ha de presentar al Servei de Tràmits la sol·licitud oficial adreçada al departament competent en matèria de transport degudament omplerta i signada, acompanyada d’una fotografia de carnet i del certificat mèdic oficial. A partir dels setanta anys d’edat, la renovació s’ha de fer cada cinc anys.
+7. El titular d’un títol caducat que vulgui renovar el títol només pot sol·licitar la renovació quan el temps transcorregut des de la data d’expedició de l’últim títol caducat sigui inferior al doble del període de validesa del títol. Si el temps és superior, el sol·licitant ha de superar novament la prova d’aptituds.
+8. Les persones més grans de divuit anys no necessiten disposar d’un títol per poder pilotar una embarcació fins a dos milles de la costa, de fins a cinc metres d’eslora en navegació diürna i d’una potència màxima de quinze cavalls.

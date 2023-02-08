@@ -1,0 +1,6 @@
+# Article 10. Inscripció a la prova d’aptituds
+1. A partir de l’endemà de la publicació de la convocatòria al Butlletí Oficial del Principat d’Andorra, els candidats han de presentar al Servei de Tràmits la sol·licitud oficial adreçada al departament competent en matèria de transport degudament omplerta i signada, acompanyada d’una fotografia de carnet i del certificat mèdic oficial. El candidat pot delegar aquest tràmit en un dels clubs delegats pel Govern per impartir la formació.
+2. En un termini màxim de quinze dies hàbils a comptar de la data de presentació de la sol·licitud, el departament competent en matèria de transport comunica a les persones sol·licitants si han estat admeses o no com a candidates a participar en la prova d’aptituds.
+3. El departament competent en matèria de transport facilita la informació sobre la formació i la prova d’aptituds.
+4. En cas que una persona no sigui admesa com a candidata, el departament competent en matèria de transport ha de motivar la denegació de la sol·licitud i reemborsar l’import abonat per al dret d’examen.
+5. La inscripció dona dret a examinar-se en dos convocatòries consecutives. Només en cas de força major, degudament justificada per escrit, no es considera esgotada la convocatòria i es posposa fins a la convocatòria següent.

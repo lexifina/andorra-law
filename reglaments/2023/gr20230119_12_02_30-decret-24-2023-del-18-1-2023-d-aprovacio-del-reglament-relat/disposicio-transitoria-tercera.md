@@ -1,0 +1,5 @@
+# Disposició transitòria tercera. Termini per obtenir un títol reconegut pel Govern per pilotar embarcacions andorranes per a les persones residents a Andorra que disposen d’un títol estranger
+1. La persona física resident a Andorra, andorrana o estrangera amb autorització de residència o residència i treball, que té una embarcació andorrana i que disposa d’un títol estranger, ha d’homologar-lo.
+2. L’homologació es fa a demanda del titular. La persona interessada ha de presentar al Servei de Tràmits la sol·licitud oficial adreçada al departament competent en matèria de transport degudament omplerta i signada, acompanyada d’una fotografia de carnet, del certificat mèdic oficial i del títol original. El titular pot delegar aquest tràmit al Club Nàutic d’Andorra.
+3. El títol emès pel Govern obté la caducitat del títol estranger. Quan la substitució es fa per la pròrroga de la vigència, el títol estranger se substitueix pel títol andorrà i el termini de vigència és de deu anys d’acord amb el que disposa aquest Reglament.
+4. El termini màxim per homologar el títol estranger pel títol andorrà és de dos anys.
