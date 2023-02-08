@@ -1,0 +1,4 @@
+# Article 13. Informació o certificat d’inscripció al Registre d’Embarcacions d’Esbarjo i Esportives
+1. Es pot donar informació o expedir certificats de la situació registral de les embarcacions matriculades al Registre d’Embarcacions d’Esbarjo i Esportives a la persona interessada que ho sol·licita. Com a persona interessada s’entén la persona física o jurídica a la qual corresponen les dades de caràcter personal objecte de tractament, segons el Reglament de l’Agència Andorrana de Protecció de dades vigent.
+2. Per fer la demanda, la persona interessada ha de presentar al Servei de Tràmits la sol·licitud oficial de petició d’informació adreçada al Registre d’Embarcacions d’Esbarjo i Esportives degudament omplerta i signada.
+3. Les consultes s’han de fer via sol·licitud. El Registre d’Embarcacions d’Esbarjo i Esportives no facilita cap dada via oral o telefònica, ni via correu electrònic.
