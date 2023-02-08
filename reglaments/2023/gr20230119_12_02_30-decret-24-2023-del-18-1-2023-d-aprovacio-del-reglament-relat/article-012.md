@@ -1,0 +1,4 @@
+# Article 12. Resultat de l’examen teòric de la prova d’aptituds i continuació per superar la prova d’aptituds
+1. Una vegada fet i corregit l’examen teòric de la prova d’aptituds, el departament competent en matèria de transport comunica el resultat al candidat.
+2. El candidat que no ha superat la prova d’aptituds pot demanar una revisió d’examen al departament competent en matèria de transport, sempre que ho sol·liciti concertant cita prèvia dins el termini màxim d’un mes des de la comunicació de no superació, sense perjudici de la possibilitat de presentar un recurs administratiu d’acord amb la normativa vigent.
+3. Un cop superat l’examen teòric i per superar la prova d’aptituds, el candidat ha de fer les formacions necessàries per obtenir el títol que desitja i que estan indicades en l’article 4 d’aquest Reglament.

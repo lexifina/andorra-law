@@ -1,0 +1,2 @@
+# Article 11. Comunicacions
+A efectes d’aquest Reglament, per facilitar la gestió i la comunicació entre el departament competent en matèria de transport i els candidats, s’informa els candidats que la seva inscripció ha estat acceptada mitjançant un correu electrònic o una trucada telefònica, a l’adreça electrònica o al número de telèfon que indiqui la persona sol·licitant en la sol·licitud d’inscripció.

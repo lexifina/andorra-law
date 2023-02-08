@@ -1,0 +1,2 @@
+# Article 13. Candidats que no han esgotat les dos convocatòries a què tenen dret amb la inscripció
+En el moment que el departament competent en matèria de transport convoca una nova prova, ho comunica a tots els candidats que no han superat la prova anterior o no s’hi han presentat amb justificació i que no han esgotat les dos convocatòries, per informar- los que se’ls inscriu automàticament a la nova convocatòria i que, si escau, renovin la documentació i la informació de la inscripció.
