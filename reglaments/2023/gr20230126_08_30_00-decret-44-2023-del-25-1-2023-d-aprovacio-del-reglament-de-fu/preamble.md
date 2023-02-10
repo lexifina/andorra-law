@@ -1,0 +1,7 @@
+Decret 44/2023, del 25 de gener del 2023
+Decret 44/2023, del 25-1-2023, d’aprovació del Reglament de funcionament de l’Institut Andorrà de les Dones.
+Exposició de motius
+L’Institut Andorrà de les Dones, creat mitjançant la Llei 6/2022, del 31 de març, per a l’aplicació efectiva del dret a la igualtat de tracte i d’oportunitats i a la no-discriminació entre dones i homes, es configura com una entitat de dret públic, amb personalitat jurídica i patrimoni propis amb plena capacitat per complir les seves finalitats. En aquest sentit, la missió principal de l’Institut Andorrà de les Dones és promoure la participació de les dones en la vida política, cultural, econòmica i social en igualtat de condicions i d’oportunitats que els homes, així com prevenir i eliminar les discriminacions per raó de sexe.
+L’article 27 de la Llei 6/2022 de referència fixa les funcions, els objectius, les competències, l’organització i el finançament de l’Institut Andorrà de les Dones. Així mateix, la disposició final dinovena de la llei esmentada encomana al Govern el desenvolupament reglamentari del règim de funcionament.
+En compliment del manament legal, es promou aquest Reglament, que es desglossa en sis articles, que defineixen el funcionament intern i completen la regulació legal de l’Institut Andorrà de les Dones.
+Ateses les consideracions esmentades, a proposta de la ministra d’Afers Socials, Joventut i Igualtat, el Govern, en la sessió del 25 de gener del 2023, aprova aquest Decret amb el contingut següent:
