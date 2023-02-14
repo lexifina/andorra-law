@@ -1,0 +1,4 @@
+# Article 2. Estat d’ingressos i despeses
+a) En l’estat de despeses del Comú de Canillo es concedeixen crèdits per fer front a les despeses per un import total de 20.240.504,00 euros amb uns crèdits de despeses corrents per un import total de 10.460.204,00 euros i uns crèdits per despeses de capital per un import de 9.780.300,00 euros.
+b) En l’estat de comptes del Complex Esportiu i Social del Palau de Gel d’Andorra, SAU es concedeixen crèdits per atendre la totalitat de les seves obligacions per un total de 7.436.807,00 euros. Els recursos previstos durant l’exercici se xifren en 7.436.807,00 euros.
+c) El pressupost de despeses del Comú de Canillo es finança amb els drets econòmics que es preveuen liquidar durant l’exercici, especificats en l’estat d’ingressos i estimats en un total de 20.240.504,00 euros.
