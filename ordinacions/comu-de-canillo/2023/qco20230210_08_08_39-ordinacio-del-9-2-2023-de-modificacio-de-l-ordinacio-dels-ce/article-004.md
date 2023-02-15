@@ -1,0 +1,6 @@
+# Article 4. Es modifica l’article 14 de l’Ordinació de cementiris de la parròquia de Canillo, que queda redactat com segueix:
+“Article 14. Exhumacions, retirades o trasllats.
+1. L’exhumació, la retirada i/o el trasllat de despulles, de les urnes cineràries o de les cendres dels contenidors dels columbaris, nínxols o tombes requereix la prèvia autorització expressa del Comú i haurà d’efectuar-se amb urnes o contenidors biodegradables.
+La petició d’exhumació, de retirada i/o de trasllat de despulles ha de ser instada pel titular del nínxol o tomba, al Comú de Canillo, amb identificació de la identitat del cadàver a exhumar, i sense perjudici de l’obligació d’aquest d’informar de l’exhumació als parents propers de la persona a exhumar als efectes oportuns i, també, sense perjudici d’aquelles comprovacions que el Comú entengui pertinents abans d’autoritzar l’exhumació.
+2. No es podrà procedir a l’exhumació, la retirada i/o el trasllat en el termini de sis anys des de l’última inhumació, salvat que circumstàncies especials així ho justifiquin i prèvia autorització del Comú.
+3. L’acompliment dels tràmits anteriors no és necessari en cas d’exhumacions, retirades i/o trasllats ordenats per l’autoritat judicial.”
