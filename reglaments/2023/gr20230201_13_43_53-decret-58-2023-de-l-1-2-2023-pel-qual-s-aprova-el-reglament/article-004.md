@@ -1,0 +1,3 @@
+# Article 4. Formats accessibles
+1. Els formats accessibles per facilitar la informació o per altres actuacions relatives a l’exercici del dret de vot de la persona amb discapacitat han de ser, ateses les barreres que es troben les persones amb discapacitat, els més efectius, adients i acceptats per exercir el seu dret de la manera més autònoma possible, i que, en tot cas, siguin compatibles amb el secret del vot.
+2. Els formats bàsics que es poden emprar en general són: la tinta (amb diferents mides de lletra), la lectura fàcil (amb pictogrames i símbols o sense), el sistema Braille, l’audiodescripció, la llengua de signes, el suport sonor, el suport electrònic i la informació audiovisual subtitulada.
