@@ -1,0 +1,12 @@
+# Article 3. Procediment
+El procediment per poder fer ús d’aquesta modalitat és el fixat per l’article 35 de la Llei 44/2022, que exigeix que els interessats ho demanin expressament.
+Les fases que ha de seguir el procediment esmentat són les següents:
+1. Sol·licitud de vot per dipòsit judicial per correu. La sol·licitud ha de reunir els requisits següents:
+a) Per a cada elecció o referèndum, els electors han de fer arribar la sol·licitud de vot per dipòsit judicial per correu abans de les 12 hores del quinzè dia hàbil a comptar de la data de publicació de la convocatòria de les eleccions. Aquesta sol·licitud la poden descarregar de la pàgina web del comú on consten inscrits.
+b) Aquesta sol·licitud, un cop omplerta, s’ha de fer arribar per correu ordinari a l’adreça postal del comú corresponent o per correu electrònic a l’adreça electrònica que s’habiliti per a aquesta finalitat i que s’ha de trobar disponible a la pàgina web de cada comú, sense perjudici que també es pugui descarregar de la pàgina web que es pugui crear per a les eleccions o el referèndum de què es tracti.
+c) Aquesta sol·licitud també es pot efectuar personalment prop de les dependències comunals corresponents.
+2. Un cop rebuda la sol·licitud, els comuns comuniquen per qualsevol mitjà, fins i tot telemàtic, i com a molt tard el dia hàbil següent al de la sol·licitud del vot per correu, als electors l’acusament de recepció de la mateixa sol·licitud així com la correcta inscripció de l’elector en el cens electoral.
+3. El comú comunica al Govern els electors que han sol·licitat el vot per correu i que estan inscrits correctament al cens electoral.
+4. Una vegada proclamades les candidatures, el Govern, per compte del comú corresponent, envia als electors que han sol·licitat aquesta modalitat de vot un sobre amb el material electoral, que estableix l’apartat 3 de l’article 35 de la Llei 44/2022, al domicili que apareix a la sol·licitud de vot per dipòsit judicial per correu.
+5. Per procedir al vot se segueixen les instruccions establertes a l’apartat 4 de l’article 35 de la Llei 44/2022.
+6. El vot per dipòsit judicial per correu es pot efectuar des del moment en què l’elector que hi té dret rep el material electoral i ha de ser lliurat a l’entitat de missatgeria amb servei internacional mencionada a l’article 4 fins a les 00.00 hores del quart dia natural anterior a la data de celebració de les eleccions o el referèndum de què es tracti, termini que ha de garantir la recepció a la Batllia.
