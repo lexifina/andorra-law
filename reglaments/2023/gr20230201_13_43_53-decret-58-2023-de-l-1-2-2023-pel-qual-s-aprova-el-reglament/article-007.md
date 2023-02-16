@@ -1,0 +1,5 @@
+# Article 7. Espais electorals
+1. Per garantir l’accessibilitat i l’habilitació dels col·legis electorals que estableix l’article 37 de la Llei 44/2022, el Govern i els comuns han de verificar que reuneixen les condicions preceptuades a la normativa sobre accessibilitat.
+2. Els espais de la Batllia destinats a emetre el dipòsit judicial presencial han de reunir les mateixes condicions d’accessibilitat que les establertes per als col·legis electorals.
+3. En l’habilitació dels espais electorals s’han d’incloure mesures d’accessibilitat cognitiva, especialment per a les persones amb discapacitat intel·lectual. A aquest efecte, s’han de tenir en compte el tipus, el color i la lletra dels cartells senyalitzadors, que es poden complementar, quan es consideri necessari, amb pictogrames i símbols. Per tal d’unificar aquestes mesures, el Govern, amb la col·laboració dels comuns i la Batllia, ha de facilitar els materials adients.
+4. Les persones que presideixin les meses electorals, quan ho considerin necessari, han d’establir prioritats en l’accés a les meses electorals per a la votació a les persones amb discapacitat o que es trobin en situació de malaltia greu.
