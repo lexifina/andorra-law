@@ -1,0 +1,4 @@
+# Article 5. Tractament dels projectes / activitats del banc
+Sens perjudici dels termes d’aquest acord, el Principat d’Andorra ha de:
+(a) Assegurar que els projectes, així com els contractes adjudicats per a la seva execució, i altres activitats del banc, es beneficiïn, pel que fa a qüestions fiscals, duaneres i d’un altre tipus, d’un tracte no menys favorable que el concedit als projectes o contractes o altres activitats finançats o garantits o prestats per qualsevol altra institució financera internacional, o concedits en virtut de qualsevol acord bilateral en relació amb aquestes qüestions o d’acord amb la legislació nacional, segons el que sigui més favorable.
+(b) Atorgar a cada projecte protecció i seguretat de forma plena i constant contra l’expropiació, i preservar la capacitat del projecte per generar ingressos, dels quals es pot fer ús per atendre les obligacions relacionades amb el finançament contret en relació amb el projecte.
