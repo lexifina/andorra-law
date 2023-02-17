@@ -1,0 +1,2 @@
+# Article 3. Fiscalitat del banc
+Els interessos i tots els altres pagaments deguts al banc i derivats de les activitats que preveu el present acord, inclosa la prestació d’assistència tècnica, així com els actius i els ingressos del banc relacionats amb aquestes activitats, estan exempts d’impostos. Cap activitat del banc al territori del Principat d’Andorra en relació amb qualsevol afer contingut en aquest acord fa que el banc o els seus actius estiguin subjectes a impostos.

@@ -1,0 +1,2 @@
+# Article 6. Licitació pública i normes mediambientals i socials
+El banc pot condicionar el finançament de projectes o la prestació d’assistència tècnica al fet que (1) les modalitats de participació en les licitacions i altres procediments competitius per a l’adjudicació de contractes s’ajustin a les normes i els procediments del banc vigents en cada moment; i (2) els projectes compleixin les normes mediambientals i socials de conformitat amb les regles i els procediments del banc vigents en cada moment.
