@@ -1,0 +1,6 @@
+Decret 91/2023, del 22 de febrer del 2023
+Decret 91/2023, del 22-2-2023, de modificació del Decret 46/2023, del 25-1-2023, d’aprovació del Reglament d’aplicació de la Llei dels agents i gestors immobiliaris.
+Vistes les disposicions finals segona, cinquena i setena de la Llei 40/2022, de l’1 de desembre, de modificació de la Llei 6/2008, del 15 de maig, d’exercici de professions titulades i de col·legis professionals, la qual modifica l’article 3 de la Llei dels agents i gestors immobiliaris, del 15 de desembre del 2000, atorga un termini de sis mesos perquè el Govern efectuï les modificacions reglamentàries necessàries, i estableix l’entrada en vigor de la Llei, respectivament;
+Atès que, donant compliment a la disposició final cinquena de la Llei 40/2022, de l’1 de desembre, de modificació de la Llei 6/2008, del 15 de maig, d’exercici de professions titulades i de col·legis professionals, el Govern, en data 25-1-2023, va aprovar el Reglament d’aplicació de la Llei dels agents i gestors immobiliaris;
+Atès que la Llei 40/2022 entra en vigor en el termini de sis mesos des que es publica, escau modificar l’entrada en vigor del Decret 46/2023.
+Per tot el que s’ha exposat, a proposta del ministre de Presidència, Economia i Empresa en funcions, el Govern, en la sessió del 22 de gener del 2023, aprova aquest Decret amb el contingut següent:
