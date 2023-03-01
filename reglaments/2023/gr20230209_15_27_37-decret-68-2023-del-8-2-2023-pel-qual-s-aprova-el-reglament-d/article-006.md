@@ -1,0 +1,3 @@
+# Article 6. Contingut del Programa
+1. El Programa pretén fomentar la inclusió social i laboral, mitjançant la contractació temporal durant un període d’entre un mes i sis mesos, de les persones demandants d’ocupació en recerca de feina inscrites al SOA que formin part d’un dels col·lectius de persones amb dificultats d’inclusió al mercat laboral detallats en l’article 4 d’aquest Reglament, i que siguin seleccionades en reunir els requisits de les ofertes d’ocupació presentades al SOA.
+2. El Programa pot tenir un component formatiu en funció de les necessitats específiques de cada persona contractada, segons determini el SOA, amb l’objectiu d’incrementar el seu grau d’ocupabilitat.
