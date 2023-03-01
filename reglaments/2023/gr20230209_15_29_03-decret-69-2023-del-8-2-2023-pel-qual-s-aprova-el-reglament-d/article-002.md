@@ -1,0 +1,3 @@
+# Article 2. Règim jurídic
+1. El Programa desenvolupa les previsions establertes en el Reglament de l’ocupació, aprovat pel Decret del 12-2-2020, especialment als articles del 28 al 32, pel que fa a la convocatòria i el procediment per a la tramitació i la resolució de les sol·licituds, com també amb relació al recurs, la revisió, la revocació i la restitució i la renúncia.
+2. La relació laboral que s’estableix entre les empreses i les persones inscrites al SOA seleccionades per acollir-se al Programa es regula per la Llei 31/2018, del 6 de desembre, de relacions laborals. El Departament d’Ocupació i Treball queda exonerat de qualsevol qüestió que pugui sorgir en la relació laboral entre l’empresa i la persona destinatària del Programa.
