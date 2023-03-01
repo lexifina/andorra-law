@@ -1,0 +1,6 @@
+# Article 13. Conservador d’ascensors
+1. El conservador d’ascensors és la persona física que té coneixements suficients per desenvolupar les activitats de manteniment i les modificacions importants a què es refereix aquest Reglament.
+2. El conservador d’ascensors ha de desenvolupar la seva activitat en el si d’una empresa conservadora d’ascensors habilitada i ha de complir i poder acreditar al ministeri competent, quan aquest últim ho requereixi en l’exercici de les seves facultats d’inspecció, comprovació i control, una de les condicions següents:
+a) Que disposa d’un títol universitari el pla d’estudis del qual cobreix les matèries objecte del Reglament d’ascensors (electromecànica).
+b) Que disposa d’un títol de formació professional o d’un certificat de capacitació professional l’àmbit competencial del qual coincideix amb les matèries objecte d’aquest Reglament, així com les reconegudes en el Reglament de les capacitacions professionals de seguretat i qualitat industrial.
+c) Que té reconeguda una competència professional adquirida per experiència laboral d’un mínim de cinc anys, mitjançant el reconeixement de les competències professionals adquirides per experiència laboral, en les matèries objecte d’aquest Reglament d’aparells d’elevació.

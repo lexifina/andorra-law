@@ -1,0 +1,18 @@
+# Annex II. Control final de modificació important
+1. L’empresa que hagi de fer la modificació important (d’ara endavant, “l’empresa”) ha de prendre totes les mesures necessàries perquè la modificació important que es dugui a terme en un ascensor s’ajusti al model descrit en el certificat d’examen de tipus de modificació important, fet segons l’annex l, i l’ascensor modificat compleixi les prescripcions reglamentàries o els requisits essencials de seguretat i salut aplicables.
+2. L’empresa ha d’elegir l’organisme de notificació, d’acord amb l’article 15 d’aquest Reglament, que ha de dur a terme o ha de fer que es dugui a terme el control final de la modificació important de l’ascensor.
+L’organisme de notificació ha de rebre la documentació següent:
+a) El pla de conjunt de l’ascensor modificat.
+b) Els plànols i els esquemes necessaris per al control final, sobretot els esquemes dels circuits de comandament.
+c) Un exemplar, si escau, del complement de les instruccions d’utilització.
+L’organisme de notificació no pot exigir plànols detallats o informació precisa que no siguin necessaris per comprovar la conformitat de la modificació important amb el model descrit en el certificat d’examen de tipus de modificació important, i la conformitat de l’ascensor modificat amb la reglamentació aplicable.
+3. Per comprovar la conformitat de l’ascensor modificat amb les prescripcions reglamentàries corresponents o els requisits de seguretat i salut, l’organisme de notificació ha de fer els assajos i/o les proves adequats. Aquests assajos i/o proves no poden ser més severs que els exigits per a la primera posada en servei de l’ascensor.
+Els assajos i/o proves esmentats s’han de referir principalment, si és pertinent, a:
+a) L’examen de la documentació, per comprovar que la modificació s’ajusta al model aprovat en l’examen de tipus de modificació important.
+b) El funcionament de l’ascensor modificat buit i amb càrrega màxima, per comprovar el muntatge correcte i el bon funcionament dels dispositius de seguretat (extrem del recorregut, bloquejos, etc.).
+c) El funcionament de l’ascensor modificat buit i amb càrrega màxima, per comprovar el funcionament correcte dels dispositius de seguretat en cas d’interrupció del subministrament d’energia.
+d) L’assaig estàtic amb una càrrega que sigui 1,25 vegades la càrrega nominal.
+Després d’aquests assajos, l’organisme de notificació ha de comprovar que no s’ha produït cap deformació ni deteriorament que posi en perill la utilització de l’ascensor modificat.
+4. Si l’ascensor modificat compleix les disposicions de la reglamentació aplicable, l’organisme de notificació ha d’expedir un certificat d’inspecció i control final de modificació important, en el qual han de constar els controls i els assajos efectuats.
+Si l’organisme de notificació es nega a expedir el certificat d’inspecció i control final de modificació important, ha de motivar la seva decisió de manera detallada i precisar els requisits que es consideren incomplerts, així com informar de la possibilitat de recurs davant el ministeri competent. Si l’empresa accepta la decisió de l’organisme de notificació, o aquesta última, si escau, és confirmada per l’òrgan del ministeri competent, ha de sol·licitar un nou control final davant del mateix l’organisme de notificació.
+5. L’empresa ha de conservar una còpia de la declaració de conformitat i del certificat d’inspecció i control final de modificació important durant un període d’almenys deu anys, a partir de l’última data de realització d’una modificació important de l’ascensor de conformitat amb el model objecte d’examen de tipus.
