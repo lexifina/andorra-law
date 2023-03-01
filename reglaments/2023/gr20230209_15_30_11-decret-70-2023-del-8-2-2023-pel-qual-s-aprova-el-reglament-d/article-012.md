@@ -1,0 +1,3 @@
+# Article 12. Concurrència i incompatibilitats
+1. Per a les empreses beneficiàries i per a les persones destinatàries del Programa, els seus beneficis no són compatibles amb els d’altres programes que es puguin aprovar en desenvolupament del Reglament de l’ocupació, llevat que s’indiqui altrament en el programa corresponent.
+2. Per a les persones destinatàries del Programa, la contractació és incompatible amb els ajuts econòmics per desocupació involuntària regulats en la reglamentació en matèria de prestacions econòmiques dels serveis socials i sociosanitaris, i amb altres programes que es puguin aprovar per desenvolupar el Reglament de l’ocupació, llevat que s’indiqui altrament en el programa corresponent.
