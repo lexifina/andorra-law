@@ -1,0 +1,2 @@
+# Article 7. Informació als titulars de la instal·lació
+A més de les instruccions per a l’usuari que han d’acompanyar els ascensors o si es tracta d’ascensors de velocitat fins a 0,15 m/s, respectivament, l’instal·lador o el fabricant, segons correspongui, ha de lliurar al titular la informació pertinent relativa a les obligacions de manteniment i la inspecció periòdica, la qual ha de ser actualitzada per l’empresa conservadora, en funció de les prescripcions reglamentàries vigents en cada moment.

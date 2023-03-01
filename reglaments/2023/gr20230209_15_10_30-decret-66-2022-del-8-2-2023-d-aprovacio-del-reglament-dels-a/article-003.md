@@ -1,0 +1,27 @@
+# Article 3. Definicions
+A efectes d’aquest Reglament, s’entén per:
+1. Aparell elevador: aparell d’elevació que serveix nivells específics, amb un habitacle que es desplaça seguint guies rígides i inclinades a un angle superior a quinze graus sobre l’horitzontal o dispositiu d’elevació que es desplaça seguint un recorregut fix, encara que no segueixi guies rígides.
+2. Habitacle: part de l’aparell elevador en la qual se situen les persones o objectes per ser elevats o baixats.
+3. Aparell elevador model: aparell elevador representatiu la documentació tècnica del qual mostra com s’han respectat els requisits essencials de salut i seguretat en els aparells elevadors derivats de l’aparell elevador model, en funció de paràmetres objectius, i en què s’utilitzen components de seguretat per a aparells elevadors idèntics.
+4. Comercialització: tot subministrament, remunerat o gratuït, d’un component de seguretat per a un aparell elevador, per distribuir-lo o utilitzar-lo en el mercat de Principat en el transcurs d’una activitat comercial.
+5. Introducció al mercat: la primera comercialització en el mercat d’un component de seguretat per a aparells elevadors, o el subministrament, remunerat o gratuït, d’un aparell elevador per utilitzar-lo en el Principat en el transcurs d’una activitat comercial.
+6. Instal·lador: persona física o jurídica que assumeix la responsabilitat del disseny, la fabricació, la instal·lació i la introducció en el mercat de l’aparell elevador.
+7. Fabricant: persona física o jurídica que fabrica un component de seguretat per a aparells elevadors o que n’encarrega el disseny o la fabricació, i que comercialitza aquest component de seguretat per a aparells elevadors sota el seu nom o marca registrada.
+8. Conservador: tota persona física o jurídica establerta al Principat que ha rebut un mandat per escrit d’un instal·lador o un fabricant per actuar en el seu nom en tasques específiques de manteniment, reparació i modificacions importants.
+9. Representant autoritzat: tota persona física o jurídica establerta al Principat que ha rebut un mandat per escrit d’un instal·lador o un fabricant per actuar en el seu nom en tasques específiques de manteniment.
+10. Importador: tota persona física o jurídica establerta al Principat que introdueixi en el mercat nacional un component de seguretat per a aparells elevadors.
+11. Distribuïdor: tota persona física o jurídica integrada en la cadena de distribució, diferent del fabricant o l’importador, que comercialitzi un component de seguretat per a aparells elevadors.
+12. Agents econòmics: l’instal·lador, el fabricant, el representant autoritzat, l’importador, el distribuïdor i el titular i/o arrendatari.
+13. Titular: la persona jurídica a nom de la qual va el títol de propietat de l’aparell elevador.
+14. Arrendatari: la persona que rep o que pren en arrendament un aparell elevador o efectua una obra o presta un servei a favor del titular.
+15. Especificació tècnica: document en el qual es defineixen els requisits tècnics d’un aparell elevador o un component de seguretat per a aparells elevadors (manual instruccions).
+16. Norma harmonitzada: norma harmonitzada d’acord amb la definició de l’article 2, punt 1, lletra c, del Reglament (UE) núm. 1025/2012: norma europea adoptada seguint una petició de la Comissió per a la implantació de l’harmonització del dret comunitari.
+17. Acreditació: acreditació d’acord amb la definició de l’article 2, punt 10, del Reglament (CE) núm. 765/2008: declaració per part d’un organisme nacional d’acreditació que un organisme d’avaluació de la conformitat compleix els requisits fixats d’acord amb normes harmonitzades i, quan sigui procedent, altres requisits addicionals, inclosos els establerts en els esquemes sectorials pertinents, per exercir activitats específiques d’avaluació de la conformitat.
+18. Organisme d’acreditació nacional: organisme nacional d’acreditació d’acord amb la definició de l’article 2, punt 11, del Reglament (CE) núm. 765/2008: cos únic d’un estat membre amb autoritat pública per dur a terme l’acreditació.
+19. Avaluació de la conformitat: el procés pel qual s’avalua si se satisfan els requisits essencials de salut i seguretat d’aquest Reglament en relació amb un aparell elevador o un component de seguretat per a aparells elevadors.
+20. Organisme notificat: un organisme que exerceix activitats d’avaluació de la conformitat, que inclouen calibratge, assaig, certificació i inspecció.
+21. Organisme d’inspecció i control: un organisme que exerceix activitats d’avaluació de la conformitat que inclouen la inspecció i la certificació.
+22. Recuperació: en relació amb un aparell elevador, qualsevol mesura destinada a obtenir el desmuntatge i l’eliminació segura d’un aparell elevador i, en relació amb un component de seguretat per a aparells elevadors, qualsevol mesura destinada a obtenir la devolució d’un component de seguretat per a aparells elevadors ja posat a disposició de l’instal·lador o l’usuari final.
+23. Retirada: qualsevol mesura destinada a impedir la comercialització d’un component de seguretat per a aparells elevadors en la cadena de subministrament.
+24. Legislació d’harmonització de la Unió: tota legislació de la Unió Europea que harmonitzi les condicions per a la comercialització dels productes.
+25. Marcatge CE: un marcatge pel qual el fabricant indica que l’aparell elevador o component de seguretat per a aparells elevadors és conforme a tots els requisits aplicables establerts en la legislació d’harmonització de la Unió Europea que en preveu la col·locació.
