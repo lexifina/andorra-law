@@ -1,0 +1,16 @@
+Reglament
+Reglament del 27-2-2023 de modificació del reglament de personal del Comú de la Massana.
+Vist que en data 15 de desembre del 2000, el Consell General va aprovar la Llei de la funció pública en la que nomena a tots els treballadors de l’Administració general i comunal, funcionaris i agents de l’administració de caràcter indefinit, i que els hi atorga una sèrie de condicions especials, que no tenien fins aleshores;
+Vist que la citada Llei va deixar a decisió dels Comuns el tractament de l’antiguitat del personal comunal adscrit abans de la seva entrada en vigor;
+Vist que cadascuna de les Administracions públiques va decidir gratificar com li va semblar els anys treballats pels seus treballadors abans de l’entrada en vigor de la Llei de la funció pública.
+Vist que pel que respecta al Comú de La Massana, aquest va decidir remunerar retroactivament amb l’import d’un sol trienni tots els anys treballats pels seus treballadors abans de l’any 2002, independentment del temps que portaven treballant al Comú.
+Vist que aquesta voluntat política es va articular a través de una disposició transitòria afegida a l’Ordinació comunal que deia “Al personal que fins a la data d’entrada en vigor d’aquesta Ordinació porti 3 anys o més de prestació als serveis del Comú li correspondrà un complement personal d’antiguitat de la quantia d’un trienni”.
+Vist que aquesta disposició transitòria fou l’encarregada d’efectuar la transició entre el règim laboral dels treballadors comunals abans de ser funcionaris, al nou règim dels treballadors com a funcionaris establert per la Llei de la funció pública.
+Vist el caràcter d’eficàcia temporal d’aquesta disposició transitòria, aquesta un cop va ser aplicada va quedar derogada;
+Vist que aquest règim d’antiguitat ha estat el que s’ha aplicat des d’aleshores sense que mai cap equip polític hagi tingut la voluntat de modificar-lo tot i les nombroses modificacions de la Ordinació de la funció pública del Comú de La Massana.
+Vist que els treballadors amb antiguitat anterior al 2002, han manifestat al Comú, sentir-se perjudicats per la decisió política que es va prendre al seu dia, ja que a comptar del moment en que la Llei 1/2019, del 17 de gener, de la funció pública, va crear el mecanisme de mobilitat interna entre les diferents administracions, respectant-los els complements d’antiguitat, els treballadors del Comú de La Massana i els treballadors d’altres administracions quan accedeixen a la mobilitat interna gaudeixen de condicions econòmiques diferents amb la mateixa antiguitat.
+Atès l’exposat, el Comú decideix una gratificació suplementària a partir del mes de maig del 2022 per totes les persones que treballaven al Comú abans del 2002 i que actualment continuen treballant-hi per la seva dedicació i implicació i a fi de compensar dita desigualtat;
+El Comú de La Massana, en la seva sessió ordinària del Consell de Comú de 23 de febrer del 2023 ha aprovat la següent modificació de l’article 14.3 i l’article 14.3.4 pel qual es crea el complement de gratificació, com segueix:
+Reglament de modificació del reglament de personal del comú de la Massana
+Article primer
+Es modifica i s’amplia el contingut de l’article 14.3 del Reglament de personal del Comú de La Massana en els següents termes:
