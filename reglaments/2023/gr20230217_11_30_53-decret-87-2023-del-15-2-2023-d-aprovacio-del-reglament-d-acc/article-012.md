@@ -1,0 +1,2 @@
+# Article 12. Provisió de places de cap i sotscap d’unitat i cap de grup o responsable de secció
+Els caps i sotscaps de les unitats i els caps de grups i seccions són designats i destituïts lliurement pel ministre competent en matèria de justícia, a proposta de la Direcció del Cos, entre els membres del Cos que compleixin els requisits establerts reglamentàriament. Aquesta decisió s’ha de comunicar a la Secretaria d’Estat de Funció Pública.
