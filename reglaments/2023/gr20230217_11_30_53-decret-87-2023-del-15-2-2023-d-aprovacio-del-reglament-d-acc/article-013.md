@@ -1,0 +1,6 @@
+## Capítol tercer. Bases de la convocatòria
+# Article 13. Definició
+1. Els processos de provisió de llocs de treball per al Cos Penitenciari es regeixen per les normes contingudes en les bases específiques de cada convocatòria, que s’han d’ajustar a la Llei del Cos Penitenciari, als reglaments que la desenvolupen i, subsidiàriament, a la Llei de la funció pública.
+2. Les bases de la convocatòria són el document públic que regula la convocatòria i recull els requisits del procés de provisió d’una o més places vacants o de nova creació, que informa del procediment que s’ha de seguir per cobrir-les i que conté la informació bàsica que han de conèixer les persones candidates que aspiren a ocupar les places.
+3. El ministre responsable de la justícia aprova, si escau, a proposta del Comitè Tècnic de Selecció, les bases de la convocatòria corresponents a la provisió de les places vacants o de nova creació en tots els processos de selecció.
+4. En atenció als llocs que cal proveir i, en especial, als perfils professionals que aquests llocs requereixen, les bases de la convocatòria poden incloure la valoració d’altres coneixements, habilitats i aptituds concretes complementaris que facilitin i garanteixin la selecció de la persona candidata més idònia.
