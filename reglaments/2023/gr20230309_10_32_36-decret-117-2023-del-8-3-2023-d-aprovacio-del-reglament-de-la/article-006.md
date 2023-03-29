@@ -1,0 +1,3 @@
+# Article 6. Assignació de la categoria
+La categoria dels apartaments turístics s’estableix d’acord amb uns requisits mínims de compliment obligat per a cada una de les categories a què es vulgui acollir l’establiment, més una puntuació mínima obligatòria que es determina per l’assoliment de diversos requisits voluntaris de puntuació variable. Aquests requisits mínims i puntuació fan referència a les diverses àrees d’avaluació que s’indiquen a l’article 14 d’aquest Reglament.
+A la puntuació obtinguda s’hi aplica la seva ponderació de la reputació en línia, segons el procediment a què fa referència l’article 16 d’aquest Reglament. L’aplicació d’aquesta ponderació dona com a resultat la puntuació final obtinguda per l’establiment, que determina la seva categoria.
