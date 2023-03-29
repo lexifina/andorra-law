@@ -1,0 +1,9 @@
+# Article 5. Obligacions administratives
+Els establiments de la modalitat càmpings estan constituïts en una unitat empresarial d’explotació, degudament inscrita al Registre de Comerç, amb l’objecte propi de l’activitat comercial de càmping.
+La unitat empresarial d’explotació d’un establiment de la modalitat càmpings ha d’estar composta per una única titularitat empresarial, ha de disposar com a mínim de dos unitats d’acampada o d’estacionament d’autocaravanes (excepte en el cas del glàmping), i ha de desenvolupar l’activitat de forma habitual.
+En cas que en un establiment d’allotjament turístic el servei de restauració sigui proporcionat per una tercera persona amb un número de registre de comerç diferent del de l’allotjament turístic, aquest establiment ha de complir els requisits següents:
+1. El servei ha de correspondre a l’exigit a la categoria de l’establiment.
+2. La persona física o jurídica que assumeix la responsabilitat de tots els serveis amb referència a la normativa davant de l’Administració, pel que fa als clients de l’allotjament, és el titular del registre de l’allotjament.
+3. El servei de restauració s’ha de prestar en el mateix recinte del càmping o del complex turístic de l’allotjament.
+4. El servei de restauració ha d’estar obert com a mínim en les mateixes dates que el càmping.
+Sempre que sigui sota una única titularitat empresarial d’explotació, un establiment de la modalitat càmpings pot formar part d’un complex turístic (resort). S’entén per complex turístic un conjunt d’allotjaments turístics d’igual o diferent grup, amb instal·lacions i serveis comuns situats al mateix recinte, destinats a desenvolupar una activitat comuna. Els serveis de recepció, bar, restaurant i tots els que es tinguin en compte a l’hora de validar la classificació poden ser compartits entre els allotjaments turístics que constitueixen el complex turístic.
