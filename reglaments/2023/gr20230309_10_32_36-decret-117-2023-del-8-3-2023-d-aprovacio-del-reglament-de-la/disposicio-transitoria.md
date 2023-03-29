@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els establiments d’allotjament turístic de la modalitat apartaments turístics que en la data d’entrada en vigor d’aquest Reglament estiguin degudament classificats i en possessió de la placa de classificació oficial que els identifica com a apartaments turístics, disposen d’un any, a partir de la data d’entrada en vigor d’aquest Reglament, per adaptar-se als requisits demanats en aquest Reglament, conforme al seu grup i categoria.

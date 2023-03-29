@@ -1,0 +1,2 @@
+# Article 3. Establiments comercials d’utilització pública
+Els apartaments turístics estan constituïts en una unitat empresarial d’explotació inscrita al Registre de Comerç, dedicada a prestar, de manera habitual i professional, amb altres serveis de caràcter complementari o sense, allotjament en apartaments o estudis dotats de mobiliari, instal·lacions, serveis i equips per a la preparació, conservació i consum d’aliments freds i calents. En els serveis de caràcter complementari s’hi pot incloure la neteja, amb una freqüència regular, de les dites unitats i dependències.
