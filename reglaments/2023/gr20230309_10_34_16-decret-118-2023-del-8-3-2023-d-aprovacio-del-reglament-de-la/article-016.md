@@ -1,0 +1,5 @@
+# Article 16. Bungalous: definicions generals de llit, sofà llit i llitera
+1. Definicions:
+a) Llit: llit independent al qual s’accedeix a peu pla i que no forma part d’una llitera; no pot ser llit plegable, ni sofà llit, i ha de complir la mida mínima exigida per a la seva categoria, segons es detalla en l’annex 2.
+b) Llitera: conjunt de dos llits individuals construïts expressament l’un damunt de l’altre, amb una separació vertical mínima de 75 cm entre llits. Les lliteres han de complir la normativa europea vigent que regula els requisits de seguretat, resistència i durabilitat per a les lliteres i els llits alts d’ús domèstic i públic. Han de comptar amb una barrera protectora al llit superior (a ambdós costats si no hi ha paret) que s’elevi com a mínim 16 cm per sobre del matalàs, i la distància entre el llit superior i el sostre ha de ser com a mínim de 60 cm.
+c) Sofà llit: sofà o divan que pot convertir-se en un llit. La mida mínima del matalàs del sofà llit individual ha de ser de 80 x 190 cm i la del sofà llit doble de 135 x 190 cm, i de 13 cm de gruix.

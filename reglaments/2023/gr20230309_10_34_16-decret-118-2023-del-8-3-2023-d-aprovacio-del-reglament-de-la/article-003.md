@@ -1,0 +1,2 @@
+# Article 3. Requisits mínims per a la classificació dins de la modalitat càmpings
+Els establiments que no reuneixin els requisits mínims per a la classificació dins d’un dels grups d’allotjament de la modalitat càmpings no poden utilitzar la seva denominació. La utilització de denominacions, rètols i distintius diferents dels que corresponen d’acord amb la seva classificació comportarà la imposició de la sanció que correspongui en el marc d’un expedient sancionador i de conformitat amb la Llei general de l’allotjament turístic vigent.
