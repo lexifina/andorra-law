@@ -1,0 +1,5 @@
+# Article 8. Transport marítim i aeri internacional
+1. Els beneficis procedents de l’explotació de naus o d’aeronaus, en trànsit internacional, només són imposables en l’estat contractant on es troba situada la seu de direcció efectiva de l’empresa.
+2. Els beneficis procedents de l’explotació de vaixells emprats en el transport per vies de navegació interior, només són imposables en l’estat contractant on es troba situada la seu de direcció efectiva de l’empresa.
+3. Si la seu de direcció efectiva d’una empresa de transport marítim o de transport per vies de navegació interior es troba a bord d’una nau o d’un vaixell, aquesta seu es considera ubicada en l’estat contractant on es troba el port base d’aquesta nau o d’aquest vaixell, o en l’absència d’un port base, en l’estat contractant del qual sigui resident la persona que explota la nau o el vaixell.
+4. Les disposicions de l’apartat 1 s’apliquen també als beneficis procedents de la participació en un “pool”, en una explotació conjunta o en una agència d’explotació internacional.

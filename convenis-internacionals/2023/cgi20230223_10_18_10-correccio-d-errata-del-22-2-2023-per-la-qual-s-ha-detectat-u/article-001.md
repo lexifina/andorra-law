@@ -1,0 +1,4 @@
+# Article 1. Persones concernides
+1. Aquest Conveni s’aplica a les persones que són residents d’un o dels dos estats contractants.
+2. A l’efecte d’aquest Conveni, la renda percebuda per o mitjançant una entitat o un instrument, o pel seu intermediari, que siguin considerats totalment o parcialment transparents a efectes fiscals, d’acord amb la normativa tributària de qualsevol dels estats contractants, es considerarà una renda percebuda per un resident d’un estat contractant, però únicament en la mesura que la renda esmentada es tracti, a l’efecte de la imposició d’aquest estat, com una renda d’un resident d’aquest estat contractant.
+3. Aquest Conveni no afecta les potestats tributàries dels estats contractants respecte dels seus residents excepte pel que fa als beneficis atorgats en virtut de l’apartat 3 de l’article 7, l’apartat 2 de l’article 9 i els articles 18, 19, 22, 23, 24 i 26.
