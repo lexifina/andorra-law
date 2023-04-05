@@ -1,0 +1,8 @@
+# Article 17. Programa del COA
+1. El programa del COA té per objecte el desenvolupament i el perfeccionament del moviment olímpic, així com estimular, orientar i gestionar les activitats amb representació i participació en l’esport olímpic.
+2. El COA ha de presentar les factures que acreditin les despeses generades per poder participar en les activitats o els programes objecte de subvenció.
+Article 18. Ajuts puntuals
+1. L’òrgan governamental competent en matèria d’esports pot publicar en qualsevol moment de l’any, d’acord amb el pressupost disponible, una convocatòria d’ajuts puntuals, els beneficiaris dels quals poden ser federacions i altres entitats esportives legalment constituïdes, sempre que compleixin els requisits de les bases de la convocatòria.
+Sense perjudici del que estableixin les dites bases, els sol·licitants han de justificar sempre per a quin concepte necessiten un ajut puntual, i han de lliurar a l’òrgan governamental competent en matèria d’esports les factures acreditatives com a molt tard el 31 de gener de l’any següent a l’any en què l’han obtingut.
+2. No obstant l’anterior, en casos de gran interès per la disciplina esportiva i pel país o en casos puntuals d’extrema urgència i degudament justificats documentalment, l’òrgan governamental competent en matèria d’esports pot atorgar ajuts extraordinaris, malgrat no haver estat previstos en una convocatòria prèvia.
+En aquests casos poden ser concedits de manera motivada i el pagament, així com el posterior control de la destinació dels ajuts, es fa en les condicions que es fixin en el corresponent conveni que s’ha d’atorgar entre l’òrgan governamental competent en matèria d’esports i els beneficiaris dels ajuts.

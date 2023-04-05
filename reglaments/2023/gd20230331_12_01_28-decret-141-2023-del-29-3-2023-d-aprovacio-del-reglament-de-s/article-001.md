@@ -1,0 +1,2 @@
+# Article 1. Objecte del Reglament
+L’objecte d’aquest Reglament és establir i regular els requisits que han de complir les entitats esportives, d’acord amb la definició que conté el capítol primer del títol I de la Llei 37/2018, del 20 desembre, de l’esport al Principat d’Andorra, així com el Comitè Olímpic Andorrà (COA) i els esportistes per poder obtenir una subvenció, en tant que prestació o altre tipus d’ajut de caràcter econòmic.

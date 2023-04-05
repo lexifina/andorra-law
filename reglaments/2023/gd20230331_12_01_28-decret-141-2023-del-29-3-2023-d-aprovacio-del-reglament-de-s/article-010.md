@@ -1,0 +1,2 @@
+# Article 10. Programes que comporten subvencions pluriennals
+Per a les activitats o els programes que comporten una execució pluriennal de subvencions, és necessari que el beneficiari signi un conveni amb l’òrgan governamental competent en matèria d’esports en el qual s’estableixi que, després del primer any, l’atorgament queda condicionat a la justificació de l’acompliment del programa o l’activitat objecte de subvenció de l’exercici anterior, a l’aprovació del pressupost de l’exercici en curs i a l’aprovació del pressupost general de l’Estat.
