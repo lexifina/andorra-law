@@ -1,0 +1,4 @@
+# Article 7
+No es poden convocar ni celebrar processos de participació ciutadana comunal durant els períodes que transcorrin entre:
+a) La convocatòria d’eleccions generals i comunals i els seixanta dies naturals posteriors a l’elecció del cap de Govern i dels cònsols.
+b) La convocatòria i la celebració d’un referèndum dels previstos per la normativa aplicable quan es refereixi a la matèria objecte del procés participatiu de què es tracti.
