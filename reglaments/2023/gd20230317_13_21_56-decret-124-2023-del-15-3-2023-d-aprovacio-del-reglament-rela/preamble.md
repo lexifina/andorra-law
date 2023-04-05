@@ -1,0 +1,5 @@
+Decret 124/2023, del 15 de març del 2023
+Decret 124/2023, del 15-3-2023, d’aprovació del Reglament relatiu a l’acta de celebració del matrimoni civil.
+L’article 108 del text refós de la Llei del Registre Civil, modificat per la disposició final segona de la Llei 30/2022, del 21 de juliol, qualificada de la persona i de la família, preveu que per inscriure els matrimonis civils celebrats al Principat d’Andorra, el cònsol o el notari autoritzant han d’estendre una acta de la celebració del matrimoni segons el model fixat per reglament.
+Consegüentment, de conformitat amb el precepte anteriorment esmentat, aquest Reglament estableix el contingut i el model d’acta de la celebració dels matrimonis civils i alhora recull la tramitació que ha de seguir aquest document segons les previsions legals establertes.
+Ateses les consideracions esmentades, a proposta del ministre de Justícia i Interior en funcion, el Govern, en la sessió del 15 de març del 2023, aprova aquest Decret amb el contingut següent:
