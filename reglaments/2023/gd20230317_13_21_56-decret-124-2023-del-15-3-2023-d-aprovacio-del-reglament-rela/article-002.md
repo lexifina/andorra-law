@@ -1,0 +1,2 @@
+# Article 2. Contingut de l’acta de celebració del matrimoni civil
+A l’acta que estenen els cònsols o els notaris que autoritzin els matrimonis civils que se celebrin al Principat d’Andorra hi han de constar el lloc, la data i l’hora de la celebració, la persona autoritzant i el càrrec, els noms i cognoms dels contraents, els noms i cognoms dels testimonis, els preceptes legals als quals s’ha donat lectura, l’expressió del consentiment matrimonial i les signatures de la persona autoritzant, dels contraents i dels dos testimonis.
