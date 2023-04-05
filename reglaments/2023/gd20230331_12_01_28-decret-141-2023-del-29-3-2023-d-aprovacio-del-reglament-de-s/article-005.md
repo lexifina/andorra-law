@@ -1,0 +1,5 @@
+# Article 5. Procediment de concessió dels ajuts
+1. Els sol·licitants han de formalitzar la sol·licitud i presentar la documentació requerida segons l’activitat o el programa subvencionats, dins dels terminis establerts en la convocatòria pública i segons les seves bases.
+2. Si la documentació aportada pel sol·licitant és incorrecta o bé incompleta, l’òrgan governamental competent en matèria d’esports s’ha d’adreçar al sol·licitant per tal que esmeni les mancances en el termini màxim de deu dies hàbils, a comptar de l’endemà de la mateixa notificació. Passat aquest termini sense que les mancances o els errors hagin estat esmenats, s’arxiva la sol·licitud i es comunica l’arxivament al sol·licitant.
+3. Les sol·licituds són avaluades per l’òrgan governamental competent en matèria d’esports.
+4. L’òrgan governamental competent en matèria d’esports és l’òrgan competent per atorgar els ajuts, i emet una resolució administrativa. Transcorregut el termini de dos mesos des del registre de la sol·licitud sense que s’hagi emès una resolució expressa, la sol·licitud s’entén desestimada.
