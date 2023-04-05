@@ -1,0 +1,2 @@
+# Disposició addicional segona
+Les persones que, a l’entrada en vigor d’aquest Reglament, estiguin desenvolupant una activitat professional com a monitor d’activitats de lleure i acreditin una experiència de cinc anys, en els darrers deu anys, així com el títol de manipulació d’aliments i el curs de primers auxilis actualitzat poden continuar exercint malgrat que no disposin de la titulació requerida a l’article 10, apartat 2, lletra b d’aquest Reglament.
