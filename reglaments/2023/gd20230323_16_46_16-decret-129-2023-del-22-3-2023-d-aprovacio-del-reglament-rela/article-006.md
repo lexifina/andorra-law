@@ -1,0 +1,5 @@
+# Article 6. Dels informes globals anuals de control pressupostari
+D’acord amb la legislació vigent, la Intervenció General emetrà anualment els informes de fiscalització sobre l’exercici dels controls financers, d’oportunitat econòmica i d’eficàcia dels comptes de l’exercici del 2022 de les entitats subjectes al seu control assenyalades als articles precedents d’aquest reglament.
+Article 7. Del control pressupostari a les entitats no incloses en aquest Reglament
+Les entitats parapúbliques o de dret públic, les societats públiques participades per l’Administració general amb incidència sobre les finances públiques i les entitats privades que reben subvencions, préstecs, avals i altres ajuts a càrrec del pressupost general a les quals no és aplicable aquest Reglament, poden quedar subjectes al control pressupostari en qualsevol moment de l’exercici en curs si la Intervenció General ho considera oportú. En aquest cas, la Intervenció General ho notifica a les entitats oportunes.
+Cosa que es fa pública per a coneixement general.
