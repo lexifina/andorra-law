@@ -1,0 +1,4 @@
+# Article 12. Resolucions de validació de les fitxes del Repertori nacional de qualificacions o del Repertori de competències complementàries
+1. La Comissió Nacional de Qualificacions notifica al sol·licitant de validació de la fitxa del Repertori nacional de qualificacions o del Repertori de competències complementàries de l’acord favorable o desfavorable.
+2. En cas de resolució favorable, la Comissió procedeix a la inscripció al Repertori nacional de qualificacions o al Repertori de competències complementàries.
+3. En cas de resolució desfavorable, el sol·licitant pot recórrer administrativament contra la resolució, de conformitat amb el que estableix l’article 124 del text refós del Codi de l’Administració, del 29 de març de 1989, aprovat pel decret legislatiu del 3 de juliol del 2019, o la normativa vigent en aquesta matèria.

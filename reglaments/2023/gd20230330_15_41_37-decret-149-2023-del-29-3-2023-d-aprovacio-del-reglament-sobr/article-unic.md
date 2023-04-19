@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament sobre l’atorgament del caràcter oficial a les qualificacions de formacions per a l’ocupació i la inscripció de qualificacions oficials emeses en territori andorrà en el Repertori nacional de qualificacions (RNQ) o en el Repertori de competències complementàries (RCC), que entrarà en vigor l’endemà de publicar-se en el Butlletí Oficial del Principat d’Andorra (BOPA).
+Reglament sobre l’atorgament del caràcter oficial a les qualificacions de formació per a l’ocupació i la inscripció de les qualificacions oficials emeses en territori andorrà en el Repertori nacional de qualificacions (RNQ) o en el Repertori de competències complementàries (RCC).

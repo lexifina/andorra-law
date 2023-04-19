@@ -1,0 +1,4 @@
+# Article 15. Anul·lació o revocació de la qualitat d’oficial
+1. En cas que una formació per a l’ocupació no superi l’avaluació de renovació de la qualitat oficial, aquesta qualificació deixa de ser considerada vigent a partir del moment del venciment de l’acreditació que acordava aquesta qualitat.
+2. En cas que una formació per a l’ocupació deixi d’impartir-se abans de l’exhauriment del període de vigència, la seva data de venciment s’ajusta a la data de notificació per part de l’entitat certificadora. Per tant, quedarà revocada la seva vigència des del moment de la notificació.
+3. La pèrdua de la vigència del caràcter oficial d’una formació per a l’ocupació conduent a una qualificació de formació per a l’ocupació i lliurada durant el període de vigència de la formació manté la consideració d’oficial i els drets que aquesta qualificació atorgava a la persona posseïdora en el moment del lliurament.
