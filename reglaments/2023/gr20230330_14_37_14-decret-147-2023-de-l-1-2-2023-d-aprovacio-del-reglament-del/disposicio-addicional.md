@@ -1,0 +1,2 @@
+# Disposició addicional. Delegació de les actuacions de control metrològic
+Quan el propietari d’un comptador d’energia elèctrica, aigua o gas és el consumidor, pot optar per delegar la sol·licitud de les actuacions de control metrològic que els siguin aplicables al subministrador, quan aquest darrer així ho accepti. En el cas que aquesta delegació no es porti a terme, són aplicables al propietari les obligacions que estableix l’administració pública competent.
