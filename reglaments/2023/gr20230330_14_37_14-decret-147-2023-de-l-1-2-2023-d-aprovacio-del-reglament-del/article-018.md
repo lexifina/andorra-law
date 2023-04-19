@@ -1,0 +1,6 @@
+# Article 18. Vida útil
+1. Quan sigui procedent, en els annexos de cada instrument de mesura se’n determina la vida útil màxima així com la prohibició de reparar-lo o modificar-lo, sense perjudici de les actuacions inspectores i de vigilància de mercat que les autoritats competents puguin dur a terme durant el període de vida útil dels instruments.
+2. Els instruments per als quals s’hagi determinat una vida útil han d’incorporar una etiqueta amb la identificació i les característiques. Aquestes etiquetes poden ser substituïdes, si no és possible col·locar-les als instruments, pels registres informàtics que les acompanyin. Quan un instrument té una segona o successiva instal·lació, l’instal·lador comprova i manté l’etiqueta de prescripció de vida útil original, sense la qual no pot ser reinstal·lat. En qualsevol cas, la data de primera instal·lació ha de ser considerada com a referència per a la data de finalització de la seva vida útil.
+3. Els errors màxims permesos dels instruments per als quals s’estableix una vida útil són els establerts en la seva avaluació de la conformitat.
+Article 19. Règim sancionador
+Als efectes d’aquest Reglament s’aplica allò que correspongui segons la Llei de seguretat i qualitat industrial o la Llei de competència efectiva i protecció del consumidor.
