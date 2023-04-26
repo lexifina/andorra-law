@@ -1,0 +1,4 @@
+# Article 15. Documentació remesa al Comú per una altra Administració
+1. En cas que altres Administracions del Principat d’Andorra rebin documentació presentada pels interessats i adreçada al Comú, aquest promourà que l’entitat receptora traslladi la documentació a través de mitjans electrònics que compleixin amb el que estableix el Codi de l’Administració per a la seva autenticació.
+2. En cas que no sigui possible aplicar el procediment descrit al paràgraf anterior, la documentació rebuda en suport analògic es digitalitza al moment de la seva recepció per part del Comú.
+3. Rebuda i registrada la documentació traslladada per una altra Administració, el Comú comunica a l’interessat per mitjans electrònics, sempre que sigui possible, el número de registre i la data i hora de recepció a efectes de còmput de terminis.

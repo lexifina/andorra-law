@@ -1,0 +1,8 @@
+## Capítol segon. Identitat i signatura electrònica dels interessats
+# Article 18. Mecanismes d’identificació dels ciutadans
+1. Per a la identificació dels ciutadans en la seva relació per mitjans electrònics amb el Comú es poden admetre els sistemes següents:
+a) Sistemes d’identificació basats en certificats electrònics reconeguts o qualificats de signatura electrònica expedits per prestadors de serveis de confiança.
+b) Sistemes d’identificació per mitjans biomètrics. Aquests sistemes permetran el registre o validació de la identitat d’una persona mitjançant la comprovació electrònica sobre dades de la seva pròpia persona (signatura manuscrita o d’altres). L’ús d’aquests sistemes estarà condicionat a la capacitat per xifrar de manera confidencial les dades de la persona.
+c) Signatura electrònica basada en procediments de registre previ i contrasenyes d’un sol ús. Es basa en la confirmació de la identitat d’una persona mitjançant l’enviament d’un correu electrònic a una adreça que consti efectivament vinculada a aquesta persona, o bé, la recepció d’un missatge SMS en un telèfon mòbil que també consti registrat prèviament a nom d’aquesta persona. Aquest missatge conté una contrasenya d’un sol ús denominada OTP (One-Time-Password).
+d) Altres sistemes d’identificació no criptogràfics. L’ús d’aquests sistemes pot estar condicionat a la identificació prèvia de forma presencial o amb altres sistemes fiables d’identificació.
+2. L’admissió dels mecanismes previstos en els epígrafs anteriors, així com l’admissió d’altres que puguin desenvolupar-se, resta subjecta a la seva regulació en la política de signatura electrònica.
