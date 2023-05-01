@@ -1,0 +1,2 @@
+# Article 6
+Els ciutadans de l’estat d’una part que no puguin sortir del territori de l’estat de l’altra part en el termini de noranta (90) dies naturals durant cada període de 365 dies des de la data de la primera entrada per força major han de sol·licitar a les autoritats competents de l’estat d’aquesta part el permís per ampliar la seva estada durant el període de temps necessari per sortir de l’estat receptor.
