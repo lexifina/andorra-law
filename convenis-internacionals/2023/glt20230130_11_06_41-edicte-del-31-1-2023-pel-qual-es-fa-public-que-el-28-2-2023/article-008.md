@@ -1,0 +1,3 @@
+# Article 8
+1. Tota part té dret a suspendre temporalment, totalment o parcialment, aquest Acord per tal de garantir la seguretat nacional, l’ordre públic o la salut pública mitjançant notificació escrita a través de les vies diplomàtiques de l’altra part. En aquest cas, aquest Acord se suspèn després de trenta (30) dies naturals des de la data de recepció d’aquesta notificació. Les parts acorden la data de la represa temporal, completa o parcial d’aquest Acord per via diplomàtica.
+2. La suspensió d’aquest Acord, d’acord amb l’apartat 1 d’aquest article, no afectarà els drets dels ciutadans de l’estat de l’altra part situats en el territori de l’estat de la part que apliqui la suspensió d’aquest Acord.
