@@ -1,0 +1,2 @@
+# Article 9. Conflicte d’interessos
+Els membres de la CEI o els CEIC s’han d’inhibir del coneixement, la deliberació i la decisió sobre els assumptes en els quals es pogués veure compromesa la seva independència, imparcialitat o objectivitat, a iniciativa seva o a sol·licitud de la CEI o el CEIC, ja sigui perquè són accionistes, reben una remuneració o participen en els projectes de recerca, ja sigui per vincles familiars o d’un altre caràcter.
