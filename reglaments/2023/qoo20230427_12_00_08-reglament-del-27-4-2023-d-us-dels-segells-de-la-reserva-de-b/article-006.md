@@ -1,0 +1,3 @@
+# Article 6. Utilització dels segells
+Els segells hauran de tenir les característiques establertes en el document que es cedeixi, s’hauran de situar sense superposicions, de manera que es puguin contemplar complets, i sense alteracions de mides, proporcions, tipografies i /o colors.
+En canvi, la marca Ordino, Reserva de la Biosfera només es podrà utilitzar com a text per explicar que l’empresa està situada en aquests indret o que els productes s’elaboren dins el territori. El Logotip d’Ordino, Reserva de la Biosfera NO es pot utilitzar sota cap concepte. És un logotip exclusiu del Comú d’Ordino.

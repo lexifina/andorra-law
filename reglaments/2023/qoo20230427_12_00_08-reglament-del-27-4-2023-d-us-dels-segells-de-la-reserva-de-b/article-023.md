@@ -1,0 +1,2 @@
+# Article 23. Confidencialitat
+El Comú d’Ordino utilitzarà tota la informació, documents i dades de les empreses als quals tingui accés durant els processos de concessió o manteniment de l’autorització per a les finalitats exclusives d’aquesta, recollides en aquest Reglament d’ús, i tractarà la informació, documents i dades esmentats de manera estrictament confidencial. Per tal d’assegurar aquesta confidencialitat, el Comú d’Ordino complirà allò disposat a la legislació vigent sobre protecció de dades de caràcter personal.
