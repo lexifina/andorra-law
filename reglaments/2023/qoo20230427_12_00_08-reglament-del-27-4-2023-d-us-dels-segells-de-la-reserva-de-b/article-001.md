@@ -1,0 +1,2 @@
+# Article 1. Disposicions generals
+El present reglament té per objecte fixar les condicions d’ús dels segells de la Reserva de la Biosfera d’Ordino, a fi de promocionar i difondre, tant al territori nacional com internacional, totes aquelles persones, entitats o empreses que desenvolupin la seva activitat a Ordino i col·laborin amb la Reserva de la Biosfera cercant un compromís amb la bona gestió del territori, a contribuir de manera clara amb el desenvolupament sostenible d’Ordino combinant desenvolupament econòmic amb reducció de l’impacte sobre el medi ambient.
