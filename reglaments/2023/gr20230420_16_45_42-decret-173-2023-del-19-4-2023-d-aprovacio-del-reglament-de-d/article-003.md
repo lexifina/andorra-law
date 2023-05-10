@@ -1,0 +1,7 @@
+# Article 3. Disposicions comunes als llibres registre en l’àmbit de la seguretat privada
+1. Els llibres registre que han de portar les persones obligades de conformitat amb aquest Reglament han de ser actualitzats diàriament i portats en format físic, mitjançant llibres registre foliats i segellats pel Cos de Policia, o a través de sistemes de registre diferents dels llibres registre, inclosos els mitjans informàtics, sempre que quedi garantida la comprovació, la inalterabilitat i la seguretat de les dades objecte de registre, i siguin autoritzats pel director del Cos de Policia.
+2. Les persones obligades que vulguin utilitzar sistemes de registre diferents dels llibres registre físics han de presentar una sol·licitud que ha de contenir, com a mínim, la informació i la documentació següents:
+a) Una descripció detallada del sistema de registre, amb indicació expressa del suport que es pretén utilitzar.
+b) Una declaració jurada que certifiqui que el sistema de registre que es pretén utilitzar reprèn la informació requerida de conformitat amb aquest Reglament i garanteix la comprovació, la inalterabilitat i la seguretat de les dades objecte de registre.
+3. Els llibres registre han de ser presentats a demanda dels membres del Cos de Policia.
+4. Les persones obligades a portar els llibres registre són les responsables del tractament i de la gestió de les dades personals que obtinguin en l’exercici de la seva activitat, i a aquest efecte resten sotmeses a la normativa aplicable en matèria de protecció de dades de caràcter personal.

@@ -1,0 +1,6 @@
+# Article 9. Llibres registre
+De conformitat amb les normes de l’article 3, les empreses de seguretat han de portar els llibres registre següents:
+a) D’instal·lacions i revisions, en què s’han d’anotar la descripció dels aparells, equips, elements i dispositius instal·lats, el lloc de la instal·lació i les modificacions posteriors, així com les revisions del sistema, la data de revisió, el nom i els cognoms del tècnic acreditat i, si escau, les avaries produïdes entre revisions i les dates de notificació d’aquestes revisions i del seu arranjament i esmena.
+b) De comunicacions, en el qual s’han d’anotar les comunicacions que es facin al Cos de Policia sobre fets delictius de què tinguin coneixement a conseqüència d’actuacions professionals, així com en relació amb qualssevol circumstàncies o informacions rellevants per a la prevenció, el manteniment o el restabliment de la seguretat pública, i també les referides als requeriments de col·laboració rebuts, amb indicació de la data de cada comunicació i indicació del seu contingut.
+c) De formació del seu personal de seguretat, en què s’han d’anotar la data, la durada i el contingut de la formació seguida pel seu personal de seguretat privada.
+d) D’alarmes, en què s’han d’anotar el moment i el lloc on es produeixi l’alarma, el motiu i el resultat de la verificació duta a terme.

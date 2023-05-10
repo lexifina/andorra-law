@@ -1,0 +1,2 @@
+# Disposició addicional. Protocol d’actuació integral
+El Cos de Policia pot establir, conjuntament amb totes les empreses de la seguretat privada i amb els detectius privats, un protocol de col·laboració integral, de conformitat amb les finalitats de la seguretat privada, segons les previstes a les lletres b i c de l’article 3 de la Llei de seguretat privada i amb l’obligació de col·laboració prevista a l’apartat 2 de l’article 5 de la mateixa Llei.

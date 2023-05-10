@@ -1,0 +1,3 @@
+# Article 28. Serveis de transport de seguretat
+1. Les empreses de seguretat que assumeixen serveis de transport de seguretat han de reunir els dispositius de seguretat mínims i l’assegurança previstos a l’apartat 5 de l’article 36 de la Llei de seguretat privada, a la lletra c de l’apartat 3 de l’article 5 i a l’apartat 2 de l’article 6 d’aquest Reglament.
+2. Les empreses privades amb vigilància pròpia poden transportar els seus fons i objectes de valor sempre que compleixin les condicions previstes a l’apartat anterior, excepte pel que respecta a l’obligació de disposar de l’assegurança prevista a l’apartat 5 de l’article 36 de la Llei de seguretat privada i a l’apartat 2 de l’article 6 d’aquest Reglament.

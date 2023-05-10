@@ -1,0 +1,3 @@
+# Article 6. Assegurances de les empreses de seguretat
+1. Les empreses de seguretat han de contractar i mantenir vigent, amb una companyia autoritzada al territori nacional, una pòlissa d’assegurances que cobreixi les responsabilitats civils que dimanen directament o indirectament de la seva activitat, per un import mínim de sis-cents mil euros. Aquest import pot ser revisat anyalment per ordre de la persona titular del ministeri competent en matèria d’interior.
+2. Addicionalment, en cas de dedicar-se al transport i la protecció de fons, les empreses de seguretat han de disposar d’una pòlissa d’assegurances per un import mínim de dos milions d’euros, destinada a cobrir les eventuals indemnitzacions en cas de furt o robatori dels fons o valors.

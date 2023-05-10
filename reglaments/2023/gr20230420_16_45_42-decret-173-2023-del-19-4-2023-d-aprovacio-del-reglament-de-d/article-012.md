@@ -1,0 +1,2 @@
+# Article 12. Llibre registre d’investigacions
+Els despatxos de detectius privats han de portar un llibre registre, de conformitat amb les normes de l’article 3, en el qual s’ha d’anotar cada servei o investigació contractada o subcontractada, amb indicació de les dades següents: número d’ordre assignat a l’encàrrec (que ha de ser correlatiu), dates d’inici i de finalització de la contractació, nom i cognoms o denominació social de la persona contractant i de la persona investigada, en cas que es conegui la seva identitat, i el tipus d’assumpte d’investigació.
