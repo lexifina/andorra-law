@@ -1,0 +1,5 @@
+# Article 22. Armes de foc i mitjans de defensa
+1. El port d’armes de foc per part dels vigilants privats s’ha d’efectuar de conformitat amb les condicions previstes al Reglament d’armes.
+2. Els mitjans de defensa no es poden confondre amb els del Cos de Policia, ni amb els de qualsevol altre cos especial de l’Administració pública, i no es poden portar fora dels horaris i dels llocs del servei de seguretat privada.
+3. Per prestar els serveis previstos a les lletres a, c, d, e i g de l’apartat 1 de l’article 4 de la Llei de seguretat privada, els vigilants privats poden portar una porra o defensa, així com els grillons de seguretat, de tipus manilla. Així mateix, poden portar, com a mitjans de defensa, polvoritzadors de defensa personal d’una capacitat igual o inferior a 500 ml o armes d’impulsió elèctrica de contacte que permetin provocar un xoc elèctric, segons el que està previst al Reglament d’armes.
+4. Durant la prestació de serveis de seguretat privada amb armes de foc, previstos a l’article 27, es pot fer ús d’armilles antibales. L’autorització de serveis corresponent pot establir l’obligatorietat de fer-ne servir, en funció del risc que en dimani.

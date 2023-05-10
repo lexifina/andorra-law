@@ -1,0 +1,6 @@
+## Capítol segon. Empreses de seguretat
+# Article 4. Mitjans humans
+1. Les empreses de seguretat han de comptar amb personal de seguretat privada degudament autoritzat en nombre suficient, amb l’objectiu de garantir en tot moment el bon funcionament empresarial i poder prestar convenientment els serveis de seguretat privada als usuaris que les contractin.
+2. De conformitat amb l’apartat 2 de l’article 12 de la Llei de seguretat privada, les empreses de seguretat que tinguin en plantilla més de deu vigilants o escortes han de disposar obligatòriament d’un director de seguretat que assumeix les funcions previstes en l’article 28 de la Llei referida i en aquest Reglament.
+3. Al moment de sol·licitar l’autorització prevista a l’article 8 de la Llei de seguretat privada, les empreses de seguretat han d’aportar una relació dels llocs de treballs relatius al personal de seguretat privada autoritzat del qual disposaran.
+4. En el termini màxim de cinc dies hàbils, les empreses de seguretat han de comunicar per escrit al Registre de seguretat privada les altes i baixes del seu personal de seguretat privada. En cas de disposar d’un director de seguretat, aquesta comunicació l’ha d’efectuar la persona que assumeixi aquestes funcions. En cas contrari, l’ha de fer un responsable de l’empresa.

@@ -1,0 +1,2 @@
+# Article 8. Activitats de formació, actualització i especialització del personal de seguretat privada
+En cas que una empresa de seguretat vulgui dedicar-se a la formació, actualització i especialització del personal de seguretat de la seva plantilla, inclòs en matèria de manipulació d’armes autoritzades per al seu ús per part del referit personal, i també a la formació d’altres empreses de seguretat o d’empreses privades amb vigilància pròpia, ha de complir els requisits previstos a l’article 26.
