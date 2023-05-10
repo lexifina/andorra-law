@@ -1,0 +1,4 @@
+# Article 4. Modalitats admeses i documents d’identificació
+1. El procés de videoconferència es pot fer de forma assistida, amb la mediació síncrona d’un operador, o de manera no assistida, sense necessitat d’interacció en línia entre un operador i el sol·licitant, amb posterior revisió d’un operador.
+2. La identitat d’un sol·licitant andorrà s’acredita mitjançant els documents d’identitat previstos a la legislació andorrana, singularment el passaport. La identitat d’un sol·licitant ciutadà de la Unió Europea i de l’Espai Econòmic Europeu s’acredita mitjançant els documents oficials d’identitat que corresponguin. La resta de sol·licitants acrediten la seva identitat mitjançant el seu passaport.
+3. Els documents d’identitat utilitzats han d’incloure una fotografia i disposar de característiques de seguretat automàticament comprovables en el procés de videoconferència, de manera que es garanteixi la detecció de falsificacions i de manipulacions.

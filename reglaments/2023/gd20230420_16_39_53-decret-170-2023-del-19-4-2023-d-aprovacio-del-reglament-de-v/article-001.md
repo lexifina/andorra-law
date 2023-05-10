@@ -1,0 +1,3 @@
+# Article 1. Objecte
+1. Aquest Reglament té per objecte regular les condicions i els requisits tècnics mínims aplicables a la verificació de la identitat i, si escau, altres atributs específics de la persona sol·licitant d’un certificat qualificat mitjançant mètodes de videoconferència, conforme al que disposa l’article 26.1.e de la Llei 35/2014, de 27 de novembre, de certificació i confiança electrònica (en endavant, LCCE).
+2. El compliment dels requisits establerts en aquest Reglament es confirma per un organisme acreditat d’avaluació de la conformitat, conforme al que disposa el Decret de l’1 de juliol de 2015 pel qual s’aprova el Reglament de supervisió, control i servei públic de confiança electrònica.
