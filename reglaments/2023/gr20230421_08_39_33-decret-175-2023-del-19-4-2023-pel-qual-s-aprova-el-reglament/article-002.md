@@ -1,0 +1,2 @@
+# Article 2. Nombre d’autoritzacions
+El nombre total d’autoritzacions de residència i treball que es poden lliurar és de 2.399, i el nombre d’autoritzacions de treball fronterer que es poden atorgar és de 310, la qual cosa representa un nombre global de 2.709 autoritzacions. Tanmateix, es pot concedir a la persona o l’empresa sol·licitant l’autorització d’immigració que demana, malgrat que el nombre total del tipus d’autorització de què es tracti s’hagi exhaurit, si encara no s’ha esgotat el nombre global d’autoritzacions fixat en aquest apartat.
