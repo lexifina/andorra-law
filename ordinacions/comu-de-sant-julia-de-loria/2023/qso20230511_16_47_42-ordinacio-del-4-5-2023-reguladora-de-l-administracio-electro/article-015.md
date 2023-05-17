@@ -1,0 +1,6 @@
+# Article 15. Oficina de tramitació amb la ciutadania
+1. L’oficina de tramitació amb la ciutadania informa, orienta i assessora les ciutadanes i ciutadans i, alhora, els facilita la realització de gestions i tràmits. Altrament, és el lloc físic on es realitzen tots els registres d’entrada de documents dirigits al Comú aportats per persones no obligades a la relació telemàtica.
+2. Les persones interessades es poden adreçar a aquesta oficina per a obtenir informació i dur a terme la presentació de documents i sol·licituds.
+3. Els escrits i documents presentats de manera presencial, és a dir, en suport no electrònic, han de ser digitalitzats pel personal de l’oficina en els termes que preveu l’article 26 d’aquesta Ordinació, previ a la seva presentació en el registre general electrònic.
+4. Un cop digitalitzada la documentació, els documents originals s’han de retornar a la persona interessada sens perjudici dels casos en què la norma determini la custòdia per a l’administració dels documents presentats o resulti obligatòria la presentació d’objectes o de documents en un suport específic no susceptible de digitalització.
+5. Realitzada la presentació en el registre general electrònic, el personal de l’oficina lliurarà a l’interessat una còpia impresa del rebut del registre a què fa referència l’article 13 d’aquesta Ordinació.

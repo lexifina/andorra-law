@@ -1,0 +1,4 @@
+# Article 32. El Catàleg de procediments del Comú
+1. El Catàleg de procediments del Comú és un repositori de coneixement complet que inclou tots els procediments administratius que corresponen a les competències i funcions de la institució, els quals no poden ser implementats sense la seva prèvia incorporació al Registre. Serveix de guia a les persones usuàries i aplicacions per realitzar de forma garant i legal les seqüències d’operacions i decisions que conformen el cicle de vida complet d’un procediment determinat.
+2. El Catàleg de procediments del Comú ofereix informació de procediment útil a la ciutadania i la llista de documentació necessària per a la realització d’un tràmit a través de la seu electrònica.
+3. La Junta de Govern regula l’estructura i el funcionament del Catàleg de procediments de la institució.
