@@ -1,0 +1,12 @@
+# Article 2. Normes generals de procediment
+1. No es pot iniciar cap de les activitats a les quals es refereix l’article anterior sense que s’hagi seguit el procediment i s’hagi obtingut la llicència urbanística corresponent, segons el procediment general, especial o simplificat que preveu el Reglament de construcció, en funció de la llicència que es vol obtenir.
+2. Els informes vinculants dels ministeris competents, en compliment de la legislació sectorial aplicable per raó de la matèria, o les facultats de revisió que els corresponen, s’exerceixen d’acord amb el que preveu el Reglament de construcció.
+3. Per obtenir els informes vinculants anteriors o a l’efecte de portar a terme la revisió documental corresponent, el promotor dels treballs i de les activitats definides en l’article anterior ha de presentar al comú, juntament amb la sol·licitud d’obres o de llicència, els documents tècnics que s’indiquen en els annexos, quan sigui el cas.
+4. El comú envia tots els documents al ministeri responsable de l’ordenament territorial, el qual tramet la documentació tècnica, quan escau, als altres ministeris per raó de la legislació sectorial aplicable.
+5. El ministeri responsable de l’ordenament territorial i els altres ministeris competents, per raó de la legislació sectorial aplicable, poden demanar al sol·licitant més informació tècnica.
+6. Els defectes, les deficiències o els incompliments normatius són tractats d’acord amb les normes previstes al Reglament de construcció, en funció del procediment de concessió de llicències que s’utilitzi.
+7. Correspon al comú, d’acord amb la competència que li atorga la Llei general d’ordenació del territori i urbanisme, la inspecció de tots els treballs i les activitats que estan sotmesos a aquest Reglament, per verificar que es duen a terme correctament.
+Article 3. Estudis tècnics
+1. Els projectes relatius a qualsevol tipus de construcció de nova planta, de modificació o de rehabilitació en què s’afecti la fonamentació, així com els projectes en general que incloguin moviment de terra, excavacions, desmunts, esplanacions i/o terraplenaments, estan obligats a presentar els informes geològics i geotècnics i la documentació administrativa que es detallen a l’annex 1.
+2. Si escau, aquests projectes també han d’incloure els estudis específics sobre risc natural que es preveuen a l’annex 2.
+3. Aquests documents s’insereixen dins de la documentació que cal presentar en cadascun dels procediments de concessió de llicències urbanístiques que estableix el Reglament de construcció.
