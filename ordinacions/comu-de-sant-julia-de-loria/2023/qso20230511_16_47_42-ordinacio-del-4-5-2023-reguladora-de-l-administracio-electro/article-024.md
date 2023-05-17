@@ -1,0 +1,5 @@
+# Article 24. Expedients electrònics
+1. L’expedient s’integra pel conjunt ordenat de documents i actuacions corresponents a un procediment, sigui quin sigui el suport i el tipus d’informació que continguin.
+2. L’expedient electrònic s’ha de foliar per garantir la vinculació dels documents electrònics que conformen l’expedient mitjançant la incorporació d’un índex electrònic autèntic, entès com la relació de documents electrònics que componen l’expedient, signat de manera automàtica per garantir-ne la integritat i la seqüència. En cas que l’expedient electrònic s’hagi de remetre a un altre organisme abans que hagi finalitzat la seva tramitació, es pot elaborar un índex electrònic provisional.
+3. Els expedients han d’incorporar metadades per facilitar la seva classificació, ordenació, descripció, indexació, consulta, difusió i disposició final del seu cicle vida.
+4. Quan la persona interessada sol·liciti accés a l’expedient, la petició es podrà atendre mitjançant la posada a disposició per mitjans electrònics.
