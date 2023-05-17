@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Mentre s’apliqui la disposició transitòria novena de la Llei de contractació pública –segons la qual, mentre els acords entre Andorra i la Unió Europea no ho disposin altrament, als contractistes establerts a la Unió Europea se’ls apliquen els apartats 3 i 4 de l’article 12 de la referida Llei–, els articles 8.4, 24 i 25.4 d’aquest Reglament són també aplicables a les empreses estrangeres que siguin nacionals d’estats membres de la Unió Europea.

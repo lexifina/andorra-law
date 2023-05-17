@@ -1,0 +1,9 @@
+# Article 25. Contingut del plec de clàusules administratives particulars de les licitacions en què es requereix la classificació administrativa
+1. El detall per partides del pressupost s’ha de confeccionar atenent els subgrups de la classificació administrativa i la seva estructura.
+2. Sense perjudici del que està establert a l’article 26 del Reglament, per als contractes d’obres que requereixen als licitadors estar prèviament classificats s’exigeix tan sols la classificació en els subgrups i les categories corresponents a les partides l’import de les quals representi, com a mínim, el 20% del total.
+3. La classificació en un grup només és exigible quan per la naturalesa de l’obra és necessari que el contractista estigui classificat en tots els subgrups bàsics del grup. En aquest cas el nombre de subgrups exigibles no ha de ser superior a quatre.
+4. Per als contractes de subministraments, s’exigeix la classificació per a tots els subgrups.
+5. La categoria requerida en cada subgrup es determina tenint en compte l’import que s’ha d’executar del subgrup que es tracti establert en el pressupost amb relació al que disposa el quadre de categories de l’article 15.
+6. La categoria exigida no ha d’excedir el doble de l’import de les partides del grup o subgrups corresponents.
+7. El requeriment de classificació s’ha de detallar per a cada subgrup que estableixi el plec de bases.
+8. Addicionalment, el plec de clàusules administratives particulars pot exigir a les empreses de fora de la Unió Europea que resultin adjudicatàries de contractes d’obres que obrin una sucursal al Principat d’Andorra, amb designació d’apoderats o representants per a les seves operacions, que estiguin inscrites al Registre de Societats d’Andorra en cas de persones jurídiques i, en qualsevol cas, que tinguin obert un establiment permanent obert al Principat d’Andorra i degudament inscrit al Registre de Comerç i Indústria.
