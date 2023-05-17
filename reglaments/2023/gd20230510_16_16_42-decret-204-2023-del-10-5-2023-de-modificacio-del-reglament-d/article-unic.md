@@ -1,0 +1,3 @@
+# Article únic
+Es modifica l’apartat 3 de l’article 21 del Reglament d’aplicació de la Llei 12/2017, del 22 de juny, d’ordenació i supervisió d’assegurances i reassegurances del Principat d’Andorra, que queda redactat de la manera següent:
+“3. L’entitat ha de presentar a l’Autoritat Supervisora d’Assegurances i Reassegurances l’informe amb els resultats de l’avaluació durant el primer semestre posterior al tancament de l’exercici un cop sigui aprovat i subscrit per l’òrgan d’administració quan es tracti de l’avaluació ordinària, i dins dels 30 dies següents al canvi significatiu del perfil de risc comptant des del moment en què l’entitat tingui constància d’aquest fet.”
