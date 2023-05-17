@@ -1,0 +1,6 @@
+# Article 10. Informe final d’estada formativa
+1. L’informe final d’estada formativa és un document que inclou tota la informació rellevant sobre el desenvolupament de l’estada formativa i sobre l’evolució de l’alumne envers les tasques i les activitats planificades.
+2. També recull les incidències ocorregudes durant l’estada, així com el control d’assistència de tots els dies de l’estada, incloent-hi, si escau, els dies pactats amb l’alumne per a la recuperació de les jornades que, per qualsevol motiu, no hagi pogut fer en el moment previst inicialment.
+3. En el cas que s’arribi a la reunió de tancament de l’estada, i encara quedin jornades no efectuades, s’han de fer constar a l’informe final amb el terme absent, i s’ha d’especificar el motiu de l’absència. En aquest cas, i sempre que sigui possible, s’ha d’incloure també el calendari pactat per recuperar-les. El professor tecnicoprofessional pot supeditar la decisió de validació al compliment de la dita planificació.
+4. Aquest informe ha d’incloure un apartat en què el professor tecnicoprofessional, a la vista del recull d’evidències (informació de l’empresa o l’entitat, observacions, etc.) per part del referent del món professional, fa una qualificació de l’estada com a validada o no validada.
+5. El format de l’informe final d’estada formativa es defineix a l’annex III.
