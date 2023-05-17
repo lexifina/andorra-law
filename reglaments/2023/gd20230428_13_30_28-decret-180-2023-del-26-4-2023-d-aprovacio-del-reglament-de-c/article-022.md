@@ -1,0 +1,2 @@
+# Article 22. Causes de suspensió, de baixa i d’inhabilitació dels contractistes classificats
+La Junta de Contractació Administrativa ha de proposar al Govern acordar la baixa del Registre Oficial de Licitadors i Empreses Classificades del sector públic d’un contractista, i també ha de proposar la suspensió i la inhabilitació, per trobar-se en algun dels supòsits previstos a la Llei de contractació pública.
