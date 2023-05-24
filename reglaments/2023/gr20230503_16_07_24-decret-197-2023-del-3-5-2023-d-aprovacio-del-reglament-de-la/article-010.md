@@ -1,0 +1,6 @@
+# Article 10. Cost de la mediació i honoraris
+1. El cost de la mediació, tant si conclou com si no conclou amb un acord, es divideix en proporcions iguals entre les parts, si no hi ha pacte en contra.
+2. Les persones mediadores poden exigir a les parts la provisió de fons que estimin necessària per fer front al cost de la mediació.
+3. Si alguna de les parts no satisfà la provisió de fons sol·licitada en el termini assenyalat, la persona mediadora pot donar per conclosa la mediació. No obstant això, abans de fer-ho ha de comunicar-ho a les altres parts a l’efecte que puguin suplir, en el termini que s’assenyali, la part que no ha satisfet la provisió de fons.
+4. Els serveis de la persona mediadora són remunerats sota la forma d’honoraris. En el supòsit previst a l’apartat 1 de l’article següent, els honoraris es poden convenir lliurement amb les parts i, en cas que sigui designada pel ministeri competent, en el supòsit previst a l’apartat 2 de l’article següent, els honoraris es fixen de conformitat amb les normes orientadores establertes per reglament.
+5. Les persones mediadores han d’informar les parts, a l’inici de la mediació, dels honoraris previsibles que es meritaran durant el procés de mediació.
