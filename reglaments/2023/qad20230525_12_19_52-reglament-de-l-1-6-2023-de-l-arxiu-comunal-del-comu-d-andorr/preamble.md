@@ -1,0 +1,7 @@
+Reglament
+Reglament de l’1-6-2023 de l’Arxiu Comunal del Comú d’Andorra la Vella.
+Exposició de motius
+L’objecte d’aquest reglament és el de definir i regular les funcions, estructura i competències de l’Arxiu Comunal d’Andorra la Vella i de les persones responsables d’aquest servei, així com d’establir els criteris bàsics d’un sistema de gestió documental que afavoreixi un sistema eficaç en el tractament i consulta de dades.
+Així, en virtut del que estableix el Codi de l’Administració del 29 de març de 1989, de la Llei qualificada de delimitació de competències dels Comuns, del 4 de novembre del 1993, de l’Ordinació d’organització i funcionament dels comuns, del 17 de novembre del 2011, de la Llei 9/2003, del 12 de juny, del patrimoni cultural d’Andorra, de la Llei 29/2021, del 28 d’octubre, qualificada de protecció de dades personals, de la Llei 30/2014, del 27 de novembre, qualificada de protecció civil als drets a la intimitat, a l’honor i a la pròpia imatge, de la Llei 35/2014, del 27 de novembre, de serveis de confiança electrònica, de la Llei 33/2021, del 2 de desembre, de transparència, accés a la informació pública i govern obert, i de l’Ordinació del 20-4-2023 reguladora de l’Administració electrònica;
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú de l’1 de juny del 2023, ha aprovat el següent:
+Reglament de l’1-6-2023 de l’Arxiu Comunal del Comú d’Andorra la Vella
