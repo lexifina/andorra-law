@@ -1,0 +1,4 @@
+# Article 17. Condicions generals de consulta
+1. El Comú facilita l’accés a la documentació dipositada a l’Arxiu Comunal sense perjudici de les restriccions definides en aquest reglament, en la legislació vigent d’aplicació, o d’aquelles que es puguin establir per raons de conservació o de causes degudament justificades.
+2. Quan la consulta de la documentació pugui entrar en conflicte amb les restriccions previstes, cal la validació prèvia del secretari general, o de la figura o ens responsable del compliment normatiu.
+3. L’Arxiu Comunal atén les consultes de documentació en horari d’atenció al públic. Fora d’aquest horari no s’hi podrà accedir a les dependències ni utilitzar els seus serveis, llevat l’autorització expressa del secretari general i sempre en presència del responsable de l’Arxiu o de la persona expressament delegada per la Junta de Govern.
