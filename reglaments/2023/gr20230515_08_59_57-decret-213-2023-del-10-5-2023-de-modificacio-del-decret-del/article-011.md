@@ -1,0 +1,7 @@
+# Article 11. Addició d’un article 68 a la secció tercera del capítol tercer del Reglament d’aplicació de la Llei de societats anònimes i responsabilitat limitada
+S’afegeix un article 68 a la secció tercera del capítol tercer del Reglament d’aplicació de la Llei de societats anònimes i responsabilitat limitada, el qual queda redactat com segueix:
+“Article 68. Inscripció al Registre de Societats Mercantils Startups
+1. La declaració de societat mercantil startup comporta la seva inscripció d’ofici i automàtica al Registre de Societats Mercantils Startups.
+2. La inscripció al Registre de Societats Mercantils de l’acord de la Junta General per al nomenament o cessament d’observadors comporta la seva inscripció d’ofici i automàtica al Registre de Societats Mercantils Startups.
+3. Els acords adoptats per la Junta General que aproven l’alteració del model de negoci segons el que està previst a l’article 73 de la Llei 42/2022, de l’1 de desembre, de l’economia digital, l’emprenedoria i innovació, són objecte d’inscripció per mitjà de certificació d’acta emesa pels administradors socials, seguint el que està establert a la normativa que regula les societats mercantils, i mitjançant el model oficial de‘Sol·licitud d’inscripció de la modificació de model de negoci’degudament omplert i signat, juntament amb la documentació exigida en la mateixa sol·licitud.
+4. La modificació de les dades registrals de la societat mercantil startup comporta la seva inscripció d’ofici i automàtica al Registre de Societats Mercantils Startups.”
