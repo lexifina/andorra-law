@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament sobre la intervenció del ministeri encarregat de l’economia en virtut del previst als articles 46, 47 i 51 de la Llei 42/2022, de l’1 de desembre, de l’economia digital, l’emprenedoria i innovació, que modifiquen els articles 38 bis.2.a, 38 ter.2.B.d, 101 quinquies.a i 101 septies.a de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració.
+Reglament que desplega els articles 46, 47 i 51 de la Llei 42/2022, de l’1 de desembre, de l’economia digital, l’emprenedoria i innovació, els quals modifiquen els articles 38 bis.2.a, 38 ter.2.B.d, 101 quinquies.a i 101.septies.a de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració
