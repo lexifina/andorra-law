@@ -1,0 +1,6 @@
+Decret 290/2023, del 7 de juny del 2023
+Decret 290/2023, del 7-6-2023, de modificació del Decret 136/2023, del 29-3-2023, d’aprovació del Reglament de les activitats de lleure.
+Exposició de motius
+El Decret 136/2023, del 29-3-2023, d’aprovació del Reglament de les activitats de lleure va consolidar les modificacions contingudes en el Decret 97/2022, del 16-3-2022, de modificació del Decret del 22-7-2020 d’aprovació del Reglament de les activitats de lleure suprimint la disposició transitòria, mitjançant la qual s’atorgava un període de tres anys perquè les persones físiques o jurídiques que organitzen activitats de lleure i les persones que exerceixen en aquest àmbit s’adaptessin als requisits exigits reglamentàriament.
+No obstant això, davant la manca de professionals amb la titulació requerida per motius aliens a la seva voluntat, el Govern promou l’addició d’una disposició transitòria en què s’atorga un termini fins al 30 de juny del 2024 perquè les persones físiques o jurídiques que organitzin activitats de lleure i les persones que exerceixin en aquest àmbit s’adaptin als requisits establerts reglamentàriament.
+Ateses les consideracions esmentades, a proposta de la ministra de Cultura, Joventut i Esports, el Govern, en la sessió del dia 7 de juny del 2023, aprova aquest Decret amb el contingut següent:
