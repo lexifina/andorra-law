@@ -1,0 +1,2 @@
+# Article 2. Objecte
+Els membres de la família del personal diplomàtic, consular, tècnic i administratiu destinat a una missió oficial de l’Estat que acredita, estaran autoritzats a exercir una activitat remunerada a l’Estat d’acreditació en les mateixes condicions que els nacionals de l’Estat esmentat, sempre que compleixin els requisits legislatius i reglamentaris exigits per a l’exercici de l’activitat remunerada desitjada, una vegada obtinguda l’autorització corresponent, de conformitat amb el que preveu aquest Acord.
