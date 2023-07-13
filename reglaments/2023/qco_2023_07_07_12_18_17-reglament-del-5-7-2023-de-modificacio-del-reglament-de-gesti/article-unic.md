@@ -1,0 +1,5 @@
+# Article únic
+Es modifica l’article 23 del Reglament de gestió del cadastre de la parròquia de Canillo, que queda redactat com segueix:
+“Article 23. Concepte.
+El Comú, d’acord amb el procediment establert per l’Ordinació del cadastre, pot acordar d’ofici la tramitació d’un procediment d’inscripció quan constata que un bé immoble no figura inscrit al cadastre, quan s’ha produït la modificació del titular del bé immoble o del dret posseït sobre aquest o per modificar les característiques físiques, jurídiques o econòmiques dels béns immobles inscrits.
+Sens perjudici de l’anterior, el Comú podrà, de conformitat a l’article 33 de l’Ordinació del cadastre, modificar d’ofici la informació del cadastre quan sigui necessari per causa de canvis en les adreces postals o en la cartografia i quan no afecti als drets dels titulars inscrits. El Comú podrà actualitzar igualment els drets dels titulars inscrits quan les modificacions a realitzar resultin de documents fefaents i no es plantegi divergència sobre els drets entre diferents titulars.”
