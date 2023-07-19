@@ -1,0 +1,2 @@
+# Article 1
+S’aprova un suplement de crèdit per un import de 21.600 € a la partida pressupostària 10101/92000/229000 (Secretaria General/Imprevistos o insuficiències) per donar compliment a les resolucions derivades dels autes número 3000424/2019, específicament, a l’Aute de l’11 de febrer del 2020, del Tribunal de Batlles, Secció Civil; i a la Sentència número 068-2023, del 6 de juny del 2023, de la Sala Civil del Tribunal Superior de Justícia.
