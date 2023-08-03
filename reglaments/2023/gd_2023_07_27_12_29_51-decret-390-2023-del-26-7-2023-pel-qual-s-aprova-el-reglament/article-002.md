@@ -1,0 +1,2 @@
+# Article 2. Finalitats de les gratificacions
+La finalitat principal d’aquestes gratificacions és augmentar la taxa de resposta en les enquestes desenvolupades pel Departament d’Estadística, fet que ha d’implicar incrementar la qualitat de les dades recollides i, per tant, de les activitats estadístiques en les quals s’utilitzen aquestes dades. Sense menys importància, el segon objectiu d’aquestes gratificacions és incentivar la societat a participar activament en les enquestes.
