@@ -1,0 +1,7 @@
+Decret 398/2023, del 2 d’agost del 2023
+Decret 398/2023, del 2-8-2023, de modificació del Reglament per a la realització de projectes de recerca en l’àmbit de la salut i la biomedicina.
+En data 26 d’abril del 2023 el Govern va aprovar mitjançant decret el Reglament per a la realització de projectes de recerca en l’àmbit de la salut i la biomedicina.
+Aquest Reglament té per objecte desenvolupar els procediments que cal seguir per dur a terme projectes de recerca en l’àmbit de la salut i la biomedicina i estableix, entre d’altres, les funcions d’avaluació de projectes de recerca de la Comissió d’Ètica de la Investigació i dels comitès d’ètica de la investigació dels centres sanitaris (CEIC). En el cas dels CEIC, el Reglament regula el procediment per acreditar-los, previst en la Llei 3/2023, del 19 de gener, de recerca i innovació biomèdica.
+Actualment, l’únic centre sanitari que disposa de CEIC és el Servei Andorrà d’Atenció Sanitària. El Reglament, mitjançant una disposició transitòria, li atorga un termini de tres mesos per obtenir l’acreditació indicada.
+En virtut del que preveu el Reglament, el CEIC del SAAS ha d’efectuar modificacions en la seva composició que no són possibles en el termini indicat en la disposició transitòria. Per aquest motiu escau atorgar una ampliació d’aquest termini per acreditar-lo.
+Atès el que s’ha exposat, el Govern, a proposta de la ministra de Salut, en la sessió del dia 2 d’agost del 2023, aprova aquest Decret amb el contingut següent:
