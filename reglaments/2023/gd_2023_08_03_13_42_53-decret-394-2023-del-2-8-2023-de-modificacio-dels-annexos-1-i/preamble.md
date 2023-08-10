@@ -1,0 +1,9 @@
+Decret 394/2023, del 2 d’agost del 2023
+Decret 394/2023, del 2-8-2023, de modificació dels annexos 1 i 2 del Reglament de funcionament del registre d’habitatges d’ús turístic (HUT) i d’empreses de gestió d’habitatges d’ús turístic (EGHUT), del 25-4-2018, i del Reglament regulador de la classificació dels habitatges d’ús turístic (HUT), del 25-4-2018.
+Exposició de motius
+Vist el Reglament de funcionament del registre d’habitatges d’ús turístic (HUT) i d’empreses de gestió d’habitatges d’ús turístic (EGHUT), del 25-4-2018, i el Reglament regulador de la classificació dels habitatges d’ús turístic (HUT), del 25-4-2018;
+Vista l’evolució en els equipaments i en les necessitats dels clients que pernocten en allotjaments de la modalitat d’habitatges d’ús turístic (HUT), així com la necessitat de promoure mesures per assegurar el creixement sostenible de l’activitat turística, s’incrementen i es modifiquen alguns dels criteris dels annexos 1 i 2 d’aquests reglaments.
+Es creen els ítems 6, 7, 38, 42, 51, 91, 92 i 93; es modifica el redactat dels ítems 28, 29, 43, 44, 107 i 131, a fi de fer-los més entenedors, i es modifica el nombre de punts necessaris per obtenir la classificació de 5 estrelles de l’annex 1 (HUT – Apartaments).
+Així mateix, es creen els ítems 6, 7, 38, 42, 51, 87, 88 i 89; es modifica el redactat dels ítems 28, 29, 43, 44, 102 i 124, a fi de fer-los més entenedors, i es modifica el nombre de punts necessaris per obtenir la classificació de 5 estrelles de l’annex 2 del Reglament (HUT – Estudis).
+Per facilitar la consulta i per a una millor seguretat jurídica, es publiquen íntegres els annexos 1 i 2 en aquest Decret, que substitueixen els anteriors.
+Ateses les consideracions esmentades, a proposta del ministre de Turisme i Comerç, el Govern, en la sessió del 2 d’agost de 2023, aprova aquest Decret amb el contingut següent:
