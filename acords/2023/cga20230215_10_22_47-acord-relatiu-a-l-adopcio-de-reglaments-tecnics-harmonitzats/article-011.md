@@ -1,0 +1,4 @@
+# Article 11
+1. Qualsevol part contractant podrà declarar, en el moment d’adherir-se a aquest Acord, que no es considera vinculada pels apartats 1 a 3 de l’article 10 de l’Acord. Les altres parts contractants no estaran vinculades pels apartats 1 a 3 de l’article 10 a les parts contractants que hagin formulat aquesta reserva.
+2. Qualsevol part contractant que hagi formulat una reserva en relació amb el que preveu l’apartat 1 d’aquest article podrà retirar aquesta reserva en qualsevol moment mitjançant notificació dirigida al secretari general.
+3. No es permetrà cap altra reserva a aquest Acord, al seu apèndix, els annexos i els reglaments de les Nacions Unides annexats; no obstant això, qualsevol part contractant podrà declarar, de conformitat amb els termes de l’article 1, apartat 5, que no té intenció d’aplicar alguns dels reglaments de les Nacions Unides o que no té intenció d’aplicar-ne cap.
