@@ -1,0 +1,3 @@
+# Article 3
+1. Els vehicles de rodes, els equipaments i les peces que disposin d’homologacions de tipus expedides per una part contractant conforme a l’article 2 d’aquest Acord es consideraran conformes a la legislació nacional de totes les parts contractants que apliquin un reglament de les Nacions Unides.
+2. Les parts contractants que apliquin reglaments de les Nacions Unides, per reconeixement mutu i a reserva de les disposicions dels articles 1, 8 i 12, així com de les disposicions especials incloses en aquests reglaments, acceptaran la col·locació en els seus mercats de les homologacions de tipus concedides conforme a aquests reglaments, sense requerir més assajos, documentació, certificació o marcatge d’aquestes homologacions de tipus.

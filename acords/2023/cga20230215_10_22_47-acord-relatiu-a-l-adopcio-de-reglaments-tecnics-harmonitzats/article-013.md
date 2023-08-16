@@ -1,0 +1,5 @@
+# Article 13
+El text de l’Acord en si i el seu apèndix es podran modificar d’acord amb el procediment següent:
+1. Qualsevol part contractant podrà proposar una o diverses modificacions d’aquest Acord i el seu apèndix. El text dels projectes de modificació de l’Acord i el seu apèndix es remetran al secretari general, que ho comunicarà a totes les parts contractants i als altres països als quals es refereix l’apartat 1 de l’article 6.
+2. Tots els projectes de modificació remesos conforme amb l’apartat 1 d’aquest article es consideraran aprovats si cap part contractant no formula objeccions en un termini de nou mesos a partir de la data en què el secretari general remeti el projecte de modificació.
+3. El secretari general comunicarà, el més aviat possible, a totes les parts contractants que s’ha formulat una objecció al projecte de modificació. Si es formula alguna objecció, la modificació no es considerarà aprovada i no tindrà cap efecte. En el cas que no hi hagi objeccions, la modificació entrarà en vigor per a totes les parts contractants tres mesos després d’haver finalitzat el termini de nou mesos esmentat a l’apartat 2 d’aquest article.
