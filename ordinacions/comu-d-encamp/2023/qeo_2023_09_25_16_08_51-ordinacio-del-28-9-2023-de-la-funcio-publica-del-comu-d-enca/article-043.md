@@ -1,0 +1,4 @@
+# Article 43. Nomenament, destitució o cessament dels directors
+1. Els directors són nomenats i destituïts lliurement pel Consell de Comú a proposta de la Junta de Govern, mitjançant un decret publicat al Butlletí Oficial del Principat d’Andorra; i han de posar el seu càrrec a disposició quan canvia el Consell de Comú que els ha nomenat.
+2. El nomenament d’un funcionari com a director implica la reserva de plaça de procedència fins al moment de la destitució o cessament i l’assignació del complement de responsabilitat addicional a què es refereix l’article 78. Quan es produeix la destitució o el cessament, el funcionari concernit torna a la plaça de procedència i deixa de percebre el complement esmentat.
+3. En cas que l’ocupant d’una plaça en el lloc de treball de director sigui extern de l’Administració, perd la seva condició pel transcurs del temps especificat en el nomenament o en cas de destitució o en cas de cessament.
