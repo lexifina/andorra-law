@@ -1,0 +1,8 @@
+Ordinació
+Ordinació del 28-9-2023 de crèdit extraordinari per la compra de la parcel·la de terreny Prat i Borda del Sabater ubicada a la carretera de la Plana - Pont Sassanat, amb número de referència cadastral 7U02479.
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei 36/2021, del 16 de desembre, de les finances comunals;
+Vista la voluntat del Comú d’Escaldes-Engordany i del Govern d’Andorra per procedir a la compra de manera conjunta de la unitat cadastral 7U02479, parcel·la Prat i Borda del Sabater situada entre la carretera de la Plana i el Pont Sassanat, d’Escaldes-Engordany per considerar-se un emplaçament estratègic per a la preservació de l’entrada de la Vall del Madriu;
+Vist que la justificació de la mencionada proposta de compra es realitza en el marc de la consolidació del projecte de preservació de La Vall del Madriu-Perafita-Claror com a Patrimoni Mundial de la UNESCO;
+Vist que es justifica la incorporació del mencionat bé al patrimoni comunal per a garantir que l’accés a la Vall del Madriu depengui de la gestió pública comunal i consolidi el seu valor universal excepcional de Patrimoni Mundial de la UNESCO;
+Vist que al pressupost vigent no hi ha cap partida assignada a tal efecte;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 79 de la Llei 36/2021, del 16 de desembre de les finances comunals, en el transcurs de la sessió de Consell de Comú celebrada en data 28 de setembre de 2023, aprova la següent Ordinació, de crèdit extraordinari per compra de manera conjunta de la unitat cadastral 7U02479, parcel·la Prat i Borda del Sabater situada entre la carretera de la Plana i el Pont Sassanat, d’Escaldes-Engordany:
