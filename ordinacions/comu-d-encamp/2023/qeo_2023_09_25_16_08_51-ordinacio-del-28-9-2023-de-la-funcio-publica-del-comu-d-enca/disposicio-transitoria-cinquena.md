@@ -1,0 +1,2 @@
+# Disposició transitòria cinquena. Consolidació de treballadors públics interins
+Els treballadors públics interins que a partir de la data d’entrada en vigor d’aquesta Ordinació hagin ocupat ininterrompudament el mateix lloc de treball en l’Administració comunal durant un període igual o superior a cinc anys, amb independència de la seva nacionalitat, podran concórrer als processos de mobilitat interna d’aquest lloc de treball.
