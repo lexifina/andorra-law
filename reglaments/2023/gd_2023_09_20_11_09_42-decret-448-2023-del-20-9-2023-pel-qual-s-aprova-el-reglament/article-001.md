@@ -1,0 +1,2 @@
+# Article 1. Objecte
+D’acord amb el que estableix l’apartat 7 de l’article 23 de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, el Govern fixa en aquest Reglament una modificació de la quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43 i 44 de la Classificació nacional d’ocupacions (CNO) aprovada el dia 19 d’abril del 2023.
