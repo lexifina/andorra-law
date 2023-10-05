@@ -1,0 +1,3 @@
+# Article 5. Formació planificada i formació no planificada
+1. La formació planificada està constituïda per accions formatives establertes dins la planificació anual o plurianual del Pla Integral de Formació, d’ara en endavant PIF, per tal de cobrir les necessitats formatives detectades prèviament i tenint en compte la disponibilitat pressupostària.
+2. La formació no planificada està constituïda per accions formatives derivades de necessitats detectades posteriorment a l’elaboració del PIF, de caràcter puntual, o formacions detectades que plantegin dificultats per planificar-se amb l’antelació suficient, sempre i quan hi hagi disponibilitat pressupostària.
