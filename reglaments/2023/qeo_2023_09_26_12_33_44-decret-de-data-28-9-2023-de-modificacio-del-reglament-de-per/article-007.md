@@ -1,0 +1,6 @@
+# Article 7. Permís administratiu per raó d’una malaltia o estat greu d’un familiar o intervenció quirúrgica
+1. El personal del Comú d’Encamp té dret d’obtenir, per aquest concepte, el permís administratiu següent:
+a) Un permís administratiu de dos dies naturals, a comptar del dia que s’absenta del lloc de treball quan el cònjuge, la persona amb qui està unida en una institució anàloga, ascendents, descendents i fins el segon grau de consanguinitat i adopció, o un familiar a càrrec, pateix una malaltia greu o intervenció quirúrgica. En cas que la malaltia greu o la intervenció quirúrgica sigui d’un fill a càrrec o un infant o adolescent acollit menor de divuit anys, el permís és de quatre dies naturals.
+Si el centre mèdic es troba a l’estranger a una distància de més de 250 km, el permís administratiu és d’un dia natural addicional respectivament.
+2. En la sol·licitud prèvia d’obtenció del permís, la persona interessada ha de fer constar el nom i el grau de parentiu que l’uneix amb el familiar afectat.
+3. Quan el personal de l’Administració fa ús del permís descrit, disposa d’un termini de quinze dies naturals, a comptar de l’acabament del permís, per indicar i trametre per escrit el nom, el grau de parentiu que l’uneix amb el familiar afectat, així com el nom, l’adreça del centre mèdic on està o ha estat ingressat, i qualsevol document acreditatiu.
