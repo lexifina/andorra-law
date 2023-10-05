@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. El present reglament és aplicable als funcionaris segons les condicions que s’estableixen en el present reglament, els titulars de les places dels llocs de treball proveïdes mitjançant lliure designació mentre duri la seva relació laboral, sense perjudici de la normativa que els sigui aplicable pel que fa a la seva vinculació administrativa, quan les formacions siguin d’interès per al lloc de treball.
+2. El reglament també és aplicable als treballadors públics de caràcter interí que poden accedir-hi sempre i quan, sigui una formació de tipologia prioritària o complementària i relacionada amb el seu lloc de treball, prèvia aprovació de la Junta de Govern.
