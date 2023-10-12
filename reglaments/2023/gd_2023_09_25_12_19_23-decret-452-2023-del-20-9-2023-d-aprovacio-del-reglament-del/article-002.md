@@ -1,0 +1,3 @@
+# Article 2. Funcions i missió
+1. El Comitè Tècnic de Valoració de l’Exercici de les Professions Titulades és un òrgan consultiu la missió del qual és emetre un informe preceptiu sobre la concurrència dels requisits legalment establerts per obtenir l’autorització d’exercici de la professió titulada sol·licitada per la persona interessada.
+2. L’informe del Comitè Tècnic de Valoració de l’Exercici de les Professions Titulades no és vinculant, excepte pel que respecta al reconeixement professional del títol de formació, en els termes que preveu l’apartat 4 de l’article 5 ter de la Llei d’exercici de professions titulades i de col·legis i associacions professionals.
