@@ -1,0 +1,2 @@
+# Article 6. Formació i informació del personal
+De conformitat amb els articles 26 i 28 de la Llei 34/2008, del 18 de desembre, de la seguretat i la salut en el treball, l’empresa ha de garantir que el personal i els seus representants rebin una formació i una informació adequades sobre el risc elèctric, i sobre les mesures de prevenció i de protecció que s’han d’adoptar en l’aplicació d’aquest Reglament.

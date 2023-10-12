@@ -1,0 +1,18 @@
+# Annex V. Treballs en llocs amb risc d’incendi o d’explosió. Electricitat estàtica
+La instal·lació elèctrica i els equips han de ser conformes a les prescripcions que s’indiquen en la reglamentació vigent de seguretat industrial que reguli les instal·lacions elèctriques de locals amb risc d’incendi o explosió.
+A. Treballs en emplaçaments amb risc d’incendi o d’explosió
+1. Els treballs en instal·lacions elèctriques que es trobin en emplaçaments amb risc d’incendi o d’explosió s’han de realitzar segons un procediment que redueixi al mínim aquests riscos. Amb aquesta finalitat, s’ha de limitar i controlar tant com sigui possible la presència de substàncies inflamables en la zona de treball, i s’ha d’evitar l’aparició de focus d’ignició, molt especialment en el cas que existeixi o es pugui formar una atmosfera explosiva. En aquest cas, es prohibeix la realització de qualsevol treball o operació (canvi de làmpades, de fusibles, etc.) en tensió, llevat que es facin en instal·lacions i amb equips concebuts especialment per operar en les condicions que disposin del marcatge CE i d’una declaració de conformitat UE i que compleixin les normes europees EN aplicables. Si no hi ha normes europees, han de complir les normes espanyoles UNE o bé les franceses NF.
+2. Abans de realitzar el treball s’ha de verificar la disponibilitat, l’adequació al tipus de foc previsible i el bon estat dels mitjans i equips d’extinció. Si es produeix un incendi, s’han de desconnectar les parts de la instal·lació que es puguin veure afectades, salvat que sigui necessari deixar-les sota tensió per actuar contra l’incendi, o que la desconnexió comporti riscos potencialment més greus que els que puguin derivar de l’incendi.
+3. Els treballs els han de realitzar treballadors autoritzats; quan s’hagin d’efectuar en una atmosfera explosiva, els duran a terme treballadors qualificats, que hauran de seguir un procediment prèviament estudiat.
+B. Electricitat estàtica
+1. En tot lloc i en tot procés en el qual es pugui produir una acumulació de càrregues electrostàtiques s’han de prendre les mesures preventives necessàries per evitar les descàrregues perilloses i, especialment, la producció d’espurnes en emplaçaments amb risc d’incendi o explosió. Amb aquesta finalitat, han de ser objecte d’especial atenció:
+a) Els processos en els quals es produeixi una fricció continuada de materials aïllants o aïllats.
+b) Els processos en els quals es produeixi una vaporització o polvorització i l’emmagatzematge, el transport o el transvasament de líquids o de materials en forma de pols, molt especialment si es tracta de substàncies inflamables.
+2. Per evitar l’acumulació de càrregues electrostàtiques s’han de prendre totes o algunes de les mesures que s’esmenten a continuació, segons les possibilitats i les circumstàncies específiques de cada cas:
+a) Eliminar o reduir els processos de fricció.
+b) Evitar tant com sigui possible els processos que produeixin polvorització, aspersió o caiguda lliure.
+c) Utilitzar materials antiestàtics (politges, moqueta, calçat, etc.) o augmentar la conductivitat (mitjançant l’increment de la humitat relativa, l’ús d’additius o qualsevol altre mitjà).
+d) Connectar a terra i entre ells, quan sigui necessari, els materials susceptibles d’adquirir càrrega, en especial els conductors o elements metàl·lics aïllats.
+e) Utilitzar dispositius específics per a l’eliminació de càrregues electrostàtiques. En aquest cas, la instal·lació no ha d’exposar els treballadors a radiacions perilloses.
+f) Qualsevol altra mesura que garanteixi la no acumulació de càrregues electrostàtiques.
+g) Roba amb protecció antiestàtica i contra arc elèctric.
