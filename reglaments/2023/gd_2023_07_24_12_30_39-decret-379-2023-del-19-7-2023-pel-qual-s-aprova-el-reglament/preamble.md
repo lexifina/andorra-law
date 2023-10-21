@@ -1,0 +1,11 @@
+Decret 379/2023, del 19 de juliol del 2023
+Decret 379/2023, del 19-7-2023, pel qual s’aprova el Reglament de productes alimentaris en monodosi exempts de ser prohibits per al consum.
+Exposició de motius
+La monodosi és un tipus d’envàs d’un sol ús que causa un consum innecessari de recursos donat que té una vida útil molt curta i, a més, presenta greus problemes de reciclabilitat.
+Així mateix, cal tenir en compte que la gran majoria de monodosis estan fabricades amb materials plàstics, fet que agreuja la problemàtica de la generació d’aquesta tipologia de residus, i per tant l’impacte negatiu en el medi ambient. Per aquest motiu es preveu, inicialment, només definir com a monodosis aquelles que estiguin fetes amb material plàstic.
+La Llei 25/2022, del 30 de juny, d’economia circular (LEC) preveu, entre altres aspectes, minimitzar el consum de productes d’un sol ús prioritzant l’ús de productes reutilitzables.
+En aquest sentit, l’article 27.1.d de la LEC estableix la prohibició de posar a disposició dels clients productes alimentaris en monodosi per al consum en el mateix local, a excepció dels productes alimentaris que es determinin reglamentàriament en funció de criteris sanitaris. Aquesta prohibició d’acord amb la disposició final quarta de la LEC entra en vigor en el termini de quinze mesos des de l’entrada en vigor de la Llei, és a dir, el 21 d’octubre del 2023.
+Per garantir la claredat en la consulta d’aquest Reglament i per la necessitat de precisar-ne el contingut, es considera necessari descriure la llista, no exhaustiva, de productes alimentaris en monodosi que estaran prohibits, a més dels productes que queden exempts de la prohibició.
+La voluntat de la LEC i d’aquest Reglament és alinear-se amb les directives de la Unió Europea sobre la matèria. Per aquest motiu, aquest Reglament podrà adaptar-se en funció de les noves directrius que promogui la Unió Europea en aquest àmbit i preveure així restriccions futures.
+Pels motius exposats, i a proposta del ministre de Medi Ambient, Agricultura i Ramaderia, el Govern, en la sessió del 19 de juliol del 2023, aprova aquest Reglament amb el contingut següent:
+Reglament de productes alimentaris en monodosi exempts de ser prohibits per al consum
