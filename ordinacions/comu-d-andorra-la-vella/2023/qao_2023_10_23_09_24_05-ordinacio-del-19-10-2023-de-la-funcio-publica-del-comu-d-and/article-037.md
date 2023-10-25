@@ -1,0 +1,6 @@
+# Article 37. Condicions retributives en accedir a les places vacants mitjançant concurs de mobilitat interna pel personal funcionari del Comú d’Andorra la Vella
+1. Si la persona candidata ocupa un lloc de treball amb una classificació professional del mateix nivell al de la plaça que es convoca, es manté la mateixa retribució fixa i la mateixa banda.
+2. Si la persona candidata ocupa un lloc de treball amb una classificació professional de nivell inferior al de la plaça que es convoca, inicia al 80% de la banda del grup i nivell corresponent a la classificació del nou lloc de treball o la retribució salarial assolida fins aquell moment si aquesta és superior.
+3. Si la persona candidata ocupa un lloc de treball amb una classificació professional de nivell superior al de la plaça que es convoca, s’adapten els complements salarials de l’estructura retributiva i es reajusta la nova banda en el nivell de classificació inferior, d’acord amb els dos supòsits següents:
+a) Si el càlcul de la nova banda és igual o està per sota de la banda del 100%, es manté la retribució salarial assolida fins aquell moment.
+b) Si el càlcul de la nova banda està per sobre de la banda del 100%, la persona candidata ha de renunciar per escrit a la part salarial que sobrepassa el 100% abans de poder ser declarada apta.

@@ -1,0 +1,5 @@
+# Article 54. Renúncia
+1. Es considera renúncia l’extinció de la relació de treball per part del funcionari, efectuada de forma voluntària, i que s’ha de tramitar d’acord amb aquesta Ordinació.
+2. Salvat en els casos de renúncia tàcita previstos en els articles 50 i 51 d’aquesta Ordinació, la renúncia s’ha de fer per escrit, amb una antelació mínima de dos mesos, davant del director o responsable del departament encarregat de recursos humans, que ho ha de comunicar a la Junta de Govern.
+3. La manca de preavís establert per part del funcionari es considera com abandonament de les seves funcions, i en aquest cas, el Comú descomptarà de la quitança o reclamarà judicialment l’import del salari fix corresponent als dies de preavís que el treballador hauria d’haver donat, i endemés, si escau, reclamarà judicialment l’import dels danys i perjudicis que hagi pogut ocasionar l’incompliment.
+4. La renúncia del funcionari no l’inhabilita per a un nou ingrés a la funció pública, mitjançant la participació en les proves selectives d’ingrés.

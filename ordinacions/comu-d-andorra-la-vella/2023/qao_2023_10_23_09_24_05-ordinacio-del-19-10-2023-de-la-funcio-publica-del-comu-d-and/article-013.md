@@ -1,0 +1,3 @@
+# Article 13. Integració dels funcionaris i dels treballadors públics interins en cossos
+1. Els funcionaris i els treballadors públics interins del Comú s’integren en el Cos General o en el cos especial del Servei de Circulació Comunal segons la naturalesa de la seva prestació; en qualsevol dels casos, la integració esmentada implica l’adscripció a un lloc de treball classificat dins d’un grup professional i vinculat a una plaça amb dotació pressupostària.
+2. Les condicions de treball dels funcionaris integrats en el Servei de Circulació Comunal es regeixen supletòriament per aquesta ordinació i per les normes que la desenvolupen, en tot el que no estigui expressament regulat per la llei dels agents de circulació comunals i per les normes que la desenvolupen.
