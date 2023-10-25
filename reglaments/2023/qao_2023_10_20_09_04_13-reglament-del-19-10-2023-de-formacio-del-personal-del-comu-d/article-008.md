@@ -1,0 +1,3 @@
+# Article 8. Formació reglada
+1. La formació reglada és aquella que queda definida en el Marc Andorrà de qualificacions (MAQ) que classifica i ordena els nivells de qualificació existents al Principat d’Andorra, així com els diferents nivells del Marc Andorrà de Titulacions d’ensenyament superior (MATES).
+2. El Comú d’Andorra la Vella aposta per potenciar la formació del seu personal i que aquest assoleixi el nivell d’Ensenyament Obligatori, i d’ensenyament superior requerit al seu lloc de treball. Aquestes formacions han de ser acordades amb el Departament de Recursos Humans el finançament acordat es farà efectiu una vegada la persona treballadora hagi assolit el títol corresponent.
