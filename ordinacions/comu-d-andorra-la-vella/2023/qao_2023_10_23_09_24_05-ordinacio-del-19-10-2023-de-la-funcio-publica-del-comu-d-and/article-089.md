@@ -1,0 +1,3 @@
+# Article 89. Actuacions prèvies
+1. Abans que s’acordi la incoació d’un procediment disciplinari, el director o responsable del departament al qual estigui adscrita la persona expedientada, o la Junta de Govern, poden obrir un període d’informació prèvia per tal de determinar, amb caràcter preliminar, si es donen les circumstàncies que ho justifiquen. Les actuacions s’han d’orientar a determinar els fets susceptibles de motivar la iniciació del procediment, la identificació de la persona o les persones que en podrien ser responsables i les altres circumstàncies rellevants.
+2. Les actuacions prèvies les fa el director o responsable del departament al qual estigui adscrita la persona expedientada o la persona que designi la Junta de Govern.

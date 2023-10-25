@@ -1,0 +1,3 @@
+# Article 42. Nomenament i cessament dels directors
+1. Els directors són nomenats i cessats lliurement pel Consell de Comú a proposta de la Junta de Govern, mitjançant Decret publicat al Butlletí Oficial del Principat d’Andorra; han de prestar promesa o jurament davant del Consell de Comú i han de posar el seu càrrec a disposició quan canvia el Consell de Comú que els ha nomenat.
+2. El nomenament d’un funcionari com a director implica la reserva de plaça de procedència fins al moment del cessament i l’assignació del complement de responsabilitat addicional a què es refereix l’article 77. Quan es produeix el cessament, el funcionari concernit torna a la plaça de procedència i deixa de percebre el complement esmentat.
