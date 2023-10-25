@@ -1,0 +1,4 @@
+# Article 25. Aprovació o denegació de la formació
+1. Les formacions aprovades prèviament al Pla de Formació seran revisades i validades pel Departament de Recursos Humans, sense previ acord de la Junta de Govern, a excepció de les que tinguin un cost superior a 1.000 €/per persona, i les formacions no previstes al Pla de Formació, les quals hauran de ser aprovades per la Junta de Govern.
+2. L’aprovació, en el cas de formació no planificada, pot ser total o parcial. En el cas d’aprovació parcial, la Junta de Govern fixarà el percentatge del cost que anirà a càrrec del Comú.
+3. En el cas de denegació d’una formació, el Departament de Recursos Humans comunicarà a la persona treballadora, així com al cap de l’àrea o servei al qual estigui adscrit, la motivació d’aquesta denegació amb els arguments corresponents de l’òrgan que hagi resolt la demanda formativa.

@@ -1,0 +1,4 @@
+# Article 6. Formació de base per la funció del lloc de treball
+1. La formació de base per la funció del lloc de treball és aquella destinada al personal de nova contractació o que canvia de lloc de treball i que està dissenyada per donar a conèixer tant l’entorn del lloc de treball a desenvolupar com les condicions de seguretat i salut en el treball en l’Administració comunal.
+2. Aquesta formació és planificada pel responsable de cada àrea o servei, el qual té l’obligació de mantenir actualitzat el dossier d’acollida de cada lloc de treball fent l’acompanyament necessari del treballador fins que assoleixi els coneixements del lloc de treball, la funció concreta i feines a desenvolupar, el nivell de resultats esperats, així com les responsabilitats derivades.
+3. La formació de base ha d’estar relacionada amb el lloc de treball, és de caràcter obligatori per la persona treballadora i es du a terme durant l’horari laboral.

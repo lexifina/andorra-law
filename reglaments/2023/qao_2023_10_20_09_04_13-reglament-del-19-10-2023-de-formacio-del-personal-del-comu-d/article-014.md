@@ -1,0 +1,7 @@
+# Article 14. Formació presencial, semipresencial, virtual en viu i en línia
+1. La formació presencial implica la presència física tant dels formadors com dels participants i pot ser impartida en les instal·lacions comunals o en els espais designats per les empreses externes.
+2. La formació virtual en viu és aquella en què l’assistència a la formació del participant és virtual amb la presència del formador en temps real.
+3. La formació en línia és aquella que es realitza a través de plataformes virtuals a les quals s’accedeix al contingut de la formació en format documental, d’àudio o vídeo sense la presència del formador en temps real.
+4. La formació semipresencial és aquella que barreja en una proporció definida, la formació presencial, la virtual i la diferida en alguna de les seves modalitats.
+5. En el cas que la formació sigui presencial o semipresencial, el Comú ha de garantir que les instal·lacions pròpies o de les empreses formadores tinguin les condicions mínimes de qualitat, il·luminació, ergonomia i d’equips tecnològics per tal de garantir una bona experiència de formació.
+6. En el cas que la formació sigui en format virtual en viu o en línia, el treballador la realitzarà amb els seus propis recursos. En cas de demostrar que no té els recursos necessaris, el Comú pactarà amb el treballador per facilitar-li les eines informàtiques i els equips necessaris per realitzar-la.

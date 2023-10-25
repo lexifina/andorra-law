@@ -1,0 +1,3 @@
+# Article 17. Formació interna o externa
+1. La formació interna és la impartida pel personal propi del Comú, per tal d’aprofitar els recursos humans i l’experiència tècnica dels seus professionals.
+2. La formació externa és l’organitzada pel Comú en col·laboració amb entitats de formació externes. En aquest cas, l’entitat externa prepara una proposta en funció de la necessitat concreta tramesa pel Departament de Recursos Humans, i conjuntament defineixen el programa, materials i altres elements de la formació, per tal que s’adapti i respongui totalment a la necessitat concreta i pròpia del Comú d’Andorra la Vella.

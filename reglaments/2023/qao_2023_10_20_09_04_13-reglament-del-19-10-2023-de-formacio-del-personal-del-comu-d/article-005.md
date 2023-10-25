@@ -1,0 +1,3 @@
+# Article 5. Formació per la integració
+1. La formació per la integració és la que permet acompanyar a una nova incorporació en les seves primeres setmanes al Comú d’Andorra la Vella. El Departament de Recursos Humans conjuntament amb el responsable de l’àrea o servei fan l’acollida del nou treballador per ajudar-lo a integrar-se en la cultura i l’entorn del Comú d’Andorra la Vella, així com per facilitar-li la normativa aplicada general o específica i per informar-lo de les eines informàtiques necessàries en el desenvolupament de la seva relació laboral (control de presència, portal de l’empleat…).
+2. Aquesta formació és de caràcter obligatori per la persona treballadora i es du a terme durant l’horari laboral.
