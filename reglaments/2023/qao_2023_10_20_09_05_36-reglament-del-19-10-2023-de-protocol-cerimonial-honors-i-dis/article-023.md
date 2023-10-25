@@ -1,0 +1,3 @@
+# Article 23. Ciutadà adoptiu
+1. El Consell de Comú, d’ofici o a proposta de la Junta de Govern, pot acordar homenatjar amb l’atribució del títol de Ciutadà Adoptiu d’Andorra la Vella a aquelles persones que no siguin ciutadans de la parròquia d’Andorra la Vella i que s’hagin distingit en favor de la mateixa en els seus àmbits personals i professionals.
+2. Les persones que gaudeixin del títol de Ciutadà Adoptiu d’Andorra la Vella podran lluir una medalla com la dels consellers de Comú, gravada al revers “Ciutadà Adoptiu d’Andorra la Vella” suspesa d’un cordó daurat, així com la insígnia d’or del Comú d’Andorra la Vella.

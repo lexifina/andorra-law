@@ -1,0 +1,6 @@
+# Article 2. Definicions
+A efectes d’aquest Reglament, s’apliquen les definicions següents:
+a) Protocol: regles d’ordenament i aplicació sistemàtica en les relacions oficials entre les institucions i les autoritats de la parròquia. Reconeix les precedències de les autoritats en els actes oficials i el seu tractament. El seu objectiu és imprimir dignitat als actes públics.
+b) Cerimonial: conjunt de formalitats que cal observar en la celebració d’un acte oficial. En formen part els símbols o distintius de les autoritats comunals que, per raó del seu càrrec, correspon portar en determinats actes. També s’hi inclouen aquells elements decoratius que duu el personal del Comú i aquells que serveixen per engalanar els edificis comunals en actes o dies importants. El seu objectiu és donar solemnitat als actes públics.
+c) Honors i distincions: atribucions de dignitat conferides a títol de reconeixement a les persones físiques o jurídiques per raó dels seus mèrits.
+d) Agermanaments: acords lliurement adoptats entre dues col·lectivitats locals amb l’objecte d’establir, entre elles, vincles de relació i amistat permanents, amb vista a un millor coneixement, enteniment, intercanvi d’experiències i cooperació mútua.
