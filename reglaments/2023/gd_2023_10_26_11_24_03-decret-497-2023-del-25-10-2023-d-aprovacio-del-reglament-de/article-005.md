@@ -1,0 +1,2 @@
+# Article 5. Funcions de la Comissió per a l’Aplicació del Conveni CITES
+La funció de la Comissió és la coordinació i la comunicació per cooperar en l’aplicació del Conveni CITES entre les autoritats responsables de donar compliment a la Resolució 18.6 (Conferència de les parts 18 del Conveni) amb “relació al foment de la coordinació i foment de la capacitat”, que té com a finalitat facilitar l’aplicació i l’observança eficaces del Conveni, de conformitat amb les seves pràctiques i la legislació nacional.
