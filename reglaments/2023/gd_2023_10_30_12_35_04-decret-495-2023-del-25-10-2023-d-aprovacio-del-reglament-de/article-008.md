@@ -1,0 +1,3 @@
+# Article 8. Drets i deures
+1. Les persones beneficiàries de les prestacions tècniques i tecnològiques gaudeixen dels drets i resten subjectes als deures generals establerts a l’article 6 de la Llei 6/2014, així com als drets i els deures que es derivin de cadascuna de les prestacions. En l’aplicació dels drets i les obligacions es tenen en compte l’edat, les capacitats i la situació psicosocial de la persona concernida.
+2. Els professionals que desenvolupen les seves tasques en els serveis socials i sociosanitaris, a més dels drets i deures que es deriven de la normativa laboral o de la funció pública aplicable, gaudeixen dels drets i resten subjectes als deures que estableix l’article 11 de la Llei 6/2014.
