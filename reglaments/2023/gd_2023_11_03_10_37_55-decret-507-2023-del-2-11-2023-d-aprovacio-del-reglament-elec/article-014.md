@@ -1,0 +1,2 @@
+# Article 14
+Contra les decisions de la Junta Electoral sobre les modificacions de la llista electoral i sobre la representativitat de les persones jurídiques atribuïda a les persones físiques, hi caben a un sol efecte els recursos administratius i els contenciosos-administratius després de la reclamació prèvia formulada davant el Govern. Si la resolució administrativa o jurisdiccional recau abans del dia en què se celebrin les votacions, es té en compte en aquesta votació.
