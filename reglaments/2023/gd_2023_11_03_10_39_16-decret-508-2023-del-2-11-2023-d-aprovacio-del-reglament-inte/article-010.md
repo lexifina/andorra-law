@@ -1,0 +1,6 @@
+## Capítol 3. El Comitè Executiu
+# Article 10
+Dels acords del Comitè Executiu en són responsables, col·legiadament, els assistents a la sessió amb dret a vot, llevat que hagin fet les reserves oportunes, les quals s’han de reflectir en l’acta.
+La condició de membre del Comitè Executiu és incompatible amb el càrrec de cap de Govern, ministre, alt càrrec del Govern, cònsol major i menor i membre del Consell General. El càrrec de president és incompatible amb l’exercici del càrrec de president d’entitats nacionals de caràcter empresarial.
+Formen part del Comitè Executiu un president, quatre vicepresidents, primer, segon, tercer i quart, un tresorer i tres vocals, tots ells elegits entre els membres del Ple de la Cambra. Els vicepresidents substitueixen de manera correlativa el president en qualsevol cas de necessitat.
+L’executiu nomena un tresorer adjunt, entre els vocals, que ha d’efectuar les funcions de tresorer en cas d’absència d’aquest últim. Actua de secretari, amb veu consultiva però sense vot, el secretari lletrat de la corporació. En cas d’absència, és substituït per un vicesecretari lletrat, el qual ha de ser nomenat pel Ple a proposta del Comitè Executiu. El director assisteix a les sessions del Comitè Executiu, amb veu però sense vot.

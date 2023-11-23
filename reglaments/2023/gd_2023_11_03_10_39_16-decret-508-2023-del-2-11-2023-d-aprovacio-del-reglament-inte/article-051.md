@@ -1,0 +1,3 @@
+## Capítol 3. Disposicions generals
+# Article 51
+Correspon al Ple, a proposta del Comitè Executiu, nomenar els representants de la Cambra en altres organismes i entitats nacionals o internacionals. Les persones que exerceixen les representacions esmentades estan obligades a informar oportunament el Comitè Executiu respecte a les activitats d’aquells organismes i entitats i a lliurar-li la documentació que en rebin, i a demanar-li les instruccions pertinents i a donar compliment a les que rebin del Comitè. Una vegada l’any han d’informar el Ple de l’activitat de l’organisme o entitat en el si dels quals representen la Cambra.
