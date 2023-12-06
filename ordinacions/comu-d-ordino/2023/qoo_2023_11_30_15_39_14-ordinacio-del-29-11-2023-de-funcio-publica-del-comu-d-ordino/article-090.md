@@ -1,0 +1,2 @@
+# Article 90. Actuacions prèvies
+Abans d’acordar la incoació d’un procediment disciplinari, l’òrgan competent per a la incoació o bé el cap del Departament de Gestió i Desenvolupament Humà poden iniciar un període d’informació prèvia per tal de determinar, amb caràcter preliminar, si es donen les circumstàncies que ho justifiquen. Les actuacions s’han d’orientar a concretar els fets susceptibles de motivar la iniciació del procediment, la identificació de la persona o les persones que en podrien ser responsables, i les altres circumstàncies rellevants.

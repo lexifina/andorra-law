@@ -1,0 +1,8 @@
+# Article 65. Vacances
+1. La distribució dels períodes de vacances queda condicionat al bon funcionament de l’Administració comunal i del Departament i servei al qual estigui adscrit.
+2. Els funcionaris i els treballadors públics interins del Comú tenen dret, amb caràcter general, a vint-i-cinc dies hàbils de vacances retribuïdes cada any, o bé a la part proporcional al menor temps de la relació de servei.
+El període de vacances no fet durant l’any natural a què correspon, o com a màxim fins al 31 de gener de l’any següent, no es pot acumular en anys posteriors, llevat de casos excepcionals i justificats, amb l’informe previ favorable del cap del departament concernit i del cap del Departament de Gestió i Desenvolupament Humà, i amb l’autorització del Conseller corresponent.
+3. En el supòsit en què el funcionari o treballador públic interí es trobi en situació d’atur de treball en motiu de baixa mèdica, durant tot o part del seu període de vacances, aquestes queden suspeses i els dies de vacances no gaudits són traslladats al moment immediatament següent en què el funcionari o treballador públic es trobi d’alta mèdica, encara que s’hagi superat el límit temporal del 31 de gener de l’any posterior establert en l’apartat 2 anterior.
+4. A efectes de meritar vacances:
+a) En el supòsit d’atur de treball per baixa mèdica per causa d’accident de treball, maternitat o risc durant l’embaràs es computen vacances durant tot el període.
+b) En el supòsit d’atur de treball per baixa mèdica per causa de malaltia comuna, no es computa cap període de meritació de vacances, a partir dels quatre mesos en endavant d’atur de treball.

@@ -1,0 +1,5 @@
+## Secció sisena. Prestacions passives i mútua de funcionaris
+# Article 85. Prestacions passives
+1.Els funcionaris tenen dret a les prestacions per jubilació, d’acord amb el que estableix la normativa vigent sobre aquesta matèria.
+2. El Comú pot establir millores a les prestacions passives de l’organisme encarregat de la seguretat social mitjançant l’aprovació de plans dirigits, o bé a col·lectius concrets o bé amb caràcter general a tots els funcionaris. En tot cas, per ser beneficiari de les millores, els plans han d’incloure el seu finançament, les aportacions de l’Administració comunal i les dels funcionaris.
+3. La percepció de prestacions de jubilació a càrrec de l’Administració comunal, és incompatible amb qualsevol altra retribució com a funcionari, per serveis prestats al sector públic. En el cas de prestació de serveis a l’Administració per funcionaris o treballadors públics en el marc d’una relació especial, les prestacions de jubilació a càrrec de l’Administració comunal queden en suspens mentre duri la relació especial.

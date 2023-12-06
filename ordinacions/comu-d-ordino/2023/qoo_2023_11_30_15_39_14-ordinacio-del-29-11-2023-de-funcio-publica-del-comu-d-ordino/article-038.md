@@ -1,0 +1,2 @@
+# Article 38. Nomenament definitiu
+Conclòs satisfactòriament el període de prova, el cap del departament al qual estigui adscrit el funcionari ho ha de comunicar al Departament Gestió i Desenvolupament humà perquè ho notifiqui a la persona interessada. Tot seguit, el Departament de Gestió i Desenvolupament Humà ha de certificar el caràcter definitiu del nomenament per inscriure’l al Registre de personal i per publicar-lo al Butlletí Oficial del Principat d’Andorra.

@@ -1,0 +1,5 @@
+# Article 111. Període de prova dels treballadors públics interins
+1. Conclòs el procés selectiu i si escau, els candidats proposats per ocupar les places vacants o de nova creació en qualitat de treballadors públics interins són nomenats per la Junta de Govern en període de prova.
+2. El període de prova pot tenir una durada mínima d’un mes i una durada màxima de tres mesos. L’acord de nomenament en període de prova ha de precisar la durada que s’estableix per a aquest període.
+3. Durant el període de prova, el responsable del departament al qual estigui adscrit el funcionari ha d’avaluar l’adequació del treballador públic interí al lloc de treball.
+4. Si durant el període de prova el treballador públic interí no és avaluat favorablement o hi ha una causa justificada per al cessament, el Departament de Gestió i Desenvolupament Humà ha de notificar-li per escrit l’acabament de la seva relació de treball, sense més responsabilitat que liquidar-li les remuneracions corresponents al temps treballat.

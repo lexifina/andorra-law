@@ -1,0 +1,2 @@
+# Article 62. Inscripció de la mobilitat
+Les resolucions relatives a la mobilitat dels funcionaris han d’anotar-se en el Registre de personal.

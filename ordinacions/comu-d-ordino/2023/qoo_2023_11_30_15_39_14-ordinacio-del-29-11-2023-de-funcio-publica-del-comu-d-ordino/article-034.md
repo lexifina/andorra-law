@@ -1,0 +1,4 @@
+# Article 34. Nomenament i cessament dels directors
+1. Les persones escollides per ocupar un lloc directiu són nomenades i destituïdes lliurement per la Junta de Govern a proposta del conseller al qual estigui adscrit el director, mitjançant Decret publicat al Butlletí Oficial del Principat d’Andorra, han de prestar promesa o jurament davant de la Junta de Govern i han de posar el seu càrrec a disposició quan canvia la Junta de Govern que els ha nomenat. El seu cessament s’ha de publicar al Butlletí Oficial del Principat d’Andorra.
+2. El nomenament d’un funcionari com a director implica la reserva de la seva plaça de procedència fins al moment del cessament. Quan es produeix el cessament, el funcionari torna a la plaça de procedència.
+3. Si el funcionari percep un complement de responsabilitat addicional durant el període de nomenament com a director, deixa de percebre’l a partir de la data efectiva del cessament.
