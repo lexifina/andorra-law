@@ -1,0 +1,4 @@
+# Article 72. Víctima de violència de gènere
+1. La relació de treball queda en suspens fins a un màxim de tres mesos en el cas que la persona assalariada sigui víctima de violència de gènere. Aquest termini pot ser ampliat per decisió de l’autoritat judicial competent.
+2. El funcionari o treballador públic interí ha de notificar en el termini de tres dies naturals al Comú d’Ordino, directament o per persona mandatada, la seva absència al treball a causa de ser víctima de violència de gènere, acreditant aquesta circumstància mitjançant la denúncia interposada davant l’autoritat competent i l’informe facultatiu corresponent, o a través d’un informe del Servei especialitzat d’atenció a les dones víctimes de violència de gènere.
+3. Aquest termini de suspensió computa a efectes de vacances i del càlcul d’antiguitat.

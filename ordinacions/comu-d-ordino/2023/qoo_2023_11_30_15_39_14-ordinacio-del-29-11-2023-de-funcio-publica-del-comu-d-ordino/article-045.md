@@ -1,0 +1,2 @@
+# Article 45. Valoració i prestació de la segona activitat
+1. Els membres del Servei de Circulació desenvolupen la segona activitat dins la parròquia d’Ordino exercint funcions d’acord amb el seu càrrec. Si l’exercici d’aquestes funcions no és possible, bé per manca de places, bé per motiu d’incapacitat pròpia, poden prestar serveis complementaris adequats al seu càrrec i a la seva capacitat en altres llocs de treball de l’Administració comunal.
