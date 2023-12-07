@@ -1,0 +1,7 @@
+# Article 40. Comitè Tècnic de Selecció
+1. El Comitè Tècnic de Selecció és l’òrgan encarregat d’establir els requisits, executar les convocatòries, organitzar el conjunt de les proves de selecció, avaluar-ne els resultats i garantir l’objectivitat del procés per escollir els candidats més adequats.
+2. El Comitè és un òrgan col·legiat que es regeix pels principis d’imparcialitat i professionalitat dels seus membres. Ha d’estar integrat, com a mínim, pel director o cap del Departament de Recursos Humans, que el presideix; pel Secretari general que actua com a secretari; i pel director o cap del departament corresponent. Cas que la plaça a cobrir sigui la de director o cap, podrà participar com a membre del Comitè Tècnic de Selecció el Conseller del Comú del departament afectat o bé un o ambdós Cònsols.
+Poden designar-se membres titulars i suplents.
+3. Les persones designades per a participar en el Comitè Tècnic de Selecció tenen obligació de fer-ho. Poden ser-ne dispensades per l’òrgan que els ha nomenat quan es trobin compreses en una causa d’abstenció, o per raó d’alguna circumstància personal.
+4. Poden assistir a les reunions d’aquest Comitè, en qualitat d’observadors, els representants de les associacions de funcionaris i treballadors públics interins i dels sindicats més representatius en el si del Comú.
+5. Quan els requisits exigits per ocupar el lloc de treball ho aconsellin, o l’aplicació de tècniques de selecció ho facin necessari, el Comitè Tècnic de Selecció pot incorporar experts interns o externs al Comú, en qualitat d’assessors.

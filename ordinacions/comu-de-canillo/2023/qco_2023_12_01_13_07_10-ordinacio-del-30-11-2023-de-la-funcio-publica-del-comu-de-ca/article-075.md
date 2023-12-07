@@ -1,0 +1,4 @@
+# Article 75. Permisos administratius
+1. L’atorgament de permisos queden condicionats al bon funcionament del Comú i del servei que correspongui.
+2. Els funcionaris i els treballadors públics interins tenen el dret d’obtenir els permisos administratius que s’assenyalin reglamentàriament, en les condicions que s’hi estableixin. L’atorgament i el refús dels permisos administratius corresponen conjuntament al Departament de Recursos Humans i al director o el cap del departament al qual està adscrit el funcionari o el treballador públic interí, segons l’establert reglamentàriament.
+3. L’obtenció de permisos administratius implica la reserva de plaça per a les persones interessades; si transcorregut el període del permís el funcionari o el treballador públic interí no es reincorpora a la seva plaça, es considera que s’ha produït abandonament del servei.
