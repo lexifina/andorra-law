@@ -1,0 +1,3 @@
+# Article 28. Trasllat
+1. Els membres del Cos de Policia que vulguin sol·licitar el trasllat a una plaça vacant o de nova creació, a l’empara dels apartats 1 i 2 de l’article 80 de la Llei 8/2004, han d’adreçar una sol·licitud a la direcció del Cos abans de la publicació de les bases de la convocatòria per a la provisió d’aquesta plaça vacant o de nova creació.
+2. Abans de proposar al ministre competent en matèria d’interior, si escau, l’acceptació o el refús de la sol·licitud de trasllat, el director del Cos de Policia pot fer una valoració dels mèrits o les proves escaients a l’efecte de decidir sobre la sol·licitud de trasllat.
