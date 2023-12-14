@@ -1,0 +1,4 @@
+# Article 3. Creació del registre públic sobre la bretxa professional de gènere
+1. Es crea el Registre públic de les dades i els indicadors sobre la bretxa professional de gènere (d’ara endavant, “el Registre públic”), regulats en els apartats 1 i 2 de l’article 56 de la Llei 6/2022, del 31 de març, per a l’aplicació efectiva del dret a la igualtat de tracte i d’oportunitats i a la no-discriminació entre dones i homes (d’ara endavant, “Llei 6/2022”).
+2. Les empreses estan obligades a enregistrar anualment en el Registre públic, abans del 31 de març, les dades i els indicadors sobre la bretxa professional regulats per la Llei 6/2022 corresponents a l’any immediatament anterior.
+3. Les dades que conté el Registre públic són, a més de les dades d’identificació de l’empresa, les establertes en l’article 56 de la Llei 6/2022, i que es detallen en l’article 13.

@@ -1,0 +1,6 @@
+# Article 11. Determinació del nombre de persones treballadores de l’empresa
+1. Als efectes d’aquest Reglament, per calcular del nombre de persones treballadores, cal tenir en compte la plantilla total de l’empresa, inclosos tots els centres de treball de què disposi, i sigui quina sigui la forma de contractació laboral, incloses les persones amb contractes fixos discontinus i contractes de durada determinada i contractes a temps parcial.
+2. Les empreses han de calcular la mitjana d’assalariats de l’any anterior, d’acord amb el còmput mensual de persones treballadores a final de mes, de gener a desembre, d’acord amb el que s’estableix a l’apartat 3 d’aquest article.
+3. En el moment d’efectuar el còmput, l’empresa determina el nombre de persones treballadores, que ha d’incloure cumulativament:
+a. Les persones amb contracte de treball en vigor en el moment del còmput (les persones amb contracte a temps parcial es computen, amb independència del nombre d’hores treballades, com una persona més).
+b. Les persones contractades per una durada determinada, sigui quina sigui la modalitat, amb contractes vigents amb l’empresa durant els sis mesos anteriors i que s’hagin extingit en el moment d’efectuar el còmput. En aquest cas, per cada cent dies de treball o fracció, es computa com una persona treballadora més.
