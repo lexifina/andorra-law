@@ -1,0 +1,3 @@
+# Article 4. Objectius del centre escolar
+1. Correspon a cada centre escolar desenvolupar els objectius generals, i concretar-ne els continguts i la programació, amb la col·laboració dels coordinadors del Servei d’Esquí Escolar. Així mateix, cal adequar el grau d’ajuda pedagògica en funció de les necessitats educatives de cada alumne i establir la relació amb les altres àrees educatives.
+2. L’activitat d’esquí escolar l’avalua l’àrea d’educació física i, a més de la valoració del professor responsable, ha d’incloure un informe tècnic del monitor de referència i, si escau, les apreciacions periòdiques dels acompanyants.
