@@ -1,0 +1,8 @@
+# Article 6. Contingut de l’estudi ambiental estratègic de plans i programes (EAE)
+1. D’acord amb la Llei 4/2023, l’estudi ambiental estratègic és un document tècnic integrat en el pla o programa sotmès a avaluació ambiental estratègica que identifica, descriu i avalua els probables efectes significatius que l’aplicació del pla o programa pugui tenir en el medi ambient, així com les alternatives raonables, inclosa l’alternativa de no alterar el medi, que tinguin en compte els objectius i l’àmbit d’aplicació geogràfic del pla o programa, i proposa unes directrius per al seguiment i la supervisió del pla o programa i per prevenir, reduir i compensar, sempre que es pugui, qualsevol efecte negatiu important en el medi ambient que pugui resultar de l’aplicació del pla o programa.
+2. Els plans i programes sotmesos a avaluació ambiental estratègica poden ser de diverses tipologies, magnituds i abasts. S’estableix un contingut general per a l’estudi ambiental estratègic de plans i programes (incloent-hi els plans d’ordenació i urbanisme parroquials (POUP)) i un contingut específic per als plans parcials i especials que tenen un abast més reduït.
+3. L’annex IV d’aquest Reglament detalla el contingut de l’estudi ambiental estratègic de plans i programes (excepte plans parcials i plans especials).
+4. L’annex V d’aquest Reglament detalla el contingut de l’estudi ambiental estratègic de plans parcials i plans especials.
+Article 7. Infraccions i sancions
+Les infraccions de les disposicions d’aquest Reglament se sancionen d’acord amb Llei 4/2023, del 19 de gener, d’avaluació ambiental de projectes i de plans i programes, o la que sigui vigent.
+Cosa que es fa pública per a coneixement general.
