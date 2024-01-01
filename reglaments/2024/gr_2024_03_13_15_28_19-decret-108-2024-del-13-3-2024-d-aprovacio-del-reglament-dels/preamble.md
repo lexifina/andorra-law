@@ -1,0 +1,7 @@
+Decret 108/2024, del 13-3-2024, d’aprovació del Reglament dels preus públics i del cost de referència dels serveis socials i sociosanitaris per a persones majors de 65 anys en situació de dependència.
+Exposició de motius
+El Decret 185/2023, del 26-4-2023, d’aprovació del Reglament dels preus públics i del cost de referència dels serveis socials i sociosanitaris per a persones en situació de dependència majors de 65 anys estableix els costos de referència i els preus públics dels serveis sociosanitaris per a persones grans i persones amb discapacitat majors de 65 anys en situació de dependència.
+D’acord amb l’article 3 del Reglament, els preus públics i costos de referència són objecte d’actualització de conformitat amb l’índex de preus de consum, motiu pel qual es promou la modificació de l’annex. A aquest efecte, s’incrementa un 4,6% el cost de referència dels serveis que figuren a l’annex I, fet que repercuteix en les partides a càrrec del Govern i de la persona usuària.
+No obstant això, les persones que tenien assignada una plaça a un servei de residència assistida abans del 23 de febrer del 2022 han d’abonar la tarifa vigent en el moment en què hi van accedir, amb les actualitzacions que corresponguin.
+Per motius de seguretat jurídica i per tal de facilitar la consulta de la norma, es torna a aprovar íntegrament el text.
+Ateses les consideracions esmentades, el Govern, a proposta de la ministra d’Afers Socials i Funció Pública, en la sessió del 13 de març del 2024, aprova aquest Decret amb el contingut següent:
