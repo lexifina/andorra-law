@@ -1,0 +1,2 @@
+# Article 23. Compensació en cas de vacances gaudides i no generades
+Si la persona treballadora ha gaudit de la totalitat o part de les vacances no generades i, posteriorment, es troba en qualsevol mena de situació en què no meriti vacances, aquest crèdit generat a favor del Comú ha de ser regularitzat abans del 31 de gener de l’any següent. En el supòsit en què la relació laboral es resolgui, o la persona treballadora iniciï un període d’excedència, el Comú descompta de la quitança els dies de vacances gaudits i satisfets amb escreix.

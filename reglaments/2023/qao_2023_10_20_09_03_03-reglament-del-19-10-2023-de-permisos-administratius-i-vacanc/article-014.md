@@ -1,0 +1,3 @@
+# Article 14. Permís administratiu per raó de participació en esdeveniments culturals o esportius, en representació del país
+14.1. El personal del Comú té dret a obtenir un permís administratiu de fins a cinc dies naturals a l’any quan ha de participar en un esdeveniment cultural o esportiu en representació oficial d’Andorra, a petició d’una entitat cultural o federació esportiva.
+14.2. En la sol·licitud prèvia adreçada al Departament de Recursos Humans, la persona interessada ha d’adjuntar el certificat que acrediti la data, el lloc, i la seva participació en l’esdeveniment en qüestió, expedit per l’organisme cultural o federatiu en representació del qual hi assisteixi o que organitzi l’esdeveniment.
