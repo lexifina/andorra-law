@@ -1,0 +1,2 @@
+# Disposició addicional
+En tot allò no previst en la present Ordinació serà d’aplicació l’establert a la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari i als Reglaments que la desenvolupen, així com a la Llei 36/2021, del 16 de desembre, de les finances comunals, modificada per la Llei 41/2022, de l’1 de desembre, de mesures de protecció, d’estímul de mercat i de governança en l’àmbit de l’habitatge.
