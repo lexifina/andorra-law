@@ -1,0 +1,5 @@
+# Article 11. Quantificació del deute tributari
+1. Per l’ocupació o aprofitament especial del domini públic comunal, l’import de la taxa es determina tenint en compte el preu normal de mercat.
+2. Per la realització dels serveis públics o funcions administratives, l’import de la taxa no pot superar el cost real del servei o de la realització de la funció administrativa de que es tracti.
+3. El Comú aprova una memòria econòmica que justifica els paràmetres i les variables que determinen el cost del servei o el preu normal de mercat, i la fixació de la taxa corresponent, així com la seva actualització.
+4. En supòsits d’impossibilitat o greu dificultat de delimitar amb exactitud la base de tributació, es podrà emprar el sistema de determinació objectiva o el sistema d’estimació indirecta, per mesurar-la o quantificar-la aproximadament, a partir de signes, índex o mòduls o altres elements disponibles relacionats directament amb la base de tributació i assenyalats específicament en la Llei de cada tribut o en aquesta ordinació, d’acord amb els articles 42 i 43 de la Llei de bases de l’ordenament tributari.
