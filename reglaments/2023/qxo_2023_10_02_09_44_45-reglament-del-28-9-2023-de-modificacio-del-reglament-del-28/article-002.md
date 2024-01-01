@@ -1,0 +1,3 @@
+# Article segon
+Es modifica l’apartat 1 de l’article 7, permisos administratius per als treballadors públics interins, que queda redactat com segueix:
+Els treballadors públics interins nomenats per substituir provisionalment un funcionari que es troba en situació d’excedència amb reserva de plaça o en comissió de serveis o que executa un projecte de caràcter temporal i quina durada de contracte és igual o superior a dotze (12) mesos tenen dret als permisos previstos a l’apartat 1, a excepció de les hores de lliure disposició per assumptes personals, que s’acumularan a les trenta (30) hores anyals i sempre s’hauran de justificar, i als apartats 2 i 4 de l’article 6 anterior.
