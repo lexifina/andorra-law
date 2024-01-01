@@ -1,0 +1,3 @@
+# Article 6. Permís administratiu per raó de naixement, adopció de menors d’edat o acolliment familiar
+6.1. El personal del Comú té dret a obtenir un permís administratiu de quatre dies naturals en cas d’adopció de menors d’edat, d’acolliment familiar o d’infantar l’esposa o la persona amb qui la persona treballadora està unida en una situació legal o de fet equivalent. En cas de cesària, el permís és de cinc dies naturals.
+6.2. En tots els casos el permís s’inicia des de la mateixa data del part o l’arribada efectiva de l’infant a la família en cas d’adopció de menors d’edat o d’acolliment familiar.
