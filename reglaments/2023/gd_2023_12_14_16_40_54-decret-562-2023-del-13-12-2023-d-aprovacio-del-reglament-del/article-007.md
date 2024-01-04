@@ -1,0 +1,3 @@
+# Article 7. Modalitats d’inscripció
+1. La inscripció a l’RPS s’efectua d’ofici en el cas de les professions titulades de la salut. També s’inscriuen d’ofici les renovacions i les modificacions de les autoritzacions d’exercici dels professionals titulats de la salut i els actes detallats a l’article 22 d’aquest Reglament.
+2. En el cas de les professions sanitàries no subjectes a autorització de professió titulada de la salut, la inscripció a l’RPS s’efectua a petició de la persona interessada, prèvia presentació de la sol·licitud corresponent. En aquest cas, la inscripció a l’RPS té els efectes d’autorització d’exercici.

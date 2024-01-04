@@ -1,0 +1,2 @@
+# Disposició addicional
+El ministeri encarregat de la salut ha d’efectuar les accions necessàries per garantir que l’RPS sigui gestionat en format informàtic, i per garantir que els llibres principals i els arxius annexos de cadascuna de les seccions de l’RPS conservats actualment en format paper siguin traspassats a un suport informàtic que compleixi les condicions especificades a l’article 10 d’aquest Reglament.
