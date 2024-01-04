@@ -1,0 +1,21 @@
+Ordinació
+Ordinació del 28-12-2023 del Codi de conducta i bones pràctiques dels cònsols i els consellers de Comú.
+Exposició de motius
+La legitimitat i l’eficàcia de l’acció pública implica necessàriament que els ciutadans tinguin confiança en les institucions públiques i en la imparcialitat, la integritat, l’objectivitat i la probitat dels responsables públics.
+La Llei 33/2021, del 2 de desembre, de transparència, accés a la informació pública i govern obert suposa un desenvolupament normatiu de la submissió de l’actuació de l’Administració pública al principi de transparència, en la línia del mandat que estableix l’apartat 3 de l’article 72 de la Constitució.
+La Disposició addicional segona d’aquella Llei encomana als comuns “… dictar els codis de conducta i bones pràctiques que regulin els supòsits d’incompatibilitats i de conflictes d’interessos aplicables, respectivament (…) als Consols major i menor i consellers de comú (…) i determinar les conseqüències d’incomplir-los.”
+Aquest mandat de desenvolupament normatiu s’ha d’inserir en el que estableix la Llei 19/2017, del 20 d’octubre, qualificada de modificació de la Llei qualificada de delimitació de competències dels comuns que, modificant l’Article 4.12 de la Llei qualificada de competències dels comuns de 4 de novembre de 1993, deixà el redactat següent:‘’Article 4
+Són competències dels comuns, en el terme de la respectiva parròquia:
+(…)
+14. L’organització institucional dels seus òrgans, formes i procediments d’actuació dins el marc assenyalat per la Constitució, la Llei, i els usos i costums.”
+Amb la voluntat de disposar d’un codi de conducta i bones pràctiques que es pugui inserir en el marc europeu s’introdueix en l’Ordinació la definició de conflicte d’interessos establerta en la recomanació número R. (2000) del Comitè de ministres del Consell d’Europa de 11 de maig del 2000.
+L’elaboració d’una política de prevenció dels conflictes d’interessos en la vida pública andorrana, de manera especial pels titulars de funcions electives comunals, imposa que s’evitin dos esculls. El primer seria agafar com a punt de partida la sospita i una recerca absoluta de transparència, poc o gens preocupada de la vida privada dels elegits comunals, la qual cosa abocaria a una mena de procés d’intenció permanent.
+El segon escull seria, en sentit contrari, que la incertesa que envolta actualment la noció de conflictes d’interessos donés com a resultat unes simples recomanacions de comportament que deixessin als elegits comunals la llibertat de determinar, ells mateixos, les situacions que cal evitar donant així totes les aparences de la virtut sense garantir de manera efectiva la independència, la imparcialitat i la probitat dels elegits comunals.
+Per això l’ordinació busca l’escaient equilibri entre transparència i protecció de la vida privada, confiança i responsabilitat, prevenció i sancions adoptades en cas d’incompliment.
+Així doncs la present ordinació preveu l’obligació pels elegits comunals de declarar qualsevol interès públic o privat en els expedients i dossiers que hagin d’ésser objecte d’examen, deliberació i resolució pel Consell del Comú.
+Tots els elegits comunals, cònsols o consellers de Comú, estan així sotmesos a l’obligació de dipositar davant de notari la declaració d’interessos d’acord amb el model de declaració de patrimoni que figura en l’Annex de la Llei 33/2021 del 2 de desembre, de transparència, accés a la informació i govern obert.
+En el cas que amb posterioritat al dipòsit notarial de la declaració d’interessos s’esdevinguin modificacions substancials s’estableix l’obligació d’actualitzar-la remetent l’actualització al secretari general del Comú.
+Aquestes declaracions son estrictament confidencials i no tenen cap altre tractament que aquell que s’adreça a la prevenció dels conflictes d’interessos.
+En conseqüència, amb la finalitat de deixar assentades les normes de capteniment i de bones pràctiques que regulin els supòsits d’incompatibilitats i de conflictes d’interessos aplicables als elegits comunals i establir alhora les conseqüències en cas d’incompliment, el Comú de La Massana en la sessió del Consell de Comú celebrada el dia 28 de desembre del 2023, aprova la present,
+Ordinació del codi de conducta i bones pràctiques dels cònsols i dels consellers de comú
+I. Disposicions generals
