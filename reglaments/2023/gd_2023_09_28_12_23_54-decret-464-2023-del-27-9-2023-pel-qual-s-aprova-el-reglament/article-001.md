@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquest Reglament té per objecte establir els criteris mínims que han de complir els espais destinats a exposar i posar a la venda al públic els productes alimentaris amb data de consum preferent i amb data de caducitat properes a la superació, així com dels productes amb imperfeccions o desperfectes que no posin en risc la salut del consumidor ni la funcionalitat del producte. Aquests criteris mínims defineixen els terminis, la ubicació i la senyalització amb la finalitat de prevenir el malbaratament alimentari.
