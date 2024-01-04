@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els actes inscrits i els documents i les dades continguts al llibre principal i a l’arxiu annex de l’RPS creat a l’empara del Decret del Molt Il·lustre Govern del 12-3-1987 pel qual s’acorda la creació d’un registre de professionals sanitaris es traspassen d’ofici al Registre de professionals sanitaris, sense perjudici que es puguin requerir als professionals els complements d’informació necessaris.

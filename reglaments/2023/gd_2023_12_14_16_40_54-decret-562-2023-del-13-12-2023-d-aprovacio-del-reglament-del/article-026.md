@@ -1,0 +1,1 @@
+# Article 26. Les esmenes als assentaments d’inscripció a causa d’errors materials advertits en el mateix moment de practicar-los s’han de validar expressament amb la signatura del responsable de l’RPS.

@@ -1,0 +1,2 @@
+# Article 2. Règim jurídic
+El Registre de professionals sanitaris es regeix per la Llei general de sanitat, del 20 de març de 1989, i les seves modificacions; per la Llei 6/2008, del 15 de maig, d’exercici de professions titulades i de col·legis i associacions professionals i les seves modificacions; per la Llei 39/2022, de l’1 de desembre, reguladora de les professions titulades de la salut; per aquest Reglament, i, si escau, per les normes específiques que regulen l’exercici de cada professió.
