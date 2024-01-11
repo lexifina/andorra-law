@@ -1,0 +1,3 @@
+# Disposició transitòria tercera
+A les empreses que estiguin en procés de classificació inicial o de renovació i que no han estat resoltes abans de l’entrada en vigor d’aquest Reglament, se’ls aplicarà el Reglament de classificació administrativa de contractistes aprovat el 31 de desembre del 2002, i els seran aplicables les taules d’equivalència contingudes a la disposició transitòria primera d’aquest Reglament de classificació.
+Les renovacions de les classificacions atorgades o en procés d’atorgament, amb posterioritat de l’entrada en vigor de la Llei 14/2022, del 12 de maig, de contractació pública, i amb anterioritat a l’entrada en vigor d’aquest Reglament, s’entendran atorgades per un temps indefinit.
