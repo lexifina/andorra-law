@@ -1,0 +1,17 @@
+# Article 7. Exempció de determinats premis literaris, artístics o científics
+1. D’acord amb l’exempció prevista a l’article 15 de la Llei de l’impost, té la consideració de premis literaris, artístics o cientíﬁcs rellevants la concessió de béns o drets a una o diverses persones, sense contraprestació, en recompensa o reconeixement del valor de les obres literàries, artístiques o cientíﬁques.
+2. El qui concedeix el premi no es pot encarregar de l’explotació econòmica de l’obra o de les obres premiades ni estar-hi interessat. En particular, el guardó no pot implicar ni exigir la cessió ni la limitació dels drets de propietat sobre aquestes obres, inclosos els derivats de la propietat intel·lectual o industrial. No es considera incomplert aquest requisit per la mera divulgació pública de l’obra, sense ﬁnalitat lucrativa i per un període de temps no superior a un any.
+No tenen la consideració de premis exempts les beques, els ajuts i, en general, les quantitats destinades al ﬁnançament previ o simultani d’obres o treballs relatius a les matèries esmentades a l’apartat 1 anterior.
+3. La convocatòria ha de reunir els requisits següents:
+a) Tenir caràcter nacional o internacional.
+b) No establir cap limitació respecte als concursants per raons alienes a la mateixa essència del premi.
+c) L’anunci ha de tenir un nivell de difusió pública suﬁcient per garantir el compliment del principi de publicitat de la convocatòria. Els premis que es convoquin a l’estranger o per part d’organitzacions internacionals sols han de complir el requisit previst a la lletra b) anterior per accedir a l’exempció.
+4. L’exempció l’ha de declarar el ministeri encarregat de les ﬁnances amb una sol·licitud prèvia.
+La declaració anterior s’ha de sol·licitar amb l’aportació de la documentació pertinent per part de la persona o l’entitat que convoca el premi.
+La sol·licitud s’ha d’efectuar amb caràcter previ a la concessió del premi i abans de l’inici del període reglamentari de declaració del període impositiu en el qual s’hagi obtingut.
+Per a la resolució de l’expedient es pot sol·licitar un informe del departament competent per raó de la matèria o, si escau, de l’òrgan encarregat.
+El termini màxim per notiﬁcar la resolució del procediment és de sis mesos. Un cop transcorregut el termini sense que s’hagi notiﬁcat la resolució expressa, la sol·licitud s’entén desestimada.
+La declaració és vàlida per a les convocatòries successives sempre que no modiﬁquin els termes que s’han pres en consideració per concedir l’exempció.
+En els supòsits en què les convocatòries successives modiﬁquin els termes esmentats o s’incompleixi qualsevol dels requisits exigits per aplicar-los, el ministeri encarregat de les ﬁnances declara la pèrdua del dret que s’apliquin a partir del moment en què es produeix la modiﬁcació o l’incompliment esmentats.
+5. Quan el ministeri encarregat de les ﬁnances declara l’exempció del premi, les persones a les quals fa referència l’apartat 4, amb la sol·licitud prèvia de la declaració d’exempció del premi, estan obligades a comunicar al ministeri esmentat, dintre del mes següent al de la concessió, la data del premi, el premi concedit i les dades identiﬁcatives.
+6. Estan exempts de tributació en tot cas, i sense necessitat de complir els requisits prevists als apartats anteriors d’aquest article, els premis literaris, artístics o cientíﬁcs concedits per qualsevol entitat pública del Principat d’Andorra.
