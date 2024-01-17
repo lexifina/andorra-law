@@ -1,0 +1,3 @@
+# Article 43. Expedient de baixa provisional per falta de presentació de declaracions
+1. Quan es constati que, tot i estar obligat per llei, l’obligat tributari no ha presentat les declaracions tributàries corresponents durant dos períodes impositius consecutius, l’Administració tributària inicia un expedient de baixa provisional del Registre tributari, el requereix a presentar en el termini d’un mes de les declaracions no presentades i l’informa que si no ho fa es causarà baixa provisional del registre, i li atorga un tràmit d’audiència.
+2. Passat aquest termini i acordat el tràmit d’audiència, són aplicables les disposicions dels apartats 3, 4, 5 i 6 de l’article anterior.
