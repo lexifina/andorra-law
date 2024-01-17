@@ -1,0 +1,4 @@
+# Article 3. Registre tributari
+1. El ministeri encarregat de les finances ha de portar un Registre tributari que inclogui els obligats tributaris que obtinguin rendes subjectes a l’impost. Els obligats tributaris que obtinguin rendes procedents d’activitats econòmiques han de complir les formalitats censals previstes per als empresaris i professionals.
+2. Els obligats tributaris han de disposar d’un número de Registre tributari (NRT), que ha de coincidir amb el número d’identificació administrativa (NIA) precedit de la lletra “F”. Aquest s’ha d’incloure en totes les declaracions, comunicacions o escrits que presentin davant l’Administració tributària.
+Es pot sol·licitar l’obtenció de l’NRT mitjançant el model normalitzat que faciliti l’Administració tributària. A aquest efecte, l’obligat tributari ha d’aportar el passaport o el document que acrediti el NIA, segons els casos.

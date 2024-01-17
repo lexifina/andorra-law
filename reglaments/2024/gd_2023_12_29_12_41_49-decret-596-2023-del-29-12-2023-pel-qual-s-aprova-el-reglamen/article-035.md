@@ -1,0 +1,3 @@
+# Article 35. Certificat de retencions i ingressos a compte
+La persona o l’entitat pagadora de les rendes del treball està obligada a expedir i entregar a l’obligat tributari, entre els dies 1 de gener i 31 de març de cada any, un certificat en el qual constin l’import i la naturalesa de les rendes esmentades i l’import de les retencions i els ingressos a compte fets durant el període impositiu immediatament anterior.
+No obstant això, quan es tracti de les rendes a les quals es refereix l’apartat 1 de l’article 33, l’expedició d’aquest certificat únicament resulta obligatòria per al pagador de les rendes si ho sol·licita expressament l’obligat tributari.
