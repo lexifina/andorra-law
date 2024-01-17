@@ -1,0 +1,5 @@
+# Article 44. Rehabilitació
+1. L’Administració tributària pot rehabilitar el número de Registre tributari mitjançant acord. La rehabilitació s’ha de publicar al Butlletí Oficial del Principat d’Andorra, notificar a l’obligat tributari i comunicar al Registre de Societats, i cal retirar la informació de la Seu electrònica del Govern d’Andorra.
+2. El Registre de Societats Mercantils cancel·la la nota marginal inscrita, prèvia comunicació de l’acord de rehabilitació per part del ministeri encarregat de les finances.
+3. Les sol·licituds de rehabilitació del número de Registre tributari només es tramiten si s’acompanyen de la documentació que acredita que s’han satisfet tots els deutes amb l’Administració tributària i que l’obligat tributari està al corrent del compliment de les seves obligacions tributàries en relació amb aquest impost. Si manquen aquests requisits, les sol·licituds s’arxiven sense més tràmit.
+La falta de resolució expressa de la sol·licitud de rehabilitació d’un número de Registre tributari en el termini de tres mesos determina que aquesta sol·licitud s’entén denegada.
