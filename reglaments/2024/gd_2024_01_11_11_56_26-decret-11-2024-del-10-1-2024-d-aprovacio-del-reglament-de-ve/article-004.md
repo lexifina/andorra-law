@@ -1,0 +1,10 @@
+# Article 4. Comissió de Vehicles Històrics
+1. La Comissió de Vehicles Històrics (d’ara endavant, “Comissió”) és l’únic òrgan autoritzat i habilitat per determinar si un vehicle pot ser considerat vehicle històric.
+2. La Comissió està formada per un representant del ministeri titular del Registre de Vehicles, per un representant del ministeri titular de la cultura, pel president de l’Automòbil Club d’Andorra o una persona delegada, i per un representant del comitè tècnic del Museu Nacional de l’Automòbil.
+Cada membre està designat i revocat pels respectius ministeris del Govern i pels altres dos organismes representats a la Comissió.
+3. Totes les persones integrants de la Comissió comptaran amb veu i vot per a la presa de decisions.
+4. La Comissió està presidida per la persona que representa el comitè tècnic del Museu Nacional de l’Automòbil i la secretaria és exercida pel representant del ministeri titular del Registre de Vehicles.
+5. La Comissió es reuneix una vegada al mes, exceptuant el mes d’agost.
+6. La Comissió, en vista de la documentació aportada i de la inspecció tècnica del vehicle, elabora un informe favorable o desfavorable. En cas de dictamen favorable, la Comissió determina la classificació del vehicle segons les recomanacions de la FIVA i fixa les limitacions que s’imposen a la circulació del vehicle i les limitacions tècniques que no se li exigeixen amb motiu de la inspecció tècnica, com també, si escau, ordena la instal·lació de mesures i elements complementaris que es consideren imprescindibles per a la seguretat viària.
+7. Per donar validesa a la revisió tècnica del vehicle i a l’elaboració de l’informe, el nombre mínim de representants que han de ser presents a cada reunió de la Comissió és de tres persones. No obstant això, sempre hi ha d’estar present un representant del comitè tècnic del Museu Nacional de l’Automòbil.
+8. Tots els membres integrants de la Comissió han de respectar la confidencialitat dels assumptes tractats en aquest òrgan, així com de la documentació i les dades de què disposin.
