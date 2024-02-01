@@ -1,0 +1,9 @@
+## Capítol segon. Jocs d’atzar autoritzats en el marc de la llicència de classe E
+## Secció primera. Concursos amb intervenció d’atzar
+# Article 16. Definició i regles particulars dels concursos amb intervenció d’atzar
+1. S’entén per concurs amb intervenció d’atzar la modalitat de joc en què l’oferta, el desenvolupament i la resolució es duen a terme en viu o per un mitjà de comunicació, ja sigui televisiu, radiofònic, telemàtic o un altre, sempre que l’activitat de joc estigui connexa o subordinada a l’activitat principal. No té consideració de concurs amb intervenció d’atzar el concurs en què, encara que hi hagi premi, el concursant no fa cap tipus de desemborsament econòmic per participar-hi.
+2. L’objectiu dels concursos consisteix en l’obtenció d’un premi, en metàl·lic o en espècie, que s’adjudica al participant que, de conformitat amb les regles particulars del concurs corresponent, resulta guanyador.
+3. El desenvolupament i l’explotació de concursos es regeix per aquesta reglamentació, pels termes de la llicència atorgada i per les regles particulars de cada joc elaborades i publicades per l’operador.
+4. Les regles particulars del joc, que tenen naturalesa privada, s’han d’elaborar i publicar prèviament, sense perjudici del compliment de les disposicions en matèria de competència efectiva i protecció del consumidor, i són elaborades per l’operador de joc, sense perjudici de les competències de supervisió del CRAJ.
+5. Les regles particulars dels concursos han de ser publicades per l’operador en el seu lloc web o pels mitjans de comunicació habituals. Han de resultar de fàcil accés per als participants, de manera gratuïta i en un format que es pugui descarregar o imprimir.
+6. L’operador de joc ha de notificar al CRAJ qualsevol canvi en les regles particulars dels concursos amb almenys cinc dies d’antelació a la comercialització del concurs, així com la data de la seva publicació. Aquests canvis estan subjectes a la supervisió del CRAJ.

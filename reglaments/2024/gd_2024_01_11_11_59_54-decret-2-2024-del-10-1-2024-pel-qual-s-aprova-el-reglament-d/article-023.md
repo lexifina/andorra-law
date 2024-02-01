@@ -1,0 +1,3 @@
+# Article 23. Nombre de rifes autoritzades per llicència
+1. El sol·licitant pot demanar un màxim de dos celebracions de rifa dins del termini de vigència de la llicència, sempre que el valor agregat total dels premis que es distribueixen en el dit termini no sigui superior a tres-cents mil euros.
+2. Si, en una única sessió, el valor dels premis que es distribueixen esgota el límit econòmic esmentat, en aquest cas l’execució de la rifa també exhaureix el termini de vigència de la llicència, i si la persona titular vol efectuar una altra rifa resta obligada a sol·licitar una nova llicència en les condicions previstes en aquest Reglament.

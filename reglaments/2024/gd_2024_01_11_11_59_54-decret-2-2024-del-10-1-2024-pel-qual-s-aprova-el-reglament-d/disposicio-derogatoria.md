@@ -1,0 +1,3 @@
+# Disposició derogatòria
+Les disposicions del Decret pel qual s’aprova el Reglament regulador de l’explotació de concursos amb intervenció d’atzar, rifes, participacions de loteria i loteries de promoció o publicitàries, de forma presencial i no permanent, del 16 de setembre del 2015, i el Decret de modificació del Reglament regulador de l’explotació de concursos amb intervenció d’atzar, rifes, participacions de loteria i loteries de promoció o publicitàries, de forma presencial i no permanent, del 25 de novembre del 2015, queden totalment derogades.
+Cosa que es fa pública per a coneixement general.
