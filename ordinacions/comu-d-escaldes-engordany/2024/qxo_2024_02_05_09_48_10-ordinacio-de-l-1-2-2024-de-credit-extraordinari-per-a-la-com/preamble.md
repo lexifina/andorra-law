@@ -1,0 +1,8 @@
+Ordinació de l’1-2-2024 de crèdit extraordinari per a la compra de la parcel·la de terreny 7U05615 ubicada al camí del Barri, en la unitat d’actuació SUNC-09, carrer de l’Obac.
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei 36/2021, del 16 de desembre, de les finances comunals;
+Vista la voluntat del Comú per procedir a la compra de parcel·la Hort del Paulet amb referència cadastral 7U05615, situada al camí del Barri, en la Unitat d’Actuació SUNC-09, carrer de l’Obac, per un import de 500.000 euros, d’Escaldes-Engordany;
+Vista la voluntat del Comú de procedir a la seva compra per considerar-ho un emplaçament per complementar/desenvolupar equipaments comunals que puguin donar servei a la Part Alta;
+Vist que al pressupost vigent no hi ha cap partida assignada a tal efecte;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 79 de la Llei de les finances comunals, en el transcurs de la sessió de Consell de Comú celebrada en data 19 d’octubre de 2023, va aprovar l’Ordinació, de crèdit extraordinari per a la compra de la parcel·la de terreny 7U05615 ubicada al camí del Barri, en la unitat d’actuació SUNC-09, carrer de l’Obac;
+Vist que en la citada Ordinació hi havia una errata en la suficiència de crèdit de dues de les partides de minoració informades;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 79 de la Llei de les finances comunals, en el transcurs de la sessió de Consell de Comú celebrada en data 1 de febrer de 2024, aprova l’Ordinació de crèdit extraordinari per a la compra de la parcel·la de terreny 7U05615 ubicada al camí del Barri, en la unitat d’actuació SUNC-09, carrer de l’Obac;
