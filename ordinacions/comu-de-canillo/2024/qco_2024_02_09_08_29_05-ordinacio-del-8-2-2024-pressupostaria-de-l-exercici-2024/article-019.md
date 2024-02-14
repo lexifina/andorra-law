@@ -1,0 +1,9 @@
+# Article 19. Control financer
+En aplicació de l’article 97 de la Llei de finances comunals, i de l’article 8 de la Llei de sostenibilitat de les finances públiques i d’estabilitat pressupostaria i fiscal, la Intervenció comunal realitza el control financer a les societats participades per l’administració comunal, i aquelles entitats privades receptores de subvencions.
+El control financer és dirigit per la intervenció comunal mitjançant procediments d’auditoria que substitueixen la fiscalització prèvia de les operacions corresponents i que se cenyeixen a la comprovació dels ingressos i pagaments realitzats, la comprovació material de les existències i la verificació dels llibres de comptabilitat, balanços i comptes d’explotació i d’altres comptes i estats que siguin preceptius.
+Sobre el control financer de les societats públiques participades per l’administració comunal es supervisaran els processos d’auditoria financera per tal d’emetre conforme favorable sobre la imatge fidel del seus estats financers. La intervenció comunal podrà externalitzar aquests treballs.
+Sobre el control financer d’aquelles entitat que reben una subvenció, es realitzarà:
+a) Comprovació dels ingressos i pagaments realitzats, la comprovació material de les existències i la verificació dels llibres de comptabilitat, balanços i comptes d’explotació i d’altres comptes i estats que siguin preceptius
+b) Comprovació del destí dels fins subvencionats i acreditar-ho davant del Comú.
+c) Verificació de qualsevol altra subvenció o ajuda pública o privada per a la realització de l’activitat subvencionada.
+Addicionalment, d’acord amb el que preveu la normativa vigent en matèria de sostenibilitat de les finances públiques, la Intervenció comunal ha de remetre anualment al Consell de Comú i al Tribunal de Comptes un informe global sobre el control financer efectuat sobre les societats públiques participades.

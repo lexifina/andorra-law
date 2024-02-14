@@ -1,0 +1,2 @@
+# Article 14. Despeses a justificar
+A efecte de l’article 89 de la Llei de les finances comunals s’exceptuen del requisit previ de liquidació, els pagaments urgents i pagaments a justificar autoritzats pels cònsols. Seran admissibles com a pagaments a justificar les despeses de desplaçament ( corporació o personal), de representació i d’atencions protocol·làries, pagaments realitzats en efectiu metàl·lic i prepagaments mitjançant targeta de crèdit per Internet que no superin els 500 euros.
