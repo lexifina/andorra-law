@@ -1,0 +1,4 @@
+## Capítol quart. De les operacions financeres
+# Article 21. Operacions d’endeutament
+Per l’exercici 2024 no es preveu la contractació d’operacions d’endeutament a curt termini atès que continua vigent, fins al mes de juny de l’any 2025, el contracte sindicat de línia de crèdit per un import de set milions d’euros. En relació amb l’endeutament a llarg termini, el pressupost 2024 preveu noves contractacions per un import d’1.517.094,85 euros.
+Tanmateix, el Comú, podrà contractar altres operacions d’endeutament o ajustar les descrites anteriorment, si ho considera necessari per al bon funcionament de la corporació, respectant sempre els límits màxims d’endeutament establerts en la Llei de sostenibilitat de les finances públiques i d’estabilitat pressupostària i fiscal, calculats d’acord amb la Llei 36/2021 de les finances comunals.
