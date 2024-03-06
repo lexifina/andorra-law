@@ -1,0 +1,2 @@
+# Article 21. Operacions de finançament
+Es faculta els cònsols perquè, de manera solidària, a proposta del conseller de finances, i previ informe del director de finances i de la intervenció comunal, pugui concertar operacions d’endeutament, en totes les seves modalitats fins a la quantitat de dos milions d’euros, a curt i llarg termini, sempre respectant els límits establerts en la Llei 32/2014 del 27 de novembre de sostenibilitat de les finances públiques i d’estabilitat pressupostària i fiscal.
