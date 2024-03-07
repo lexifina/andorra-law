@@ -1,0 +1,11 @@
+# Article 3. Funcions
+1. La Comissió té assignades les funcions següents:
+a) Comprovar que es compleixen els requisits per reconèixer els artistes com a professionals acreditats i aprovar o rebutjar les seves sol·licituds.
+b) Proposar al Govern els programes i les accions que consideri pertinents per al desenvolupament de l’activitat dels artistes.
+c) Proposar l’elaboració́ i/o la modificació de normativa andorrana, i la formalització de convenis o acords internacionals que tinguin impacte sobre els artistes o estiguin relacionats amb aquest col·lectiu.
+d) Assegurar el seguiment dels artistes professionals acreditats i, si escau, sancionar-los d’acord amb el que preveuen els articles del 8 al 18 de la Llei.
+e) Col·laborar amb artistes i representants d’associacions, de fundacions, d’empreses o d’altres entitats del sector privat o públic l’activitat dels quals estigui relacionada amb la cultura o l’entreteniment, per assegurar el bon desenvolupament de l’activitat dels artistes al Principat d’Andorra.
+f) Col·laborar amb les administracions públiques i amb les entitats de l’Administració pública o del sector públic que apliquin les normatives que estableixen règims específics per als artistes professionals acreditats, i facilitar-los les dades, la informació i la documentació relativa als artistes professionals acreditats que aquestes administracions i entitats requereixin per a l’aplicació de la referida normativa.
+g) Aprovar o denegar els procediments de sol·licitud de reconeixement de l’artista professional en els termes previstos a l’article 5 de la Llei i en aquest Reglament, seguir el procediment, sol·licitar i revisar la documentació i, en general, fer els tràmits necessaris fins a l’aprovació o denegació de les sol·licituds.
+h) Aportar al Registre d’Artistes Professionals Acreditats del Principat d’Andorra el certificat favorable en virtut del qual s’atorga la condició d’artista professional acreditat, així com totes les dades, documentació i informació que s’hagin tramès durant el procediment.
+i) Garantir el compliment correcte de la Llei i del Reglament i, en general, facilitar el funcionament de l’estatut de l’artista professional acreditat al Principat d’Andorra.
