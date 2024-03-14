@@ -1,0 +1,10 @@
+## Capítol segon. Requisits de les captacions i regulació de la Comissió Tècnica de l’Aigua destinada al consum humà
+# Article 4. Captació de l’aigua i criteris de qualitat de l’aigua
+1. L’aigua captada amb la intenció de ser destinada al consum humà ha de ser obtinguda de l’origen de la millor qualitat possible.
+2. En el cas de captar aigua d’origen superficial, aquesta aigua s’ha de classificar i tractar segons els criteris definits al punt 1 de l’annex I d’aquest Reglament.
+3. Per a les captacions subterrànies de tipus A i tipus B s’ha de fer una anàlisi d’auditoria de l’aigua de captació que inclou tots els paràmetres fisicoquímics, bacteriològics i de radioactivitat establerts als apartats a, b, c i d del punt 2 de l’annex I d’aquest Reglament.
+4. Per a les captacions subterrànies de tipus C s’ha de fer una anàlisi d’auditoria de l’aigua de captació que inclou tots els paràmetres fisicoquímics i bacteriològics establerts als apartats a, b i c del punt 2 de l’annex I d’aquest Reglament.
+5. La qualitat de l’aigua de la captació ha de ser tal que pugui ser potabilitzada amb els tractaments de potabilització que preveu l’abastament. I un cop tractada ha de complir els paràmetres establerts en el Reglament relatiu als criteris sanitaris de la qualitat de l’aigua de consum humà.
+6. Tota captació d’aigua destinada al subministrament d’aigua per al consum humà, sigui d’origen superficial o subterrani, ha d’estar degudament protegida per mitjà d’un tancament físic segons l’estudi hidrogeològic. Excepcionalment, i sempre que l’estudi hidrogeològic ho avali justificadament, són autoritzables captacions sense tancament físic permanent.
+7. Tota captació ha d’estar equipada amb un mètode de mesurament en continu del cabal instantani i acumulat. En els casos en què no sigui possible es podrà col·locar a l’entrada de dipòsit.
+En el cas de les captacions de tipus C, es podrà instal·lar un equip de mesura del cabal captat acumulat. El titular de la captació enregistrarà i conservarà els valors mesurats.

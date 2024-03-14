@@ -1,0 +1,2 @@
+# Article 12. Limitacions de l’autorització i el registre
+Les empreses tant públiques com privades a les quals s’hagi concedit una autorització de captació d’aigua no poden, a efectes d’aquest Reglament, dur a terme cap altra activitat que aquelles per a les quals estiguin expressament autoritzades i registrades i, en cas de modificacions, n’han de sol·licitar l’autorització i el registre i han d’efectuar prèviament la regularització administrativa corresponent.
