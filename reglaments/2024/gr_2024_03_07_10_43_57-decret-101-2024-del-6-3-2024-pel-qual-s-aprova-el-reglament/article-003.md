@@ -1,0 +1,8 @@
+# Article 3. Tipologia dels ajuts
+Les tipologies dels ajuts són les següents:
+1. Ajut directe a la producció en règim de qualitat dels productes agraris i alimentaris: és l’ajut destinat exclusivament als titulars de les explotacions agràries i a les agrupacions de productors que:
+a) Compleixen tots els requisits fixats en la normativa vigent que regula els règims de qualitat controlada d’Andorra i disposen de l’autorització d’ús dels termes descriptius “Producte d’Andorra”, “Producte elaborat a Andorra” i “Recepta tradicional d’Andorra” que els pugui ser aplicable en cada cas.
+b) Compleixen tots els requisits fixats per produir sota la protecció d’una identificació geogràfica o una denominació d’origen degudament registrada en el registre de la UE i compleixen la normativa i el plec de condicions respectius.
+2. Ajut indirecte a la producció en règim de qualitat dels productes agraris i alimentaris: és l’ajut destinat indirectament als titulars de les explotacions agràries i a les agrupacions de productors que es deriva:
+a) Del finançament a càrrec de l’Estat de la delegació dels serveis d’inspecció, control i certificació a través dels organismes de control degudament autoritzats per operar a Andorra.
+b) Del finançament a càrrec de l’Estat de la producció d’etiquetes o altres elements gràfics destinats a identificar i, si escau, enumerar els productes que es posen al mercat a disposició dels consumidors sota els distintius que els identifiquen com a productes produïts sota règims de qualitat controlada d’Andorra, així com les accions i activitats de promoció i foment que es puguin dur a terme per fer-ne difusió per afavorir-ne el consum, d’acord amb la disponibilitat pressupostària de cada exercici.
