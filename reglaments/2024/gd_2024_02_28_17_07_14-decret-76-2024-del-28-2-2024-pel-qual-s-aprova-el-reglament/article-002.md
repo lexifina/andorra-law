@@ -1,0 +1,9 @@
+# Article 2. Obligats tributaris
+Són obligats tributaris de l’impost les persones físiques o jurídiques següents que, d’acord amb la llei reguladora de la inversió estrangera al Principat d’Andorra, obtinguin una autorització d’inversió estrangera immobiliària al Principat d’Andorra:
+a) Persones físiques no residents al Principat d’Andorra.
+b) Persones físiques residents al Principat d’Andorra amb menys de tres anys de residència ininterrompuda, comptats des de l’obtenció del permís d’immigració o document anàleg, que facin una inversió estrangera immobiliària.
+c) Persones jurídiques de nacionalitat estrangera, incloses les entitats públiques de sobirania estrangera.
+d) Persones jurídiques de nacionalitat andorrana amb participació estrangera en el seu capital o en els seus drets de vot, directament o indirectament, en un percentatge igual o superior al 50% de manera conjunta. També són inversions estrangeres les destinades a sucursals o altres tipus d’establiments permanents a Andorra de no residents; i les efectuades per altres persones jurídiques andorranes quan almenys el 50% dels drets de vot del seu òrgan de decisió pertanyi, directament o indirectament, a qualsevol de les persones físiques o jurídiques, descrites a les lletres a, b, c i d d’aquest article.
+e) Persones jurídiques de nacionalitat andorrana, amb una participació estrangera en el seu capital o en els seus drets de vot, directament o indirectament, inferior al 50% i superior al 5%, i que facin una inversió estrangera immobiliària.
+f) Persones jurídiques de nacionalitat andorrana, que es trobin finançades directament o indirectament, per qualsevol de les persones, descrites a les lletres a, b, c i d d’aquest article.
+S’entén que són participacions estrangeres les que ostentin persones físiques que no siguin residents o que tinguin menys de tres anys de residència ininterrompuda, comptats des de l’obtenció del permís d’immigració o document anàleg.
