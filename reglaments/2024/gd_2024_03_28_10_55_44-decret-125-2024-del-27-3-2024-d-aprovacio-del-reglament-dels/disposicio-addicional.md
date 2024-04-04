@@ -1,0 +1,3 @@
+# Disposició addicional. Habilitació per a l’intercanvi de dades personals
+L’INH queda legitimat per sol·licitar les dades personals necessàries per valorar les sol·licituds d’inscripció al Registre, per a l’adjudicació dels habitatges de protecció pública i per a la verificació que es continua donant compliment als requisits d’inscripció o d’adjudicació i el responsable del tractament de les quals sigui el Govern, els comuns, les entitats parapúbliques, les entitats bancàries, la Cambra de Notaris o els notaris.
+L’INH pot establir convenis que regulin la política del tractament d’aquestes dades amb les administracions i entitats concernides.
