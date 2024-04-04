@@ -1,0 +1,2 @@
+# Article 17. Comunicació de dades amb el Registre de Comptes i el Registre de Treballadors per Compte Propi
+La Caixa Andorrana de Seguretat Social i el ministeri encarregat del Registre de Comptes i el Registre de Treballadors per Compte Propi poden establir un protocol de col·laboració per determinar l’aplicabilitat de les mesures establertes a la Llei 11/2023, del 30 de gener, de mesures per al treballador per compte propi i verificar la cotització de les persones que exerceixen una activitat per compte propi.
