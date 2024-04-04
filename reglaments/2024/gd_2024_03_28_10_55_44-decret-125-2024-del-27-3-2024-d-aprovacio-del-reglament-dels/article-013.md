@@ -1,0 +1,4 @@
+# Article 13. Gestió dels habitatges
+1. La gestió dels habitatges abasta el vessant econòmic i el vessant social i és responsabilitat de l’INH.
+2. L’INH gestiona de forma directa les responsabilitats derivades del vessant econòmic dels habitatges. Aquesta gestió inclou, entre altres aspectes, el cobrament dels rebuts de les rendes pactades amb les persones adjudicatàries i el manteniment dels habitatges.
+3. Si l’oferta pública d’habitatge aprovada pel Comitè Director de l’INH inclou un suport social, l’INH executa la gestió social dels habitatges de manera directa o indirecta. A aquest efecte, si la gestió social és duta a terme de manera indirecta, l’INH licita mitjançant concurs la gestió social dels habitatges de protecció pública entre les entitats socials l’objecte social de les quals sigui l’atenció social a persones vulnerables.
