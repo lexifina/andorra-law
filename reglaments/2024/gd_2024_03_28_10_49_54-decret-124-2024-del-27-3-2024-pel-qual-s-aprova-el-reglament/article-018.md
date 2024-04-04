@@ -1,0 +1,9 @@
+## Capítol quart. Pensió de jubilació anticipada
+# Article 18. Sol·licitud de la pensió de jubilació anticipada
+1. La persona assegurada que realitza una activitat per compte propi, que ha complert 61 anys i que té cotitzades més de quatre-centes vuitanta mensualitats pot fer valer els seus drets a la jubilació i mantenir l’activitat per compte propi sempre que compleixi cumulativament els requisits establerts a l’apartat 2 de l’article 202 de la Llei 17/2008, del 3 d’octubre, de la seguretat social.
+2. La sol·licitud d’aquesta prestació s’ha de presentar a la Caixa Andorrana de Seguretat Social mitjançant el formulari corresponent.
+3. A l’efecte d’acreditar el compliment dels requisits per ser beneficiari de la pensió de jubilació anticipada, la persona sol·licitant ha de presentar conjuntament amb la sol·licitud la documentació següent:
+a) En el cas de socis o administradors únics, la documentació que justifiqui degudament que realitzen de forma efectiva activitats pròpies del negoci de la societat que administren. Es presumeix la realització efectiva de les dites activitats per part de l’administrador quan la societat no disposa amb anterioritat a la sol·licitud de cap persona contractada en règim d’assalariat a jornada completa.
+b) Còpia del contracte laboral de la nova persona que es contracta. En cas que la sol·licitud es tramiti amb anterioritat a la data d’entrada en vigor de la pensió, la còpia del contracte s’ha de presentar com a molt tard dins del mateix dia previst per a l’entrada en vigor de la pensió.
+4. A l’efecte de l’aplicació d’aquest article, s’entén com a jornada laboral a temps parcial la que sigui inferior a la jornada legal ordinària i almenys igual a la meitat de la jornada laboral ordinària.
+5. La concessió per part de la Caixa Andorra de Seguretat social d’una pensió de jubilació anticipada no eximeix el seu beneficiari de l’obligació de cotitzar a la branca general.
