@@ -1,0 +1,4 @@
+# Article 17. No obligació de supervisió
+1. Durant el període de disponibilitat general, l’operador del registre no supervisa, examina ni valida amb caràcter previ les sol·licituds de registre. L’operador del registre tampoc no investiga si un tercer té drets preexistents sobre un domini. ad.
+2. Sense perjudici del procés de verificació regulat en l’article 25, l’operador del registre tampoc no investiga si el nom triat està disponible. L’operador del registre no pot garantir i no garanteix que el sol·licitant obtingui el nom de domini desitjat, encara que una cerca indiqui que aquest nom de domini està disponible en el moment de la sol·licitud.
+3. En el seu lloc web, l’operador del registre posa a disposició un mecanisme d’accés fàcil que permet a qualsevol persona posar en coneixement de l’operador del registre l’existència d’un nom de domini. ad il·legal, abusiu o de qualsevol altra manera contrari a aquest Reglament.
