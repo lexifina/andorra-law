@@ -1,0 +1,3 @@
+# Article 5. Principi de prioritat d’arribada
+1. Excepte respecte als noms que s’indiquin expressament en aquest Reglament, durant el període de disponibilitat general els noms de domini .ad disponibles es posen a la disposició de totes les persones interessades a registrar noms de domini. ad i s’assignen en estricte ordre d’arribada de les peticions. Disponibilitat general es refereix al període que comença després del període de transició i obertura.
+2. No es garanteix que el sol·licitant pugui obtenir el domini .ad desitjat encara que una cerca indiqui que aquest nom de domini està disponible en el moment de la sol·licitud.

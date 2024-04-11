@@ -1,0 +1,2 @@
+# Article 16. Noms per a ús intern de l’operador del registre
+Sense perjudici del que està establert a l’article 14.2 d’aquest Reglament, Andorra Telecom, SAU, com a operador del registre del nom de domini de primer nivell .ad, pot autoassignar-se, sense necessitat d’utilitzar un registrador, els noms de domini que consideri necessaris per a les activitats del mateix registre o les generals d’Andorra Telecom, SAU. Aquests noms de domini no estan sotmesos a les polítiques de resolució de conflictes del .ad.
