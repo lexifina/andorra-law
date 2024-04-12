@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament de modificació del Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43 i 44 de la Classificació nacional d’ocupacions (CNO), del 25 d’octubre del 2023, que entrarà en vigor el dia 2 d’abril del 2024.
+Reglament de modificació del Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43 i 44 de la Classificació nacional d’ocupacions (CNO), de data 25 d’octubre del 2023
