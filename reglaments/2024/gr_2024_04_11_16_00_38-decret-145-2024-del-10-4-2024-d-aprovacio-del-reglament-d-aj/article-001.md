@@ -1,0 +1,5 @@
+## Capítol primer. Disposicions generals
+# Article 1. Objecte i àmbit d’aplicació
+1. L’objecte del Reglament d’ajuts econòmics per a la mobilitat elèctrica i per a la millora de l’eficiència energètica del parc automobilístic nacional –d’ara endavant, “el Reglament”– és establir i regular els criteris, els requisits i els procediments necessaris per accedir als ajuts econòmics per a la mobilitat elèctrica i la millora de l’eficiència energètica del parc automobilístic. La finalitat és potenciar una disminució del consum energètic i contribuir així a una millora del parc automobilístic i de la qualitat mediambiental, perseguint l’assoliment dels objectius fixats per la Llei 21/2028, del 13 de setembre, d’impuls de la transició energètica i del canvi climàtic.
+2. Amb aquesta finalitat, el Govern ha elaborat el programa amb el qual s’atorguen ajuts econòmics per a l’adquisició de vehicles nous de mobilitat elèctrica (elèctrics purs, d’autonomia estesa i híbrids endollables).
+3. Aquest programa pren la denominació de “programa e-Engega d’ajuts a la mobilitat elèctrica i per a la millora de l’eficiència energètica del parc automobilístic nacional”.

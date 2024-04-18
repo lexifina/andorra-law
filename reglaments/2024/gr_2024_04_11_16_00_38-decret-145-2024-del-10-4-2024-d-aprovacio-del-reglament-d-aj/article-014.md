@@ -1,0 +1,12 @@
+# Article 14. Tramitació
+1. El departament competent en matèria de transports comprova que la sol·licitud compleix els requisits d’aquest Reglament i els de l’edicte d’obertura de la convocatòria. Si el departament observa que hi manca informació, dades o documents, requereix a la persona sol·licitant que, en un termini màxim de deu dies hàbils a comptar de l’endemà de rebre la notificació, esmeni el defecte o adjunti els documents preceptius, amb indicació que, si no ho fa, es considera que desisteix de la sol·licitud.
+2. El departament competent en matèria de transports proposa al Govern la resolució de la sol·licitud.
+3. El Govern aprova o denega l’atorgament de l’ajut mitjançant una resolució, que ha d’incloure l’import de l’ajut que correspongui atorgar. La resolució es notifica al sol·licitant i les dades relatives a l’ajut es publiquen al Butlletí Oficial del Principat d’Andorra.
+4. Si la resolució és favorable, la totalitat de l’import de l’ajut es fa disponible directament al sol·licitant, un cop s’acrediti la matriculació del vehicle i el corresponent pagament al punt de venda.
+Si el sol·licitant ha triat l’opció de rebre indirectament l’ajut a través del punt de venda, la totalitat de l’import de l’ajut es fa disponible directament al punt de venda en representació del client, un cop s’acrediti la matriculació i el corresponent pagament de l’import restant.
+La persona que sol·licita l’ajut ha de fer els tràmits escaients davant del Govern omplint l’autorització de domiciliació bancària de proveïdors per poder disposar dels diners de l’ajut. Aleshores l’ajut es fa disponible directament a la persona que el sol·licita en el termini màxim de seixanta dies a comptar de la data de publicació de l’atorgament dels ajuts al Butlletí Oficial del Principat d’Andorra.
+El punt de venda lliura el vehicle al beneficiari un cop matriculat.
+5. El Govern procedeix al pagament de l’ajut.
+6. Contra la resolució dictada, el sol·licitant pot interposar un recurs administratiu en els termes establerts en el Codi de l’Administració.
+7. L’atorgament d’un ajut es regeix per la valoració dels requisits establerts i segons l’ordre d’entrada de les sol·licituds completes, dins del termini previst en l’edicte d’obertura de la convocatòria o, si fos abans, fins que s’esgoti la partida econòmica assignada.
+La resolució es notifica al sol·licitant i les dades relatives a l’ajut es publiquen al Butlletí Oficial del Principat d’Andorra.
