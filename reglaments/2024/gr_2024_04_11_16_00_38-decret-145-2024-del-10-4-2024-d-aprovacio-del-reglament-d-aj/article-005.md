@@ -1,0 +1,4 @@
+# Article 5. Finançament
+1. El finançament del programa es fa a càrrec de la partida pressupostària del ministeri competent en matèria de transports, segons la Llei de pressupost vigent. La durada màxima de la convocatòria és la que s’indica en l’edicte d’obertura de la convocatòria o fins que s’esgoti la partida econòmica assignada.
+2. En el cas d’esgotament de la partida econòmica, el ministeri competent en matèria de transports publica un avís, mitjançant el BOPA, per informar que es tanca la convocatòria.
+3. El Govern pot admetre les sol·licituds que no es puguin atendre perquè la partida pressupostària s’ha esgotat, sempre que ho indiqui l’edicte d’obertura de la convocatòria i en les condicions que s’hi estableixin. En aquest supòsit, l’eventual atorgament de l’ajut resta supeditat a la disponibilitat pressupostària que es pugui alliberar i sempre seguint l’ordre escrupolós de sol·licituds completes.
