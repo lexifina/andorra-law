@@ -1,0 +1,4 @@
+# Article 33. Afiliació en el règim especial de l’article 223 quinquies de la Llei
+1. Les persones que exerceixen una activitat econòmica per compte propi segons el que estableix la lletra a de l’article 19 de la Llei 17/2008, del 3 d’octubre, de la seguretat social, que es troben dins dels vint-i-quatre primers mesos d’activitat i són menors de 35 anys poden sol·licitar voluntàriament l’alta en aquest règim especial.
+2. La sol·licitud d’alta ha de contenir la informació a què es refereix l’article 15 i aquestes persones poden sol·licitar l’afiliació en aquest règim especial a comptar de l’inici de l’activitat que dona lloc a la inscripció en el règim especial.
+3. La sol·licitud d’afiliació en aquest règim té efectes a partir del mateix mes en què s’ha presentat sempre que es compleixin els requisits legalment establerts i fins a exhaurir els 24 mesos des de l’inici de l’activitat o en complir l’edat de 35 anys.

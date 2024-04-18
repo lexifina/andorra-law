@@ -1,0 +1,6 @@
+Decret 135/2024, del 27-3-2024, pel qual s’aprova el Reglament d’inscripció d’empreses, afiliació i variació de dades a la seguretat social.
+Exposició de motius
+L’entrada en vigor de la Llei 11/2023, del 30 de gener, de mesures per al treballador per compte propi, en l’àmbit de la seguretat social, ha suposat la modificació de la Llei 17/2008, del 3 d’octubre, de la seguretat social, en diversos preceptes relatius al col·lectiu de les persones que treballen per compte propi.
+Aquesta modificació legislativa requereix, alhora, que el fins ara vigent Reglament d’inscripció d’empreses, afiliació i variació de dades a la seguretat social hagi de ser modificat per tal d’adaptar-lo a les noves disposicions introduïdes a l’ordenament jurídic per la Llei 11/2023, del 30 de gener. Així mateix, l’experiència adquirida en l’aplicació del vigent Reglament aconsella introduir-hi altres altres modificacions per millorar-ne l’aplicació.
+Per raó d’aquestes circumstàncies, en interès d’una millor seguretat jurídica, es considera necessari derogar el Reglament d’inscripció d’empreses, afiliació i variació de dades a la seguretat social del 27 de maig del 2015 i substituir-lo per un nou reglament.
+A proposta de la Ministra de Presidència, Economia, Treball i Habitatge, el Govern, en la sessió del 27 de març del 2024, aprova aquest Decret amb el contingut següent:

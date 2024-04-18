@@ -1,0 +1,3 @@
+# Article 13. Afiliació a instància de la persona assalariada o assimilada
+Quan l’empresa que ha de remunerar les persones assalariades i assimilades no compleix l’obligació d’afiliar-les, les persones assalariades i assimilades poden sol·licitar l’afiliació directament a la Caixa Andorrana de Seguretat Social, en qualsevol moment posterior a la constatació de l’incompliment.
+En rebre la sol·licitud d’afiliació, la Caixa Andorrana de Seguretat Social demana la informació i la documentació necessària per acreditar la condició de persona assalariada o assimilada del sol·licitant, i la identificació de l’empresa per a la qual treballa o que la remunera.
