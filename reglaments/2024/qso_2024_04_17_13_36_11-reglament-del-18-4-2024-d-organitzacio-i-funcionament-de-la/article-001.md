@@ -1,0 +1,2 @@
+# Article 1. Naturalesa
+La Taula de Personal és un òrgan col·legiat de consulta i de participació del Comú de Sant Julià de Lòria i dels treballadors de la corporació comunal en l’aplicació de les polítiques de recursos humans, que té com a missió facilitar la informació i el coneixement sobre les actuacions en matèria de gestió i desenvolupament de persones, afavorir el compromís, el consens i la col·laboració entre les diverses parts implicades i potenciar un sentiment comú i coherent en el diagnosi i l’actuació en la gestió de les persones.
