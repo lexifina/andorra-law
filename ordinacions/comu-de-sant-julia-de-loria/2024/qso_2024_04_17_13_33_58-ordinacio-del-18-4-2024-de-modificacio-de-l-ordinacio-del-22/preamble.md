@@ -1,0 +1,8 @@
+Ordinació del 18-4-2024 de modificació de l’ordinació del 22-7-2020 de la funció pública del Comú de Sant Julià de Lòria.
+Vistes les disposicions de l’Ordinació del 22-7-2020 de la funció pública del Comú de Sant Julià de Lòria.
+Vist concretament el que estableix l’article 10 referent a la Comissió de Personal.
+Atenent a que tant a l’Administració general com a les administracions comunals, la participació dels seus propis treballadors en el desenvolupament i coneixement de les polítiques de recursos humans, és un requisit necessari, sol·licitat i que pot esdevenir en dinàmiques fructíferes, establint sinergies entre la vessant política i la laboral per un millor provenir de l’ambient i qualitat del funcionariat i treballadors interins.
+El Comú de Sant Julià de Lòria, conscient dels beneficis que pot aportar un apropament entre el personal de la corporació i els membres de Comú, considera coherent readaptar la Comissió de Personal de l’article 10 de la vigent Ordinació de la funció pública del Comú de Sant Julià de Lòria, elaborant una taula de treball on ambdues vessants –política i empleats- puguin argumentar amb llurs perspectives les corresponents apreciacions sobre temes concrets de recursos humans i desenvolupament de persones.
+Atenent doncs a aquesta voluntat de tota la corporació comunal, el Comú ha decidit readaptar la Comissió de Personal i posar en funcionament la Taula del Personal del Comú de Sant Julià de Lòria.
+Per aquest motiu el Comú de Sant Julià de Lòria ha aprovat en sessió Ordinària de Consell de Comú de data 18 d’abril del 2024 la següent:
+Ordinació de modificació de l’Ordinació 22-7-2020 de la funció pública del Comú de Sant Julià de Lòria
