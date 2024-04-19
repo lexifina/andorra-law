@@ -1,0 +1,7 @@
+# Article 2. Funcions
+1. Les funcions principals de la Taula de Personal del Comú de Sant Julià de Lòria són les següents:
+a) Informar amb caràcter preceptiu, però no vinculant, sobre els avantprojectes de llei i de disposicions reglamentàries generals relatius al règim del personal al servei de l’Administració general.
+Aquest informe preceptiu i no vinculant s’ha de trametre en el termini màxim de quinze dies hàbils a comptar de la recepció de la demanda, prorrogable en les condicions previstes per l’article 137 del Codi de l’Administració. Aquest informe s’incorpora a la documentació que el Departament de Gestió i Desenvolupament de Persones emet a la Comissió de Gestió de Persones i que aquesta, a la seva volta, tramet a la Junta de Govern en cada cas que correspongui. En el cas que no hagi estat lliurat en el termini previst, la Comissió de Gestió de Persones ha de fer constar expressament aquesta circumstància en l’acord que consegüentment es prengui.
+b) Informar sobre les altres qüestions en matèria de personal que li siguin consultades pel Comú de Sant Julià de Lòria.
+c) Per iniciativa pròpia, recomanar al Comú de Sant Julià de Lòria l’adopció de mesures dirigides a millorar el funcionament de la corporació, les condicions de treball, i qualsevol altra que afavoreixi l’eficiència administrativa i la consideració social del personal.
+2. Els membres de la Taula de Personal poden sol·licitar la informació addicional que creguin necessària.
