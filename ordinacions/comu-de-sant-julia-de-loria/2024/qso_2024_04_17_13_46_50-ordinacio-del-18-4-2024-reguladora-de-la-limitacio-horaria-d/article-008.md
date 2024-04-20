@@ -1,0 +1,2 @@
+# Article 8. Aplicació analògica del Codi de Circulació
+En tot allò que sigui aplicable a la circulació dels camions que transportin terres i/o runa als abocadors, per les carreteres secundàries de la parròquia de Sant Julià de Lòria, i no estigui expressament regulat a la present Ordinació, seran d’aplicació les disposicions del vigent Codi de Circulació, tals com normes de circulació, prioritat, senyalització, entre d’altres.

@@ -1,0 +1,4 @@
+# Article 3. Horari de pujada als abocadors de terres públics o privats per les carreteres secundàries
+1. Es limita l’horari de pujada als abocadors de terres per les carreteres secundàries de la parròquia de Sant Julià de Lòria, permetent-ne les pujades de camions que n’aboquen terres i/o runa a partir de les 9.30 h del matí fins a les 16.30 h de la tarda, en dies laborables.
+2. Es prohibeix, doncs, que els camions abocadors de terres i/o runes transitin per la carreteres secundàries abans de les 9.30 h o posteriorment a les 16.30 h en dies laborables, tret que el Comú n’autoritzi la circulació fora de l’horari i dies establerts.
+3. El Comú es reserva la potestat de modificar els horaris d’accés en virtut dels esdeveniments que succeeixin a les carreteres secundàries així com per les circumstàncies que puguin comportar una alteració dels predits horaris.
