@@ -1,0 +1,6 @@
+Ordinació del 29-4-2024 de crèdit extraordinari per a la compra de la borda ubicada l’Avinguda Copríncep de Gaulle, núm. 4, i la borda i els terrenys ubicats al camí d’Ensucaranes, núm. 10.
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei 36/2021, del 16 de desembre, de les finances comunals;
+Vista la voluntat del Comú per procedir a la compra de la borda ubicada l’Avinguda Copríncep de Gaulle, núm. 4, i la borda i el terreny ubicats al Camí d’Ensucaranes, núm. 10 per un import de 1.201.750,00 euros, d’Escaldes-Engordany;
+Vista la voluntat del Comú de procedir a aquesta compra després d’una negociació amb la propietat i vist que es els dos emplaçaments es consideren idonis per complementar/desenvolupar equipaments comunals que puguin donar servei a la Part Alta;
+Vist que al pressupost vigent no hi ha cap partida assignada a tal efecte;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 79 de la Llei de les finances comunals, en el transcurs de la sessió de Consell de Comú celebrada en data 29 d’abril de 2024, aprova la següent Ordinació de crèdit extraordinari per a la compra de la borda ubicada l’Avinguda Copríncep de Gaulle, núm. 4, i la borda i els terrenys ubicats al Camí d’Ensucaranes, núm. 10;
