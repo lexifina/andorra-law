@@ -1,0 +1,3 @@
+# Art. 13. Rebut
+1. El sistema de registre general electrònic ha d’emetre automàticament un rebut acreditatiu dels documents presentats, que s’ha de notificar a la persona interessada, en el qual hi consta la data i l’hora de la recepció, el número d’entrada, la relació de documents aportats, i una còpia de l’escrit presentat, per garantir la integritat del document i la seva recepció per part de l’Administració pública. El rebut incorporarà un segell electrònic del sistema.
+2. La no emissió del rebut o, si s’escau, la recepció d’un missatge d’indicació d’error o deficiència en la transmissió implica que no s’ha produït la recepció.

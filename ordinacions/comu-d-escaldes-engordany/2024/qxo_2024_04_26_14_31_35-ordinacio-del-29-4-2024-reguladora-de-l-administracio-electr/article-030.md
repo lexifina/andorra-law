@@ -1,0 +1,7 @@
+## Capítol sisè. Gestió i millora del procediment administratiu electrònic
+# Art. 30. Simplificació del procediment administratiu
+1. El disseny dels sistemes i dels procediments ha de vetllar per la major simplificació possible i l’increment constant de la qualitat, que el Comú ha d’avaluar de forma ordinària.
+2. El Comú disposa dels mecanismes adequats a la naturalesa del sistema o l’actuació per garantir-ne la seguretat, la integritat i la confidencialitat, així com la constància de la transmissió i la recepció.
+3. La garantia de la data i l’hora es pot acreditar mitjançant marca de temps, sens perjudici de l’ús de segell de temps en el funcionament del registre i d’altres àmbits d’actuació que es determinin.
+4. El Comú ha de dur a terme una anàlisi de re-disseny funcional i de simplificació dels procediments que valori la supressió o reducció dels documents sol·licitats a la ciutadania, els terminis previstos i els recursos necessaris per tramitar els procediments administratius. Fruit d’aquesta anàlisi, s’ha d’incorporar al catàleg de procediments del Comú la informació sobre els documents que composen l’expedient i les seves característiques constitutives.
+5. Quan el Comú porti a terme una activitat en règim d’actuació administrativa automatitzada, ha d’establir, a través d’una norma específica, l’òrgan o els òrgans responsables de la definició de les especificacions tècniques, la programació del sistema, el manteniment, la supervisió i l’auditoria, així com l’òrgan responsable de l’actuació en cas d’impugnació.

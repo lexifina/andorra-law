@@ -1,0 +1,4 @@
+# Art. 17. Documentació remesa al Comú per una altra Administració
+1. En cas que altres Administracions públiques andorranes rebin documentació presentada per les persones interessades i adreçada al Comú, aquest promourà que l’Administració receptora traslladi la documentació a través de mitjans electrònics que compleixin amb el que estableix la normativa aplicable per a la seva autenticació.
+2. En cas que no sigui possible el trasllat de la documentació a través de mitjans electrònics, l’Administració receptora l’enviarà en suport paper i el Comú la digitalitzarà en el moment de la seva recepció.
+3. Rebuda i registrada la documentació traslladada per una altra Administració, el Comú comunicarà a la persona interessada per mitjans electrònics, sempre que sigui possible, el número de registre i la data i hora de recepció a efectes de còmput de terminis.
