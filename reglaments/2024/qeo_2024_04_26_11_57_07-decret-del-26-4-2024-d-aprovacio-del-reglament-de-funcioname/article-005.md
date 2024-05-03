@@ -1,0 +1,2 @@
+# Article 5. Organització i funcionament
+Els consellers juvenils, organitzats en comissions de treball, elaboren propostes que fan arribar al Comú. Una vegada s’han tractat les propostes que han presentat, el Comú les respon. El Comú també pot fer propostes als consellers juvenils així com consultes per a la valoració de projectes o serveis en funcionament que afectin els joves directament o indirectament.

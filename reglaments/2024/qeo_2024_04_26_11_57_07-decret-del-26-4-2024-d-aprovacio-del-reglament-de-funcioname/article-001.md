@@ -1,0 +1,2 @@
+# Article 1. Definició
+El Consell de Joves d’Encamp i el Pas de la Casa és un òrgan consultiu i participatiu dels joves d’entre 12 i 16 anys, coincidint així amb els quatre darrers cursos de segona ensenyança de les escoles de la parròquia. És un espai on poden exercir, com a ciutadans que són, el seu dret a reflexionar, expressar la seva opinió, debatre, prendre decisions i elevar al Consell de Comú les seves propostes, a fi de contribuir a millorar la qualitat de vida de la població de la seva parròquia.
