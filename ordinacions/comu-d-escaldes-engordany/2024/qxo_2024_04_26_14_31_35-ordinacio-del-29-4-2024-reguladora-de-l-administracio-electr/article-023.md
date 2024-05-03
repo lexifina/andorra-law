@@ -1,0 +1,8 @@
+## Capítol quart. Documents electrònics
+# Art. 23. Documents electrònics
+1. El Comú emet documents per deixar constància de les actuacions administratives. Aquests documents s’emeten a través de mitjans electrònics, llevat que la seva naturalesa exigeixi una altra forma més adequada d’expressió i constància.
+2. Es considera document electrònic la informació de qualsevol naturalesa en forma electrònica, emmagatzemada en un suport electrònic segons un format determinat i susceptible d’identificació i d’un tractament diferenciat.
+3. Els documents electrònics han de tenir garantides l’autenticitat, la integritat, la veracitat i la fiabilitat dels continguts i, quan escaigui, la seva confidencialitat, durant els terminis establerts a la normativa aplicable i/o a les taules d’avaluació documental aprovades pel Comú.
+4. Els documents electrònics han d’incorporar les metadades, enteses com a qualsevol informació en format electrònic associada als documents electrònics, de caràcter instrumental i independent del seu contingut, destinades al coneixement immediat i automatitzable de qualsevol de les seves característiques, amb la finalitat de garantir la disponibilitat, l’accés, la conservació i la interoperabilitat dels documents.
+5. El Comú podrà aplicar procediments de còpia autèntica que permetran obtenir còpies en diferents formats i suports dels documents administratius i dels que aporti la persona interessada, en els termes que descriu l’article 26.
+6. El Comú formularà una política de gestió documental que desenvolupi la regulació de tots els processos de gestió documental i el govern de la documentació electrònica en tot el seu cicle de vida. La política de gestió documental ha de ser aprovada per Junta de Govern o l’òrgan en qui delegui.

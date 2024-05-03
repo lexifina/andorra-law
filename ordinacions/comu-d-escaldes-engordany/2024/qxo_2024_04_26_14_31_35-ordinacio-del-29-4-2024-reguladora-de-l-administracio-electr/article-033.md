@@ -1,0 +1,6 @@
+# Art. 33. Gravació de les sessions i suport audiovisual
+1. Sempre que els mitjans electrònics ho permetin, les sessions del Consell de Comú seran gravades, i el suport audiovisual resultant s’adjuntarà a l’acta de la sessió. Quan així es faci, l’acta podrà obviar la transcripció dels debats, per als quals es remetrà al suport audiovisual, i transcriure únicament el contingut dels acords.
+2. Excepcionalment, el Consell de Comú podrà acordar, per majoria absoluta dels seus membres, no gravar una de les seves sessions.
+3. Addicionalment, un òrgan comunal podrà acordar, per majoria simple dels seus membres, a proposta motivada de la seva presidència, gravar qualsevol de les seves sessions no públiques.
+4. El suport audiovisual de gravació de les sessions serà tractat com un document electrònic amb els mateixos criteris de preservació i seguretat descrits en el capítol quart del Títol III.
+5. Sense perjudici de la possible difusió de la sessió del Consell de Comú en directe pels mitjans tècnics escaients, amb posterioritat a l’aprovació i signatura de l’acta, el Comú la publicarà en una plataforma electrònica a Internet, posant a disposició de la ciutadania l’accés al vídeo en el seu lloc oficial i sense límit de reproduccions.
