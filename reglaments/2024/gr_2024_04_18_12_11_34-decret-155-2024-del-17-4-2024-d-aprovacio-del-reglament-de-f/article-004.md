@@ -1,0 +1,4 @@
+# Article 4. Reunions extraordinàries de la CNRA
+1. La CNRA, en funció de les necessitats derivades de les seves funcions, pot mantenir reunions extraordinàries en qualsevol moment si les circumstàncies ho aconsellen. El president convoca les reunions extraordinàries per iniciativa pròpia o a petició de la meitat més un dels membres de la Comissió.
+2. La convocatòria de les reunions extraordinàries es fa, com a mínim, cinc dies hàbils abans de la data de la sessió. La convocatòria ha d’especificar la data, l’hora i el lloc de la sessió, i l’ordre del dia. La convocatòria s’ha d’acompanyar de la documentació corresponent, en funció dels punts que figurin a l’ordre del dia, per al bon desenvolupament de la sessió.
+3. Els membres han de confirmar l’assistència com a màxim dos dies hàbils abans de la data de la sessió.
