@@ -1,0 +1,6 @@
+# Article 29. Recepció d’actes de comunicació als procuradors
+1. El procurador destinatari de la notificació disposa al PSP d’un avís de l’existència d’actes de comunicació rebuts i l’accés al contingut dels quals està pendent. Així mateix, si el procurador ha activat els avisos per correu electrònic, diàriament rep un correu informatiu que indica el nombre de notificacions remeses.
+2. El dia i l’hora en què l’usuari accedeix al contingut de l’acte de comunicació, amb la signatura electrònica prèvia de la recepció, es genera un justificant acreditatiu de l’accés. També es reflecteix en el sistema, sense que aquesta circumstància tingui rellevància respecte a la data en què s’ha rebut i efectuat l’acte de comunicació.
+3. En el supòsit que el procurador hagi d’enviar la notificació a l’advocat i si aquest últim està donat d’alta en el PSP, la pot remetre a través de la mateixa aplicació.
+4. L’advocat no pot visualitzar la documentació continguda en la notificació, ni des de la llista de notificacions ni des de l’expedient electrònic, fins que el procurador faci l’acció d’enviar-la al PSP.
+5. Com a conseqüència del dret de l’advocat a accedir a l’expedient judicial, pot visualitzar la documentació de l’expedient electrònic des de la data de notificació del procurador.

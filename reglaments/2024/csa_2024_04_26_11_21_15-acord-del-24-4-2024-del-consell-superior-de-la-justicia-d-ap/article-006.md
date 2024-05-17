@@ -1,0 +1,2 @@
+# Article 6. Expedient o procediment judicial
+Una vegada l’assumpte és registrat i repartit a l’òrgan judicial tramitador, s’incoa el primer expedient judicial. Encara que al llarg de l’iter processal es puguin generar altres expedients i recursos relacionats a conseqüència de l’execució de les remissions processals, tots els expedients comparteixen el mateix NIG, és a dir, dimanen d’un únic assumpte judicial.
