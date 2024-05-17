@@ -1,0 +1,3 @@
+# Article 2. Activitats subjectes
+1. Les disposicions d’aquest Reglament són aplicables a les activitats que es facin en el temps de lleure, concretament en període extraescolar o de vacances escolars, que es desenvolupin a Andorra, i en què prenguin part un mínim de quatre infants i adolescents, amb independència de qui les promogui, organitzi o desenvolupi, siguin persones físiques o jurídiques, públiques o privades, amb ànim de lucre o sense.
+2. Aquestes activitats han de tenir com a finalitat afavorir la participació social, la diversió, la formació, el descans i les relacions dels participants, en execució d’un projecte o programa socioeducatiu de lleure, i s’han de fer en l’àmbit de l’educació no formal.
