@@ -1,0 +1,4 @@
+# Article 18. Impossibilitat de presentació telemàtica
+1. En el cas d’impossibilitat d’accedir al sistema informàtic de gestió i comunicació processal, els escrits sotmesos a termini es poden presentar, igualment de forma telemàtica, el dia hàbil següent a l’últim dia del termini processal.
+2. En el cas previst en l’apartat anterior, quan la impossibilitat d’accedir al sistema informàtic persisteixi el dia hàbil següent a l’últim dia del termini processal, la part ha d’aportar a l’òrgan destinatari, dintre d’aquest dia, el document que justifica degudament la impossibilitat d’usar el sistema informàtic.
+3. Es pot presentar el document en un dispositiu electrònic a l’oficina de registre de la Seu de la Justícia acompanyat d’un escrit que faci constar la impossibilitat de la presentació telemàtica, i s’hi ha d’adjuntar el model 005 (definit a l’annex 2), degudament emplenat.

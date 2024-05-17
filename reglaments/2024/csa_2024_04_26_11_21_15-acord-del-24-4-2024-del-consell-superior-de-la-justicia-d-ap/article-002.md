@@ -1,0 +1,3 @@
+# Article 2. Definició i abast
+1. Les normes tècniques relatives a la xarxa i al sistema informàtic de gestió i de comunicació processal (en endavant, “el sistema informàtic”) defineixen tècnicament l’expedient judicial electrònic, els seus elements i les seves restriccions dins del flux processal de la tramitació.
+2. Igualment, aquestes normes estableixen l’estructura, el format tècnic de l’expedient judicial electrònic i les especificacions dels serveis d’intercanvi d’informació amb els professionals, les persones físiques i jurídiques i les altres administracions, així com les definicions i codificacions associades.
