@@ -1,0 +1,2 @@
+# Disposició addicional primera
+Les persones que a l’entrada en vigor d’aquest decret acreditin tenir una experiència laboral mínima de 4 cursos complets que poden ser o no consecutius en el lloc de treball de professor de música poden romandre en els seus llocs de treball independentment dels requisits establerts en l’article 23 apartat 1 i 24 apartat 2 d’aquest decret. Així mateix, aquestes persones poden optar a altres llocs de feina en escoles de música oficials amb l’acreditació de l’experiència esmentada.
