@@ -1,0 +1,7 @@
+Decret 178/2024, del 2-5-2024, d’aprovació del Reglament de la targeta magna.
+Exposició de motius
+El Govern, mitjançant el Decret 306/2022, del 20-7-2022, d’aprovació del Reglament de la targeta magna, regulava la concessió i l’ús de la targeta que acredita la condició de persona gran, la qual permet accedir a beneficis econòmics, socials i culturals dins del territori andorrà.
+Pel que fa a l’àmbit subjectiu, l’atorgament de la targeta magna es limitava a les persones nacionals i les titulars d’una autorització de residència i treball d’acord amb la legislació vigent en matèria d’immigració. Amb la voluntat de fer extensiu el dret a totes les persones grans amb residència legal, efectiva i permanent al Principat, mitjançant aquest decret se suprimeix l’apartat 3 de l’article 2 del Reglament.
+Altrament, es modifica l’apartat 2 de l’article 3, pel qual s’estén la validesa de la targeta fins a deu anys.
+Aquest nou Reglament incorpora millores en alguns apartats de la norma que actualment estan poc definits o queden confusos per facilitar-ne la comprensió i l’aplicació. I, atès el nombre d’aquestes modificacions i per tal de facilitar-ne la lectura, es publica íntegrament el text i es deroga el Reglament fins ara vigent.
+Ateses les consideracions anteriors, a proposta de la ministra d’Afers Socials i Funció Pública, el Govern, en la sessió del 2 de maig del 2024, aprova aquest Decret amb el contingut següent:
