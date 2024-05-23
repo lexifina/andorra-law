@@ -1,0 +1,3 @@
+# Article 2. Potestat educativa
+1.L’educació musical oficial corresponent a l’ensenyament no superior del Principat d’Andorra és organitzada i exercida pel Conservatori de Música i per les Escoles Oficials de Música segons els criteris que s’estableixen en aquest reglament i la normativa vigent. El Conservatori i les Escoles Oficials de Música són centres públics no estatals, subjectes a la tutela del ministeri responsable de l’educació, d’acord amb els articles 23 i 24 de la Llei qualificada d’educació i d’acord amb aquest reglament.
+2. L’educació musical oficial corresponent a l’ensenyament superior es regeix per la normativa específica d’aquest nivell de formació. Consegüentment, aquest reglament no tracta de l’ensenyament superior.

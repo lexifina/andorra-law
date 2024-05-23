@@ -1,0 +1,3 @@
+# Article 10. Condicions d’obtenció del títol elemental de música i del títol mitjà de música
+1. Les condicions d’obtenció del títol elemental i del títol mitjà de música per la via de la formació presencial s’estableixen en el pla d’estudis corresponent.
+2. Els candidats lliures que desitgen acreditar les seves competències i aspiren a l’obtenció del títol elemental o del títol mitjà de música s’han d’adreçar al Conservatori de Música, que n’estableix les condicions mitjançant el pla d’estudis corresponent. Aquestes condicions han de ser públiques i han de publicar-se, a més, al Butlletí Oficial del Principat d’Andorra (BOPA).
