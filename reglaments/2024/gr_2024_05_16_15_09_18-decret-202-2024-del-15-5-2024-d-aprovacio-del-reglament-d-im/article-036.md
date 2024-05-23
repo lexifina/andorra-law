@@ -1,0 +1,6 @@
+## Capítol segon. Iniciació, instrucció i acabament del procediment administratiu dels serveis digitals
+# Article 36. La iniciació del procediment administratiu dels serveis digitals
+1. La iniciació del procediment administratiu a instància de part per mitjans digitals es duu a terme, exclusivament, amb la presentació de les sol·licituds a la Seu electrònica o al Registre electrònic que es regula en aquest Reglament. Aquesta sol·licitud ha de reunir els requisits establerts en aquest Reglament i per la normativa administrativa.
+A aquests efectes, l’Administració general ha de posar a disposició de les persones interessades els corresponents models o sistemes electrònics normalitzats de sol·licitud.
+2. Per als tràmits i procediments per als quals no s’hagi establert un model o un sistema electrònic de sol·licitud específic, l’Administració s’obliga expressament a posar a disposició de les persones interessades un model o un sistema electrònic de sol·licitud genèric.
+3. La iniciació del procediment administratiu d’ofici per mitjans digitals es duu a terme amb els sistemes corporatius de gestió dels expedients adequats per a l’actuació electrònica, amb la corresponent vinculació amb el Registre electrònic.

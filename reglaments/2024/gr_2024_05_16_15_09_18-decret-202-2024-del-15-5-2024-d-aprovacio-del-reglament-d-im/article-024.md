@@ -1,0 +1,8 @@
+## Capítol cinquè. El Registre electrònic general
+# Article 24. Creació i òrgan responsable del Registre electrònic
+1. Es crea el Registre electrònic general de l’Administració general a l’empara de l’article que regula els registres de l’Administració pública de la Llei 14/2023, del 3 de juliol, de text consolidat del Codi de l’Administració.
+2. El Registre electrònic general és únic per a tots els òrgans de l’Administració general en els seus procediments subjectes al dret públic de l’Administració general, i la gestió funcional està sota la responsabilitat de l’òrgan responsable de l’atenció al ciutadà en coordinació amb els altres ministeris i departaments.
+El disseny, la implantació, la gestió tècnica i seguretat de la plataforma tecnològica i el servei digital per a la presentació de les sol·licituds, escrits i comunicacions accessibles des del Portal electrònic corresponen a l’òrgan responsable de la transformació digital.
+3. El Registre electrònic és l’aplicació corporativa en la qual s’han d’inscriure els assentaments corresponents i els moviments d’entrada i sortida de documents presentats o lliurats de l’Administració general.
+4. El Registre electrònic general ha de ser plenament interoperable amb els registres de la resta d’administracions públiques, de manera que se’n garanteixi la compatibilitat tecnològica i la interconnexió, d’acord amb l’esquema d’interoperabilitat regulat en el Decret 460/2022, del 9 de novembre.
+5. El Registre electrònic s’ha de relacionar amb totes les solucions tecnològiques que incorporin un intercanvi de documents entre el Govern i tercers i, quan escaigui, amb el sistema de gestió documental corporatiu del Govern.

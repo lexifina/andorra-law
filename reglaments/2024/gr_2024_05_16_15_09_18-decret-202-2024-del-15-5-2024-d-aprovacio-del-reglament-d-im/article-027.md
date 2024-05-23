@@ -1,0 +1,2 @@
+# Article 27. Sistemes de signatura electrònica o segell electrònic per a la presentació d’escrits, sol·licituds i comunicacions
+L’Administració general només admet la presentació d’escrits, sol·licituds i comunicacions al seu Registre electrònic que incorporin i compleixin tots els mecanismes d’identificació i d’acreditació de la voluntat dels ciutadans d’acord amb les previsions d’aquest Reglament.

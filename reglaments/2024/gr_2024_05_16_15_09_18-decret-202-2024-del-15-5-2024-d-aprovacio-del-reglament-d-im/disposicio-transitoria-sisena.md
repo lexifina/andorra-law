@@ -1,0 +1,3 @@
+# Disposició transitòria sisena. Referents de transformació digital
+Cada departament ha de designar persones referents per impulsar la transformació digital amb l’objectiu de facilitar i propiciar la comunicació, la divulgació i la implantació de l’estratègia de transformació digital de l’Administració general de manera col·laborativa i transversal.
+Aquestes persones referents, d’acord amb el paràgraf precedent, ho són per donar cobertura inicialment als rols descrits en l’article 67.6. Ho han de fer fins que, dins de les possibilitats de cada departament, es puguin definir i cobrir els rols disposats.

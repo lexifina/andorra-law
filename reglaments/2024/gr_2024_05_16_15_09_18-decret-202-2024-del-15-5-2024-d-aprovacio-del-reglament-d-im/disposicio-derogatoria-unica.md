@@ -1,0 +1,3 @@
+# Disposició derogatòria única
+Queden derogades totes les disposicions de rang igual o inferior que s’oposin al que es disposa en aquest Reglament, i en concret el Decret de l’1 de juliol del 2015 publicat al BOPA el 8 de juliol del 2015 d’aprovació del Reglament de l’Administració digital en l’àmbit de l’Administració general del Principat d’Andorra, salvat allò referent al que està establert a la disposició transitòria primera d’aquest Reglament, que s’entendrà vigent fins a la migració completa a la Seu electrònica general o una altra subseu que així es reguli.
+S’entendrà que qualsevol referència al Decret derogat anterior està feta a aquest Reglament.

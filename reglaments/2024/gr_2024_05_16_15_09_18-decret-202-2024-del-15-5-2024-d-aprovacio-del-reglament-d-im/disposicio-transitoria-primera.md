@@ -1,0 +1,3 @@
+# Disposició transitòria primera. Migració a la Seu electrònica dels serveis digitals ja existents
+Els serveis digitals prestats electrònicament a través d’altres canals i subseus es continuaran prestant com fins ara i fins que sigui possible incorporar-los o migrar-los a la Seu electrònica. La data efectiva de la migració s’ha de publicar al canal o subseu.
+Les sol·licituds, els escrits i les comunicacions presentats anteriorment a la migració assenyalada en aquesta disposició continuen la seva instrucció, i si escau es resolen, mitjançant el canal, la plataforma o el procediment amb el qual es van iniciar.

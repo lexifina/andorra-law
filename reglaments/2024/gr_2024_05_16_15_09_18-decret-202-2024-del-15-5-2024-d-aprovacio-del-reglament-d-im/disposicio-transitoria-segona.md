@@ -1,0 +1,2 @@
+# Disposició transitòria segona. Dominis dels llocs web i dels serveis digitals
+Els dominis existents s’han de readreçar al domini principal, “govern.ad”, i als elements de la política de dominis del Govern del capítol segon del títol II d’aquest Reglament progressivament, en funció de les disponibilitats tècniques, els recursos i els mitjans materials i pressupostaris necessaris per implantar-los correctament.

@@ -1,0 +1,9 @@
+# Article 72. Prestació de serveis digitals proactius i personalitzats
+1. S’entén per servei proactiu i personalitzat el servei digital que té per finalitat informar i efectuar serveis digitals de les persones, de manera predictiva i anticipada, sobre els serveis públics als quals poden accedir.
+2. Els serveis proactius i personalitzats es presten sobre la base de la informació obtinguda i elaborada pels subjectes assenyalats a l’article 2 d’aquest Reglament, garantint la protecció de les dades personals i el conjunt dels drets i les llibertats que els són propis, especialment pel que fa al principi de transparència i a la definició de les garanties adequades al disseny dels serveis.
+Article 73. Models electrònics normalitzats
+1. L’Administració general ha de posar a la disposició de les persones interessades tots els models i formularis electrònics de sol·licitud i de la resta de tràmits en la Seu electrònica.
+2. Els models específics de presentació de sol·licituds i de la resta de tràmits en la Seu electrònica són d’ús obligatori per a les persones interessades.
+3. Els models específics de presentació de sol·licituds i, en general, els models normalitzats per formalitzar els diferents tràmits administratius han de ser sempre formularis electrònics, s’han d’elaborar conforme a les instruccions de l’Oficina de Processos d’aquest Reglament i han de ser sempre en suport web.
+4. Els models específics normalitzats de sol·licitud i de la resta de documents previstos han de complir els criteris que estableixi l’organisme encarregat de la transformació digital.
+5. Els formularis o sistemes de recollida de dades per tractar-les han d’incorporar la possibilitat d’emetre, si escau, el consentiment explícit de les persones interessades per a la finalitat de què es tracti, d’acord amb la normativa vigent de protecció de dades.

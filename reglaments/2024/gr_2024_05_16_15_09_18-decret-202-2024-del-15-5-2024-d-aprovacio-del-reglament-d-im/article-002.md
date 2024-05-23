@@ -1,0 +1,4 @@
+# Article 2. Àmbit d’aplicació subjectiu
+1. Aquest Reglament és aplicable a l’Administració general, entenent com a tal el Govern d’Andorra i els òrgans posats sota la seva direcció.
+2. Aquest Reglament és aplicable, així mateix, als usuaris, entenent com a tals les persones físiques i els representants de les persones jurídiques o bé les persones jurídiques mitjançant els seus representants o mandataris acreditats, amb capacitat d’obrar, quan utilitzin mitjans digitals en les seves relacions amb l’Administració general.
+3. Aquest Reglament és aplicable a la resta de l’Administració pública, els comuns i quarts i els òrgans que en depenen, altres entitats i els organismes autònoms o entitats parapúbliques, quan s’estableixin en els corresponents convenis, en els àmbits d’aplicació corresponents.

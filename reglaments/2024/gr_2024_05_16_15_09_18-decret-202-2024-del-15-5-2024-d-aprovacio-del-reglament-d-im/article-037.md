@@ -1,0 +1,3 @@
+# Article 37. Instrucció dels procediments dels serveis digitals
+1. Els programes, les aplicacions i els sistemes d’informació que en cada cas s’utilitzin per dur a terme els serveis digitals han de garantir el control dels terminis, la constància de la data i l’hora i la identificació de les persones i els òrgans responsables de les actuacions i els procediments, a més de garantir l’ordre de tramitació dels expedients.
+2. Es garanteix l’exercici dels drets que assisteixen l’usuari durant la tramitació de l’expedient administratiu mitjançant la comunicació i la notificació previstes en aquest Reglament.

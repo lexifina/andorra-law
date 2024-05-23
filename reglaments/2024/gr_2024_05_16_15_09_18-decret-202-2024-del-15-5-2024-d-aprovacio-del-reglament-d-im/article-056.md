@@ -1,0 +1,3 @@
+# Article 56. Gestió del Registre electrònic de representants
+1. El Servei de Tràmits del Govern gestiona les autoritzacions dels professionals i les entitats que sol·liciten inscriure’s i constar com a representants en el Registre electrònic de representants de l’Administració, d’acord amb els articles 52 i 53 d’aquest Reglament.
+2. El Servei de Tràmits és competent en els serveis digitals objecte de representació i és l’encarregat de comprovar l’emplenament dels models d’inscripció, cancel·lació i renúncia de representació, que han d’estar disponibles en la Seu electrònica, i de la inscripció en el Registre electrònic de representants.
