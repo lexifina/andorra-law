@@ -1,0 +1,4 @@
+# Disposició addicional. Organismes i entitats dependents de l’Administració general
+Els organismes i entitats dependents de l’Administració general per utilitzar les eines, plataformes i serveis digitals de l’Administració general han d’elaborar un acord previ i públic dels consells d’administració respectius com a acceptació del compliment del que està establert en aquestes disposicions.
+Les entitats i organismes dependents de l’Administració general que per la seva configuració legal no disposen de consell d’administració requereixen l’acord explícit i públic de l’òrgan que els representa per a l’acceptació del que està disposat.
+L’Administració general ha de permetre la utilització dels sistemes corporatius, mentre no disposin dels seus propis sistemes i no facin la migració als seus sistemes propis, durant un termini no superior als dos anys des de l’entrada en vigor del Reglament.

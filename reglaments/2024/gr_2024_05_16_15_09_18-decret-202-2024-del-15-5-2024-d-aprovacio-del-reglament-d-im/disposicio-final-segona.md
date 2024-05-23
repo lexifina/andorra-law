@@ -1,0 +1,2 @@
+# Disposició final segona. Presentació de documents
+En totes les normes en què s’indica que cal presentar documents o formularis a Tràmits o altres oficines d’atenció al ciutadà, cal entendre que s’ha de presentar la sol·licitud corresponent a través del formulari establert pel Govern, a comptar del moment en què el Govern així ho comuniqui, a la Seu electrònica, o excepcionalment al Servei de Tràmits del Govern amb la documentació requerida.

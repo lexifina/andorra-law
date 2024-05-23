@@ -1,0 +1,2 @@
+# Article 10. Data i hora oficials i calendari dels llocs web i dels serveis digitals
+El model de presència a Internet d’aquest Reglament i els elements de l’administració electrònica regulats en els capítols 3, 4, 5 i 6 d’aquest Reglament es regeixen per la data i l’hora fixats amb referència al temps universal coordinat (UTC), així com pel calendari oficial corresponent a la parròquia d’Andorra la Vella, que han de figurar de forma visible en aquests elements.

@@ -1,0 +1,7 @@
+# Article 26. Documents que es poden presentar al Registre electrònic
+1. Es poden presentar al Registre electrònic els tipus de documents següents:
+a) Documents electrònics normalitzats, que no comptin amb un procediment o formulari normalitzat a la Seu electrònica, corresponents als serveis digitals, de l’Administració general.
+b) Les sol·licituds, escrits i comunicacions dirigits a altres administracions públiques amb les quals s’hagi subscrit un conveni de col·laboració i que tinguin un servei digital definit a la Seu.
+2. Qualsevol sol·licitud, escrit o comunicació que l’usuari presenti davant el Registre electrònic diferent dels indicats en el punt anterior, o que no compleixi els requisits tècnics i de validació necessaris per a l’accés al Registre electrònic, s’ha de tenir per no presentat, sense produir cap efecte, i sense perjudici de comunicar immediatament a l’usuari aquesta circumstància i indicar-li, d’acord amb la normativa vigent, els registres i els llocs habilitats.
+3. No es tenen per presentats en el registre els documents que continguin un codi maliciós o un dispositiu susceptible d’afectar la integritat o seguretat del sistema. En tot cas, s’informarà l’usuari d’aquesta circumstància.
+4. L’Administració general publica a la seva Seu electrònica la relació de documents electrònics normalitzats als quals es refereix l’apartat 1.a d’aquest article i la relació de documents admesos dirigits a altres administracions públiques amb les quals s’hagi subscrit el conveni de col·laboració a què es refereix l’apartat 1.b.

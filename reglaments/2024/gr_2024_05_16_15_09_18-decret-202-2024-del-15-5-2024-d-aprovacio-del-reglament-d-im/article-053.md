@@ -1,0 +1,4 @@
+# Article 53. Modificació de l’apoderament inscrit
+1. La persona poderdant pot modificar la representació atorgada i inscrita al Registre electrònic de representants de l’Administració general. La modificació pot referir-se als elements establerts a l’apartat 3 de l’article 52. En canvi, la modificació dels procediments per als quals s’ha atorgat representació, del tipus de representació o de la persona apoderada requereix un nou atorgament de poders, amb la revocació prèvia de l’apoderament existent.
+2. Per modificar la representació ha d’acreditar-se la identificació de la persona poderdant i no és necessària cap validació per part de l’Administració general.
+3. La modificació de l’apoderament prevista en aquest article es comunica al representant a la Seu electrònica. Un cop acceptada es comunica al representat mitjançant la Seu electrònica.

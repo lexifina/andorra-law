@@ -1,0 +1,5 @@
+# Article 12. Normes de responsabilitat dels llocs web i dels serveis digitals
+1. L’Administració general no és responsable, excepte que s’indiqui el contrari, del contingut, la integritat, la veracitat o l’actualització de cap dels vincles o enllaços que puguin trobar-se inclosos en els llocs web i en els serveis digitals d’aquest Reglament que corresponen a un organisme o una administració pública diferent. Tampoc no és responsable de l’accés per part dels usuaris, ni del resultat obtingut a conseqüència d’aquest accés, ni dels danys i perjudicis que se’n puguin derivar.
+2. En aquest cas, els llocs web i els serveis digitals d’aquest Reglament estableixen els mitjans necessaris perquè l’usuari sàpiga si el vincle o hiperenllaç al qual accedeix correspon a un organisme o una administració pública diferent.
+3. Tots els llocs web i els serveis digitals regulats en aquest Reglament han d’incorporar un avís legal, la política de galetes i la política de privacitat homogènia i corporativa.
+4. Les administracions diferents de l’Administració general són responsables dels vincles o enllaços comunicats al Govern d’Andorra.

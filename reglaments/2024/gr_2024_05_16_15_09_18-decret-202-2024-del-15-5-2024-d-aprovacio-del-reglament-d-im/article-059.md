@@ -1,0 +1,6 @@
+## Títol V. Ús dels mitjans digitals per part dels òrgans col·legiats
+## Capítol primer. Normes generals
+# Article 59. Normes generals
+1. Els òrgans col·legiats de l’Administració general poden fer ús de mitjans electrònics en les seves actuacions, en especial les relatives al seu funcionament intern per a la presa d’acords, sempre que es garanteixi l’autenticitat, la integritat, la conservació, la disponibilitat i la confidencialitat d’aquestes actuacions.
+2. Als efectes de l’apartat anterior, per a l’ús de mitjans electrònics és imprescindible que els presidents i els secretaris dels òrgans col·legiats i, si escau, la resta dels membres dels òrgans col·legiats, disposin de signatura electrònica qualificada, d’acord amb el que determina el títol III d’aquest Reglament, en especial per a la presa d’acords i els documents que ho testimoniïn.
+3. Els reglaments interns de funcionament de cada òrgan col·legiat poden establir procediments telemàtics obligatoris per als seus membres. La tramesa de les comunicacions s’ha d’efectuar a través de serveis que assegurin la no vulnerabilitat i l’autenticitat d’acord amb un protocol establert pel Govern o els estàndards comunament acceptats d’existir.

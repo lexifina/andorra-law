@@ -1,0 +1,6 @@
+# Article 11. Disponibilitat i incidències dels llocs web i dels serveis digitals
+1. El model de presència a Internet d’aquest Reglament i els elements de l’administració electrònica regulats en els capítols 3, 4, 5 i 6 d’aquest Reglament han d’estar disponibles cada dia de l’any i durant les 24 hores del dia, excepte per una situació extraordinària o per incidències tècniques.
+2. Quan per raons tècniques es pugui preveure que els serveis digitals no han d’estar operatius, l’Administració ho ha d’anunciar amb el màxim d’antelació possible.
+3. La Seu electrònica i el Registre electrònic han d’informar de la suspensió temporal del servei i, si escau, de la previsió de la durada i de l’adopció de mesures correctives.
+4. En els casos d’interrupció no planificada, i sempre que sigui possible, l’usuari ha de veure un missatge en què se li comuniqui la interrupció del servei.
+5. Mentre duri qualsevol de les situacions dels punts anteriors, l’òrgan competent pot determinar, mitjançant una resolució expressa, l’ampliació dels terminis afectats. Tret de causa justificada, tots els terminis que haguessin de vèncer mentre duri la incidència s’amplien automàticament fins al dia hàbil posterior a la restitució del funcionament.

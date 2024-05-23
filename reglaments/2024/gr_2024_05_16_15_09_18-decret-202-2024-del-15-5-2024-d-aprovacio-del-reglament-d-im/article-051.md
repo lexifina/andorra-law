@@ -1,0 +1,4 @@
+# Article 51. Persones habilitades per l’Administració general
+1. L’Administració general pot habilitar les persones autoritzades per representar terceres persones, a fi que duguin a terme determinats tràmits electrònics en nom d’aquestes darreres.
+2. L’habilitació es formalitza a través d’un conveni en el qual s’especifiquen els tràmits i procediments objecte de la representació i les condicions que s’han de complir. Aquests convenis se subscriuen per part dels òrgans competents en la resolució dels procediments objecte de la representació, amb l’informe previ de la direcció.
+3. Les persones habilitades han de tenir la representació necessària per a cada actuació. L’Administració general els pot requerir, en qualsevol moment, que acreditin la representació, i és vàlida l’atorgada a través dels documents normalitzats aprovats per l’Administració general. La falta de representació suficient dona lloc a l’exigència de les responsabilitats procedents.
