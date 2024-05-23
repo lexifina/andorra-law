@@ -1,0 +1,2 @@
+# Article 15. Conservació de la documentació
+El Conservatori guardarà tota la documentació de les proves d’accés durant un mínim de sis mesos després de la realització de la prova. Amb tot, haurà de conservar de manera permanent una còpia de les actes de les comissions avaluadores, una còpia del certificat emès a les persones que superin la prova d’accés i la documentació relativa a recursos i reclamacions que s’hagin pogut presentar.

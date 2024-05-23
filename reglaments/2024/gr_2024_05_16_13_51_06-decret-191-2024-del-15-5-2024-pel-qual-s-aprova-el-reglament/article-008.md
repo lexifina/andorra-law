@@ -1,0 +1,3 @@
+# Article 8. Orientacions i qualificació
+1. El Conservatori publicarà les orientacions corresponents per accedir a cada curs dels estudis oficials de música d’ensenyament no superior a la seva pàgina web amb una antelació mínima d’un mes.
+2. Cada exercici rep una nota de 0 a 10 punts amb un decimal. La nota de cada part és la resultant de la nota mitjana aritmètica de la suma de les notes obtingudes en cada exercici. La nota global de la prova d’accés és la mitjana aritmètica de les dues parts, amb un decimal. Cal una nota mínima de 5 punts en cadascuna de les parts per superar la prova d’accés.
