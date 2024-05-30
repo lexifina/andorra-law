@@ -1,0 +1,3 @@
+# Article 16. Control de la circulació
+Els banders comunals, els agents de circulació del Comú de Canillo, amb la col·laboració del Cos de Policia i els agents del Cos de Banders, actuen com a servei de control de la circulació de vehicles motoritzats pels espais naturals de la parròquia de Canillo, podent aixecar constats d’infracció, d’acord amb aquesta Ordinació, les Lleis i altres reglaments que la desenvolupin i les normes complementàries.
+Els conductors que circulin pel medi natural de Canillo estan obligats a presentar la documentació en cas de que aquesta sigui requerida per un agent comunal o un altre agent de l’autoritat.
