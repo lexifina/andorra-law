@@ -1,0 +1,5 @@
+Ordinació del 3-6-2024 de suplement de crèdit per a la compra del terreny “Parcel·la Camí de la Plana, 3”.
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei 36/2021, del 16 de desembre, de les finances comunals;
+A proposta de la comissió d’Urbanisme, Cadastre i Habitatge i de Corporació, es presenta la compra del terreny “Parcel·la Camí de la Plana, 3”, amb referència cadastral 7U05156, per un import de 51.000 €;
+Vista la voluntat del Comú de procedir a aquesta compra després d’una negociació amb la propietat i vist que l’emplaçament es considera idoni per complementar o desenvolupar equipaments comunals que puguin donar servei a la Part Alta;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 80 de la Llei 36/2021, del 16 de desembre de les finances comunals, en el transcurs de la sessió de Consell de Comú celebrada en data 3 de juny de 2024, aprova la següent Ordinació de suplement de crèdit per a la compra del terreny “Parcel·la Camí de la Plana, 3:
