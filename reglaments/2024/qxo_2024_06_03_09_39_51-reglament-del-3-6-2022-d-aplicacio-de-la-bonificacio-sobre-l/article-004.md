@@ -1,0 +1,2 @@
+# Article 4. Responsabilitat de l’obligat tributari
+L’obligat tributari respondrà davant l’incompliment del manteniment de l’ús o preu al qual es refereix la lletra el present reglament, sens perjudici de l’aplicació del règim sancionador establert en la Llei de Finances Comunals i de les sancions que siguin procedents en aplicació de la Llei 15/2022, del 23 de maig, de text consolidat d’arrendaments de finques urbanes i la resta de la normativa sectorial d’aplicació.
