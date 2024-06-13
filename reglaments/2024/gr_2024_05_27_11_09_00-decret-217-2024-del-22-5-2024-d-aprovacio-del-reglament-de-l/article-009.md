@@ -1,0 +1,4 @@
+# Article 9. Acte d’atorgament de l’Orde de Carlemany
+1. El/la president/a del Consell de l’Orde convoca, com a mínim una vegada a l’any, un acte d’atorgament de l’Orde de Carlemany, organitzat per la Cancelleria Nacional.
+2. En el decurs de l’acte oficial es lliura el títol acreditatiu acompanyat de les insígnies denominades miniatures, quedant a voluntat del Consell de l’Orde de Carlemany establir si correspon també lliurar la resta del conjunt de les condecoracions físiques.
+3. Els atorgaments a persones estrangeres es produeixen, preferentment, als actes d’atorgament organitzats a Andorra, i de manera excepcional, a les missions diplomàtiques del Principat d’Andorra a l’estranger. En aquests casos, el/la president/a del Consell pot delegar en el/la cap de la missió diplomàtica el lliurament de les insígnies i del títol d’atorgament.

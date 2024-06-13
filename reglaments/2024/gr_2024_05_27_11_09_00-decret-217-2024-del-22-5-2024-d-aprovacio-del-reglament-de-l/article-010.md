@@ -1,0 +1,4 @@
+# Article 10. Promoció dins l’Orde de Carlemany
+1. A fi de donar prestigi als atorgaments de l’Orde de Carlemany, de manera que l’ingrés i promoció dins la mateixa sigui fruit de la distinció per part del M.I. Govern del Principat d’Andorra d’una o diverses accions meritòries, la Cancelleria Nacional ha de vetllar per a que cada atorgament estigui degudament justificat.
+2. Quan transcorregut un mínim de tres anys d’ençà l’atorgament de l’Orde de Carlemany s’acrediten nous mèrits o circumstàncies que requereixen el reconeixement de l’Estat, la Cancelleria Nacional pot proposar l’atorgament del grau immediatament superior dins l’Orde, en seguiment del procediment previst a l’article 8.
+3. El/la president/a del Consell té reconeguda la capacitat d’atorgar una promoció de grau de manera directa i aquesta decisió ha de ser comunicada al Consell de l’Orde de Carlemany en la següent sessió en que es convoqui.
