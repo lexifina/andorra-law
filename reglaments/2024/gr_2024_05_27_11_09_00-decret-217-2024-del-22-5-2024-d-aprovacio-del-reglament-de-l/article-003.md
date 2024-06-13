@@ -1,0 +1,4 @@
+# Article 3. Consell de l’Orde de Carlemany
+1. El Consell de l’Orde de Carlemany és l’òrgan deliberatiu i consultiu de l’Orde de Carlemany.
+2. El Consell de l’Orde de Carlemany està format pel/per la president/a, pel/per la secretari/a general, pel/per la secretari/a assessor/a, que hi té veu però no vot, el síndic general i un mínim de tres persones de reconegut prestigi, preferentment condecorades amb l’Orde de Carlemany, i nomenades a aquest efecte pel/per la president/a del Consell de l’Orde de Carlemany per un període de quatre anys.
+3. Es reuneix de forma ordinària una vegada a l’any, i de forma extraordinària per decisió del/la president/a del Consell de l’Orde de Carlemany o a petició unànime per escrit dels membres del Consell, i té per objecte l’anàlisi i proposta de decisions, sobre l’atorgament de l’Orde, en base a les propostes i als informes emesos per la Cancelleria Nacional que en són relatius.
