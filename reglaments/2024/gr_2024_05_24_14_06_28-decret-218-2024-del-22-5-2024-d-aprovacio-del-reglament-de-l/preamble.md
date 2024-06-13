@@ -1,0 +1,9 @@
+Decret 218/2024, del 22-5-2024, d’aprovació del Reglament de la Cancelleria Nacional i del Registre de Condecoracions d’Andorra.
+Exposició de motius
+La història fal·lerística del Principat d’Andorra s’inicià formalment l’any 1914 amb la creació de les medalles d’autoritat de coprínceps, veguers, síndics i consellers generals.
+El 2007 es crea l’Orde de Carlemany però la manca d’una institució orientada a vetllar per la continuïtat en la pràctica de condecorar les persones, nacionals i estrangeres, que es distingeixen en pro de la societat i en el servei al país es va traduir en la interrupció en els atorgaments.
+A partir del 2011 els diferents cossos especials andorrans desenvolupen el seus propis sistemes premials, que destaquen la necessitat de comptar amb un òrgan supervisor que vetlli per l’harmonització del sistema d’honors nacional.
+L’any 2022 s’aprova la Llei 12/2022, de 12 de maig, de protocol i cerimonial, que crea la Cancelleria Nacional com a òrgan nacional encarregat de vetllar pel bon govern del sistema d’honors del Principat d’Andorra.
+Per norma general, es costum en els països de l’entorn europeu articular la tramitació, registre, arxiu i gestió de les respectives condecoracions al voltant de les seves cancelleries nacionals, en un procés que s’inicia en el moment en què hi ha una proposta d’atorgament i que finalitza amb l’acte de lliurament de les insígnies corresponents.
+La Llei 12/2022, de 12 de maig, de protocol i cerimonial estableix en el seu capítol vuitè les condecoracions, i en particular encomana al M.I. Govern, el desplegament per via reglamentària de la Cancelleria Nacional i el Registre de Condecoracions.
+Ateses les consideracions esmentades, a proposta de la ministra d’Afers Exteriors, el Govern, en la sessió del 22 de maig del 2024, aprova aquest Decret que s’articula de la manera següent:
