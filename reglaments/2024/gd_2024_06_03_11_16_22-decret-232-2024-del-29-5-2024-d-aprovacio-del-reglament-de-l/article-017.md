@@ -1,0 +1,8 @@
+# Article 17. Garantia dels drets de les persones usuàries i del personal al servei de la Biblioteca
+1. El personal de la Biblioteca ha de vetllar perquè es respectin els drets de les persones usuàries, la integritat dels béns i la prestació del servei. A aquest efecte, el personal de la Biblioteca pot requerir a les persones usuàries que compleixin les normes establertes en aquest Reglament, així com les normes de convivència i civisme, i que no facin res que no estigui permès per aquest Reglament.
+2. El personal de la Biblioteca, després de requerir a les persones usuàries que cessin en les conductes no admeses, pot adoptar les mesures adients per corregir les conductes que contravinguin les normes establertes o les normes de convivència i civisme. Un cop ponderades les circumstàncies concurrents, el ministeri del qual depèn la Biblioteca i la Direcció poden expulsar de la Biblioteca aquestes persones fins a un termini màxim de 15 dies, sens perjudici que, en cas que hi hagi indicis d’infracció penal, es presenti la denúncia corresponent.
+3. L’expulsió de la Biblioteca comporta la impossibilitat d’accedir-hi, d’utilitzar qualsevol dels serveis que s’hi presten i de prendre part en les activitats que s’hi organitzen.
+4. Els incompliments de les obligacions contingudes en aquest Reglament que infringeixin els deures de conservació, manteniment i preservació dels béns integrants del patrimoni cultural d’Andorra o els requeriments formulats per l’Administració se sancionen de conformitat amb el que estableix la Llei 9/2003, del 12 de juny, del patrimoni cultural d’Andorra.
+Article 18. Acceptació del Reglament
+L’ús de la Biblioteca implica l’acceptació d’aquest Reglament.
+Cosa que es fa pública per a coneixement general.

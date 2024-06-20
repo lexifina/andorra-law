@@ -1,0 +1,6 @@
+# Article 3. Accés
+La Biblioteca és de lliure accés per a tots els ciutadans i està oberta al públic els dies i les hores que s’indiquen públicament.
+1. Poden accedir a la sala d’adults totes les persones usuàries de 16 anys o més.
+2. Poden accedir a la sala infantil i juvenil totes les persones usuàries menors de 16 anys.
+3. Els lectors infantils només tenen accés a la seva secció. Si necessiten llibres que no estiguin al seu abast, els han de demanar al personal bibliotecari, que atén les seves sol·licituds. Els infants de 8 anys o menys no es poden deixar sols a la sala i han d’anar acompanyats d’una persona adulta que se’n responsabilitzi.
+4. La Biblioteca disposa d’armariets a l’entrada per guardar-hi objectes personals durant l’estada. Han de quedar buits a l’hora del tancament diari de la Biblioteca. Queda prohibit tenir-hi objectes que per les seves característiques o composició puguin considerar-se perillosos o vagin contra la normativa de seguretat vigent, com per exemple productes inflamables, nocius o perillosos per al medi ambient o que atemptin contra la salut de les persones. Una vegada a la setmana es revisaran els armariets tancats, es buidaran i se n’eliminarà el contingut al cap d’un mes. La Biblioteca no es fa responsable de cap pèrdua o robatori dins del local, inclosos els armariets.

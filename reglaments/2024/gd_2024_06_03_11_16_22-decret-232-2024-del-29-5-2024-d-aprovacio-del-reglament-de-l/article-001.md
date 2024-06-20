@@ -1,0 +1,4 @@
+# Article 1. Definició
+La Biblioteca Pública del Govern té com a missió oferir a tota la població del Principat d’Andorra instruments que ajudin a satisfer les necessitats d’informació, cultura, lleure i educació, i constituir-se en un centre d’accés a la informació i de promoció de la lectura.
+La Biblioteca Pública del Govern disposa dels espais següents: recepció, consigna, sala infantil i juvenil, sala d’adults (amb una sala de consulta i una de treball multimèdia) i una sala polivalent per a reunions i activitats pròpies.
+S’ofereixen els serveis d’informació i de consulta de documents, consulta d’Internet, servei de lectura a la sala, hemeroteca, servei de suport a universitaris, servei de préstec, servei de préstec de llibres electrònics, servei de videoteca i fonoteca, servei de reprografia i consigna.
