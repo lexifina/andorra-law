@@ -1,0 +1,4 @@
+# Article 8. Acte d’atorgament de la Creu dels Set Braços
+1.El Consell de la Creu dels Set Braços convoca, com a mínim una vegada cada dos anys, un acte d’atorgament de la Creu dels Set Braços organitzat per la Cancelleria Nacional.
+2. En el decurs de l’acte oficial es lliura el títol acreditatiu, acompanyat del medalló i les insígnies denominades miniatures, quedant a voluntat del Consell de la Creu dels Set Braços establir si correspon també lliurar el Collar. Aquesta condició no aplica a la Corbata d’Honor, que es lliura físicament.
+3. El lliurament del títol i, si s’escau, del Collar a persones estrangeres es produeix, preferentment, als actes d’atorgament organitzats al Principat d’Andorra, i de manera excepcional, a les missions diplomàtiques del Principat d’Andorra a l’estranger. En aquests casos, el Consell de la Creu dels Set Braços pot delegar en el cap de la missió diplomàtica el lliurament de les insígnies i del títol d’atorgament.

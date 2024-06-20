@@ -1,0 +1,9 @@
+# Article 6. Decisió d’atorgament de la Creu dels Set Braços
+1. El Consell de la Creu dels Set Braços delibera i decideix sobre les propostes d’atorgament presentades i els motius pels quals s’han formulat.
+2. El Consell de la Creu dels Set Braços, pot acordar l’atorgament de la Creu dels Set Braços, suspendre la proposta d’atorgament o bé sol·licitar a la Cancelleria Nacional, a través del secretari/ària, el seu arxiu o ampliació de la informació inclosa a l’expedient.
+3. Un cop aprovat l’atorgament de la distinció, el secretari/ària del Consell de la Creu dels Set Braços, per mitjà de la Cancelleria Nacional, comunica a cada persona concernida, la proposta d’atorgament per escrit i de forma confidencial per mitjà d’una carta.
+4. Si la persona concernida accepta l’atorgament, la Cancelleria Nacional n’expedeix el títol d’atorgament corresponent en tres còpies originals degudament signades a l’anvers i numerades al revers, i la convoca a l’acte d’atorgament.
+5. L’atorgament de la Creu dels Set Braços es publica en el Butlletí Oficial del Principat d’Andorra en forma de decret indicant els mèrits i les circumstàncies de la persona condecorada.
+6. Si la persona concernida no accepta l’atorgament, l’expedient d’atorgament s’arxiva als arxius de la Cancelleria Nacional, a l’apartat corresponent a la Creu dels Set Braços.
+7. Si el Consell de la Creu dels Set Braços valora que els mèrits i accions acreditats no justifiquen l’atorgament de la Creu dels Set Braços, pot decidir de suspendre una proposta d’atorgament, establint un període de temps de suspensió, que no pot ser superior a 3 anys. Durant aquest període, la Cancelleria Nacional pot sotmetre novament al Consell de la Creu dels Set Braços la proposta d’atorgament si incorren nous mèrits que fonamentin l’atorgament.
+8. Un cop resolts, els expedients d’atorgament són conservats als arxius de la Cancelleria Nacional, a l’apartat corresponent a la Creu dels Set Braços.
