@@ -1,0 +1,4 @@
+# Article 46. Incorporació al patrimoni i registre
+1. L’ingrés al SAC de documentació aliena al Comú requerirà informe previ de la persona responsable del SAC i l’acord de Junta de Govern. A partir de l’acceptació de l’ingrés s’elaborarà un primer inventari de la documentació, que serà rubricat per la persona responsable del SAC. El Comú lliurarà al cedent un exemplar d’aquesta descripció.
+2. Des del SAC es portarà un Registre d’ingressos on constarà el número de registre d’ingrés, la data d’acceptació, la data d’ingrés, les dades del cedent, la classe d’ingrés i una descripció sumària de la documentació ingressada.
+3. En el cas de documentació cedida en règim de comodat, si el seu titular volgués recuperar-la, el SAC podrà realitzar-ne còpia excepte que en els acords de cessió en comodat s’hagués establert expressament el contrari.
