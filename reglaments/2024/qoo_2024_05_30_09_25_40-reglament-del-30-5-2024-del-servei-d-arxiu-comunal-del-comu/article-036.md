@@ -1,0 +1,3 @@
+# Article 36. Bon ús
+1. Els usuaris que accedeixin i utilitzin les instal·lacions del SAC hauran de mantenir un comportament adequat. No podran accedir als espais d’accés restringit sense autorització prèvia. Els documents sol·licitats se serviran per rigorós ordre de comanda.
+2. Les persones que consultin la documentació en paper hauran de conservar-ne l’ordre intern i tractar-la de forma adequada. Les persones que malmenin o deteriorin els documents, o els béns i equips de l’Arxiu, podran ser sancionades i obligades a indemnitzar els danys causats d’acord amb la valoració que es realitzi, previ informe de la persona responsable del SAC i sense perjudici d’altres responsabilitats administratives o penals que se’n poguessin derivar.

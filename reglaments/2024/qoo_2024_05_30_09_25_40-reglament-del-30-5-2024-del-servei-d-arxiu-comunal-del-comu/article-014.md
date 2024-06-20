@@ -1,0 +1,2 @@
+# Article 14. Us instruments arxivístics
+Els instruments arxivístics són d’ús comú per a totes les àrees i departaments del Comú d’Ordino, independentment de la tecnologia utilitzada en la gestió dels documents i expedients. El seu manteniment i actualització correspon a la Comissió de Gestió Documental, en col·laboració amb l’Arxiu del Comú d’Ordino i amb els departaments que siguin requerits quan s’estimi oportú.
