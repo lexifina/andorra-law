@@ -1,0 +1,2 @@
+# Disposició transitòria
+A les persones físiques i jurídiques que actualment ja exploten espais compartits de treball o coworking a la data d’entrada en vigor d’aquest Reglament se’ls atorga un termini de sis mesos perquè compleixin amb el que s’estableix en el mateix Reglament. Les persones físiques o jurídiques de què es tracti només han de presentar la sol·licitud d’explotació d’un o diversos espais compartits de treball o coworking, fent ús del model oficial a aquest efecte que habiliti el Govern.
