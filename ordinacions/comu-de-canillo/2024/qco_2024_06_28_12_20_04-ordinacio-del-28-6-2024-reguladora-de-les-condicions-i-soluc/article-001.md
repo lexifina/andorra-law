@@ -1,0 +1,2 @@
+# Article 1. Exigència d’aparcaments en edificis
+Els projectes de construcció d’edificis de nova planta, ampliacions de superfícies o canvis d’ús en edificis existents han de preveure dins del mateix edifici el nombre de places d’aparcament establertes en el POUPC. En projectes de canvis d’ús en edificis existents, per la previsió de places d’aparcament fruït de la diferència entre la regulació del POUPC i la del Reglament de Construcció, el Comú de Canillo acceptarà les places dobles, que computaran com a dues places d’aparcament.
