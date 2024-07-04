@@ -1,0 +1,2 @@
+# Disposició transitòria
+La primera comunicació d’informació relativa a la informació de residents dels estats 4 i 5 relativa als subapartats “IMF” i “Altres institucions financeres”, concretament “Banc Central” i “Altres intermediaris financers – excepte assegurades i fons de pensions”, “Financeres auxiliars” i “Institucions financeres captadores i prestadores de diners”, respectivament, s’ha d’efectuar per al període corresponent al trimestre que finalitza el 31 de desembre del 2025.
