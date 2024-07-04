@@ -1,0 +1,6 @@
+# Article 33. Gravació de les sessions i suport audiovisual
+1. Sempre que els mitjans electrònics ho permetin, les sessions del Consell de Comú seran gravades i retransmeses per streaming. L’acta de la sessió haurà de transcriure tant la síntesi de les deliberacions com els debats i el contingut dels acords adoptats i, addicionalment, el suport audiovisual es podrà adjuntar a l’acta.
+2. Excepcionalment, el Consell de Comú podrà adoptar la decisió de no gravar una de les seves sessions. Aquesta decisió s’haurà d’adoptar per majoria simple del Consell del Comú.
+3. Addicionalment, un òrgan comunal podrà adoptar la decisió de gravar qualsevol de les seves sessions no públiques. Aquesta decisió s’haurà d’adoptar per majoria simple del mateix òrgan, a proposta motivada de la seva presidència.
+4. El suport audiovisual de gravació de les sessions serà tractat com un document electrònic amb els mateixos criteris de preservació i seguretat descrits en el capítol quart del Títol III.
+5. Sense perjudici de la possible difusió de la sessió del Consell de Comú en directe pels mitjans tècnics escaients, amb posterioritat a l’aprovació i signatura de l’acta, el Comú facilitarà l’accés a la gravació de la sessió pel mitjà que s’escaigui i sota petició.

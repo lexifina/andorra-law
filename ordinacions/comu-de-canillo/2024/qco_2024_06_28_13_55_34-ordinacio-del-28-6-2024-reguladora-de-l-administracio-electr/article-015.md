@@ -1,0 +1,6 @@
+# Article 15. Servei de tràmits
+1. El servei de tràmits informa, orienta i assessora la ciutadania i, alhora, li facilita la realització de gestions i tràmits. Altrament, és el lloc físic on es poden realitzar els registres d’entrada de documents dirigits al Comú aportats per persones no obligades a la relació telemàtica.
+2. Les persones interessades es poden adreçar el servei de tràmits per a obtenir informació i dur a terme la presentació de documents i sol·licituds.
+3. Els escrits i documents presentats de manera presencial, és a dir, en suport no electrònic, han de ser digitalitzats per les persones empleades del servei de tràmits en els termes que preveu l’article 26 d’aquesta Ordinació, previ a la seva presentació en el registre general electrònic.
+4. Un cop digitalitzada la documentació, els documents originals s’han de retornar a la persona interessada sens perjudici dels casos en què la norma determini la custòdia per a l’administració dels documents presentats o resulti obligatòria la presentació d’objectes o de documents en un suport específic no susceptible de digitalització.
+5. Realitzada la presentació en el registre general electrònic, les persones empleades del servei de tràmits lliuren a la persona interessada una còpia impresa del rebut del registre a què fa referència l’article 13.
