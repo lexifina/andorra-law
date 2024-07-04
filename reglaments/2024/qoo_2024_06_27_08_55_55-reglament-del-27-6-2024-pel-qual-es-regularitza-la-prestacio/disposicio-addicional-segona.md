@@ -1,0 +1,3 @@
+# Disposició addicional segona
+Amb l’objectiu de comprovar que l’equip informàtic propi, així com els sistemes de comunicació i la connectivitat a internet de la que disposa la persona que fa la sol·licitud de treball no presencial, son suficients, segurs i d’acord amb el que estableix al Sistema de Gestió de Seguretat de la Informació del Comú d’Ordino.
+L’equip informàtic propi així com els sistemes de comunicació i la connectivitat a internet, han d’estar sotmesos a una comprovació per tal d’assegurar que compleixen amb els nivells de seguretat que es requereixin per tal que el teletreball es pugui desenvolupar de forma segura.

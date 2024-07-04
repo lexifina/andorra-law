@@ -1,0 +1,4 @@
+# Article 8. Mitjans tecnològics per a la prestació de serveis en la modalitat de teletreball
+1. Les persones que presten serveis en la modalitat de treball no presencial hauran de complir amb allò disposat pel Sistema de Gestió de Seguretat de la Informació del Comú d’Ordino.
+2. Caldrà disposar d’un equip informàtic amb el sistema operatiu actualitzat, solució d’accés remot ràpid i segur, actualment, Teamviewer per connectar-se a l’estació de treball del Comú i disposar d’antivirus actualitzat.
+3. Les despeses de connexió seran a càrrec de la persona que té autoritzat el treball no presencial. Les despeses d’assistència tècnica corresponents a l’ús de l’equip personal i que son propietat de la persona autoritzada a realitzar treball no presencial, també seran a càrrec de la mateixa. El Comú d’Ordino prestarà el servei de suport en relació amb les eines i els mitjans que posi a disposició de la persona que té autoritzat el treball no presencial.
