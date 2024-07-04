@@ -1,0 +1,2 @@
+# Disposició derogatòria
+Queda derogat el Reglament de desenvolupament que estableix l’article 8.1.c de l’Acord monetari entre el Principat d’Andorra i la Unió Europea en relació amb la tramesa de dades estadístiques simplificades al Banc Central Europeu en el marc dels actes jurídics que s’inclouen en aquest Acord, publicat al BOPA de data 27 de març del 2024, en el moment en què es dugui a terme la tramesa de la informació al BCE d’acord amb el que s’estableix en aquest Reglament.
