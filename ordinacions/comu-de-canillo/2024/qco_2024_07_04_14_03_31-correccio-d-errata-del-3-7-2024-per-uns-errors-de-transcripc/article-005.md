@@ -1,0 +1,4 @@
+# Article 5. Procediment per sol·licitar el servei
+Les persones interessades en el servei puntual de mosso comunal hauran de presentar la sol·licitud al Comú especificant les tasques a realitzar i el temps en que necessiten disposar d’aquest servei amb la major antelació possible. Dita sol·licitud haurà d’anar acompanyada de la documentació que acrediti que el sol·licitant reuneix els requisits previstos a l’article 4 de la present Ordinació.
+Les sol·licituds seran estudiades pel departament del Comú encarregat de l’agricultura i la ramaderia amb la major celeritat possible i, resoltes per les persones que estiguin habilitades a tal efecte per part del Comú.
+Tota sol·licitud presentada estarà subjecta a la disponibilitat del mosso comunal, a les tasques sol·licitades així com a la resta de sol·licituds autoritzades.
