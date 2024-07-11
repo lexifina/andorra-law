@@ -1,0 +1,7 @@
+## Secció quarta. Proves de capacitació per a l’obtenció i la renovació dels permisos d’armes
+# Article 85. Finalitat de les proves de capacitació
+1. Les proves físiques i psicològiques tenen com a finalitat comprovar que no hi ha cap impediment que pugui suposar una incapacitat per posseir o usar armes.
+2. Les proves pràctiques tenen com a finalitat verificar que es tenen les capacitats tècniques per fer servir i conservar les armes de foc i es disposa dels coneixements necessaris sobre les normes mínimes de seguretat d’aquestes armes.
+3. La persona sol·licitant d’un permís inicial ha d’abonar el preu estipulat pel Govern en el moment d’entregar la sol·licitud d’emissió inicial dels permisos d’arma que es presenten al despatx central del Cos de Policia, ha de justificar i adjuntar el rebut de pagament, i gaudeix de tres convocatòries per superar la prova.
+4. En cas que la persona sol·licitant no superi la prova pràctica per poder continuar amb el procés d’atorgament dels permisos d’arma, ha d’abonar novament el preu estipulat dels permisos d’arma que no hagi superat per gaudir de tres convocatòries més.
+5. El fet d’estar cridat a una convocatòria de la prova pràctica per obtenir els permisos d’arma i no presentar-se sense causa justificada o no avisar en un termini de 24 hores abans de l’hora assignada per efectuar-la comporta la no superació de la prova i la pèrdua de la convocatòria.

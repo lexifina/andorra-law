@@ -1,0 +1,3 @@
+# Article 45. Autoritzacions a particulars
+1. Excepte pel que respecta a les armes de la categoria 7a, la importació, per part de particulars, d’armes, components essencials o municions, fins i tot mitjançant tècniques de comunicació a distància, requereix l’autorització prèvia del director del Cos de Policia, i resta sotmesa a les disposicions de l’article 44.
+2. L’obtenció de l’autorització prevista a l’apartat anterior s’entén sense perjudici de l’obligació de disposar del permís d’arma corresponent en el cas de les armes subjectes a aquesta obligació i de l’obtenció de les autoritzacions previstes a l’article 53 per a les armes de les categories 1a, 2a i 10a.1.

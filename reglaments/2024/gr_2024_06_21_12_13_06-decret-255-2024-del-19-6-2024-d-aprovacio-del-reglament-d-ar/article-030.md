@@ -1,0 +1,2 @@
+# Article 30. Assegurances
+Les persones titulars de les autoritzacions previstes en aquest capítol han de contractar, i mantenir vigent, amb una companyia autoritzada al territori nacional, una pòlissa d’assegurances que cobreixi les responsabilitats civils que dimanen directament o indirectament de la seva activitat professional o esportiva, per un import mínim de dos-cents quaranta mil euros. Aquest import pot ser revisat anyalment per ordre del ministre competent en matèria d’interior.

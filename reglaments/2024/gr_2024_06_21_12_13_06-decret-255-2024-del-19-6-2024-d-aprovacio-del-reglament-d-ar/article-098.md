@@ -1,0 +1,3 @@
+# Article 98. Ús de determinades armes per part de persones menors d’edat
+1. Fora dels supòsits previstos a l’apartat 2 de l’article 67, les persones de més de catorze anys i de menys de divuit anys únicament poden usar armes de les categories 5a.2 i 10a.9 sempre que estiguin acompanyades d’una persona major d’edat i ho facin fora dels nuclis urbans.
+2. Les persones menors d’edat poden usar llançadors de pintura (paintball) en els recintes dels establiments degudament autoritzats per a l’exercici d’aquesta activitat i poden participar en cursos d’iniciació a l’ús de les armes de la categoria 10a.3, sempre que estiguin acompanyades i supervisades, en tot moment, per un monitor que, a més, ha de custodiar l’arma.

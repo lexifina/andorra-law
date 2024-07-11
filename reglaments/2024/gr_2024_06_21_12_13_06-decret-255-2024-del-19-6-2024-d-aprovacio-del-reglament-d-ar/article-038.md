@@ -1,0 +1,6 @@
+# Article 38. Possessió, transmissió i importació d’armes de foc inutilitzades
+1. Les armes de foc inutilitzades de conformitat amb les disposicions d’aquesta secció es poden posseir sense limitació de nombre, en el mateix domicili, acompanyades del document emès per l’establiment que ha efectuat la inutilització i del certificat lliurat pel Cos de Policia.
+2. S’assimilen al règim de possessió de les armes de foc inutilitzades les que han estat seccionades longitudinalment en totes les peces fonamentals i han deixat exposats els mecanismes interiors i que s’utilitzen amb l’únic propòsit de formació en manipulació d’armes de foc per establiments autoritzats.
+3. El Cos de Policia pot requerir a les persones titulars d’armes de foc inutilitzades la presentació de les armes en qüestió, a l’efecte de fer les verificacions escaients.
+4. La transmissió d’armes de foc inutilitzades, sota qualsevol modalitat, queda subjecta a l’obligació de declaració prevista a l’article 54, i a l’entrega de la documentació mencionada a l’apartat 1 anterior.
+5. No es poden importar armes de foc inutilitzades procedents d’algun estat membre de la Unió Europea que no compleixin amb les condicions de marcatge i certificació establertes al Reglament d’execució (UE) 2015/2403.

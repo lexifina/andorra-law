@@ -1,0 +1,5 @@
+# Article 81. Permisos d’armes de col·leccionistes
+1. Els permisos d’armes de col·leccionista d’armes antigues autoritzen els seus titulars a posseir armes de la categoria 8a.1 sense limitació de quantitat.
+2. Els permisos d’armes de col·leccionista autoritzen els seus titulars a posseir armes de la categoria 8a i 10a.2 sense limitació de quantitat.
+3. Les persones titulars dels permisos esmentats als apartats anteriors no poden adquirir ni posseir municions actives.
+4. Els permisos especials d’ús d’armes de col·lecció autoritzen els seus titulars a posseir armes de les categories 8a i 10a.2 i municions per a aquestes armes sense limitació de quantitat, a usar les armes inscrites al llibre de col·leccionista susceptibles de fer foc en els camps i les galeries de tir autoritzats de conformitat amb aquest Reglament, i a transportar-les entre el lloc de conservació i el camp o la galeria de tir, pel trajecte més directe. Únicament es poden utilitzar les armes que disposin del punxonament corresponent o el certificat d’un banc oficial de proves.
