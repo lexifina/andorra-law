@@ -1,0 +1,4 @@
+# Article 29. Contractació de personal
+1. Les persones titulars de les autoritzacions previstes en aquest capítol han de comunicar al director del Cos de Policia la llista de tot el personal abans de l’inici de l’activitat.
+2. Una vegada iniciada l’activitat, han de notificar al director del Cos de Policia la contractació de qualsevol nova persona assalariada amb una setmana d’anticipació, com a mínim, a la data d’entrada en funcions, així com l’extinció de la relació laboral en el termini màxim d’un mes.
+3. En el termini de dos mesos des de la recepció de la notificació esmentada a l’apartat 2 anterior, el director del Cos de Policia ha d’informar la persona titular de l’autorització la manca d’adequació de la contractació d’una persona assalariada, i resta a càrrec del titular de l’autorització l’obligació de terminar la relació laboral.

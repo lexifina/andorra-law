@@ -1,0 +1,3 @@
+# Article 59. Inscripció de les transaccions
+1. Les armeries, els fabricants i altres establiments comercials que es dediquin a la venda d’armes han d’inscriure en els registres corresponents les transaccions en què participin relatives a armes, components essencials i municions, de conformitat amb l’article 18.
+2. Les compravendes d’armes de foc, dels seus components essencials i de municions l’adquisició dels quals es troba sotmesa a autorització o a declaració de conformitat amb l’article 53 i l’article 54, respectivament, s’han d’inscriure al RIAPA. Així mateix, s’han d’inscriure al RIAPA les transaccions previstes a l’article 56 que tinguin per objecte armes de foc, els seus components essencials i municions de les categories 1a i 2a.

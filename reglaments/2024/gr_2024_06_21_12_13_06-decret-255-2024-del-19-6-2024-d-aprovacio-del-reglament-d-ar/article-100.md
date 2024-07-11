@@ -1,0 +1,3 @@
+# Article 100. Assegurances
+1. Les persones titulars de qualsevol tipus de permís d’arma han d’estar emparades per una assegurança en vigor que cobreixi les responsabilitats civils que dimanen de la utilització de les armes que hi figuren inscrites, per un import mínim de dos-cents quaranta mil euros. Aquest import pot ser revisat anyalment per ordre del ministre competent en matèria d’interior.
+2. Al moment de la demanda de concessió d’un permís temporal, de l’obtenció d’una guia de tinença o de la renovació d’un permís d’arma, les persones sol·licitants han de presentar un certificat d’una companyia d’assegurances legalment autoritzada a Andorra o del seu país d’origen que atesti que estan cobertes pels riscos previstos a l’apartat 1.
