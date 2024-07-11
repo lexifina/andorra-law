@@ -1,0 +1,2 @@
+# Article 2. Naturalesa del Cos Penitenciari
+D’acord amb el que estableixen l’apartat 3 de l’article 2 de la Llei 3/2007, del 22 de març, del Cos Penitenciari, i l’article 9 de la Llei 29/2022, del 21 de juliol, de modificació de l’article 14 de la Llei 1/2019, del 17 de gener, de la funció pública, el Cos Penitenciari és un cos especial que incorpora funcions específiques que, segons la naturalesa de la seva prestació, no poden ser exercides pel Cos General.
