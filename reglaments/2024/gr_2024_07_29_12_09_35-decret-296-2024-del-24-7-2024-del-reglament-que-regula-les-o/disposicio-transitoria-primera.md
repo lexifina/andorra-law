@@ -1,0 +1,3 @@
+# Disposició transitòria primera. Acceptació de les factures –i els documents substitutius– o els documents equivalents en suport paper
+1. L’Administració general pot acceptar les factures –i els documents substitutius– o els documents equivalents en suport paper fins l’1 de gener del 2025, sense perjudici de les excepcions previstes en l’article 23 d’aquest Reglament.
+2. Les factures –i els documents substitutius– o els documents equivalents lliurats en suport paper no queden registrats en el Registre de factures electròniques del sector públic i, en conseqüència, els operadors econòmics no poden consultar-los ni fer el seguiment del seu estat en línia.
