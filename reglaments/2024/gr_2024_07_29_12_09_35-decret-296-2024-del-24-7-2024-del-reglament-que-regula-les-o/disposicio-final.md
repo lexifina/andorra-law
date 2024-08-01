@@ -1,0 +1,2 @@
+# Disposició final. Entrada en vigor
+Aquest Decret entrarà en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra, a excepció del Portal de factures electròniques i Registre de factures electròniques del sector públic (article 23, apartats 1 i 3), que es posa en funcionament l’1 d’octubre del 2024 per a l’Administració general i l’1 de gener del 2026 per als comuns i la resta d’entitats del sector públic (article 23, apartats 1 i 4).
