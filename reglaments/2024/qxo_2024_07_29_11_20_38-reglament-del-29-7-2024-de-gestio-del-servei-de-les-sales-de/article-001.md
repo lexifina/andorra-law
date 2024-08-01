@@ -1,0 +1,3 @@
+# Article 1. Objecte
+1. Aquest reglament té per objecte regular l’ús de les sales de vetlla del Comú d’Escaldes-Engordany d’acord amb els principis d’universalitat, accessibilitat, continuïtat, respecte als drets dels usuaris i de necessitat.
+2. Aquestes sales estan destinades a acollir la prestació de serveis funeraris de dipòsit i vetlla de difunts, així com la possibilitat de realització d’actes laics, tant si la posterior inhumació es realitza als cementiris d’Escaldes-Engordany com si té lloc en una altra parròquia o localitat, així com si se li apliqués al difunt la modalitat d’incineració al forn crematori.

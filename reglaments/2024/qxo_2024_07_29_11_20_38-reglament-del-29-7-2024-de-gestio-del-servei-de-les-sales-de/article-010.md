@@ -1,0 +1,5 @@
+# Article 10. Pantalles informatives
+1. L’immoble està dotat d’un conjunt de pantalles informatives; unes pantalles generals ubicades a les entrades d’accés del recinte i d’altres pantalles ubicades a les entrades de cada sala de vetlla.
+2. Les pantalles generals ubicades a les entrades del recinte reflecteixen exclusivament la informació necessària per identificar a quina sala han de dirigir-se els usuaris per efectuar la vetlla de cada difunt, incloent el seu nom i cognoms i reflectint la totalitat de les sales que han estat reservades i assignades a un difunt en una sola diapositiva.
+3. Les pantalles informatives ubicades a les entrades de cada sala de vetlla identifiquen exclusivament el difunt que roman a l’interior de la sala, amb el seu nom i cognoms.
+4. Aquest conjunt de pantalles informatives són gestionades pel Comú d’Escaldes-Engordany, i serà cada funerària qui hagi d’indicar correctament el nom i cognoms del difunt que els familiars i afins vulguin que sigui visible en les pantalles, en el moment de fer la reserva de la sala de vetlla.

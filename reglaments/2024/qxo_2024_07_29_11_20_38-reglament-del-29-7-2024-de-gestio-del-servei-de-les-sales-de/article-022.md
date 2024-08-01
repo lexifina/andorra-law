@@ -1,0 +1,5 @@
+# Article 22. Procediment abreujat
+1. Quan la infracció es qualifiqui com a lleu, l’expedient sancionador es pot instruir per mitjà del procediment abreujat que regula aquest article.
+2. En el procediment abreujat, l’instructor practica les actuacions que considera oportunes per esclarir els fets i formula directament la proposta de resolució, que notifica a la funerària expedientada amb la indicació que es tramita pel procediment abreujat. La funerària expedientada disposa d’un termini de deu dies hàbils per formular al·legacions; aquesta circumstància s’ha de fer constar a la notificació de la proposta de resolució.
+3. Un cop rebudes aquestes al·legacions, o bé quan ha transcorregut el termini per formular-les, l’instructor eleva l’expedient a la Junta de Govern per a que ho resolgui.
+4. Si a les al·legacions la funerària expedientada proposa la pràctica de noves proves, l’instructor practica les que consideri pertinents, denega les altres motivadament i, tot seguit, eleva l’expedient a la Junta de Govern per resoldre.

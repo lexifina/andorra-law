@@ -1,0 +1,2 @@
+# Article 4. Naturalesa del bé de domini públic i destí
+Les sales de vetlla adscrites a aquest servei públic comunal tenen la consideració de béns de domini públic afectats a un servei públic d’acord amb el que estableix l’article 69 de la Llei 14/2023, del 3 de juliol, de text consolidat del Codi de l’Administració, els quals s’assumeixen com a propis pel Comú d’Escaldes-Engordany del qual n’és el titular.
