@@ -1,0 +1,2 @@
+# Article 5. Gestió dels articles invenuts
+Els criteris jeràrquics de gestió dels articles inclosos en l’article 4 d’aquest Reglament són, per aquest ordre, la prevenció (inclosa la donació d’aquests articles); la preparació per a la reutilització, i el reciclatge. Es pot utilitzar un sistema de gestió mitjançant gestors privats de residus per reciclar o valoritzar els materials dels articles invenuts.
