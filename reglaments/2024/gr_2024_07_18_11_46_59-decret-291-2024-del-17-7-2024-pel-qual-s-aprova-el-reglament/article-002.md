@@ -1,0 +1,7 @@
+# Article 2. Àmbit d’aplicació
+1. Resta prohibit destruir mitjançant la valorització energètica o l’eliminació els articles invenuts que es detallen en l’article 4, independentment del fet que estiguin embalats o no, i sempre que siguin aptes per al consum.
+2. Els productors i distribuïdors de productes de consum, incloses les activitats comercials al detall o minoristes, les activitats comercials a l’engròs o majoristes, inclús pel que fa al comerç en línia, no poden destruir o eliminar els articles no alimentaris aptes per al consum definits a l’article 4. En cas que vulguin desprendre’s d’aquests articles han d’optar per la via de la revenda o la donació i, en darrera opció, la recuperació de material mitjançant el reciclatge a través d’un gestor de residus.
+3. Queden exclosos de l’àmbit d’aplicació els articles següents:
+a) Articles la reutilització i el reciclatge dels quals suposen un risc per a la salut i la seguretat.
+b) Articles per als quals no és factible la reutilització ni el reciclatge degut al fet que són articles en desús o que no hi ha instal·lacions adequades per reciclar-los, o bé articles que no compleixen amb les homologacions o certificacions actuals d’acord amb la normativa aplicable. En qualsevol cas, prèviament a destruir-los o eliminar-los, cal que l’interessat aporti una justificació escrita al gestor responsable en què exposi un d’aquests motius i s’argumenti satisfactòriament perquè és necessari destruir-los.
+c) Articles decomissats per les autoritats competents o sotmesos a normativa sectorial específica.
