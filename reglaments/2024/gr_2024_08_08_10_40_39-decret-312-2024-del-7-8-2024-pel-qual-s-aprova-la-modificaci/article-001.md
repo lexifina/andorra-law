@@ -1,0 +1,4 @@
+# Article 1
+Es modifica l’apartat 2 de l’article 12 del Reglament d’impostos especials, del 27 de maig del 2010, el qual queda redactat com segueix:
+“2. Quan el recurs al benefici d’una destinació particular està reglamentàriament subjecte al marcatge de les mercaderies (addició de producte colorant o traçador, aposició de marques distintives, aposició de precintes, etc.), les autoritats duaneres atorguen per escrit el dret de disposar de les mercaderies una vegada s’hagin acomplert les formalitats esmentades.
+No obstant això, les autoritats duaneres poden atorgar per escrit el dret de disposar de les mercaderies sense que s’hagin acomplert les formalitats esmentades quan el destinatari de la mercaderia estigui acollit al Règim especial de destinació particular i les autoritats duaneres hagin autoritzat aquest procediment especial.”
