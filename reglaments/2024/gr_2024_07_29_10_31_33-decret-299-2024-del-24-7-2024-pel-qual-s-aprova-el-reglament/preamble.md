@@ -1,0 +1,10 @@
+Decret 299/2024, del 24-7-2024, pel qual s’aprova el Reglament del Registre d’Associacions.
+Exposició de motius
+La Llei qualificada d’associacions, del 29 de desembre del 2000, va crear el Registre d’Associacions, el qual havia de regular-se reglamentàriament.
+En compliment d’aquest mandat, el Govern va aprovar el Reglament del Registre d’Associacions de l’1 d’agost del 2001, que va ser modificat posteriorment a través del Decret del 5 d’octubre del 2016.
+Aquests instruments reglamentaris van permetre posar en marxa i regular un dels elements principals que preveu la Llei qualificada d’associacions per fer efectiu el règim constitucional d’aquestes entitats.
+Havent transcorregut un temps considerable d’ençà de l’aprovació de les disposicions reglamentàries referides, es fa necessari promoure una nova modificació del Reglament del Registre d’Associacions, amb dos objectius principals.
+D’una banda, cal adaptar les disposicions relatives als mecanismes de suplència del responsable del Registre per dotar aquests mecanismes de més flexibilitat, amb la voluntat de garantir, en tot moment, la continuïtat del servei que presta aquest Registre.
+I, d’una altra banda, cal adequar la regulació reglamentària a les modificacions introduïdes per la Llei 37/2018, del 20 de desembre, de l’esport del Principat d’Andorra, quant al règim aplicable a la constitució i inscripció al Registre de les entitats esportives, i també concordar-la amb la normativa en matèria d’enregistrament i accés a la informació relativa als beneficiaris efectius en els registres d’entitats jurídiques.
+L’abast de les modificacions esmentades anteriorment i la facilitat per consultar la norma reglamentària d’ara endavant aconsellen de no promoure una norma reglamentària en què s’estableixin només les disposicions que es reformen, sinó d’aprovar un nou Reglament del Registre d’Associacions, per bé que la majoria de les disposicions es mantinguin invariades en relació amb les del Reglament vigent fins ara.
+Vist el que s’ha exposat, a proposta de la ministra de Justícia i Interior, el Govern, en la sessió del 24 de juliol del 2024, aprova aquest Decret amb el contingut següent:
