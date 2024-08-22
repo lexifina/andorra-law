@@ -1,0 +1,2 @@
+# Article 25. Indicis d’il·licitud penal
+Si el responsable del Registre de Partits Polítics considera que de la documentació que acompanya la sol·licitud d’inscripció se’n desprenen indicis racionals d’il·licitud penal, en dona compte al ministre competent en matèria d’interior per tal que en doni trasllat al Ministeri Fiscal, si escau, als efectes que estableix l’apartat 3 de l’article 10 de la Llei qualificada de partits polítics i finançament electoral.
