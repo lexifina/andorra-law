@@ -1,0 +1,2 @@
+# Article 7
+Les autoritats competents de les parts que fan les homologacions dels permisos de conduir poden sol·licitar una traducció oficial del permís de conduir. Les mateixes autoritats competents poden sol·licitar informació de les autoritats competents de l’altra part, a través de l’Ambaixada d’Itàlia a Madrid, en cas de dubte sobre la validesa i/o l’autenticitat del permís de conduir i de les dades que conté.
