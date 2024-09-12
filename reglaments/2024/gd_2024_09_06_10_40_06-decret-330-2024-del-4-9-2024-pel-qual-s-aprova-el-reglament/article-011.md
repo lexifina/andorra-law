@@ -1,0 +1,8 @@
+# Article 11. Canvi de centre o sistema educatiu fora del termini ordinari
+El canvi de centre o sistema educatiu fora del termini ordinari és el que se sol·licita per al curs escolar vigent.
+Per fer un canvi de centre fora del termini ordinari s’ha d’adreçar una sol·licitud al Servei de Tràmits del Govern d’Andorra o als diferents serveis de Tràmits comunals, que és rebuda per la unitat encarregada de la gestió del Cens Escolar.
+En el cas d’un canvi de centre dins del mateix sistema educatiu, la direcció del departament encarregat de la gestió del Cens Escolar sol·licita informació al responsable del sistema educatiu on està escolaritzat l’alumne i resol la sol·licitud.
+En el cas d’un canvi de sistema educatiu, la direcció del departament encarregat de la gestió del Cens Escolar sol·licita informació a la inspecció educativa i resol la sol·licitud.
+La inspecció educativa ha d’informar aquesta direcció sobre diverses qüestions, incloent-hi el recorregut escolar de l’alumne, la intervenció de l’àrea amb l’alumne, l’existència de protocols actius d’assetjament o d’absentisme escolar, o altres circumstàncies que recomanin un canvi.
+Per fer efectiu el canvi amb les garanties de qualitat educativa pertinents es considera la situació de l’alumne, incloent-hi les barreres educatives i les mesures emprades, segons la informació aportada per la inspecció educativa.
+Així mateix, per establir un canvi amb el màxim de garanties de qualitat educativa se sol·licita al responsable del sistema educatiu on hi hagi una nova incorporació fora del termini ordinari un pla de transició que faciliti la integració social i acadèmica de l’alumne, la transferència dels registres acadèmics i altres suports necessaris per garantir una transició de qualitat.

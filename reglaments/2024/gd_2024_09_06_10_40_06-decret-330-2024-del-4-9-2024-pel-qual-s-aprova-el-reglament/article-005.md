@@ -1,0 +1,2 @@
+# Article 5. Definició del Cens Escolar
+El Cens Escolar és el registre oficial de tots els estudiants inscrits en els nivells d’educació maternal, primera ensenyança, segona ensenyança, batxillerat i formació professional dels centres públics i privats del Principat d’Andorra. Aquest Cens inclou informació sobre la identitat, la data de naixement, el curs i el nivell educatiu, el sistema educatiu escollit, la nacionalitat i la residència de cada estudiant, així com dades sobre la seva mobilitat escolar.
