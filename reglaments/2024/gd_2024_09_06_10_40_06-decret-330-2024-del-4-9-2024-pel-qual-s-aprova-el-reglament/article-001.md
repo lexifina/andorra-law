@@ -1,0 +1,5 @@
+# Article 1. Objecte i àmbit d’aplicació
+1. Aquest Decret, d’acord amb el que estableix la Llei qualificada d’educació del 3 de setembre del 1993, té com a objectiu regular el procés d’inscripció dels alumnes en els diferents nivells educatius exceptuant els estudis d’ensenyament superior i incloent els nivells de maternal, primera ensenyança, segona ensenyança, batxillerat i formació professional, tant en els centres educatius públics com privats o d’educació especial del Principat d’Andorra.
+2. Aquest Decret s’aplica a tots els centres educatius reconeguts pel Govern d’Andorra i regits per la legislació vigent en matèria d’educació, incloent-hi escoles públiques dels tres sistemes educatius i els centres educatius privats establerts legalment al país.
+3. Les disposicions d’aquest Decret tenen caràcter vinculant per a tots els actors involucrats en el procés d’inscripció.
+4. Aquest Decret estableix els procediments, els criteris i les condicions necessàries per a una inscripció escolar amb l’objectiu de garantir l’accés a una educació de qualitat per a tots els estudiants del Principat d’Andorra.
