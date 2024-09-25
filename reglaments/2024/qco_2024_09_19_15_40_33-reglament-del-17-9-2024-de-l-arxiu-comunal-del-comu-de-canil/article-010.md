@@ -1,0 +1,2 @@
+# Article 10. Inclusió de sèries documentals
+La inclusió en el Quadre de Classificació de noves sèries documentals és funció exclusiva del personal de l’Arxiu Comunal, el qual haurà de prendre en consideració els criteris o propostes de les unitats productores de documentació. Qualsevol modificació a nivell formal, del contingut o de tramitació de les sèries documentals ja existents, haurà de ser comunicada al personal de l’Arxiu Comunal per tal que aquest procedeixi a una nova avaluació i actualitzi, si escau, el Quadre de Classificació i calendaris corresponents.

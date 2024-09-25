@@ -1,0 +1,4 @@
+# Article 7. El Sistema de Gestió Documental
+El sistema de gestió documental es fonamenta en la Política de Gestió del Document Electrònic (PGDE) i en el Model de Gestió de l’Expedient i el Document Electrònic (MGEDE) que la desenvolupa.
+La Política de Gestió del Document Electrònic estableix els criteris, pautes i estratègies que han de guiar la producció i gestió dels documents i expedients electrònics al Comú amb l’objectiu de garantir la seva autenticitat, fiabilitat, integritat i disponibilitat pel temps que es determini necessari.
+El Model de Gestió de l’Expedient i Document Electrònic proporciona l’estratègia clara i concreta que s’ha de seguir per tal d’implementar allò establert a la PGDE. Aquesta estratègia es desenvolupa a través d’un conjunt de capítols. Cadascun d’ells desenvolupa al seu torn un aspecte fonamental en la gestió de documents i expedients electrònics.

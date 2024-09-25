@@ -1,0 +1,2 @@
+# Article 29. Recuperació de documentació
+Per recuperar documentació cedida a l’Arxiu Comunal serà imprescindible, a fi de complimentar el procediment administratiu, sol·licitar-ho per escrit al Comú exposant els motius pels quals es demana la devolució de la documentació. El Comú retornarà la documentació d’acord amb els pactes efectuats en el moment de la cessió o, si aquests no s’haguessin formalitzat, amb les disposicions legals que la regulen.
