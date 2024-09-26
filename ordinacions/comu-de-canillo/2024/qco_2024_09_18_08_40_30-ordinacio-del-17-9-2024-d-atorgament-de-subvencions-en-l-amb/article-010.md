@@ -1,0 +1,7 @@
+# Article 10. Justificació
+Un cop finalitzada l’execució de les intervencions objecte de la subvenció, abans de poder-ne exigir el pagament, el beneficiari resta obligat a justificar al Comú l’aplicació de la subvenció a les intervencions subvencionades presentant la següent documentació:
+- Notificació de la finalització de les intervencions.
+- Recull fotogràfic de les intervencions dutes a terme, i de l’estat final del mur, una vegada finalitzades aquestes.
+- Declaració jurada d’altres subvencions o ajudes que hagi sol·licitat o rebut el mateix beneficiari per la mateixa finalitat, amb indicació de qui les ha concedit, de l’import i del cost global de les intervencions subvencionades; o bé, declaració jurada conforme no s’ha rebut cap subvenció o ajut procedents d’altres administracions públiques o organismes públics o privats i rebut pel mateix concepte.
+La manca de justificació en el termini establert donarà lloc a la revocació de la subvenció atorgada per part del Comú. I, en el cas que el beneficiari no justifiqui degudament la totalitat de les intervencions subvencionades, es procedirà a la revisió.
+En cas que la justificació aportada sigui incorrecta o incompleta, el Comú ho notificarà al beneficiari, i li concedirà un termini d’esmena de set dies hàbils. Davant la manca d’esmenes de la documentació dintre del termini esmentat, el Comú estarà facultat per revisar i/o revocar la subvenció.

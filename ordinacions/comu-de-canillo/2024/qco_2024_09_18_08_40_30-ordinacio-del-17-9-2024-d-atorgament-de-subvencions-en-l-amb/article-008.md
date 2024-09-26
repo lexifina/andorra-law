@@ -1,0 +1,3 @@
+# Article 8. Tramitació i concessió de les subvencions
+L’òrgan competent per aprovar la convocatòria és la Junta de Govern del Comú de Canillo. Les sol·licituds seran resoltes de forma motivada per acord del mateix òrgan, prèvia proposta del departament encarregat d’avaluar individualment cada sol·licitud. i, l’atorgament de les subvencions es publicarà al Butlletí Oficial del Principat d’Andorra l’atorgament de les subvencions.
+El termini de resolució de les sol·licituds serà màxim dos mesos des de l’expiració del termini de presentació de les sol·licituds. En la resolució s’haurà d’expressar el sol·licitant o la relació dels sol·licitants als quals es concedeix la subvenció i la quantia atorgada.

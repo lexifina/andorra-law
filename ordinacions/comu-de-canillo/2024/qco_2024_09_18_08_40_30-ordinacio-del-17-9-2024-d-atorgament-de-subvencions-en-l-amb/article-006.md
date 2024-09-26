@@ -1,0 +1,2 @@
+# Article 6. Incompatibilitats
+Aquestes subvencions són compatibles amb qualsevol altra subvenció o ajut per la mateixa finalitat procedents d’altres administracions públiques o organismes públics o privats, sempre i quan els imports de les subvencions o ajuts no superin el cost total de la intervenció. A aquests efectes, els beneficiaris de la subvenció hauran de comunicar al Comú de Canillo en cas de que siguin beneficiaris d’altres subvencions o ajuts per la mateixa finalitat informant de la quantia d’aquesta altra subvenció o ajut i del cost total de la intervenció.
