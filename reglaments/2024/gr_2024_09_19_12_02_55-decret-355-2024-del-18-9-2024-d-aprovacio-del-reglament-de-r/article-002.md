@@ -1,0 +1,3 @@
+# Article 2. Naturalesa i adscripció
+El CVPC desenvolupa activitats d’interès general amb caràcter voluntari, altruista, responsable i solidari mitjançant el DPCGE, adscrit al ministeri encarregat de l’interior. El seu funcionament s’integra de manera general dins de l’estructura organitzativa d’aquest Departament, sense que això constitueixi per si mateix cap vincle laboral o funcional dels seus integrants amb el Govern.
+Els voluntaris en actiu desenvolupen les actuacions previstes en aquest Reglament fora de l’àmbit d’una relació laboral, funcionarial, mercantil o de qualsevol altre tipus de relació retribuïda.

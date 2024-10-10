@@ -1,0 +1,7 @@
+## Capítol cinquè. Operativitat del Cos de Voluntaris
+# Article 21. Intervencions dels membres del CVPC
+Les activacions i mobilitzacions dels membres del CVPC es poden classificar en les categories següents segons la motivació que les origini:
+1. Preactivacions: totes les preactivacions del CVPC que es duguin a terme d’acord amb la previsió d’algun fenomen meteorològic advers o d’acord amb qualsevol altra situació previsible amb possibles afectacions sobre el territori o sobre les activitats habituals de la població.
+2. Activacions programades: totes les activacions o mobilitzacions dels membres del CVPC que es facin de forma programada i planificada (exercicis, simulacres, trobades, etc.) en el marc d’un pla d’actuació o d’emergència de protecció civil o qualsevol altra pràctica, maniobra o trobada destinada a revisar i comprovar l’operativitat dels procediments que es dugui a terme amb els altres grups d’actuació o sense. També les activacions relacionades amb alguna activitat o esdeveniment que s’organitzi al nostre país i que requereixi un dispositiu preventiu de seguretat.
+3. Activacions d’emergència: totes les activacions del CVPC motivades per situacions d’emergència, catàstrofe, risc greu o calamitat pública que requereixin l’activació de grups de suport.
+El responsable de totes aquestes activacions és sempre el personal adscrit al DPCGE, el qual dirigirà l’acció dels caps d’equip per tal d’organitzar la resposta dels membres del CVPC.
