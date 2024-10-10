@@ -1,0 +1,17 @@
+# Article 18. Actuacions dels membres del CVPC
+Els voluntaris en actiu del CVPC poden dur a terme actuacions en activitats relacionades amb la prevenció, en determinades situacions d’emergència i en les dirigides a la recuperació i al retorn a la normalitat.
+Per a cada tipus d’actuació s’ha d’elaborar una fitxa descriptiva en la qual s’ha de definir, entre altres aspectes, la missió del voluntari, els seus objectius, les seves responsabilitats bàsiques, l’equipament necessari, el procediment d’activació i, en cas que sigui necessari, les condicions físiques o la formació específiques necessàries per dur-la a terme.
+1. Activitats de prevenció
+Activitats principals dels membres del CVPC orientades a donar suport a l’activitat administrativa del CVPC, a reduir els riscos, a formar i sensibilitzar la població i a prevenir situacions d’emergència. Inclou, sense detriment de les que es puguin identificar en un futur, les actuacions següents:
+- Actuacions de suport administratiu: actuacions destinades a donar suport als efectius del DPCGE en les tasques més administratives lligades a la gestió del CVPC (planificacions, plantilles de documents, calendaris, comunicació entre els membres en actiu, etc.).
+- Actuacions en dispositius preventius: actuacions preventives en els actes públics que ho requereixin orientades a garantir la seguretat dels participants així com el bon desenvolupament de l’acte.
+- Actuacions de sensibilització: actuacions destinades a divulgar informació d’interès en l’àmbit d’actuació de la protecció civil i a sensibilitzar la població amb l’objectiu d’augmentar la seva resiliència i autoprotecció.
+- Actuacions de prevenció en situacions de risc: actuacions preventives sobre el terreny destinades a prevenir incendis forestals, vigilar i protegir la riquesa forestal i faunística d’Andorra i reduir el nombre d’accidents a la muntanya.
+2. Activitats en situacions d’emergència
+Activitats orientades a donar suport als grups d’actuació en les emergències no ordinàries que impliquen un risc greu per a una pluralitat indeterminada de persones i que requereixin l’adopció de mitjans i recursos extraordinaris per fer-hi front.
+Inclou, sense detriment de les que es puguin identificar en un futur o dels procediments previstos en els plans d’emergència de protecció civil, les actuacions següents:
+- Actuacions de suport logístic: actuacions destinades a donar suport logístic en les intervencions en les quals sigui necessària l’activació d’estructures de suport, l’activació d’àrees logístiques, de comunicació o centres de comandament o l’activació d’allotjaments temporals que permetin, entre altres aspectes, garantir l’atenció als afectats i la continuïtat dels dispositius activats.
+- Actuacions de suport emocional: actuacions encaminades a donar suport emocional a les persones afectades per l’emergència, els seus familiars o amics que requereixin un acompanyament emocional per alleugerir el seu patiment.
+- Actuacions de suport en la recerca de persones desaparegudes en grans àrees (hivern/estiu): actuacions encaminades a donar suport al grup d’actuació a càrrec de la recerca de persones en grans àrees que requereixi una mobilització extraordinària d’efectius.
+3. Activitats de recuperació i retorn a la normalitat:
+Activitats orientades a donar suport en el restabliment dels serveis essencials per a la comunitat o les vies de comunicació que hagin estat afectats per una emergència, catàstrofe o calamitat pública.

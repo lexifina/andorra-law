@@ -1,0 +1,2 @@
+# Article 4. Assegurança
+El DPCGE ha de contractar una o diverses pòlisses d’assegurances d’accident que cobreixin els riscos en què puguin incórrer els membres del CVPC en l’execució de les tasques de protecció civil, i ha de subscriure també una o diverses pòlisses d’assegurances de responsabilitat civil o altres garanties financeres equivalents per cobrir la responsabilitat civil d’aquests membres pels danys que puguin causar a tercers i als seus béns en l’exercici de les seves funcions com a CVPC.

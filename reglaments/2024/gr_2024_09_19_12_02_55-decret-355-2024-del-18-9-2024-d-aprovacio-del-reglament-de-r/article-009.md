@@ -1,0 +1,16 @@
+## Secció segona. Formació
+# Article 9. Formacions del Cos de Voluntaris
+1. Un cop superat el procés d’incorporació, els aspirants a formar part del CVPC han d’adquirir els coneixements necessaris per desenvolupar les seves actuacions com a voluntaris. Aquests coneixements s’imparteixen a través de formacions que poden ser en línia o presencials i poden incloure mòduls teòrics i pràctics en el format i el contingut que concreti el DPCGE.
+Aquestes formacions es distribueixen en diferents nivells:
+- Nivell I - Formació inicial: de caràcter obligatori per a totes les persones físiques aspirants a voluntaris de protecció civil, entre les quals els funcionaris o agents de les administracions públiques i membres de les entitats o organitzacions amb les quals se signi un conveni de col·laboració:
+• Bloc 1: inclou una presentació institucional del DPCGE, del funcionament del sistema d’emergències a Andorra i de les diverses actuacions que pot efectuar el CVPC.
+• Bloc 2: inclou una formació en autoprotecció, riscos naturals i primers auxilis (ARNPA).
+• Bloc 3: destinada tan sols a les persones físiques, inclou una formació pràctica relacionada amb les diverses actuacions que poden dur a terme els voluntaris.
+- Nivell II - Formació específica: de caràcter obligatori per als voluntaris que vulguin fer actuacions que requereixin formació específica o per als membres de les entitats i organitzacions en actiu que requereixin mantenir uns coneixements tècnics específics per dur a terme les tasques pactades en els convenis.
+- Nivell III - Formació per a comandaments: de caràcter obligatori per als voluntaris en actiu que vulguin créixer en el cos o s’identifiquin com a possibles caps d’equip i que requereixin una formació més enfocada a la gestió dels recursos en les diferents actuacions del CVPC.
+- Formació continuada: de caràcter obligatori per a tots els voluntaris o per als membres de les entitats i organitzacions en actiu, té per objecte mantenir l’operativitat dels membres del CVPC i actualitzar els coneixements ja ad quirits amb noves accions formatives, exercicis, simulacres, pràctiques o intercanvis amb altres grups d’intervenció.
+En cas de ser mobilitzats per a intervencions reals, aquestes intervencions poden fer la funció de reciclatge.
+2. Els responsables de les entitats o organitzacions amb qui el DPCGE hagi signat un conveni per motiu de les seves activitats, competències, capacitats logístiques o operatives han de vetllar perquè els seus membres participin en les formacions inicials previstes en els blocs formatius, així com en les formacions específiques i continuades.
+En aquest sentit, s’han de programar reunions periòdiques amb els responsables d’aquestes entitats per fer-ne el seguiment i actualitzar els procediments i la llista de col·laboradors.
+3. Les formacions previstes en aquest Reglament les pot impartir el mateix DPCGE o qualsevol altre organisme competent o centre formador que es determini, i poden ser objecte d’un certificat d’assistència i/o d’aprofitament.
+4. El catàleg i el calendari de les formacions planificades del CVPC es publica anualment a través dels canals de comunicació del DPCGE i s’estableix en funció de les necessitats detectades.

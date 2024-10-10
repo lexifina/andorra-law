@@ -1,0 +1,4 @@
+# Article 19. Els caps d’equip
+1. Les actuacions dels membres del CVPC estan dirigides per uns caps d’equip. Aquests caps d’equip poden ser seleccionats pel DPCGE entre les persones que reuneixin els requisits de formació, capacitats i aptituds, o es poden identificar entre els voluntaris en actiu que vulguin fer aquestes tasques i superin el procés de formació.
+2. Cada equip està format per un màxim de deu integrants, tot i que en funció de les necessitats dels grups d’actuació i de les característiques de la intervenció el nombre d’integrants dels equips pot variar a l’alça.
+3. Les seves actuacions es porten a terme sempre sota la dependència funcional del DPCGE, les instruccions del qual han de ser seguides estrictament per les persones voluntàries tot i que, operativament, poden integrar-se en altres grups d’actuació i dependre funcionalment, i de manera puntual, d’altres comandaments.

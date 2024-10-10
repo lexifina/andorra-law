@@ -1,0 +1,6 @@
+# Article 11. Situació d’actiu al Cos de Voluntaris
+Els aspirants als quals s’hagi comunicat que han superat el procés d’incorporació al CVPC previst en l’article 8 i les formacions previstes en la secció segona es troben en situació d’actiu i ja poden ser convocats i mobilitzats pel DPCGE per a les actuacions previstes en el capítol quart.
+De la mateixa manera, els membres de les entitats o organitzacions amb les quals el DPCGE hagi signat un conveni de col·laboració i que hagin efectuat les formacions previstes en la secció segona es troben en situació d’actiu.
+Per mantenir aquesta condició i l’operativitat dels seus membres, es requereix la participació periòdica en les activitats del CVPC i en les formacions continuades i els exercicis que programi el DPCGE. En cas que s’identifiqui que la participació d’algun voluntari o entitat no és suficient, el grup tècnic de seguiment del CVPC pot revisar la seva situació.
+Els voluntaris que es trobin en situació d’actiu reben un carnet identificatiu de caràcter personal i intransferible, així com l’equipament que determini el DPCGE un cop signada la resolució d’entrada al Cos de Voluntaris com a membre en servei actiu.
+La condició de voluntari en servei actiu té una validesa indefinida mentre no es produeixi la baixa del CVPC.
