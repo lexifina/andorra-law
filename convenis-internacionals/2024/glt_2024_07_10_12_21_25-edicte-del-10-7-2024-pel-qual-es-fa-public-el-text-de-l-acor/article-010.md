@@ -1,0 +1,5 @@
+# Article 10. Entrada en vigor, durada i finalització
+Aquest Acord entrarà en vigor en una data acordada entre les parts, que es notificarà mitjançant l’intercanvi de notes diplomàtiques. Aquest Acord romandrà en vigor per un període indefinit i podrà ser denunciat per qualsevol de les parts mitjançant una notificació escrita per via diplomàtica, que entrarà en vigor noranta (90) dies després de la data de la notificació esmentada. La finalització no afectarà els drets dels nacionals que ja hagin entrat al territori de l’altra part.
+I, en fe d’això, els sotasignats, degudament autoritzats pels seus respectius Governs, signen aquest Acord.
+Fet a Andorra la Vella, el dia 15 de març de l’any 2024, en dos (2) exemplars originals; en els idiomes català, hindi i anglès, essent tots els textos igualment autèntics. En cas de divergència d’interpretació, prevaldrà el text en anglès.
+PEL GOVERN DEL PRINCIPAT D’ANDORRA Imma Tor Faus Ministra d’Afers Exteriors | PEL GOVERN DE LA REPÚBLICA DE L’ÍNDIA Dinesh Kumar Patnaik Ambaixador
