@@ -1,0 +1,7 @@
+Ordinació del 10-10-2024, de crèdit extraordinari per fer front a les despeses derivades de les obres de condicionament de la façana i del projecte d’acabats dels locals de l’avinguda del Fener, 28.
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei 36/2021, del 16 de desembre, de les finances comunals;
+Vista la proposta de la Comissió d’Urbanisme de realitzar les obres de condicionament de la façana dels locals situats a l’avinguda del Fener, 28 i sobre el projecte d’acabats dels referits locals;
+Vist l’import estimat de 127.592,51 euros del cost dels referits treballs i projecte;
+Vist que el pressupost 2024 no disposa de cap partida pressupostaria assignada a la realització del projecte mencionat;
+Vist que per a fer front a la despesa de referència és preceptiva l’aprovació d’un crèdit extraordinari en la partida pressupostària següent: 501-920000-60200 “adquisició-construcció d’edificis per a l’administració comunal”;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 79 de la Llei de les finances comunals, en la sessió de Consell de Comú celebrada en data 10 d’octubre de 2024, aprova la següent Ordinació de crèdit extraordinari per fer front a les despeses derivades de les obres de condicionament de la façana i del projecte d’acabats dels locals situats a l’avinguda del Fener núm. 28;
