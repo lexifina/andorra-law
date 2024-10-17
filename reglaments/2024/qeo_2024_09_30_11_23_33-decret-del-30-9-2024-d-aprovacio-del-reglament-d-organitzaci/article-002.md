@@ -1,0 +1,7 @@
+# Article 2. Funcions
+1. Les funcions principals de la Comissió de Personal del Comú d’Encamp són les següents:
+a) Emetre informes amb caràcter preceptiu, però no vinculant, sobre propostes de noves normes reglamentàries comunals relacionades amb la funció pública.
+Aquests informes preceptius i no vinculants s’han de trametre en el termini màxim de quinze dies hàbils a comptar de la recepció de la demanda, prorrogable en les condicions previstes per l’article 137 del Codi de l’Administració. Aquests informes s’incorporen a la documentació que el departament encarregat de recursos humans trasllada a la comissió encarregada de recursos humans, i aquest òrgan els trasllada a l’òrgan competent. En el cas que no hagi estat lliurat en el termini previst, la comissió encarregada de recursos humans ha de fer constar expressament aquesta circumstància en l’acord que consegüentment es prengui.
+b) Informar sobre les altres qüestions en matèria de funció pública que li siguin consultades pel Comú d’Encamp.
+c) Per iniciativa pròpia, recomanar al Comú d’Encamp l’adopció de mesures dirigides a millorar el funcionament de l’Administració comunal, les condicions de treball, i qualsevol altra que afavoreixi l’eficiència administrativa i la consideració social del personal.
+2. Els membres de la Comissió de Personal poden sol·licitar la informació addicional que creguin necessària, mitjançant un escrit adreçat al departament encarregat de recursos humans.
