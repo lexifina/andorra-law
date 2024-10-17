@@ -1,0 +1,12 @@
+Ordinació del 14-10-2024 reguladora de les construccions amb caràcter provisional en totes les unitats d’actuació del POUP de la parròquia de Canillo de sòl urbanitzable, que tinguin adscrita la clau 7 (zones de protecció).
+Vista la Llei qualificada de delimitació de competències dels comuns;
+Vista la Llei general d’ordenació del territori i urbanisme (LGOTU);
+Vist el Decret del 30-03-2023 pel qual s’aprova definitivament la primera revisió del Pla d’ordenació i urbanisme parroquial de Canillo (POUPC);
+Vist que el fort desenvolupament urbanístic produït en els darrers anys, ha afectat també les capçaleres de les valls de Canillo: Mereig, Montaup, vall del Riu, la Coma de Ransol, Entor i la vall d’Incles, on dominen les zones de protecció (clau 7), amb classificació de sòl urbanitzable; i on han proliferat un elevat nombre d’edificacions autoritzades en règim d’obres i usos de caràcter provisional;
+Vist que la regulació urbanística vigent, amb els seus criteris estètics i compositius, no té en compte l’impacte que aquestes construccions poden arribar a tenir en el paisatge ja que és genèrica i poc precisa;
+Vist el Decret del 8-2-2024 pel qual es fa públic l’acord de suspensió temporal i sectorial de diferents llicències urbanístiques en règim d’usos provisionals en les zones de protecció (clau 7) del POUPC, com a mesura de precaució en interès de la viabilitat de la planificació fins a la regulació dels criteris d’autorització dels projectes destinats a usos provisionals en aquestes zones de protecció pel que respecta a les condicions estètiques i constructives a complir;
+Atesa la finalitat de:
+- preservar el paisatge de les zones de protecció de la parròquia de Canillo i establir una imatge de conjunt on les construccions estaran integrades en l’entorn; tenint en compte que si bé les construccions tradicionals en aquests àmbits obeïen històricament a un aprofitament rural, i que actualment els usos principals han canviat a l’habitatge, cal preservar la memòria del paisatge que s’ha conservat fins al dia d’avui;
+- i, a tal efecte, establir els paràmetres constructius i d’entorn d’una forma clara i precisa; en la recerca d’una major seguretat jurídica;
+El Comú de Canillo, en la sessió del Consell de Comú del 7 d’octubre de 2024, ha aprovat la següent:
+Ordinació reguladora de les construccions amb caràcter provisional en totes les unitats d’actuació del POUP de la parròquia de Canillo de sòl urbanitzable, que tinguin adscrita la clau 7 (zones de protecció)
