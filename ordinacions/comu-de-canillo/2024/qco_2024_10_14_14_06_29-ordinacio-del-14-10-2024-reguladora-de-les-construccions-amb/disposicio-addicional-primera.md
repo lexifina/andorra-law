@@ -1,0 +1,2 @@
+# Disposició addicional primera. Construccions existents anteriors a l’any 1980
+En clau 7, totes les construccions existents anteriors a l’any 1980 els hi serà d’aplicació una protecció volumètrica, en el sentit de que no es podran ampliar ni enderrocar, als efectes de la seva conservació amb la fesomia actual, havent-se de conservar atès al seu valor patrimonial, paisatgístic, agrícola, cultural i tradicional.
