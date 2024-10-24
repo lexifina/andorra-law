@@ -1,0 +1,2 @@
+# Article 18. Caràcter no consolidable
+Els complements de responsabilitat addicional i les compensacions per circumstàncies laborals, personals i d’organització del treball establertes en aquest Reglament, únicament es perceben quan l’agent diplomàtic ocupa un lloc de treball que els tingui assignats, no es consoliden en l’estructura retributiva i deixen de percebre’s quan finalitzen les causes que han motivat l’atribució o per raó d’un canvi de lloc de treball.

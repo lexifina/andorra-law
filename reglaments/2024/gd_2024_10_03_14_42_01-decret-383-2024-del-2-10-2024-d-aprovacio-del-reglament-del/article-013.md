@@ -1,0 +1,2 @@
+# Article 13. Escolarització dels fills
+El Ministeri assumeix, a càrrec del seu pressupost, les despeses que es derivin dels drets d’escolarització del/s fill/s de l’agent diplomàtic fins a completar el nivell de batxillerat o formació alternativa en un sistema educatiu francès o espanyol, o en qualsevol altre, en les ciutats on l’agent diplomàtic estigui acreditat i resideixi amb la seva família. L’agent diplomàtic presenta la documentació pertinent i se li reemborsa com a màxim l’import relatiu als drets d’escolarització del sistemes francès o espanyol.
