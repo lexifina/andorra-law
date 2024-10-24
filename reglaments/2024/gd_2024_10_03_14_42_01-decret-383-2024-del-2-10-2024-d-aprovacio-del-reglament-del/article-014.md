@@ -1,0 +1,3 @@
+# Article 14. Assegurança mèdica
+1. Si l’agent diplomàtic destinat a l’estranger no es pot beneficiar del sistema de cobertura mèdica d’Andorra, la missió diplomàtica assumeix, a càrrec del seu pressupost, l’import d’una assegurança mèdica a favor de l’agent diplomàtic i de la seva família (fills, persones tutelades a càrrec o parella).
+2. Si l’agent diplomàtic destinat a l’estranger pot beneficiar-se del sistema de cobertura mèdica d’Andorra, el Ministeri assumeix a càrrec del seu pressupost l’import d’una assegurança complementària a favor de l’agent diplomàtic i de la seva família (fills, persones tutelades a càrrec o parella).

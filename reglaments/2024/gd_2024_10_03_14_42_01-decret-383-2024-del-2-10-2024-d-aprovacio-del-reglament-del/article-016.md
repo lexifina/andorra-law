@@ -1,0 +1,3 @@
+# Article 16. Atenció consular fora de la jornada laboral
+1. La disponibilitat dels agents diplomàtics fora de la jornada laboral per atenció consular d’acord amb les instruccions de les direccions es compensa de conformitat amb el que disposa el Reglament de sistemes de compensació de la funció pública pel que fa a la disponibilitat fora de la jornada laboral.
+2. La presència efectiva al lloc de treball durant una guàrdia localitzable per atendre una qüestió consular es compensa com a hores extraordinàries d’acord amb el que disposa el Reglament de sistemes de compensació de la funció pública.

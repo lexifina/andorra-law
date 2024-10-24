@@ -1,0 +1,5 @@
+# Article 17. Compensació de les hores extraordinàries
+1. La compensació, per circumstàncies diferents de les que estableix l’article 16, del treball fora de la jornada laboral ordinària, es compensa amb l’abonament en retribució i/o en temps de descans, de conformitat amb el que disposa el Reglament de sistemes de compensació de la funció pública.
+2. Aquestes circumstàncies han de ser autoritzades pel superior immediat i han d’obeir a circumstàncies excepcionals concretes i determinades temporalment.
+3. Degut a la multitud d’actes i esdeveniments als quals han de participar els agents diplomàtics, fora de l’horari habitual de la seva jornada de treball; el cap de missió o el superior jeràrquic pot adequar el seu horari de treball sempre que les necessitats de servei ho permetin.
+4. De manera excepcional, els agents diplomàtics destinats a l’estranger tenen dret a ser compensats amb l’abonament en retribució i/o en temps de descans quan participin de forma voluntària, fora de la jornada laboral ordinària, en projectes tranversals concrets i determinats temporalment que no siguin intrínsecs a les funcions pròpies del seu lloc de treball.

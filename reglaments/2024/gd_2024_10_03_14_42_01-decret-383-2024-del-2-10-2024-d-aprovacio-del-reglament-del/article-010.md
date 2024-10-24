@@ -1,0 +1,4 @@
+# Article 10. Desplaçaments anuals al Principat d’Andorra
+1. L’agent diplomàtic destinat a l’estranger, acompanyat de la família a càrrec, gaudeix de la possibilitat d’efectuar dos desplaçaments anuals a Andorra d’anada i tornada o a un altre destí on es trobi el nucli familiar, a càrrec del pressupost de la missió diplomàtica. En les despeses de desplaçament s’inclouen les despeses relatives a totes les connexions i els trasllats.
+2. Els desplaçaments es poden efectuar, segons escaigui, en avió, en autobús o en tren, en classe econòmica, o bé en vehicle propi. El reemborsament de les despeses d’aquests desplaçaments se sol·licita al cap de missió diplomàtica d’acord amb el Reglament de dietes a l’exterior per al personal de l’Administració general.
+3. En el cas que el desplaçament sigui a un lloc diferent d’Andorra on es trobi el nucli familiar, es reemborsa com a màxim l’import equivalent al desplaçament a Andorra.
