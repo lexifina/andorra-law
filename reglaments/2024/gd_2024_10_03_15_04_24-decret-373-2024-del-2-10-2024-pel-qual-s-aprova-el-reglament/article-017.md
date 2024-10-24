@@ -1,0 +1,7 @@
+# Article 17. Procediment d’al·legacions
+1. El procediment d’al·legacions es refereix al procés administratiu que ha de dur a terme qualsevol persona implicada per expressar disconformitat amb el procés d’avaluació de l’acompliment, d’acord amb el que estableix l’article 10.
+2. La persona afectada formula per escrit la seva demanda davant de la Secretaria d’Estat de Funció Pública. L’escrit ha de contenir els fets i els fonaments de dret en els quals es basa la seva demanda, i una petició precisa del que sol·licita.
+3. Una vegada la Secretaria d’Estat de Funció Pública ha tramès l’escrit a la comissió d’arbitratge, aquesta comissió estudia l’escrit presentat, decideix per majoria simple i dicta resolució motivada en un termini màxim de dos mesos a partir de la recepció de l’escrit. Aquest termini es pot prorrogar un mes més.
+4. Finalitzats els terminis esmentats anteriorment, la comissió d’arbitratge dicta la resolució degudament motivada, que és comunicada a la persona afectada i al seu superior immediat.
+5. Contra aquesta resolució la persona afectada pot interposar recurs de conformitat amb el que està establert a l’article 129 del Codi de l’Administració, en el termini d’un mes a comptar de la data de la notificació de l’acte objecte de recurs.
+6. Per a qualsevol disconformitat amb el procés d’avaluació de l’acompliment que no sigui competència de la comissió d’arbitratge, es pot interposar recurs administratiu davant del Govern, de conformitat amb el que està establert en el Codi de l’Administració.

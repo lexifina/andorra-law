@@ -1,0 +1,2 @@
+# Disposició addicional segona
+Els cossos especials que no hagin desenvolupat un reglament propi d’aplicació de l’avaluació de l’acompliment han de disposar, si escau, d’unes adaptacions de funcionament operatiu del sistema adequades a la seva realitat específica. Aquestes adaptacions s’han de desenvolupar reglamentàriament, quant a procediments concrets, per a cada cos especial, respectant en tot cas els elements bàsics, el percentatge i els conceptes retributius i els procediments establerts en aquest Reglament.
