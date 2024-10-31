@@ -1,0 +1,5 @@
+# Article 15. Resolucions del jurat qualificador
+1. El president del jurat qualificador notifica al sol·licitant la resolució de l’avaluació efectuada.
+2. En cas d’assoliment total, el president del jurat notifica a l’àrea encarregada de l’expedició de qualificacions la resolució favorable per obtenir la qualificació sol·licitada.
+3. En cas d’assoliment parcial, el president del jurat informa la persona interessada de les competències pendents d’acreditar. La persona interessada disposa d’un màxim de tres anys per acreditar les competències desfavorables. Si no ho fa en aquest termini, es considera abandonament del procés.
+4. Les persones interessades poden interposar un recurs administratiu davant del Govern, de conformitat amb el que estableix l’article 129 de la Llei 14/2023, del 3 de juliol, de text consolidat del Codi de l’Administració, en el termini d’un mes a comptar de la data de la notificació de l’acte d’objecte de recurs. D’acord amb els articles 52 i 135 del text consolidat del Codi de l’Administració, la interposició de recurs no suspèn l’execució de l’acte impugnat.

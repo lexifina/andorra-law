@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. Aquest Reglament s’aplica al procés de validació dels aprenentatges basats en l’experiència de qualificacions oficials d’ensenyament no universitari emeses pel Govern d’Andorra que tenen com una de les vies d’obtenció la validació dels aprenentatges basats en l’experiència.
+2. Pel que fa als ensenyaments universitaris, aquest Reglament és únicament aplicable a l’avaluació administrativa de l’expedient per acreditar que es compleixen els requisits establerts a l’article 3 i a la fase d’orientació. Les institucions d’ensenyament superior s’encarreguen de l’acompanyament i de l’avaluació.

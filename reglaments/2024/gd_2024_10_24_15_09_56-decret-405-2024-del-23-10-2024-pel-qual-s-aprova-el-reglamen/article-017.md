@@ -1,0 +1,6 @@
+# Article 17. Abandonament i aturada temporal
+1. Les persones que hagin superat l’avaluació administrativa i d’orientació però que no iniciïn l’expedient de la VAE de forma immediata, tenen tres anys per iniciar-lo. Un cop transcorregut aquest termini sense presentar aquest expedient a l’àrea encarregada de la VAE, es considera que el candidat ha abandonat el procés.
+2. Si un candidat que ha abandonat el procés desitja tornar-lo a iniciar, ha de fer una nova sol·licitud.
+3. Els candidats que fan l’acompanyament i no es presenten a l’avaluació tenen un període de tres anys per presentar-s’hi. Un cop transcorregut aquest període, si el candidat desitja tornar a iniciar el procés ho ha de fer des del començament.
+4. Els candidats poden sol·licitar a l’àrea encarregada de la VAE l’aturada temporal del seu expedient, per causa de força major. En el supòsit d’una resolució favorable de l’àrea encarregada de la VAE, els terminis mencionats anteriorment no compten durant un període màxim de dos anys. En cas de denegació, els terminis es computen d’acord amb el que estableix aquest article.
+5. Els candidats que desisteixen del procés VAE ho han de notificar formalment a l’àrea encarregada de la validació de l’aprenentatge per l’experiència.

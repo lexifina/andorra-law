@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquest Reglament, d’acord amb el que s’estableix a la Llei 27/2022, del 14 de juliol, de creació del sistema de validació dels aprenentatges basats en l’experiència, regula els requisits d’accés a la validació dels aprenentatges basats en l’experiència (VAE); els elements constitutius de les tres fases del procés de la VAE; les funcions de les entitats certificadores; el procediment per a l’acreditació; la composició i les funcions del jurat qualificador, i l’estructura i la informació que ha de contenir l’expedient de la VAE.
