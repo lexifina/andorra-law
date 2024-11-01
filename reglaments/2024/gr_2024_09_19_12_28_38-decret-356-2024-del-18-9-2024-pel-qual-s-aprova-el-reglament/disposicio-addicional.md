@@ -1,0 +1,2 @@
+# Disposició addicional
+La Caixa Andorrana de Seguretat Social podrà abonar un canvi d’audiòfon abans dels quatre anys previstos per aquest Reglament quan la justificació sigui clínica, informada per un especialista en otorrinolaringologia i validada per l’Àrea Mèdica de la Caixa Andorrana de Seguretat Social; per avaria no coberta per la garantia del dispositiu, o bé per un dany no atribuïble a un ús inadequat. No s’hi inclou, com a causa de reposició, la pèrdua del dispositiu.

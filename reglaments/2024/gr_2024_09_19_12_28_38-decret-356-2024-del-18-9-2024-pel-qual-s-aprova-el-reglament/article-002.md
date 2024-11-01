@@ -1,0 +1,3 @@
+# Article 2. Condicions tècniques i garantia
+Els audiòfons han de complir les especificacions tècniques exigibles en la normativa europea d’aplicació de productes sanitaris de la classe IIA i, en concret, les normatives d’estandardització aplicables als audiòfons.
+Els audiòfons que entrin dins del finançament públic per part de la Caixa Andorrana de Seguretat Social han de complir la garantia mínima exigible per a aquest tipus de producte. Aquesta garantia cobreix com a mínim les situacions següents: defecte de forma, defecte de fabricació i problemes que es poden produir durant el seu ús normal. S’hi inclouen les peces, la mà d’obra i el transport.
