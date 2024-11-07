@@ -1,0 +1,4 @@
+# Article 35. Informació que cal proporcionar als distribuïdors
+Amb l’objectiu que els distribuïdors puguin comprendre i recomanar o vendre degudament l’instrument financer, les entitats operatives del sistema financer que produeixin instruments financers s’han d’assegurar que la provisió d’informació sobre un instrument financer als distribuïdors comprengui les dades següents:
+a) Les dades relatives als canals apropiats de distribució de l’instrument en qüestió i el procés d’aprovació del producte, i que la seva qualitat sigui adequada perquè els distribuïdors puguin comprendre i recomanar o vendre degudament l’instrument financer.
+b) L’avaluació del mercat destinatari; és a dir, han d’indicar al distribuïdor el mercat destinatari tant positiu com negatiu que hagin definit per a l’instrument financer.

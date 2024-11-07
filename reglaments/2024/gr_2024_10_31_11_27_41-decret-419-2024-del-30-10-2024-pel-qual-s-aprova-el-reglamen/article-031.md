@@ -1,0 +1,3 @@
+# Article 31. Col·laboració amb tercers països en la producció d’instruments financers
+1. Quan les entitats operatives del sistema financer col·laborin en la creació, el desenvolupament, l’emissió o el disseny d’un producte amb entitats que no estiguin autoritzades al Principat d’Andorra, han de definir les seves responsabilitats mútues en un acord escrit.
+2. En qualsevol cas, les entitats operatives del sistema financer que produeixin instruments financers per distribuir-los totalment o parcialment a tercers països no membres de la Unió Europea no tenen l’obligació de controlar si el distribuïdor distribueix els productes al mercat objectiu definit.
