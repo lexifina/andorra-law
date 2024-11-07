@@ -1,0 +1,5 @@
+# Article 2. Addició d’una disposició transitòria
+S’addiciona una disposició transitòria al Reglament d’infraestructures crítiques del Principat d’Andorra, que queda redactada com segueix:
+“Disposició transitòria
+1. Les entitats crítiques i les entitats equivalents a entitats crítiques disposen d’un termini de divuit mesos a comptar de la data d’entrada en vigor d’aquest Reglament per adaptar-se al compliment de les obligacions contingudes en aquest Reglament, exclusivament pel que es refereix a l’exigència de l’auditoria de seguretat externa prevista per a les entitats subcontractades.
+2. Així mateix, les entitats crítiques i les entitats equivalents a entitats crítiques disposen d’un termini de divuit mesos a comptar de la data d’entrada en vigor d’aquest Reglament per complir les obligacions contingudes en aquest Reglament relatives a l’obligació d’acreditar que els serveis, les tecnologies o els productes que aquestes entitats adquireixin estan inclosos en el Registre de components certificats elaborat per l’ANC-AD.”
