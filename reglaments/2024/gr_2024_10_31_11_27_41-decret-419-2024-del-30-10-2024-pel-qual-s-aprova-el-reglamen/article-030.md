@@ -1,0 +1,2 @@
+# Article 30. Responsabilitat de l’alta direcció en matèria de governança de productes produïts
+L’alta direcció ha de mantenir un control efectiu sobre el procés de governança dels productes de l’entitat. En aquest sentit, els informes de compliment destinats a l’alta direcció han d’incloure sistemàticament informació sobre els instruments financers produïts per l’entitat, així com dades sobre l’estratègia de distribució. Les entitats han de posar aquests informes a disposició de l’AFA, si aquesta autoritat ho requereix.
