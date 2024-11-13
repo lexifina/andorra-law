@@ -1,0 +1,10 @@
+# Disposició final
+Aquesta Ordinació entra en vigor el mateix dia de publicació al Butlletí Oficial del Principat d’Andorra.
+Cosa que es fa pública per a coneixement general.
+La Massana, 11 de novembre de 2024
+P.O. del Comú
+La secretària general
+Laura Camps Solà
+Vist i plau
+La cònsol major
+Eva Sansa Jordan
