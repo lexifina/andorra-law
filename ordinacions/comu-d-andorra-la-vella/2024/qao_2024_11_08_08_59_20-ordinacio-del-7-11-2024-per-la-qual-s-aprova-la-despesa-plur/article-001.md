@@ -1,0 +1,2 @@
+# Article 1
+S’aprova una Ordinació de despesa pluriennal per a l’exercici 2025, per un import de 240.000,00 €, a la partida pressupostària 50101/15100/227400 (Serveis Públics, Urbanisme i Aparcaments / Urbanisme / Estudis i treballs tècnics) per poder adjudicar els treballs de redacció d’un pla estratègic per a la definició del nou model urbà i la revisió del pla d’ordenació i urbanisme parroquial d’Andorra la Vella.
