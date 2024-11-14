@@ -1,0 +1,11 @@
+# Article 4. Exclusions de l’àmbit d’aplicació
+Queden exclosos de l’àmbit d’aplicació d’aquesta Ordinació els atorgaments següents:
+1. Les subvencions i ajudes a les entitats declarades Entitats Parroquials d’Interès Públic de la parròquia d’Escaldes-Engordany. La declaració d’aquestes entitats és aprovada pel Consell de Comú i es regulen mitjançant la seva pròpia ordinació.
+2. Les prestacions socials previstes a l’Ordinació de creació del Departament d’Acció Social i de prestacions socials.
+3. Les aportacions econòmiques atorgades en concepte de premis en el marc de les activitats de participació organitzades pel Comú o en participació conjunta amb altres administracions públiques.
+4. Les aportacions econòmiques en concepte de donacions a organitzacions no governamentals, a favor de projectes d’interès general.
+5. Les aportacions econòmiques en concepte de donacions a associacions sense ànim de lucre quan vagin destinades a complementar l’objectiu de recaptació d’una activitat concreta organitzada pel Comú.
+6. Les col·laboracions entre el Comú i entitats privades dirigides a dur a terme de manera conjunta un projecte específic d’interès públic per la parròquia, de caire solidari, cultural, esportiu, educatiu o de recerca, entre d’altres, que impliquin l’aportació de mitjans i/o recursos per part del Comú i l’entitat privada, incloent, si escau, aportacions econòmiques. Aquestes col·laboracions són objecte d’un conveni de col·laboració.
+7. Les aportacions econòmiques atorgades en concepte de patrocini que es formalitzen mitjançant un contracte o conveni de patrocini. Té la consideració de patrocini, l’aportació econòmica per part del Comú a persones públiques o privades per a la realització d’activitats d’interès públic per a la parròquia d’Escaldes-Engordany a canvi de publicitat o altres beneficis promocionals per a la parròquia.
+a) En cas de ser beneficiari d’un patrocini, no es pot sol·licitar una subvenció puntual, així com tampoc es pot sol·licitar un patrocini si ja es rep una subvenció puntual.
+b) En cap cas, el patrocini concedit per part del Comú pot ser superior al del patrocinador principal. En cas de ser així, el Comú passa a ser el patrocinador principal i la prova o l’esdeveniment rep el nom que acordi i especifiqui el Comú en el contracte o conveni.

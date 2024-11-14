@@ -1,0 +1,5 @@
+# Article 5. Caràcter de les subvencions
+1. Les subvencions regulades per aquesta Ordinació tenen caràcter voluntari i eventual, són lliurement revocables i reduïbles en tot moment, no generen cap dret a l’obtenció d’altres subvencions en anys o convocatòries posteriors, llevat que s’hagin atorgat amb el caràcter de despeses plurianuals, i no es poden al·legar com a precedent.
+2. Les subvencions estan afectades al compliment de la finalitat d’interès públic a què es condicioni l’atorgament. Per tant, no s’autoritzen canvis de destí de les subvencions atorgades si aquests no han estat prèviament informats i autoritzats pel Comú.
+3. En qualsevol cas, el Comú queda exempt de qualsevol tipus de responsabilitat derivada de les actuacions a què quedin obligades les persones o entitats subvencionades.
+4. La presentació d’una sol·licitud de subvenció, ja sigui ordinària o puntual, no implica el seu atorgament automàtic en la seva totalitat o en part. Només les que compleixen els requisits de presentació establerts i són considerades viables són sotmeses a avaluació.
