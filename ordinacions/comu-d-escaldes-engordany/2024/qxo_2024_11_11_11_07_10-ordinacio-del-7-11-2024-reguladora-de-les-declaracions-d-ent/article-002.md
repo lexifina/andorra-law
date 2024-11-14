@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. Les associacions i altres entitats de la parròquia d’Escaldes-Engordany que exerceixin finalitats d’interès públic en els seus estatuts tenen dret a ser declarades entitats d’interès públic. Això inclou entitats culturals, esportives, cíviques, educatives, científiques, sanitàries, socials o de qualsevol altre àmbit sempre que compleixin els criteris establerts a l’article 5 d’aquesta Ordinació.
+2. Només les associacions i altres entitats de la parròquia que han estat declarades entitats parroquials d’interès públic tenen dret a sol·licitar subvencions segons el règim jurídic establert en aquesta Ordinació.

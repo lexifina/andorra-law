@@ -1,0 +1,3 @@
+# Article 3. Concepte de declaració d’entitat parroquial d’interès públic
+1. La declaració d’entitat parroquial d’interès públic és el reconeixement administratiu que s’atorga a una associació o qualsevol altra entitat de la parròquia pel fet de tenir implícitament en el seu objecte i en els seus fins estatutaris la preservació, el foment i la divulgació de valors culturals, esportius i socials estretament vinculats amb el patrimoni popular, social i tradicional propi d’Escaldes-Engordany.
+2. S’entén per interès públic o interès general tot allò que es considera com a útil, valuós i identificatiu per a una societat.
