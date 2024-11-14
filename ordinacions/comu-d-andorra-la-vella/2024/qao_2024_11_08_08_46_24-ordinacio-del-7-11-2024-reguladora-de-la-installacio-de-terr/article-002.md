@@ -1,0 +1,4 @@
+# Article 2. Definició de terrassa
+1. Les terrasses són instal·lacions accessòries a un establiment principal del sector d’hostaleria, ubicades generalment a l’aire lliure i formades per taules, cadires, para-sols, tendals i altres elements de mobiliari urbà mòbils i desmuntables que no requereixen la realització d’obres de caràcter permanent.
+2. Aquestes instal·lacions es poden ubicar en sòl públic o en sòl de titularitat privada amb incidència a la via pública. En qualsevol cas, únicament es pot dur a terme la mateixa activitat i vendre els mateixos productes que l’establiment del qual en depenen.
+3. Les terrasses ubicades en uns espais oberts de titularitat privada no requereixen autorització comunal per a la seva instal·lació, però han de respectar la resta d’obligacions que estableix la normativa vigent per a les terrasses emplaçades en sòl públic.
