@@ -1,0 +1,4 @@
+# Article 4. Forma d’iniciació
+1. El procediment s’inicia mitjançant la denúncia emesa pel personal del Comú esmentat en l’article 2.1, a través de la qual es constata la presumpta infracció, i la seva notificació a la persona presumptament infractora.
+2. Igualment, el procediment es pot iniciar mitjançant la providència d’incoació emesa per part de l’autoritat competent que hagi tingut coneixement dels fets, ja sigui a partir de la denúncia del personal del Comú o d’un tercer, o a partir de les imatges registrades per les càmeres de gestió i control des de la via pública.
+3. La persona que comet presumptament una infracció flagrant està obligada a identificar-se davant dels agents de circulació, inspectors de la via pública, agents de medi ambient o altre personal del Comú facultat als efectes, quan aquests li ho requereixin. En cas contrari, el personal esmentat del Comú podrà requerir l’assistència del Servei de Policia amb aquesta finalitat.
