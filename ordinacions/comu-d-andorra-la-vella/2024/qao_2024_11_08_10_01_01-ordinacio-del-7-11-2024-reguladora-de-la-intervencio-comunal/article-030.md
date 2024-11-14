@@ -1,0 +1,8 @@
+## Títol quart. El control financer
+# Article 30. Finalitat i abast
+1. El control financer consisteix a comprovar el funcionament economicofinancer de les societats públiques participades pel Comú, i de les entitats privades que reben subvencions, préstecs, avals i d’altres ajuts a càrrec del pressupost comunal.
+2. El control financer és dirigit per la Intervenció Comunal almenys una vegada a l’any, mitjançant procediments d’auditoria que substitueixen la fiscalització prèvia de les operacions corresponents i que se cenyeixen a la comprovació dels ingressos i els pagaments efectuats, la comprovació material de les existències i la verificació dels llibres de comptabilitat, balanços i comptes d’explotació i d’altres comptes i estats que són preceptius.
+3. El control financer, concretament els procediments d’auditoria per executar el mateix, poden ser contractats a una persona o entitat especialitzada i degudament acreditada, externa al Comú.
+Aquesta externalització del procediment d’auditoria no eximeix la responsabilitat dels Interventors Comunals en el marc del control financer que els correspon.
+4. Com a resultat del control financer efectuat, la intervenció ha d’elaborar un informe global, escrit, amb totes les observacions i conclusions que se’n dedueixin, d’acord amb l’article 34 de la present ordinació. Aquest informe s’ha de remetre al Ple del Comú pel seu examen.
+5. Addicionalment, d’acord amb el que estableix la Llei de sostenibilitat de les finances públiques i d’estabilitat pressupostària i fiscal, l’informe de control financer sobre les societats públiques participades s’ha de remetre anualment al Ple del Comú i al Tribunal de Comptes.

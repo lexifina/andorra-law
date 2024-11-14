@@ -1,0 +1,4 @@
+# Article 17. Documentació de la fiscalització prèvia
+1. La conformitat de la Intervenció Comunal en relació amb els expedients de despesa es formalitzarà mitjançant l’emissió del corresponent informe de fiscalització o amb la signatura dels documents pressupostaris corresponents, d’acord amb la normativa de contractació vigent.
+2. La disconformitat de la Intervenció Comunal en relació amb els expedients de despesa es formalitzarà amb l’emissió del corresponent informe de fiscalització.
+3. La conformitat o disconformitat de la Intervenció Comunal amb relació als expedients de despesa pel que fa al pressupost del Comú, en la fase de liquidació, es formalitza mitjançant la signatura, quan el resultat de la fiscalització és favorable, del document pressupostari corresponent que acredita la fase pressupostària de la liquidació de la despesa, d’acord amb la Llei de les finances comunals.
