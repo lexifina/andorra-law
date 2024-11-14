@@ -1,0 +1,4 @@
+# Article 36. Obligats al reintegrament
+1. Els beneficiaris que estiguin obligats per una resolució de reintegrament, han de reintegrar la totalitat o la part de les quantitats percebudes més els corresponents interessos moratoris meritats des del moment del pagament de la subvenció fins a la data de resolució de reintegrament. Aquesta obligació és independent de les sancions que, si escau, hi siguin exigibles.
+2. La resolució de reintegrament és notifica al beneficiari amb el requeriment perquè realitzi el reintegrament en el termini i forma establerts a la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari i altra normativa de recaptació tributària.
+3. Responen subsidiàriament de l’obligació de reintegrament els membres de l’òrgan de govern i de gestió de l’entitat beneficiària.

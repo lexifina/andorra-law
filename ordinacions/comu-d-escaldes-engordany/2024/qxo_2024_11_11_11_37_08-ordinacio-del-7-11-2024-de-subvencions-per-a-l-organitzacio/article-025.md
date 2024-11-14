@@ -1,0 +1,2 @@
+# Article 25. Suspensió de pagaments
+En el cas d’incompliment de les normes establertes en aquesta Ordinació, de l’alteració dels requisits necessaris per a l’obtenció de la subvenció o de constatació d’irregularitats administratives i/o comptables en la gestió de la subvenció atorgada, el Comú es reserva el dret de suspendre els pagaments fins que les irregularitats es corregeixin o, si és el cas, fins que s’hagi resolt l’expedient sancionador corresponent.

@@ -1,0 +1,5 @@
+# Article 3. Tipus de subvencions
+1. Les subvencions poden classificar-se, per raó de la seva periodicitat, en ordinàries i puntuals:
+a) Subvencions ordinàries: són les que s’atorguen de manera regular i periòdica. Estan destinades a finançar activitats o projectes d’interès públic de manera continuada durant una temporada, curs escolar o any natural. Les subvencions ordinàries s’atorguen mitjançant el procediment de concurrència no competitiva.
+b) Subvencions puntuals: són les que s’atorguen de manera puntual per fer front a situacions excepcionals o imprevistes, i que queden fora del termini de sol·licitud de les subvencions ordinàries. Les subvencions puntuals s’atorguen mitjançant el procediment de concessió directa.
+2. Les entitats que han sol·licitat i rebut subvencions puntuals per a activitats que s’han dut a terme durant dos (2) anys consecutius, passen a considerar-se activitats sotmeses al règim de subvencions ordinàries i, per tant, les sol·licituds s’han de presentar d’acord amb el procediment i els terminis de les subvencions ordinàries.

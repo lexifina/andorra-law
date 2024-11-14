@@ -1,0 +1,3 @@
+# Article 30. Procediment de sol·licitud i tramitació de les ajudes en espècie o no dineràries
+1. El sol·licitant d’una ajuda en espècie o no dinerària addicional i vinculada a la subvenció sol·licitada, ha d’ajustar-se al procediment de sol·licitud, gestió i justificació d’aquesta. A més, ha d’indicar en la sol·licitud d’atorgament de la subvenció la motivació d’aquesta necessitat mitjançant una explicació detallada que justifiqui la petició de l’ajuda.
+2. En el cas que se sol·liciti una subvenció i una o diverses bonificacions de preus públics o taxes comunals és necessari especificar-ho a la sol·licitud per a l’atorgament d’una subvenció.

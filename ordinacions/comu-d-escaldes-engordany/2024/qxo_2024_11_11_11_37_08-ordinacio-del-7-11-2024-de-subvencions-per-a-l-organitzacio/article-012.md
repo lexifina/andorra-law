@@ -1,0 +1,2 @@
+# Article 12. Publicitat de les subvencions
+En el cas de subvencions ordinàries i segons l’article 5 de la Llei 33/2021, del 2 de desembre, de transparència, accés a la informació pública i govern obert, els beneficiaris tenen l’obligació de fer pública la subvenció que reben si la quantitat atorgada supera els 10.000 €. El Comú pot col·laborar en el compliment d’aquesta obligació posant a disposició dels beneficiaris els mitjans electrònics corresponents.
