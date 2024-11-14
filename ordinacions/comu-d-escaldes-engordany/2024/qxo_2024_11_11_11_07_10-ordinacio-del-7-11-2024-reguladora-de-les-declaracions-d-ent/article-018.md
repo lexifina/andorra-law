@@ -1,0 +1,4 @@
+# Article 18. Modalitats de pagament de les subvencions
+1. Quan el Comú atorga una subvenció dinerària a una entitat parroquial d’interès públic, paga el 100% de la subvenció en el termini de trenta (30) dies hàbils a comptar de la data de la resolució de l’atorgament de la subvenció.
+2. El pagament avançat del 100% no eximeix al beneficiari de la seva obligació de justificar el compliment de la finalitat de la subvenció prop del Comú.
+3. En el cas que el Comú no hagi aprovat el pressupost comunal durant el primer mes de l’any natural per al qual es sol·liciten les subvencions, el Comú realitzarà els pagaments en dotzenes parts, d’acord amb el que estableix a l’article 78 de pròrroga pressupostària o segons les modificacions de crèdits pressupostaris previstes a la Llei 36/2021, del 16 de desembre, de les finances comunals o altra legislació aplicable.

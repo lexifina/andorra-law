@@ -1,0 +1,2 @@
+# Article 16. Prohibició
+Els membres de l’òrgan de govern i gestió d’una entitat parroquial d’interès públic no poden percebre cap tipus de remuneració per a l’exercici de les seves funcions. No obstant això, els treballadors de l’entitat donats d’alta com a assalariats a la CASS poden rebre una retribució econòmica, sempre que aquesta no superi el límit establert en el conveni de col·laboració entre el Comú i l’entitat.

@@ -1,0 +1,5 @@
+# Article 7. Efectes de la declaració d’entitat parroquial d’interès públic
+1. Les associacions i altres entitats declarades entitat parroquial d’interès públic a Escaldes-Engordany poden rebre un tractament prioritzat del Comú en matèria de suport econòmic, que pot incloure subvencions, col·laboracions i suport logístic o d’infraestructures, entre d’altres.
+2. Les subvencions atorgades a les associacions o altres entitats que han estat declarades entitat parroquial d’interès públic a Escaldes-Engordany s’atorguen mitjançant el procediment de concessió directa.
+3. Els efectes de la declaració d’entitat parroquial d’interès públic es materialitzen a través d’un conveni de col·laboració, en el qual s’estableixen els pactes que especifiquen detalladament el tipus de col·laboració entre ambdues parts.
+4. Les entitats que han obtingut la declaració poden fer ús, prèvia sol·licitud i disponibilitat, dels serveis, espais i mitjans comunals sense cap cost, tret dels derivats d’una contractació externa, si és el cas.

@@ -1,0 +1,5 @@
+# Article 23. Revocació
+1. El Comú pot revocar la declaració d’entitat parroquial d’interès públic si l’entitat o associació deixa de complir els criteris o condicionants que en fonamenten la declaració o si incompleix les obligacions previstes en aquesta Ordinació.
+2. La revocació de la declaració ha de ser sotmesa a l’aprovació del Consell de Comú.
+3. En cas que es revoqui la declaració d’entitat parroquial d’interès públic per incompliment de les seves obligacions, l’entitat queda subjecta a les disposicions establertes en l’Ordinació del 7-11-2024, de subvencions per a l’organització i la promoció d’activitats i serveis d’interès públic que es desenvolupin a la parròquia d’Escaldes-Engordany.
+4. Això no obstant, en cas que alguna de les entitats incompleixi les obligacions previstes en aquesta Ordinació, el Comú pot optar per aplicar el procediment sancionador establert en l’Ordinació del 7-11-2024, de subvencions per a l’organització i la promoció d’activitats i serveis d’interès públic que es desenvolupin a la parròquia d’Escaldes-Engordany, sense necessitat de revocar la declaració d’entitat parroquial d’interès públic.
