@@ -1,0 +1,3 @@
+# Article 9. Ocupació d’espai
+1. Amb independència de l’espai sol·licitat per a la instal·lació de la terrassa, el Comú determina quin és el lloc i la superfície autoritzada sobre la base d’una millor distribució dels espais públics i en la preferència del pas de vianants enfront de les terrasses.
+2. En el cas que l’establiment sol·liciti la instal·lació d’una terrassa que excedeixi de la línia de façana del mateix establiment es requereix que el sol·licitant aporti un document signat amb el vistiplau dels propietaris de l’immoble davant del qual es vol instal·lar part, o la totalitat, de la terrassa.
