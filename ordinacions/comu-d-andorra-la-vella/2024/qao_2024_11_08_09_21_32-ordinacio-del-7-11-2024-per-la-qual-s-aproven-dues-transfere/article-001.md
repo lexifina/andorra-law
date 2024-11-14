@@ -1,0 +1,2 @@
+# Article 1
+S’aproven dues transferències de crèdit de despesa de capital a la partida 50101/15500/607100 (Urbanisme/Vies Púb.Gral./Vies públiques), per un import de 600.000 €, per poder dur a terme el projecte de construcció d’un parc i un aparcament a l’antic Camí Ral per un import de 500.000 €, i el projecte de millora del sistema de captació de les fonts de la Rotonda per un import de 100.000 €.
