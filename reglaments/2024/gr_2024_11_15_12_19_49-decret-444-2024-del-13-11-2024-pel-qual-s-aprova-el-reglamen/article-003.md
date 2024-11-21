@@ -1,0 +1,3 @@
+# Article 3. Drets i deures dels obligats tributaris
+1. En el curs de la tramitació dels procediments d’arranjaments, els obligats tributaris han d’aportar a l’Administració tributària els documents, les dades, els informes, els antecedents i qualsevol altre document que sigui necessari per resoldre el cas. La informació i la documentació aportada han de ser exactes i completes, i s’han de lliurar a l’Administració tributària en el termini establert.
+2. Els obligats tributaris tenen dret a instar l’inici dels procediments d’arranjament, a ser informats de l’estat de tramitació del procediment i a ser escoltats per l’Administració tributària per exposar el seu cas.
