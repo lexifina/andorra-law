@@ -1,0 +1,11 @@
+# Article 8. Admissió d’inici
+1. L’autoritat competent disposa d’un termini de sis mesos, a comptar de la data de recepció de la sol·licitud o de l’aportació d’informació o documentació per atendre el requeriment a què fa referència l’article 7, per acordar l’admissió o inadmissió de la sol·licitud d’inici. Aquesta decisió es notifica a l’obligat tributari i a les autoritats competents de la resta d’estats afectats. Si en el termini esmentat no s’ha notificat cap decisió al respecte, la sol·licitud es considera admesa.
+2. El procediment d’arranjament s’inicia en els casos següents:
+a) Quan l’autoritat competent andorrana consideri que la sol·licitud està fonamentada i que pot donar-hi solució per si mateixa.
+b) Quan l’autoritat competent andorrana consideri que la sol·licitud està fonamentada i que no pot donar-hi solució per si mateixa. En aquest cas, ha de comunicar a l’autoritat competent de l’altre estat que ha admès l’inici del procediment i que la sol·licitud s’ha presentat en el termini establert a l’article 6, apartat 1, i s’ha d’adjuntar tota la documentació del cas. Si el conveni o el tractat que s’ha d’aplicar preveu la creació de la comissió consultiva a què fa referència l’article 10, s’ha de sol·licitar a l’Administració de l’altre estat que comuniqui la data de recepció de la documentació. Aquesta data és la data d’inici que s’ha de tenir en compte en el còmput del període per poder accedir a la comissió consultiva. Un cop es conegui aquesta data, se n’ha d’informar el sol·licitant.
+3. No s’admet l’inici del procediment d’arranjament, en els supòsits següents:
+a) Quan el conveni o el tractat que correspon aplicar no estableixi un procediment d’arranjament.
+b) Quan la sol·licitud s’hagi presentat fora del termini establert en el conveni o en el tractat o la presenti una persona no legitimada.
+c) Quan no sigui procedent iniciar un procediment d’arranjament per tractar-se d’una qüestió de dret intern i no d’una divergència o discrepància en l’aplicació del conveni o del tractat.
+d) Quan el requeriment d’esmena o d’aportar més informació s’hagi atès dins del termini però no s’hagin esmenat els defectes o no s’hagi aportat la documentació requerida.
+4. A l’efecte d’aquest article, l’autoritat competent pot sol·licitar la documentació i els informes que consideri oportuns.
