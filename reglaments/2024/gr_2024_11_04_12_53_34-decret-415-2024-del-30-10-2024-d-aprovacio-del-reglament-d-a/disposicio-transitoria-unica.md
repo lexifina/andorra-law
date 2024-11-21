@@ -1,0 +1,2 @@
+# Disposició transitòria única
+Per al compliment de les obligacions relatives als serveis essencials i importants identificats per primer cop en aquest reglament, és a dir no identificats amb anterioritat a l’Avís del 30-11-2022 pel qual es publica, per part de l’Agència Nacional de Ciberseguretat, s’estableix un període transitori de dotze mesos a comptar de la data d’entrada en vigor d’aquest reglament.
