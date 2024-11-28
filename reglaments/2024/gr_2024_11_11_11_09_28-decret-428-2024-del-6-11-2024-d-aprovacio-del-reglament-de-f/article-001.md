@@ -1,0 +1,2 @@
+# Article 1. Objecte
+L’objecte d’aquest Reglament és regular el funcionament intern de la Junta de Coordinació sobre Llengua i Formació (JCLF) i del Consell Nacional per la Llengua (CNL), les competències dels quals estan establertes a la Llei 6/2024, del 25 d’abril, de la llengua pròpia i oficial. La JCLF i el CNL estan concebuts com a organismes per coordinar la política lingüística, per aplicar la Llei de manera harmonitzada i per afavorir la participació d’institucions i societat en la promoció de la llengua pròpia i oficial.

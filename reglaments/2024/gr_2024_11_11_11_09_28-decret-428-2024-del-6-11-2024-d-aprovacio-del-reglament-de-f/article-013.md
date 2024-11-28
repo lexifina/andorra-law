@@ -1,0 +1,7 @@
+# Article 13. Procediment previ a la reunió d’aprovació dels grans objectius del Pla d’acció nacional per la llengua
+1. Perquè el Consell Nacional per la Llengua pugui decidir els grans objectius del trienni que han de constar al Pla d’acció nacional per la llengua, tres mesos abans de la reunió des del departament governamental de política lingüística s’obre un període de propostes, si escau, se suggereixen alguns grans objectius i se’n detalla el pressupost necessari.
+2. Els membres del CNL s’han de pronunciar sobre els objectius que consideren més importants i han d’especificar quin pressupost poden aportar per promoure cada objectiu, en el termini de tres mesos.
+3. Les propostes es fan per escrit i es lliuren al departament governamental encarregat de la política lingüística en paper o per via telemàtica.
+4. El director executiu recull totes les propostes i elabora, si escau dins el marc de la Junta de Coordinació sobre Llengua i Formació, un informe sobre les propostes rebudes, que fa arribar a tots els membres del CNL amb quinze dies d’antelació a la reunió, com a mínim.
+5. Si els grans objectius del PNL de l’últim trienni no s’han aconseguit totalment o parcialment, la continuació de les activitats pendents o les noves actuacions per aconseguir l’objectiu de què es tracti s’han de sotmetre al CNL juntament amb les propostes de nous objectius.
+6. El president convoca els membres del CNL a una reunió amb les formalitats que estableix el Reglament, un cop els membres han rebut les propostes de grans objectius.

@@ -1,0 +1,5 @@
+# Article 15. Reunions d’aprovació de grans objectius del Pla d’acció nacional per la llengua
+1. Les reunions per aprovar els grans objectius del Pla d’acció nacional per la llengua tenen lloc al final del període de tres anys establert al Pla. Després d’aprovar l’acta de l’última reunió, correspon al director executiu del CNL presentar el balanç de resultats del PNL de l’últim trienni.
+2. Si els grans objectius del PNL de l’últim trienni no s’han aconseguit del tot, el director executiu del Consell ha de proposar els objectius específics, les actuacions previstes i el pressupost disponible per dur-les a terme, i s’ha de sotmetre a votació la continuació de les activitats juntament amb els nous grans objectius.
+3. Un cop analitzats els objectius de l’últim trienni, el director executiu del Consell exposa els objectius presentats per al trienni següent amb el pressupost necessari.
+4. Les propostes presentades se sotmeten a votació i s’escullen els objectius més votats, de dos a quatre, per majoria simple.

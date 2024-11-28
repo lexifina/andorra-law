@@ -1,0 +1,8 @@
+# Article 14. Reunions del Consell Nacional per la Llengua
+1. Les reunions del Consell Nacional per la Llengua poden ser presencials o telemàtiques.
+2. Segons les formalitats de la convocatòria, les reunions del CNL poden ser ordinàries o extraordinàries.
+3. Segons el contingut, les reunions poden ser d’aprovació de grans objectius, de seguiment i control, o bé sectorials.
+4. Les reunions ordinàries són les que regula el Reglament. El Consell es reuneix en sessió ordinària almenys una vegada cada any, per fer balanç del Pla, i una vegada cada trienni per aprovar els grans objectius del PNL, a iniciativa del president. L’any que coincideixen l’aprovació dels grans objectius amb el balanç de la feina feta, el Consell pot debatre les dos qüestions en una mateixa reunió.
+5. Les reunions sectorials tracten d’algun dels objectius del Pla d’acció. No hi ha d’haver tots els membres, que malgrat això han de ser convocats amb l’ordre del dia corresponent per si hi volen assistir i han de rebre l’acta corresponent un cop estigui aprovada. Les reunions sectorials es fixen amb la regularitat o en les dates que estableixi el president.
+6. El Consell es pot reunir en sessions extraordinàries si les convoca el president a iniciativa pròpia o a petició d’un dels membres.
+7. El president pot invitar a assistir a qualsevol reunió especialistes, tècnics, responsables d’un sector, una entitat, una institució, un organisme o una administració i, en general, qualsevol persona que pugui assessorar el Consell o contribuir a fer efectius els objectius del CNL. Les persones convidades tenen veu però no tenen vot.
