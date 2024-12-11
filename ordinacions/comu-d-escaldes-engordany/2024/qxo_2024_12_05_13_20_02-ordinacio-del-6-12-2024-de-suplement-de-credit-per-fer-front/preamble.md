@@ -1,0 +1,5 @@
+Ordinació del 6-12-2024 de suplement de crèdit per fer front al pagament de les indemnitzacions fixades per la sentència del Tribunal de Batlles de 19 de juny de 2024.
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei 36/2021, del 16 de desembre, de les finances comunals;
+Vista la proposta de Secretaria General, de procedir al pagament de les indemnitzacions fixades per la sentència del Tribunal de Batlles de 19 de juny de 2024, per un import total de 602.194,31 €;
+Vist que la partida pressupostària existent no disposa de suficient crèdit per procedir al mencionat pagament i cal dotar-la de crèdit suplementari;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 80 de la Llei 36/2021, del 16 de desembre de les finances comunals, en la sessió de Consell de Comú celebrada en data 6 de desembre de 2024, aprova la següent Ordinació, de suplement de crèdit per fer front al pagament procedir al pagament de les indemnitzacions fixades per la sentència del Tribunal de Batlles de 19 de juny de 2024;
