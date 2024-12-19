@@ -1,0 +1,2 @@
+# Article 3. Espais i serveis
+Les dues biblioteques de la parròquia d’Encamp disposen d’espais per a la recepció dels usuaris i sales o espais infantil, juvenil i d’adults. Disposen d’ordinador públic i d’endolls per a l’ús dels dispositius personals. S’ofereixen serveis d’informació i de consulta de documents, consulta d’internet, servei de lectura a la sala, hemeroteca i servei de préstec. També disposen de servei de reprografia.
