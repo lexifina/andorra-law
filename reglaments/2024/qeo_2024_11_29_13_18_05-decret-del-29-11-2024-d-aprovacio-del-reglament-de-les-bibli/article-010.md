@@ -1,0 +1,2 @@
+# Article 10. Servei de reprografia
+Les biblioteques d’Encamp ofereixen a les persones usuàries un servei de reprografia de pagament. La reproducció de documents queda sotmesa a les restriccions establertes per la Llei sobre drets d’autor i drets veïns del Principat d’Andorra. Es poden fer impressions així com fotocopiar i escanejar documents. Els preus dels serveis s’estableixen l’Ordinació de preus públics del Comú d’Encamp vigent. L’usuari ha de fer el pagament a les dependències de les biblioteques en efectiu.
