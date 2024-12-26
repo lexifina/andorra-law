@@ -1,0 +1,4 @@
+# Article 32. Prestació de serveis a terceres parts per part del Consell Superior de la Justícia i l’Administració de justícia
+1. Quan el Consell Superior de la Justícia presti serveis a altres organismes o gestioni informació d’altres organismes se’ls ha de fer partícips d’aquesta política de seguretat de la informació.
+2. El Consell Superior de la Justícia ha de definir i aprovar els canals per a la coordinació de la informació i els procediments d’actuació per a la reacció davant d’incidents de seguretat, així com la resta d’actuacions que dugui a terme en matèria de seguretat en relació amb altres organismes.
+3. Quan el Consell Superior de la Justícia utilitzi serveis de tercers o cedeixi informació a tercers, se’ls ha de fer partícips d’aquesta política de seguretat i de la normativa de seguretat que afecta aquests serveis o informació.

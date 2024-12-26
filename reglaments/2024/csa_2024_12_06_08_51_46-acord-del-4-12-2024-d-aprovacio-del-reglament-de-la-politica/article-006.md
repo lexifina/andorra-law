@@ -1,0 +1,3 @@
+# Article 6. Finalitat de la política de seguretat de la informació
+1. La política de seguretat de la informació pretén identificar els requisits de protecció de la informació per assegurar que tots els òrgans jurisdiccionals i estructures del Consell Superior de la Justícia i l’Administració de justícia protegeixen la informació, seguint les normatives legals i reguladores aplicables al Principat d’Andorra.
+2. Igualment, la política de seguretat de la informació defineix les línies d’actuació que formen part de l’estratègia en matèria de seguretat de la informació i desenvolupa les directrius per a la gestió i la protecció dels actius d’informació del Consell Superior de la Justícia i l’ús adequat d’aquests actius.
