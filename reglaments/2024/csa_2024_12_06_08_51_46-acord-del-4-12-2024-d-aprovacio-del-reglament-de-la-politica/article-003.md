@@ -1,0 +1,3 @@
+# Article 3. Àmbit d’aplicació
+1. La política de seguretat de la informació i els procediments relacionats són aplicables a tots els òrgans jurisdiccionals i les estructures del Consell Superior de la Justícia i de l’Administració de justícia.
+2. Aquesta política s’aplica especialment als sistemes d’informació del Consell Superior de la Justícia que estan relacionats amb l’exercici dels drets per mitjans electrònics, amb el compliment dels deures per mitjans electrònics, amb l’accés a la informació o al procediment administratiu i en general a tots els sistemes que donin suport a la prestació dels serveis públics gestionats pel Consell Superior de la Justícia.

@@ -1,0 +1,3 @@
+# Article 33. Responsabilitat respecte de la gestió de la seguretat de la informació
+1. Tot el personal i col·laboradors interns i externs del Consell Superior de la Justícia i l’Administració de justícia són responsables d’assegurar el compliment dels principis d’aquesta política i dels documents normatius interns del Consell Superior de la Justícia que la desenvolupen, així com de les lleis i regulacions vigents en matèria de seguretat de la informació.
+2. El Consell Superior de la Justícia es reserva qualsevol dret d’actuació legal o disciplinària en situacions d’incompliment d’aquesta política.

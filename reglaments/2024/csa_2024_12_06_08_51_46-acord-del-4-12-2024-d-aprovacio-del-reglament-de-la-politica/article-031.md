@@ -1,0 +1,2 @@
+# Article 31. Funció diferenciada i organització i implantació del procés de seguretat
+El Consell Superior de la Justícia organitza la seva seguretat implicant-hi tots els membres i les estructures de la institució mitjançant la designació de diferents rols de seguretat amb responsabilitats clarament diferenciades, tal com es recull a l’article 7 (Organització interna de la seguretat de la informació).
