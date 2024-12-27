@@ -1,0 +1,9 @@
+# Article 11. Centre de Congressos
+1. Constitueix el fet generador la prestació dels diferents serveis al Centre de Congressos.
+2. L’import d’aquest preu públic queda fixat a l’annex 3.
+3. El pagament de l’import del preu públic es merita a la data d’acceptació del pressupost dels diferents serveis a prestar i s’haurà de satisfer d’acord amb les condicions de pagament següents:
+Pagament de reserva en ferm: Per tal que la reserva es consideri en ferm, el client haurà de retornar el pressupost degudament signat a l’adreça de correu electrònic centredecongressos@comuandorra.ad durant els quinze dies naturals posteriors a la seva recepció i abonar el 25% de l’import del pressupost en concepte de pagament a compte. Aquest percentatge serà del 75% en cas que el contractant sigui una persona física o jurídica estrangera.
+Un dia natural, el client haurà d’abonar un altre 25% de l’import total del pressupost. El 50% restant s’haurà de liquidar després de l’emissió de la factura amb un màxim de trenta dies naturals.
+En cas que el contractant sigui una persona física o jurídica no establerta legalment al Principat d’Andorra, haurà d’haver satisfet el 25% restant de l’import dels serveis contractats en set dies naturals anteriors a l’inici de l’esdeveniment.
+Cancel·lacions: En cas que el client desitgi cancel·lar els serveis contractats ho haurà de comunicar per correu electrònic a l’adreça centredecongressos@comuandorra.ad.
+Si la petició de cancel·lació s’efectua amb una antelació superior als noranta dies naturals previs a la celebració de l’esdeveniment, li serà retornat el 100% de l’import pagat a compte. Si es realitza entre els noranta i els quaranta-cinc dies abans de l’esdeveniment, se li retornarà el 50% de l’import donat a compte. Fora d’aquests terminis, no es retornarà cap import.
