@@ -1,0 +1,5 @@
+# Article 2. Funcions de la Comissió Gestora
+Als efectes del present reglament intern, la Comissió Gestora té les funcions següents:
+1. Decidir quins béns immobles propietat del Fons de reserva de jubilació són o seran destinats a arrendament, sempre que aquests compleixin els requisits legals per a la finalitat a la qual volen ser destinats i sempre que aquesta activitat compleixi amb els objectius de l’estratègia d’inversió del FRJ.
+2. Fixar, amb periodicitat anual, un barem de preus d’arrendament, per a nous contractes, d’aquells immobles que la Comissió Gestora ha decidit explotar en règim d’arrendament i que es troben subjectes al procediment general d’arrendament d’acord amb els criteris econòmics que afectin al mercat immobiliari en cada moment. Tanmateix, la Comissió Gestora ha de fixar el preu mínim d’arrendament aplicable a nous contractes.
+3. Fixar, anualment, els preus de les noves places d’aparcament d’acord amb els criteris econòmics que afectin al mercat immobiliari en cada moment.
