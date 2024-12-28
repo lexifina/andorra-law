@@ -1,0 +1,2 @@
+# Article 2. Patrocinadors
+Poden actuar com a patrocinadors les persones físiques o jurídiques andorranes o estrangeres legalment establertes a Andorra sotmeses al dret privat, que compleixin les condicions establertes en les bases reguladores de la convocatòria i que no incorrin en cap de les prohibicions per contractar amb l’Administració establertes en l’article 13 de la Llei de contractació pública.
