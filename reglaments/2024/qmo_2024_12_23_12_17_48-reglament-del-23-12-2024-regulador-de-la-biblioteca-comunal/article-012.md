@@ -1,0 +1,8 @@
+# Article 12. Ús de l’espai multimèdia
+1. L’accés a l’espai multimèdia i a Internet és lliure i gratuït per a qualsevol persona. Per fer ús de l’espai multimèdia no cal tenir carnet de préstec de la biblioteca, però és obligatori inscriure’s al taulell de préstec. L’horari d’utilització de l’espai és el d’obertura de la biblioteca.
+2. En cas de molta afluència a l’espai, es limitarà el temps d’utilització a una hora per persona.
+3. Els ordinadors són d’ús públic. No es permet canviar-ne la configuració ni instal·lar-hi cap programa extern. No es pot guardar cap document personal a l’escriptori o en carpetes dels ordinadors. Els ordinadors els encén i els apaga exclusivament el personal de la biblioteca.
+En cas de dubte sobre el funcionament dels ordinadors, cal avisar el personal de la biblioteca. En cap cas l’usuari pot provar d’arreglar-los sol.
+4. Es dona prioritat a l’ús d’Internet per a la recerca d’informació davant de l’ús personal de consulta del correu electrònic, les xarxes socials o els xats.
+5. Els usuaris tenen l’obligació de llegir qualsevol notícia relacionada amb qüestions de drets d’autor que aparegui en la informació consultada i respectar-la.
+6. Malgrat que la biblioteca disposa de mitjans informàtics per bloquejar l’accés a pàgines de contingut pornogràfic o violent, o que vulneri els drets humans o amb continguts visuals que fereixin la sensibilitat d’altres usuaris, no es garanteix el bloqueig absolut, per la qual cosa el seu accés està prohibit. La biblioteca no es fa responsable en cap cas de la informació que els menors puguin recuperar o a la qual puguin accedir mitjançant Internet.

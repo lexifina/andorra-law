@@ -1,0 +1,8 @@
+# Article 8. Terminis de préstec del fons de la biblioteca
+1. Cada lector pot emportar-se un màxim de vuit documents, siguin impresos (llibres, revistes o material complementari de la biblioteca), siguin documents audiovisuals o sonors.
+2. Els terminis per al retorn són de trenta dies naturals per als documents impresos i de quinze dies naturals per a la resta. Es podran prorrogar fins a un màxim de tres vegades, sempre que no hi hagi cap reserva. La pròrroga es pot sol·licitar per telèfon o per correu electrònic.
+3. Els documents en préstec poden ser reservats pels usuaris i s’estableix una llista d’espera en funció de la data de la sol·licitud. La biblioteca enviarà una notificació al correu electrònic de l’usuari quan el document estigui a la seva disposició. Si en el termini de deu dies naturals l’usuari no ha executat el préstec, la reserva es donarà per cancel·lada.
+4. La biblioteca permet préstecs especials per a les entitats; sempre que l’entitat designi i acrediti una persona responsable del material prestat. El període de préstec pot ser de fins a quaranta-cinc dies naturals i es poden prestar fins a trenta documents.
+5. Els materials prestats s’han de tornar tots el dia prefixat, en finalitzar el termini principal o les pròrrogues autoritzades, per tal d’agilitar el servei de préstec. En cas de pèrdua o de destrucció d’un document, s’ha de restituir si és possible o portar un document similar.
+6. El retorn de documents cal fer-lo preferentment on s’hagi fet el préstec. La biblioteca també disposa d’una bústia exterior de retorn de documents disponible quan està tancada.
+7. No obstant l’anterior, l’usuari queda subjecte al reglament de la biblioteca on sol·liciti el servei.
