@@ -1,0 +1,5 @@
+# Article 3. Utilització
+1. El desenvolupament de totes les activitats que es realitzin en aquests espais hauran de complir la normativa vigent en cada moment.
+No s’autoritzarà la cessió dels espais per a la realització d’actes que promoguin l’apologia de la violència, la intolerància o amb qualsevol contingut discriminatori, sigui de gènere, sexe, raça, cultura i/o religió. I en general qualsevol acte que sigui contrari a l’ordre públic, a la convivència ciutadana o als valors democràtics.
+2. La utilització dels espais implica l’acceptació íntegra d’aquest reglament i de les condicions establerts a la resolució d’autorització, amb el corresponent pagament del preu públic en els termes establerts a l’Ordinació de preus públics.
+3. El Comú es reserva expressament el dret de no autoritzar la cessió temporal dels espais comunals, quan ho consideri justificat, ja sigui per motius d’interès públic, per incompliment dels requisits establerts en aquest reglament o per altres raons que assegurin la correcta gestió dels espais.
