@@ -1,0 +1,3 @@
+# Article 2. Estat de despeses i d’ingressos
+1. En l’estat de despeses del Comú d’Andorra la Vella es concedeixen crèdits per un import de 56.412.883,15 €, als quals s’hauran d’incorporar els crèdits pressupostaris del 2024 que s’aprovin conseqüència de l’estat de comptes.
+2. El pressupost de despeses es finança amb els drets econòmics que es preveuen liquidar durant l’exercici especificades en l’estat d’ingressos ordinaris del Comú d’Andorra la Vella, estimats en un total de 53.770.143,33 € i amb l’import de 2.642.739,82 € que correspon al dèficit de caixa de l’exercici, que es finançarà amb les operacions d’endeutament que siguin necessàries d’acord amb l’article 18 d’aquesta ordinació.
