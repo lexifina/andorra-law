@@ -1,0 +1,4 @@
+# Article 19. Desplaçaments amb mitjans de locomoció dins del territori andorrà.
+1. Els desplaçaments amb mitjans de locomoció dins del territori andorrà són el concepte pel qual el personal del Comú, quan hi està autoritzat i per raons de servei o formació, utilitza el seu propi vehicle o utilitza un mitjà de transport públic, durant la seva jornada laboral o fora d’ella, dins el territori nacional.
+2. Aquest concepte es reemborsa a 0,33 euros/Km. També es reemborsa el preu dels aparcaments i si el desplaçament és amb mitjans de transport públic es reemborsarà el preu dels bitllets en el termini màxim de quinze dies a comptar del de la presentació dels justificants corresponents al Departament de Recursos Humans.
+3. Com a norma general, i sempre que això sigui possible, tots els desplaçaments es realitzaran amb vehicles propis del Comú. El Comú no es farà càrrec de les possibles sancions que puguin recaure sobre el conductor.
