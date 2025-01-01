@@ -1,0 +1,3 @@
+# Article 17. Control pressupostari en l’exercici de la funció interventora
+D’acord amb l’article 93 de la Llei 36/2021 de les finances comunals, el control pressupostari de l’òrgan interventor adopta les modalitats de control de legalitat, control d’oportunitat econòmica, control financer i control d’eficàcia, l’abast dels quals s’estableix als articles 94 a 100.
+Les normes que han de seguir-se en les funcions de control anteriors s’inclouen en l’ordinació reguladora de la Intervenció Comunal del Comú d’Encamp i de l’exercici del control pressupostari aprovada en sessió de Consell de Comú el dia 28 de novembre de 2024.
