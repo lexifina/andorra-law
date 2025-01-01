@@ -1,0 +1,2 @@
+# Disposició derogatòria.
+Es deroga el Decret 133/2024, del 27-3-2024, de modificació del Reglament dels preus públics i del cost de referència dels serveis socials i sociosanitaris per a persones amb discapacitat, sense perjudici de la vigència del Decret de l’11-3-2020 d’aprovació del Reglament dels preus públics i del cost de referència dels serveis socials i sociosanitaris per a persones amb discapacitat, que es manté en vigor amb les modificacions introduïdes per aquest Decret.
