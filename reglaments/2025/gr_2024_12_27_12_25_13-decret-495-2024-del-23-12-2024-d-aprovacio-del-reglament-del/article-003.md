@@ -1,0 +1,3 @@
+# Article 3. Àmbit territorial i adscripció
+1. El Registre de Professionals Titulats, Col·legis i Associacions Professionals és únic per a tot el territori del Principat d’Andorra.
+2. El Registre queda adscrit a l’àrea competent en matèria d’entitats jurídiques i professions titulades del ministeri encarregat de la justícia, en tant que ministeri competent en matèria de professions titulades, sense perjudici de les competències del ministeri encarregat de la salut en matèria de professions titulades de la salut, segons preveu la disposició addicional segona de la Llei 39/2022, de l’1 de desembre, reguladora de les professions titulades de la salut.
