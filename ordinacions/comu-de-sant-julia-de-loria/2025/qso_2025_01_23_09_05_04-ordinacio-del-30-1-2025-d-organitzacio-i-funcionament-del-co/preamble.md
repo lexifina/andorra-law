@@ -1,0 +1,10 @@
+Ordinació del 30-1-2025 d’organització i funcionament del Comú de Sant Julià de Lòria.
+Exposició de motius
+Vist l’article 79 de la Constitució del Principat d’Andorra, relatiu a la potestat normativa i l’autogovern dels comuns.
+Vist l’article 5.1 de la Llei qualificada de delimitació de competències dels Comuns, del 4 de novembre de 1993, i posteriors modificacions, relatiu a la potestat normativa dels comuns;
+Vist l’article 4.14 de la Llei qualificada de delimitació de competències dels Comuns, del 4 de novembre de 1993, i posteriors modificacions, segons el quin és competència dels comuns, en el terme de la respectiva parròquia, l’organització institucional dels seus òrgans, formes i procediments d’actuació dins el marc assenyalat per la Constitució, la Llei i els usos i costums;
+Vista la Ordinació del Comú de Sant Julià de Lòria d’organització i funcionament dels comuns publicada al BOPA núm. 79 de data 22 de desembre de 2011, que derogava l’anterior Reglament de funcionament dels comuns, de 13 de desembre de 1995.
+Vist que des del 2011, la realitat tecnològica i funcional del Comú de Sant Julià de Lòria ha evolucionat de forma significativa, passant de reunions presencials i un ús habitual del paper, a actes realitzats per videoconferència i ús de mitjans telemàtics per un criteri mediambiental pròsper i un desenvolupament sostenible perdurable.
+A tal efecte, la present Ordinació presenta canvis respecte de l’anterior en relació a la convocatòria dels diferents òrgans col·legiats del Comú (Comissions, Junta de Govern i Consell de Comú) amb la finalitat de prioritzar l’ús dels mitjans telemàtics així com permetent l’assistència remota a les reunions de dits òrgans amb unes garanties que es concreten al cos del present document normatiu; així mateix, i amb l’única finalitat de donar un servei més eficaç i àgil al ciutadà, s’ha ampliat la delegació de competències del Consell de Comú i a la delegació de signatura del cònsol major.
+El Comú de Sant Julià de Lòria, en la sessió Ordinària del Consell de Comú del 30 de gener del 2025, aprova la següent:
+Ordinació d’organització i funcionament del Comú de Sant Julià de Lòria
