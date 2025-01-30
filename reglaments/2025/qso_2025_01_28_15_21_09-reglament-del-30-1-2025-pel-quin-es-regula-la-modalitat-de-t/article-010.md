@@ -1,0 +1,5 @@
+# Article 10. Autorització del procediment ordinari
+1. El treballador que interessi realitzar el teletreball en la seva modalitat ordinària, ho ha de sol·licitar amb els requeriments establerts al present Reglament i ho ha de traslladar pels canals habilitats a tal efecte, al Departament de gestió i desenvolupament de persones.
+2. El Cap del servei o departament al quin estigui adscrita la persona interessada o, en cas que la interessada sigui un cap de servei o departament, la Secretària General, ha d’emetre un informe relatiu a la sol·licitud. Aquest informe s’haurà de traslladar al Departament de gestió i desenvolupament de persones.
+3. Rebuts els informes dels apartats anteriors, el Departament de gestió i desenvolupament de persones haurà d’elaborar un informe per sotmetre la sol·licitud a la Comissió de Gestió de Persones.
+4. Havent acordat la Comissió de Gestió de Persones el que correspongui al respecte de la sol·licitud presentada, es sotmetrà la decisió a la Junta de Govern, òrgan que acordarà estimar o desestimar la petició del treballador interessat en realitzar el teletreball en la seva modalitat ordinària.
