@@ -1,0 +1,2 @@
+# Article 16. Revocació del procediment simplificat
+En qualsevol moment de la prestació del teletreball per la modalitat simplificada, el Cap del Servei o Departament al qual estigui adscrit el treballador o, en cas que el teletreball sigui prestat pels propis caps o directors, la Secretària General, juntament amb el Cap del Departament de gestió i desenvolupament de persones i el Conseller de Gestió de Persones, poden revocar l’autorització del teletreball del treballador, justificant-ne les causes.

@@ -1,0 +1,3 @@
+# Article 11. Renovació del procediment ordinari
+1. Les renovacions del procediment ordinari seran mensuals, fins a un màxim de dotze (12) mesos, de forma tàcita amb la prèvia comunicació del treballador mitjançant correu electrònic al Departament de gestió i desenvolupament de persones, sempre i quan no concorrin causes que facin revocar el teletreball.
+2. Esgotats els dotze (12) mesos de teletreball per part de la persona interessada, no es podrà renovar, havent-se de reincorporar presencialment al seu lloc de treball, tret que s’hagi presentat una nova sol·licitud per part del treballador i s’hagi autoritzat.
