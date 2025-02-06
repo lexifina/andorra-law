@@ -1,0 +1,8 @@
+Decret del 15-1-2025 d’aprovació del Reglament intern de protocol, cerimonial i d’honors i distincions atorgats en l’àmbit comunal.
+Exposició de motius
+L’article 27.2 de la Llei 12/2022, del 12 de maig, de protocol i cerimonial, encomana als comuns, de manera conjunta, l’establiment per via reglamentària dels honors i distincions atorgats en l’àmbit local.
+Ampliant aquest mandat, la Disposició final segona d’aquesta Llei assenyala que correspon als comuns establir un reglament intern de protocol i cerimonial d’acord amb els usos i costums, i, alhora, indica que aquell reglament establirà “… entre d’altres, l’ús de l’himne, dels abillaments tradicionals i de les insígnies.”
+Donant compliment a aquests dos mandats, els comuns han treballat conjuntament per aprovar els seus respectius reglaments que s’ajustin als usos i costums de cada parròquia.
+Ambdós mandats de desenvolupament reglamentari troben el seu marc en les competències que l’apartat 13 de l’article 4 de la Llei qualificada de delimitació de competències dels comuns, de data 4 de novembre de 1993, atribueix als comuns i que són: “L’organització institucional dels seus òrgans, formes i procediments d’actuació dins el marc assenyalat per la Constitució, les lleis generals i els usos i costums.”
+Les competències atribuïdes per aquell apartat, que, mantenint la mateixa redacció va passar a ser el 14 en la modificació introduïda per la Llei 19/2017, del 20 d’octubre, permeten la promulgació d’aquest Reglament.
+En conseqüència, amb la finalitat de deixar assentats els procediments de protocol i cerimonial, i d’atorgament d’honors i distincions en l’àmbit parroquial, el comú d’Encamp, en la sessió del Consell de Comú del dia 18 de desembre del 2024, ha aprovat el següent
