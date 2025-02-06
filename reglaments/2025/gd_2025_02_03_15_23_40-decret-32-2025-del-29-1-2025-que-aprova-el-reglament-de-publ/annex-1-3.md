@@ -1,0 +1,3 @@
+# Annex 1. Proposta d’activitats per a l’avaluació 1
+Activitats professionals i tasques | Proposta d’exemples d’activitats
+3.1. Gestionar les emocions en l’àmbit personal i l’interpersonal (AP3.1.1) 3.2. Cooperar en la consecució de tasques o activitats gràcies a les sinergies establertes en el treball en equip (AP3.2.1) 3.3. Desenvolupar el benestar físic i emocional (AP3.3.1) 3.4. Evitar actituds discriminatòries i poc equitatives (AP3.4.1) 3.5. Resoldre conflictes grupals (AP3.5.1) | • Activitats psicomotrius • Activitats en el medi natural • Activitats d’expressió corporal • Jocs de cooperació i oposició • Activitats d’escalfament muscular • Situacions motrius en esdeveniments fisicoesportius (activitats d’animació) • Etc.
