@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquest Decret, d’acord amb el que s’estableix al Decret 309/2024, del 31-7-2024, d’ordenament de formació professional inicial i de batxillerat professional del sistema educatiu andorrà, que desenvolupa la Llei 21/2021, de modificació de la Llei 17/2018, del 26 de juliol, d’ordenament del sistema educatiu andorrà, publica els documents descriptius de les proves oficials de batxillerat professional corresponents a les formacions de batxillerat professional amb els programes educatius renovats.
