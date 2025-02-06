@@ -1,0 +1,2 @@
+# Article 12. Coordinació del protocol o cerimonial
+El/la secretari/ària general del Comú ordena i coordina el protocol i cerimonial comunal, tot vetllant perquè en tots els actes oficials organitzats pel Comú es mantingui la precedència de les autoritats i la prelació del cos directiu i persones assimilades que ve determinada per les directrius del Comú. Aquesta comesa es pot delegar en la persona encarregada del protocol.
