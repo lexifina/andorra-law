@@ -1,0 +1,7 @@
+# Article 7. Valoració de la prestació o acció i potestat de comprovació de les dades
+1. Els serveis socials del Comú d’Encamp valoren i verifiquen la documentació presentada de conformitat amb els requisits establerts en aquesta Ordinació.
+2. La falsedat o l’ocultació d’informació en les dades comporta la revocació de la prestació i el reintegrament de l’import de la mateixa prestació.
+3. Així mateix, una vegada atorgada favorablement, el departament encarregat dels serveis socials efectua un seguiment de la prestació econòmica per a l’ajut a l’habitatge i les accions de millora per a l’augment d’oferta d’habitatge de lloguer i, en cas d’incidències rellevants, ho comunica a la comissió encarregada dels afers socials.
+4. Els barems per atorgar la prestació econòmica per a l’ajut a l’habitatge de lloguer o l’ajut excepcional són aprovats anyalment pel Comú d’Encamp en l’Ordinació de pressupost. (annex I)
+5. Pel que fa a la residència del beneficiari a la parròquia, es valora mitjançant la comprovació de dades que consten al cens de població, si escau, i mitjançant demanda d’aportació de documentació complementària, com el contracte de lloguer i/o un altre document que acrediti la residència efectiva i permanent a la parròquia.
+6. El nucli de convivència és verificat pel servei encarregat dels serveis socials mitjançant consulta al cens de població i amb la verificació del domicili.
