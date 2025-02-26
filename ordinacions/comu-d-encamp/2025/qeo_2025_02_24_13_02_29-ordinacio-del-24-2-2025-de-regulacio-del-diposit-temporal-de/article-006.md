@@ -1,0 +1,4 @@
+# Article 6. Materials permesos en el dipòsit temporal a l’exterior relacionat amb el desenvolupament d’una activitat econòmica
+1. En els dipòsits temporals de material a l’exterior es permet dipositar qualsevol material, inclòs material auxiliar i maquinària, sempre que aquest sigui necessari per al desenvolupament de l’activitat econòmica, però mai material de rebuig.
+2. Si s’emmagatzema material tòxic, perillós i/o el vessament del qual sigui susceptible de contaminar el medi (pintures, carburants, dissolvents o similars), aquest ha d’estar emmagatzemat en condicions de seguretat mitjançant cubetes de retenció de líquids i/o en recintes tancats, d’acord amb la normativa sectorial d’aplicació.
+3. En cas d’emmagatzemar vehicles i/o maquinària, aquests només poden ser els adscrits a l’activitat econòmica que s’hi desenvolupi i s’han de preveure els mitjans necessaris per a evitar el vessament d’hidrocarburs.
