@@ -1,0 +1,4 @@
+# Article 11. Procediment sancionador
+1. Les infraccions a l’Ordinació del dipòsit de material a l’exterior poden donar lloc a la incoació d’un expedient sancionador i a la imposició de la sanció prevista en cada cas, d’acord amb el procediment sancionador regulat en el Reglament del procediment sancionador vigent i en el Codi de l’Administració.
+2. En cas que s’hagi de retirar el material, vehicles i/o maquinària o modificar algun element constructiu, i en tots aquells altres casos en què resulti possible corregir els fets constitutius d’infracció, en incoar-se l’expedient sancionador es dona a l’interessat un termini raonable (d’un a sis mesos) per dur a terme les actuacions requerides.
+En cas que l’infractor dugui a terme les actuacions requerides en el termini concedit, l’òrgan competent acorda revocar la proposta de sanció, el sobreseïment i l’arxiu definitiu de l’expedient.
