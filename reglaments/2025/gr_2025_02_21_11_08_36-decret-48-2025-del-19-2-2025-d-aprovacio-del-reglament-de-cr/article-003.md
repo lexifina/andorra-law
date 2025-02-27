@@ -1,0 +1,10 @@
+# Article 3. Funcions i presa de decisions
+1. La CIUSS té com a funcions principals:
+a) Coordinar les polítiques i les accions que impactin en la salut humana, l’animal i l’ambiental.
+b) Vetllar perquè s’estableixin sistemes integrats i coordinats de vigilància i avaluació de riscos, per identificar i analitzar les eventuals amenaces per a la salut pública que s’originen en la interrelació entre la salut animal, la salut humana, el medi ambient i el canvi climàtic i que poden influir en la salut pública i afectar-la, com també fer propostes per poder-les prevenir i mitigar i donar-hi resposta.
+c) Proposar i impulsar els protocols i les accions de resposta conjunta a situacions d’emergència sanitària, com l’aparició d’agents infecciosos de caràcter zoonòtic que puguin derivar en el desenvolupament d’epidèmies, així com les afectacions del medi natural que poden generar desastres naturals que poden acabar impactant en la salut pública.
+d) Avaluar periòdicament i de manera permanent l’impacte de les polítiques, les estratègies, els plans, els programes, els protocols i les accions que s’implementin, establint indicadors per mesurar els resultats, i elaborar informes periòdics per valorar els avenços fets i poder ajustar aquestes accions en funció de la seva evolució.
+e) Promoure la consciència pública i la formació en l’enfocament una sola salut, representar Andorra en els fòrums internacionals una sola salut i donar resposta a les demandes dels organismes internacionals en la matèria.
+f) La CIUSS també assumeix la coordinació per donar resposta als informes, els qüestionaris i altres documents que s’hagin de trametre o sol·licitin els organismes internacionals que estiguin vinculats a la seva missió, així com la gestió de les relacions amb aquests organismes, si escau.
+g) Col·laborar, impulsar i promoure la investigació, els estudis i la innovació en els àmbits que són objecte de la CIUSS.
+2 Atenent el seu caràcter col·legiat, la presa de decisions de la CIUSS es fa d’acord amb el consens de tots els membres que la componen.
