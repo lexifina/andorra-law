@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament relatiu a la creació i la utilització del segell oficial “Carn de qualitat de corder i cabrit transhumant d’Andorra” i la creació de l’ajut al foment per a la producció de “Carn de qualitat de corder i cabrit transhumant d’Andorra”, que entra en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament relatiu a la creació i la utilització del segell oficial “Carn de qualitat de corder i cabrit transhumant d’Andorra” i la creació de l’ajut al foment per a la producció de “Carn de qualitat de corder i cabrit transhumant d’Andorra”

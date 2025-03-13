@@ -1,0 +1,3 @@
+## Capítol segon. Ajuts al foment de la producció de “Carn de qualitat de corder i cabrit transhumant d’Andorra”
+# Article 13. Beneficiaris
+Els beneficiaris potencials dels ajuts que es creen amb aquest Reglament són totes les persones físiques o jurídiques que consten com a titulars d’una explotació agrària degudament inscrita al REA del ministeri encarregat de l’agricultura, i també les agrupacions de productors legalment constituïdes que hagin fet la sol·licitud i estiguin autoritzades per produir i comercialitzar carn de corder i cabrit amb el segell oficial “Carn de qualitat de corder i cabrit transhumant d’Andorra”, d’acord amb les condicions que s’estableixen en aquest Reglament.

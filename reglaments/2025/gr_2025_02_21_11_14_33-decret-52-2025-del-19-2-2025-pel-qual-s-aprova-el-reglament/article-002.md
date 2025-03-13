@@ -1,0 +1,5 @@
+# Article 2. Segell “Carn de qualitat de corders i cabrits transhumants d’Andorra”
+1. El segell “Carn de qualitat de corder i cabrit transhumant d’Andorra” és un distintiu oficial propietat del Govern d’Andorra que s’atorga a la carn de corder i cabrit que es produeix i comercialitza d’acord amb el que s’estableix en aquest Reglament i que és controla de conformitat amb el que s’estipula a la Llei 18/2018.
+2. La representació gràfica del segell de “Carn de qualitat de corder i cabrit transhumant d’Andorra” s’estableix de conformitat amb el model descrit en l’annex I i el Llibre d’estil respectiu.
+3. Les representacions gràfiques poden variar depenent de si estan destinades a la publicitat o bé a la comercialització i l’etiquetatge. En qualsevol cas aquestes variacions –que han de ser considerades formes oficials del segell– s’estableixen en l’annex I i en el Llibre d’estil del segell “Carn de qualitat de corder i cabrit transhumant d’Andorra”.
+4. Els operadors autoritzats a fer ús del segell han d’etiquetar els productes de conformitat amb l’annex I i les normes establertes al Llibre d’estil.
