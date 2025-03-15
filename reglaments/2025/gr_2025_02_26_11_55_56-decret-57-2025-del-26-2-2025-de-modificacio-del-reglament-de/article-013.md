@@ -1,0 +1,5 @@
+# Article 13. Condicions de titulació específiques dels directors de seguretat
+1. Per obtenir l’autorització d’exercici com a director de seguretat, és necessari disposar d’una titulació d’ensenyament superior, com a mínim, del nivell 6A del Marc andorrà de qualificacions (MAQ) en l’àmbit de la seguretat privada, emesa o reconeguda pel Govern d’Andorra.
+2. Igualment, poden obtenir l’autorització d’exercici com a director de seguretat les persones que disposin de:
+a) Titulació o certificació acreditativa d’un curs o formació professional específic en matèria de seguretat privada, emès per una entitat reconeguda com a centre de formació pel ministeri competent en matèria d’interior, en els termes previstos a l’article 25 de la Llei de seguretat privada; o
+b) Titulació o certificació acreditativa d’un curs o formació professional específic en matèria de seguretat privada, emès per una entitat docent reconeguda com a centre de formació per un estat membre de la Unió Europea i que l’habiliti per a l’exercici professional de director de seguretat en aquell estat membre.

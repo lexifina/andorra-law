@@ -1,0 +1,2 @@
+# Disposició transitòria segona. Digitalització dels llibres registre
+En el termini de dos anys, el Govern ha d’impulsar la digitalització dels llibres registre a què fa referència aquest Reglament, així com tots els que es puguin crear en un futur. L’aplicació informàtica en què es basi aquest procés de digitalització ha d’assegurar, d’acord amb l’estat de la tècnica, l’exactitud i la seguretat de les dades incorporades, mitjançant l’ús de claus d’accés i de validació.
