@@ -1,0 +1,10 @@
+# Article 71
+Rètols indicadors
+a) La instal·lació de rètols oficials indicadors és l’exclusiva competència del Comú, als efectes de vetllar per la unificació de la retolació indicadora en tota la parròquia, d’acord amb tipologia i característiques fixades pel Comú.
+b) Únicament podran sol·licitar la instal·lació de rètols oficials indicadors els titulars de comerços donats d’alta a la parròquia de Canillo i degudament registrats d’acord amb la normativa sectorial en la matèria.
+c) Els interessats en la instal·lació de rètols oficials indicadors hauran de presentar al Comú una sol·licitud amb aportació de croquis explicatiu que determini el número i la ubicació del/s rètol/s pretesa i les característiques principals.
+El comú resoldrà de forma discrecional, tenint en compte la situació concreta, i l’autorització s’entendrà efectuada amb caràcter indefinit, sense perjudici de la lliure revocació per part del comú de forma justificada.
+d) En cas d’aprovació, el Comú procedirà al subministrament i a la instal·lació del rètol indicador, d’acord amb les característiques pròpies de la senyalització unificada, a les costes del propi peticionari, d’acord amb l’Ordinació de Preus Públics del Comú de Canillo. Qualsevol autorització queda condicionada al pagament de la liquidació que en resulti.
+e) El Comú assumeix el subministrament, instal·lació i manteniment dels suports dels rètols, que romandran sempre titularitat del Comú, i en els quals es podran fixar altres rètols degudament autoritzats.
+La conservació del rètol, serà a càrrec de la persona o entitat autoritzada, que resta obligada a mantenir-los en bon estat i condicions i a substituir-lo o suprimir-lo quan presenti símptomes de degradació. Tot prèvia autorització del Comú.
+f) Queda prohibida la col·locació d’altres rètols indicadors, de qualsevol tipus, que no siguin els oficials subministrats i autoritzats pel Comú d’acord amb el present article. El no compliment de les disposicions contingudes en el present article, serà considerada infracció administrativa, susceptible de sanció, d’acord amb l’article 65.

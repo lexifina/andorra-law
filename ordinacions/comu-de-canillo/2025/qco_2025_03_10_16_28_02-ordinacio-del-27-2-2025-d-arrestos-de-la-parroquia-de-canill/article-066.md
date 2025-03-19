@@ -1,0 +1,3 @@
+# Article 66
+Cas de que el bestiar, tant menut com gros, entri dins d’un terreny particular sense permís, el propietari del terreny podrà realitzar la corresponent denuncia al Comú. En aquest cas el bander es personarà al lloc dels fets per a l’aixecament d’acta per a iniciar el corresponent expedient sancionador i per al bandeig del bestiar.
+El propietari del bestiar invasor serà sancionat amb 150€ per cap en el cas de bestiar gros i amb 5€ per cap en el cas de bestiar menut, amb un mínim de 150€. En tot cas, aquesta sanció serà sense perjudici dels danys que el bestiar hagi pogut ocasionar en el terreny.
