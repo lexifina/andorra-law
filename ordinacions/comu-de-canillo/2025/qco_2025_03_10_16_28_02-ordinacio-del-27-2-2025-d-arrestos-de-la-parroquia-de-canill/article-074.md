@@ -1,0 +1,6 @@
+## Capítol VI. Sanitat
+# Article 74
+Queda prohibit llençar o dipositar escombraries o deixalles de qualsevol mena fora dels contenidors destinats a tal efecte, en tot el territori de la parròquia, salvat d’autorització del Comú.
+Tot infractor serà sancionat amb una sanció que podrà anar de 150€ com a mínim fins a 3.000€, quedant l’infractor obligat a retirar-les, podent fer-ho el Comú a les seves costes. Per graduar la sanció es pren en consideració la quantitat de les escombraries o deixalles dipositades, l’impacte en la salut pública i el medi ambient, les circumstàncies eventuals que poden agreujar o atenuar la responsabilitat i si hi ha reiteració per part de la persona responsable.
+Els immobles disposaran dels contenidors necessaris, seguint el disseny homologat fixat pel Comú. Les escombraries es dipositaran en els contenidors en bosses degudament tancades. En els casos d’utilització individual o específica dels contenidors, els usuaris es veuran obligats a mantenir-los en perfecte estat de neteja i de conservació. Als infractors se’ls imposarà una sanció de 90,15€.
+Les comunitats de propietaris de conjunts residencials seran responsables administrativament de l’incompliment d’aquesta disposició per part dels seus veïns, salvat prova en contrari i/o que identifiqui a l’infractor.
