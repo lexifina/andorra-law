@@ -1,0 +1,5 @@
+# Article 58. Modificació de l’article 188 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+Es modifica l’apartat 2 de l’article 188 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, que queda redactat de la manera següent:
+“Article 188. Supervisió de les exposicions a ECC
+[...]
+2. Les entitats han d’avaluar, mitjançant anàlisis d’hipòtesis i proves de resistència adequades, si el nivell de fons propis mantingut per fer front a les exposicions a ECC, incloses les potencials exposicions creditícies futures o contingents, les exposicions derivades de les contribucions al fons per impagaments i, quan l’entitat actuï com a membre compensador, les exposicions resultants dels acords contractuals a què es refereix l’article 190, té una relació adequada amb els riscos inherents a aquestes exposicions.”

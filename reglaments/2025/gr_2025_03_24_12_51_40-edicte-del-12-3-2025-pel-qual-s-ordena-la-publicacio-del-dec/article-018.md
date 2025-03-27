@@ -1,0 +1,7 @@
+# Article 18. Modificació de l’article 42 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+Es modifica el paràgraf primer, que passa a ser l’apartat 2, i s’insereix un nou apartat 1 a l’article 42 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, que queden redactats de la manera següent:
+“Article 42. Amortització dels instruments de capital de nivell 2
+1. L’import total dels instruments de capital de nivell 2 amb un venciment residual de més de cinc anys es considera element del capital de nivell 2.
+2. Tal com disposa la lletra c de l’apartat 2 de l’article 35 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, la mesura en què els instruments de capital de nivell 2 es consideren elements del capital de nivell 2 en els cinc anys anteriors al seu venciment s’ha de calcular multiplicant el resultat obtingut en el càlcul a què es refereix la lletra a següent per l’import a què es refereix la lletra b següent:
+a) El valor comptable dels instruments el primer dia del període de cinc anys anterior al venciment contractual dividit pel nombre de dies d’aquest període;
+b) El nombre de dies restants fins al venciment contractual dels instruments.”

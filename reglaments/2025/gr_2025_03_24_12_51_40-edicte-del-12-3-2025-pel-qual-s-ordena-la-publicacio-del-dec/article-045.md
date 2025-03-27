@@ -1,0 +1,5 @@
+# Article 45. Modificació de l’article 154 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+Es modifica l’apartat 3 de l’article 154 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, que queda redactat de la manera següent:
+“Article 154. Reconeixement de la reducció del risc de crèdit en posicions de titulització
+[...]
+3. No obstant el que es disposa en l’apartat 2, els proveïdors admissibles de cobertura del risc de crèdit mitjançant garanties personals que s’enumeren a la lletra g de l’apartat 1 de l’article 116 han de tenir assignada una avaluació creditícia d’una ECAI reconeguda que correspongui com a mínim al nivell 2 de qualitat creditícia en el moment en què s’hagi reconegut per primera vegada la cobertura del risc de crèdit i al nivell 3 com a mínim en endavant.”

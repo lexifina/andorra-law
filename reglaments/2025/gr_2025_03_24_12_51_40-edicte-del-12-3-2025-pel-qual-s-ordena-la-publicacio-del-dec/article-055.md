@@ -1,0 +1,2 @@
+# Article 55. Supressió de la lletra a de l’apartat 1 de l’article 185 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+S’elimina la lletra a de l’apartat 1 de l’article 185 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió.

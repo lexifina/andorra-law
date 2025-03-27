@@ -1,0 +1,5 @@
+# Article 46. Modificació de l’article 157 ter del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+S’afegeix un nou apartat 6 a l’article 157 ter del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, que queda redactat de la manera següent:
+“Article 157 ter. Determinació del punt d’unió (A) i del punt de separació (D)
+[...]
+6. A fi de calcular els punts d’unió (A) i els punts de separació (D) d’una titulització sintètica, l’entitat originadora de la titulització ha de tractar el valor d’exposició de la posició de titulització corresponent a l’excés de marge sintètic al qual es refereix a la lletra e de l’apartat 1 de l’article 153 com un tram, i ha d’ajustar els punts d’unió (A) i els punts de separació (D) dels altres trams que reté afegint el valor d’exposició al saldo pendent del conjunt d’exposicions subjacents en la titulització. Les entitats que no siguin l’originadora no han de fer aquest ajust.”
