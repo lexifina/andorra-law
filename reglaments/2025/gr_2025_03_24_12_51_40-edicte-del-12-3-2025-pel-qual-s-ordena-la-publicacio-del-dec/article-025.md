@@ -1,0 +1,2 @@
+# Article 25. Eliminació de l’apartat 2 de l’article 64 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+S’elimina l’apartat 2 de l’article 64 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, sobre exigències en matèria de càlcul i de comunicació de la informació.

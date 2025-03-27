@@ -1,0 +1,2 @@
+# Article 23. Eliminació de la secció segona del capítol primer del títol III del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+S’elimina la secció segona del capítol primer del títol III, que conté únicament l’article 62 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, sobre exigències en matèria de càlcul i de comunicació de la informació.

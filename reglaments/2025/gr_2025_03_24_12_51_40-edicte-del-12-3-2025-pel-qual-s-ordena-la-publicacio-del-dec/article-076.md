@@ -1,0 +1,4 @@
+# Article 76. Modificació de l’article 258 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió
+Es modifica l’article 258 del Reglament de desenvolupament de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, que queda redactat de la manera següent:
+“Article 258. Definició de gran exposició
+Tal com disposa la lletra b de l’apartat 3 de l’article 78 de la Llei 35/2018, del 20 de desembre, de solvència, liquiditat i supervisió prudencial d’entitats bancàries i empreses d’inversió, es considera “gran exposició” l’exposició contreta per una entitat respecte d’un client o un grup de clients vinculats entre si quan el seu valor sigui igual o superior al 10% del seu capital de nivell 1.”
