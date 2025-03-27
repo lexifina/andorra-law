@@ -1,0 +1,2 @@
+# Article 19. Representants en competicions internacionals
+L’Administració general ha d’establir, als plecs de bases i als contractes per atorgar ajuts o subvencions, que les persones que representen Andorra en competicions internacionals esportives o d’altra mena parlin en català quan fan declaracions públiques a Andorra, i que parlin en català quan fan declaracions públiques fora d’Andorra si el context ho permet.

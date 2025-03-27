@@ -1,0 +1,5 @@
+# Article 5. Usos orals a l’Administració
+1. En les comunicacions orals, tot treballador de l’Administració general o de l’Administració de justícia, quan està de servei, s’ha d’adreçar en català a l’administrat, independentment de la llengua amb què l’administrat se li adreci. En queden exceptuats els casos previstos en aquest Reglament.
+2. Aquesta mesura s’estén a les comunicacions telefòniques, les comunicacions orals telemàtiques i les comunicacions per altaveu.
+3. Si l’administrat afirma que no entén la llengua catalana, el treballador de l’Administració general o de l’Administració de justícia pot adreçar-se-li en la llengua de l’administrat o una altra llengua que entengui, si el treballador la coneix. En qualsevol cas, si l’administrat afirma que entén la llengua catalana però que no la parla, el treballador de l’organisme públic ha d’adreçar-se a l’administrat en català.
+4. Les converses entre treballadors de l’Administració general o de l’Administració de justícia, siguin del mateix organisme públic, siguin d’organismes públics diferents, s’han d’efectuar en català.
