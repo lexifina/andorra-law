@@ -1,0 +1,9 @@
+# Article 1. Àmbit d’aplicació
+1. Aquest Reglament és aplicable a l’Administració general i als òrgans que estan sota la seva direcció, així com a l’Administració de justícia.
+2. Aquest Reglament s’aplica igualment als concessionaris de serveis públics que desenvolupen la seva activitat en el marc de la gestió de serveis públics contractats per l’Administració general o l’Administració de justícia tal com estan definits a la Llei 14/2022, del 12 de maig, de contractació pública, sempre que actuïn en virtut d’aquests serveis.
+3. Aquest Reglament s’aplica:
+a) Als funcionaris, els treballadors públics interins i el personal de relació especial del Cos General i dels cossos especials i de tots els grups funcionals.
+b) Als funcionaris de l’Administració de justícia, els agents de l’Administració de justícia i el personal de relació especial.
+c) A les persones contractades, puntualment o permanentment, per l’Administració general o l’Administració de justícia, o per qualsevol societat pública, empresa o entitat inclosa en l’àmbit d’aplicació d’aquest Reglament, en l’exercici de les seves funcions o activitats d’atenció al públic com activitats lúdiques, formatives o de control, en especial personal d’estand de fira, guies culturals, guies turístics, personal auxiliar de patis i menjadors, i monitors d’esquí.
+d) A les persones que representen Andorra com a país en concursos internacionals o en competicions esportives internacionals, encara que el Govern no hagi intervingut en la selecció d’aquesta representació, i a les persones que entrenen o juguen en equips esportius del país quan ho fan en entitats que reben subvencions del Govern.
+e) A les persones que representen entitats, federacions, agrupacions i associacions culturals, esportives, polítiques, socials o sindicals, mentre actuïn com a representants d’aquests col·lectius, tant dins com fora del país.

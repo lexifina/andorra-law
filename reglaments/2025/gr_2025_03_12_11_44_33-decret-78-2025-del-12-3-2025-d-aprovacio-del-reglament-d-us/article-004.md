@@ -1,0 +1,4 @@
+# Article 4. Usos escrits a l’Administració
+1. Tota la documentació interna, amb independència del seu suport, de l’Administració general o l’Administració de justícia que està adreçada a l’interior del país, tant a l’administrat com al treballador propi, ha d’estar redactada en català, tal com estableix l’article 8.1 de la Llei de la llengua pròpia i oficial.
+2. En els escrits emesos per l’Administració general o l’Administració de justícia adreçats a l’exterior del país a territoris on el català no té reconeixement legal o administratiu, s’aplica el que estableix l’article 8.2 de la Llei de la llengua pròpia i oficial.
+3. El català és la llengua utilitzada en l’Administració de justícia, sense perjudici de les disposicions aplicables d’acord amb els convenis internacionals. Tots els documents, les disposicions i les resolucions de l’Administració de justícia generades en el marc d’un procediment judicial s’han de redactar en català.
