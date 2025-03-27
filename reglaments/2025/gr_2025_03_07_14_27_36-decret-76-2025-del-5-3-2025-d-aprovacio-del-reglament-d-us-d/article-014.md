@@ -1,0 +1,2 @@
+# Article 14. Perfils lingüístics
+En els processos de selecció de personal i de provisió de llocs de treball a l’Administració general o l’Administració de justícia, tant si es tracta de places de nova creació com si es tracta de promoció interna, l’Administració ha d’establir i especificar el nivell de coneixement de català exigit per a aquella plaça, tal com estableix l’article 11 de la Llei de la llengua pròpia i oficial. En les bases de la convocatòria s’ha de consignar aquest requisit.
