@@ -1,0 +1,2 @@
+# Article 22. Préstecs garantits i computables com a fons públics
+Les operacions de crèdit atorgades per les entitats bancàries, en el marc d’aquest programa d’inversió amb finançament privilegiat i seguint el procediment establert per aquest Reglament, estan garantides en la seva totalitat pel Govern i poden ser computables com a fons públics per part de les entitats bancàries a l’efecte del compliment del coeficient d’inversions obligatòries.
