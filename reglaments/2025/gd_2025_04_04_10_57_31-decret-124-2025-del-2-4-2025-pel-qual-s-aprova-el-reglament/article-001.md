@@ -1,0 +1,3 @@
+# Article 1. Objecte
+De conformitat amb el que preveuen l’apartat 12 de l’article 23 i l’article 38 ter del text refós de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, el Govern fixa en aquest Reglament la quota general de les autoritzacions de residència i treball per compte propi, que s’esmenta a l’article següent.
+Aquest Reglament s’aplica a les sol·licituds d’autorització de residència i treball per compte propi a les quals s’aplica el procediment aprovat en la Llei 5/2025, del 6 de març, per al creixement sostenible i el dret a l’habitatge, i a les sol·lictuds d’autorització de residència i treball per compte propi per a professionals liberals.
