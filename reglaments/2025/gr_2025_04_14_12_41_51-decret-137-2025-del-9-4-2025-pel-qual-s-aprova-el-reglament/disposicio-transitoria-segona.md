@@ -1,0 +1,2 @@
+# Disposició transitòria segona. Registre Electrònic d’Inversions Estrangeres
+L’entrada en funcionament del Registre Electrònic d’Inversions Estrangeres comporta la supressió dels procediments d’inversió estrangera davant l’Administració en suport de paper. En cas de persones físiques que no estan obligades a relacionar-se amb l’Administració per mitjans digitals, la sol·licitud pot presentar-se a través del Servei de Tràmits mitjançant el procediment d’impersonació.

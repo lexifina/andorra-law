@@ -1,0 +1,3 @@
+# Article 10. Disposicions sobre la inversió estrangera per promoció immobiliària
+1. La promoció immobiliària d’inversió estrangera requereix autorització expressa del ministeri competent, fins i tot si es disposa d’autorització per adquirir el terreny. Ambdós autoritzacions poden concedir-se conjuntament.
+2. Les promocions immobiliàries destinades a arrendament d’habitatges per a residència habitual i permanent són autoritzades només si es destina a lloguer a preu assequible el 50% de la superfície útil total de l’immoble, i el requisit del règim d’arrendament per un mínim de deu anys es compleix respecte a la integritat d’unitats de l’immoble.
