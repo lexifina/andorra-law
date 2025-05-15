@@ -1,0 +1,2 @@
+# Article 7. Comunicacions
+A efectes d’aquest Reglament, per facilitar la gestió i la comunicació entre el departament competent en matèria de transports i els candidats, s’informa el candidat o el club nàutic en el qual el candidat hagi delegat de qualsevol assumpte relacionat amb la prova d’aptituds mitjançant un correu electrònic o una trucada telefònica, a l’adreça electrònica o al número de telèfon que s’indiqui en la sol·licitud d’inscripció.

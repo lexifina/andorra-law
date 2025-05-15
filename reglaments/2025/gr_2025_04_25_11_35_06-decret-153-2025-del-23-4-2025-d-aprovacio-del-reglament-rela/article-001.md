@@ -1,0 +1,2 @@
+# Article 1. Objecte del Reglament
+El Reglament relatiu als títols reconeguts pel Govern d’Andorra per pilotar embarcacions andorranes d’esbarjo i esportives (d’ara endavant, el “Reglament”) té per objecte definir i regular els títols reconeguts pel Govern per pilotar embarcacions d’esbarjo i esportives, destinades exclusivament a un ús personal i no comercial, i regular la prova per obtenir aquests títols.
