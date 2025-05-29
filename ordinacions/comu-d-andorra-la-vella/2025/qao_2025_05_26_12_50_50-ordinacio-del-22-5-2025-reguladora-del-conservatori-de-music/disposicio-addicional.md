@@ -1,0 +1,2 @@
+# Disposició addicional
+Es modifica a tots els efectes la denominació de l’actual Institut de música del Comú d’Andorra la Vella per la de Conservatori de música d’Andorra la Vella. Totes aquelles ordinacions, reglaments, normes de rang inferior o acords vigents presos pel Comú d’Andorra la Vella que facin referència al terme Institut de música, queden modificades amb el terme Conservatori de música.
