@@ -1,0 +1,9 @@
+# Article 48.Intervenció disciplinària
+1. Qualsevol conflicte s’ha de resoldre inicialment entre els membres implicats. Si no es resol, l’alumnat s’adreçarà al personal del centre i conjuntament decidiran els passos a seguir.
+2. Els recursos per a una intervenció disciplinària del conflicte en les faltes no tipificades com a molt greus en l’Ordinació són:
+a) Prevenció i intervenció del conflicte a l’aula i al centre: la normativa de convivència s’aplica al centre en tots els cursos i programes amb la pretensió de millorar la convivència entre l’alumnat i, per tant, el clima del centre. Per tal d’assolir aquest objectiu en el cas dels infants i joves es considera que se’ls ha d’ensenyar a conduir els seus conflictes de manera cooperadora i eficaç, amb autonomia i responsabilitat.
+b) Avís verbal, que pot tenir lloc dins de l’aula, fora de l’aula de manera individual, o en activitats o sortides.
+c) Expulsió de l’aula durant un temps inferior a la durada total de la classe quan l’alumnat mostra actituds que impossibiliten poder fer classe o després d’haver esgotat el recurs anterior.
+d) Nota de comunicació amb la família: sobre el comportament o treball, en relació amb l’actitud a les aules i el respecte envers els altres i el material, amb relació al ritme de treball o per haver-se produït una expulsió de classe.
+e) Full d’incidents: per deixar constància d’un incident ocorregut contrari a la Normativa de convivència. El tutor ha de notificar a la família l’obertura de qualsevol full d’incidents fent signar al pare, mare o tutor legal el mateix full. El full es retornarà al centre per guardar-lo al dossier de l’alumne/a i el tutor es quedarà una còpia d’aquest document.
+També és possible l’obertura d’un full d’incidents per acumulació de quatre notes de comunicació amb la família. Aquest full l’omple qui posa la quarta nota i ho comunica al tutor als efectes corresponents.
