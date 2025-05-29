@@ -1,0 +1,16 @@
+# Article 45. Normes generals
+- La convivència s’ha de basar en el respecte mutu entre les persones. No es poden tolerar conductes que facin apologia de la violència o impliquin vexació o discriminació envers alguna persona o un grup social.
+- L’alumnat ha de vestir adequadament.
+- L’alumnat ha de tenir cura de la seva imatge i respectar les normes d’higiene.
+- Cal seguir les indicacions de tot personal del centre.
+- No es permet el consum de tabac, alcohol ni cap altre tipus de substància tòxica en tot el recinte escolar ni en les activitats que es portin a terme fora del centre.
+- L’ús del mòbil no està permès a les aules, per tant, s’haurà de guardar durant les classes. El professorat podrà confiscar el telèfon mòbil durant la classe davant un ús indegut reiterat per part de l’alumne.
+- L’alumnat és l’encarregat de mantenir en bones condicions els espais utilitzats. L’alumnat que embruti una aula o un altre espai haurà d’assumir la seva neteja.
+- Cal respectar les instal·lacions i el material del centre, vetllant per la seva neteja i conservació.
+- Si s’ocasiona algun desperfecte cal notificar-lo de seguida a direcció. L’alumnat responsable haurà d’ajudar a arreglar el desperfecte o abonar-ne l’import.
+- L’alumnat no ha de fer ús de la violència en els seus jocs.
+- L’equip directiu retindrà tots aquells objectes que puguin posar en risc la seguretat individual o col·lectiva de la comunitat educativa.
+- En les activitats fora del centre és vigent la normativa que regeix l’activitat del centre.
+- En les activitats fora del centre, en cas que un alumne hagi fet prova, de forma reiterada, en cas de tenir dificultats a seguir les consignes del seu professor i que, per tant, sigui difícil responsabilitzar-se del seu comportament o de la seva seguretat, l’equip educatiu podrà proposar la no assistència a una sortida o sortides futures.
+- En les activitats fora del centre, en cas que la sortida es realitzi fora d’Andorra, és obligatori dur un document d’identitat oficial vigent.
+- En cas que un alumne estigui en una sortida fora d’Andorra i hagi de retornar al país per causa de comportaments inadequats, els pares assumiran la despesa d’aquest desplaçament.

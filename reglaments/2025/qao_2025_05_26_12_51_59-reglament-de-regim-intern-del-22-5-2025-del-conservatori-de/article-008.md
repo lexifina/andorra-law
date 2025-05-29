@@ -1,0 +1,7 @@
+# Article 8. Cap de departament didàctic
+1. Cada departament didàctic té un cap escollit democràticament d’entre tots els seus integrants i és nomenat per la Junta de Govern a proposta del Departament de Gestió del talent i de Persones, d’acord amb el corresponent informe del director de centre. El nomenament és per un període màxim de dos cursos escolars, sens perjudici de poder ser escollit novament.
+2. L’elecció del cap de departament didàctic es porta a terme en la primera sessió de Claustre de professorat del curs escolar en el qual calgui alguna renovació. Són elegibles les persones integrants del departament didàctic d’acord amb els criteris d’aquest Reglament i participen en l’elecció tots els membres del departament en qüestió.
+3. Per accedir a la funció de cap de departament didàctic cal haver estat contractat un mínim de dos cursos escolars consecutius, independentment de la modalitat de contractació.
+4. Cada cap de departament didàctic té assignat un complement de responsabilitat addicional que determina la Junta de Govern. A més, gaudeix d’una reducció d’una hora setmanal de temps lectiu per destinar al desenvolupament de les seves funcions.
+5. L’equip directiu pot proposar el nomenament de la persona que hagi d’ocupar el càrrec de cap de departament didàctic en els departaments didàctics previstos en l’Article 7.4, independentment de la modalitat de contractació i de l’antiguitat en la relació laboral.
+6. Les funcions dels caps de departament didàctic s’estableixen en la corresponent descripció del lloc de treball.

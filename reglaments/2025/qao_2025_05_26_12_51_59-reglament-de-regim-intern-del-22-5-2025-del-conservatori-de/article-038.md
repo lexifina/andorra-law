@@ -1,0 +1,11 @@
+# Article 38. Representant del personal del centre
+1. El personal adscrit al Conservatori que no tingui funcions directives pot escollir una persona representant per tractar qüestions laborals d’aplicació al centre.
+2. La persona és escollida anualment a principi de curs de manera democràtica en assemblea del personal adscrit al centre que no tingui funcions directives. Poden participar en l’elecció totes les persones que integrin l’assemblea, que també poden ser elegides independentment de la seva tipologia de contractació.
+3. Les votacions són secretes i es porten a terme davant una mesa formada per la persona assistent de menys edat, la de més edat i la de més antiguitat. Aquesta mesa aixeca acta dels resultats i els transmet a l’equip directiu.
+4. Per exercir aquesta responsabilitat cal estar en servei actiu i el mandat s’estén des del dia de l’elecció fins al 31 de juliol del curs escolar corresponent. En el cas que la persona escollida renunciï o cessi de les seves funcions al Comú, el director de centre convoca una assemblea per elegir un nou representant.
+5. Les reunions de l’assemblea es porten a terme fora de l’horari presencial i poden ser virtuals o presencials.
+6. L’elecció de la persona representant es porta a terme com a màxim durant el mes d’octubre de cada curs escolar i resulta escollida la persona amb més vots. Si la persona amb més vots renúncia, queda elegida la següent persona amb més vots. Si cap persona accepta la responsabilitat, el càrrec queda vacant a l’espera de la convocatòria per part del director de centre de l’assemblea prevista anualment.
+7. La convocatòria de les assemblees correspon a la persona representant que hagi estat escollida.
+8. La persona representant pot utilitzar les hores presencials no lectives per portar a terme les funcions corresponents, i cal que siguin justificades.
+9. La persona representant pot reunir-se amb les persones que consideri per portar a terme les seves atribucions, particularment amb l’equip directiu, el conseller o consellera que tingui delegat el Conservatori de música, o representants del Departament de gestió del talent i de persones del Comú.
+10. La persona que resulti elegida és nomenada per la Junta de Govern, a proposta del director de centre i d’acord amb els resultats de les votacions.
