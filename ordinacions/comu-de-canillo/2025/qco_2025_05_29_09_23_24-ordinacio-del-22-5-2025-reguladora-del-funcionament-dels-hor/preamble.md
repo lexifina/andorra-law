@@ -1,0 +1,7 @@
+Ordinació del 22-05-2025 reguladora del funcionament dels horts socials de la parròquia de Canillo.
+Exposició de motius
+Els horts socials impulsats pel Comú de Canillo són espais cedits temporalment a persones residents a la parròquia de Canillo, majors d’edat i menors de 65 anys, gestionats sota criteris de sostenibilitat i convivència, on les persones beneficiàries poden cultivar aliments per l’autoconsum mitjançant pràctiques respectuoses amb el medi ambient.
+Aquests horts no només contribueixen a la producció d’aliments frescos i ecològics, sinó que també promouen la socialització, l’educació ambiental, el respecte pel medi ambient i l’autosuficiència alimentària.
+Altrament, l’activitat hortícola ha demostrat tenir un component terapèutic i de benestar emocional, contribuint a reduir l’estrès, i fonamentant hàbits alimentaris saludables i sostenibles a nivell local. Els horts socials esdevenen, per tant, espais inclusius, afavoreixen l’auto apoderament i milloren la qualitat de vida dels hortolans.
+Per aquests motius i amb la voluntat de regular-ne adequadament el funcionament dels horts socials establint un marc normatiu bàsic pel que fa a la seva assignació, ús, gestió i manteniment així com els drets i deures dels hortolans i les condicions generals d’ús i convivència, el Comú de Canillo en la seva sessió ordinària de Consell de Comú celebrada el dia 21 de maig de 2025, ha aprovat la següent:
+Ordinació del 22-05-2025 reguladora del funcionament dels horts socials de la parròquia de Canillo
