@@ -1,0 +1,7 @@
+Ordinació del 2-6-2025 de modificació de l’Ordinació de circulació de vianants i de vehicles.
+Vist que en data 24 de novembre del 2010, el Comú de la Massana va aprovar l’Ordinació de circulació de vianants i de vehicles, que ha regulat des d’aleshores les condicions de circulació urbana dels vehicles i dels vianants a la parròquia de la Massana, en aquells àmbits que la llei reserva als comuns i complementàriament a les normes del Codi de la circulació d’aplicació general;
+Vistes les successives modificacions puntuals d’aquesta Ordinació, que han anat adaptant la norma progressivament a les diferents realitats socials, econòmiques i legislatives;
+Atès que la Massana ha esdevingut en els darrers anys una parròquia referent en la pràctica esportiva vinculada al ciclisme, fenomen que ha contribuït de manera significativa a la dinamització del teixit comercial i turístic de la parròquia;
+Atès que es considera necessari introduir una modificació a l’article 18 de l’Ordinació esmentada, per tal d’incloure de manera explícita la possibilitat d’autoritzar reserves d’estacionament davant els establiments dedicats al lloguer i reparació de bicicletes, i facilitar així les operacions de càrrega i descàrrega d’aquestes, tot afavorint el desenvolupament de l’activitat i garantint una ordenació coherent i funcional de l’espai públic;
+El Comú de la Massana, en la seva sessió ordinària del Consell de Comú del 2 de juny del 2025, ha aprovat la següent,
+Ordinació del 2-6-2025 de modificació de l’Ordinació de circulació de vianants i de vehicles.
