@@ -1,0 +1,2 @@
+# Article 21
+Les vacants del Ple s’han de comunicar al ministeri que en tingui la tutela en el termini màxim de quinze dies naturals, a comptar de la data en què s’hagin produït. El ministeri convoca eleccions per cobrir-les al col·legi electoral corresponent, dins el termini màxim de tres mesos, llevat del supòsit previst a l’apartat 13 de l’article 6 de la Llei de la Cambra de Comerç, Indústria i Serveis d’Andorra.

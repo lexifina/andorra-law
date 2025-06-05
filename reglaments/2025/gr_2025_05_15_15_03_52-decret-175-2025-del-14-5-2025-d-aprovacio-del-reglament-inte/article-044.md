@@ -1,0 +1,3 @@
+# Article 44
+Els contractes subscrits per la Cambra tenen la consideració de contractes privats i estan sotmesos en qualsevol cas a la legislació que estigui vigent en cada moment al Principat d’Andorra i a la jurisdicció dels tribunals de l’ordre civil andorrans, que són els competents per conèixer les incidències i les reclamacions que es plantegin o se suscitin durant la preparació i l’adjudicació dels contractes i també respecte dels efectes, el compliment i l’extinció dels contractes.
+En qualsevol cas, les contractacions efectuades per la Cambra s’han de dur a terme d’acord amb els procediments regulats en el Manual intern de contractació, de conformitat amb la Llei 14/2022, del 12 de maig, de contractació pública.
