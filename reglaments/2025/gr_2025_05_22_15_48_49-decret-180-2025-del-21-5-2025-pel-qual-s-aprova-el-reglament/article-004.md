@@ -1,0 +1,2 @@
+# Article 4. Concepte
+El Premi nacional a l’estudi consisteix en l’atorgament d’una quantitat determinada de diners i en el pagament de les despeses de matrícula per cursar estudis de formació professional superior o de primer cicle universitari, a Andorra o a l’estranger, a l’alumne de cada promoció dels sistemes educatius andorrà, espanyol i francès del Principat d’Andorra que hagi obtingut la qualificació d’expedient acadèmic més alta en els estudis de batxillerat o batxillerat professional.
