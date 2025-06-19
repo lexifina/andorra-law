@@ -1,0 +1,3 @@
+# Article 1. Objecte
+1. Aquest Reglament té per objecte regular les especialitats que poden desenvolupar els membres del Cos Penitenciari, la seva classificació, les condicions per accedir-hi i per mantenir-les, la retribució que en dimana i les especificitats en matèria de sistemes de compensació, en compliment del que preveu l’article 17 del vigent text refós de la Llei 3/2007, del 22 de març, del Cos Penitenciari.
+2. El desenvolupament de les especialitats per part dels membres del Cos Penitenciari està vinculat a l’adscripció als serveis i les estructures funcionals en què s’estructura orgànicament el Cos.

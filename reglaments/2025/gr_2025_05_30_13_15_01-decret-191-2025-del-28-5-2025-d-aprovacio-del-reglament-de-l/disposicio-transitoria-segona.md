@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Transcorreguts dos anys de la vigència d’aquest Reglament, si per motius únicament imputables al Govern d’Andorra els funcionaris del Cos no han pogut obtenir i acreditar la titulació de la formació específica exigida i prevista a l’article 4 d’aquest Reglament, els membres del Cos afectats adquireixen el nivell d’especialitat superior. Tot i amb això, el membre del Cos afectat haurà de dur a terme, ulteriorment i en tots els casos, la formació específica requerida.
