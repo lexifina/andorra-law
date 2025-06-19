@@ -1,0 +1,2 @@
+# Article 6. Exercici de la professió
+L’exercici de la professió de TCAI està sotmès a la legalitat vigent en cada moment, a les disposicions previstes en la Llei general de sanitat, del 20 de març de 1989, i les seves modificacions posteriors, i a les disposicions previstes en la Llei 20/2017, del 27 d’octubre, de drets i deures i dels professionals del sistema sanitari i sobre la història clínica, i les seves modificacions posteriors.
