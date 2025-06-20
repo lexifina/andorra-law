@@ -1,0 +1,3 @@
+# Article 3. Activitats laborals concernides
+1. Les activitats laborals que concerneixen aquesta quota especial són totes les que depenen del sector hoteler i que responen a necessitats de temporada, llevat de les que es detallen a continuació: gerent, director, tècnic en manteniment d’instal·lacions hoteleres, cap de cuina, cap de menjador i tècnic en comptabilitat.
+2. Per aplicar aquest Reglament, el Servei d’Immigració pot comprovar i determinar quina serà l’ocupació laboral concreta del treballador, amb independència de les dades que s’hagin fet constar a la demanda d’autorització d’immigració.
