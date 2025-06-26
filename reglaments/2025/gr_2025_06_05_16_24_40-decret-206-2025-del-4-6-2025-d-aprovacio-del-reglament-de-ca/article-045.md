@@ -1,0 +1,6 @@
+# Article 45. Procediment del tir nocturn
+L’autorització de tir nocturn ha de respectar els preceptes següents:
+1. La persona caçadora autoritzada a efectuar el tir nocturn no acompanyat ha de comunicar el resultat de l’operació al Cos de Banders el matí següent del dia o dels dies autoritzats, entre les vuit i les dotze hores.
+2. En cas que la persona caçadora autoritzada a efectuar el tir nocturn hagi abatut una o més peces de caça, ha d’avisar el Cos de Banders perquè pugui fer el control i registrar les dades de la captura.
+3. D’acord amb l’article 5 del Reglament sobre la detecció de triquines en les carns fresques de porcs domèstics engreixats i sacrificats per a l’autoconsum familiar, i de porcs senglars obtinguts en l’exercici de l’art de la caça, del 28 de setembre del 2005, s’ha de facilitar la presa de mostres orgàniques al Cos de Banders. El ministeri es fa càrrec de l’anàlisi de detecció de larves de triquina per al seguiment sanitari de l’espècie. La peça caçada queda en propietat de la persona caçadora, que s’ha d’encarregar del transport i de la destinació final de la peça sencera.
+4. En cas que la peça resulti positiva en l’anàlisi de triquina, o no es destini a consum, la persona caçadora ha de dur-la al Centre de Tractament de Residus per gestionar-la correctament.
