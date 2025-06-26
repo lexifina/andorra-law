@@ -1,0 +1,6 @@
+# Article 52. Condicions i principis bàsics en la prioritat d’adjudicació de llicències
+1. Els sistemes de marcatge de les llicències especials de caça de les captures que s’adjudiquin són personals i intransferibles.
+2. Les prioritats que es generin són personals i intransferibles.
+3. Per a una mateixa espècie i per a una mateixa temporada, cap persona sol·licitant no pot ser adjudicatària d’una llicència especial de caça addicional fins que totes les persones n’hagin obtingut almenys una, excepte que quedin adjudicacions sense atorgar.
+4. En el cas que una persona sol·licitant no obtingui una captura de l’espècie sol·licitada una temporada, aquesta persona té prioritat per a la temporada següent. Aquesta prioritat es manté i s’acumula en les temporades successives fins a obtenir la captura. Aquest supòsit només s’aplica en el cas que la persona sol·liciti la participació en el sorteig de l’espècie cada temporada de forma ininterrompuda.
+5. La resta de prioritats, procediments i condicions de les atribucions de les llicències especials mitjançant sorteig que es defineixen en aquest Reglament i altres disposicions legals han de respectar aquests principis bàsics i adaptar-s’hi, excepte en el cas de la prioritat definida a l’apartat 1.a de l’article 54 i en els articles 56 i 57.

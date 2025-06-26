@@ -1,0 +1,3 @@
+# Article 9. Renovació del permís de caça
+1. La persona titular que vulgui renovar el seu permís ha de presentar una sol·licitud de renovació juntament amb el permís que s’ha de renovar i ha de complir les disposicions de l’article 6, apartat 1, d’aquest Reglament. La vigència és de deu anys i un dia suplementaris a partir de la data d’expedició del permís.
+2. En cas de pèrdua, robatori o deteriorament del permís, la persona titular ha de presentar una sol·licitud de duplicat al Servei de Tràmits del Govern, acompanyada de la denúncia de pèrdua o robatori presentada al Servei de Policia. La vigència del permís duplicat és la mateixa que la del permís anterior.

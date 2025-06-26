@@ -1,0 +1,3 @@
+# Disposició transitòria primera
+Per a la temporada de caça 2024-2025, el carnet de caçador correspon al permís de caça que estableix l’article 23 de la Llei 18/2024, del 19 de desembre, de caça.
+En aplicació de les disposicions de l’article 28 de la Llei 18/2024, del 19 de desembre, de caça, les persones menors d’edat titulars del carnet de caçador a l’entrada en vigor de la Llei 18/2024 han de sol·licitar el permís de caça indicant les persones majors d’edat que les acompanyaran, i presentar l’autorització del representant legal, per obtenir el permís. El document haurà d’anar degudament omplert i signat per les persones que acompanyen el menor en la pràctica de la caça.

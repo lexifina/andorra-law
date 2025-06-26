@@ -1,0 +1,4 @@
+# Article 15. Requisits d’inscripció
+1. Les persones candidates han de presentar la corresponent sol·licitud d’inscripció degudament omplerta al Servei de Tràmits del Govern o a la Seu electrònica, i adjuntar-hi la documentació requerida que acrediti el compliment dels requisits establerts a l’article 13, com a molt tard tres dies hàbils abans d’una sessió d’avaluació.
+2. En el moment de presentar la sol·licitud, les persones candidates han de determinar a quina sessió d’avaluació i/o a quin curs de formació volen assistir, i han de satisfer l’import econòmic fixat en l’ordre ministerial de la convocatòria.
+3. En cas d’incompliment dels requisits d’inscripció, el ministeri comunica individualment a les persones sol·licitants la no admissió a la participació en l’avaluació. Les persones sol·licitants no admeses poden prendre part en l’avaluació si es resolen els incompliments dels requisits d’inscripció tres dies hàbils abans de l’avaluació.

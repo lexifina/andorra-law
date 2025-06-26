@@ -1,0 +1,7 @@
+# Article 40. Control de les captures de cérvol i daina a les zones de terreny cinegètic comú
+1. Quan s’efectua una captura de cérvol o de daina a les zones de terreny cinegètic comú, d’acord amb l’apartat 1 de l’article 39 d’aquest Reglament, la persona caçadora ha de comunicar-ho per telèfon al Cos de Banders, abans de la finalització de la jornada de caça. No és necessari trucar al Cos de Banders per trossejar la peça.
+2. El Cos de Banders efectua el control de la captura mitjançant la presentació, per part de la persona caçadora, del cap de l’animal o per fotografies fidedignes que permetin la identificació del sexe i de l’edat de l’animal per sotmetre’l a control.
+3. Ultra el que disposa l’apartat 2 d’aquest article, la persona caçadora pot optar per transportar l’animal sencer, sense vísceres, o trossejat, o bé únicament certes parts de l’animal. La persona caçadora no pot deixar les restes o una part de la peça capturada en llocs propers als camins o les zones transitades per altres usuaris de la muntanya.
+4. La persona caçadora pot comunicar al Cos de Banders la intenció de capturar un cérvol o una daina, per obtenir-ne prèviament l’autorització per baixar només el cap o deixar la peça sencera al medi.
+5. El Cos de Banders identifica la captura mitjançant un sistema de marcatge, si escau.
+6. La peça caçada queda en propietat de la persona caçadora, que s’ha de fer càrrec del transport i de la destinació final de la peça, sencera o trossejada.
