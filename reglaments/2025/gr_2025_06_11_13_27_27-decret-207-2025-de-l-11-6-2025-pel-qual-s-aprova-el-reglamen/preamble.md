@@ -1,0 +1,6 @@
+Decret 207/2025, de l‘11-6-2025, pel qual s’aprova el Reglament relatiu a les formalitats d’exportació de béns de doble ús.
+Exposició de motius
+Vist l’article 267, apartat 3, lletra f, de la Llei 10/2025, del 13 de maig, del Codi de Duana, que preveu que l’exportació del territori duaner del Principat d’Andorra de béns de doble ús definits en el Reglament (UE) 2021/821 del Parlament Europeu i del Consell, del 20 de maig del 2021, pel qual s’estableix un règim de la Unió Europea de control de les exportacions, el corretatge, l’assistència tècnica, el trànsit i la transferència de productes de doble ús, estigui supeditada a l’obtenció d’una autorització;
+Vist que aquest mateix article preveu que reglamentàriament es pugui prescindir de l’obtenció d’aquesta autorització per als tràfics de mercaderies que surtin del territori duaner del Principat d’Andorra i que es destinin a un país amb el qual existeix algun acord;
+Vist que el títol I de l’Acord entre el Principat d’Andorra i la Comunitat Econòmica Europea del 28 de juny del 1990 estableix un territori duaner únic sota la forma d’unió duanera pel que fa als productes inclosos en els capítols 25 a 97 de la nomenclatura general de productes;
+A proposta del ministre de Finances, el Govern, en la sessió de l’11 de juny del 2025, aprova aquest Decret amb el contingut següent:
