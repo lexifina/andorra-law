@@ -1,0 +1,2 @@
+# Disposició derogatòria
+Queda derogada expressament qualsevol disposició anterior que s’oposi a aquesta Ordinació, i expressament l’Ordinació del 13-12-2018, reguladora del servei d’estacionament amb limitació horària de vehicles a l’espai públic de la parròquia d’Andorra la Vella, a l’excepció de la sanció prevista per infracció dels apartats a, b i c de l’article 6.1, que restarà en vigor fins al 30 de setembre del 2025.
