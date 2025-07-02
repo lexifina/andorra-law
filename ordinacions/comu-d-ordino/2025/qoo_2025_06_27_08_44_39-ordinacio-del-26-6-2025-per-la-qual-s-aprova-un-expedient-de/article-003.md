@@ -1,0 +1,2 @@
+# Article 3r
+S’acorda participar en la subscripció d’accions pel 24% de l’ampliació de capital de la societat Secnoa, SA d’un import total de 3 milions d’euros, i la prima d’emissió de 3 milions d’euros, per la quantitat total de 1.440.000 €, amb el desemborsament descrit a l’article 1 d’aquesta Ordinació i s’autoritza als Cònsols a executar els acords i signar tots els documents requerits per la formalització d’aquesta operació.
