@@ -1,0 +1,5 @@
+# Article 21. Nombre de rifes autoritzades per llicència
+1. El sol·licitant pot demanar un màxim de dos celebracions de rifa dins del termini de vigència de la llicència, quan l’objecte de la rifa sigui un bé moble, semovent o drets lligats a aquests béns, i sempre que el valor agregat total dels premis que es distribueixen en el dit termini no sigui superior a tres-cents mil euros.
+2. Si, en una única sessió, el valor dels premis que es distribueixen esgota els límits econòmics esmentats, l’execució de la rifa també exhaureix el termini de vigència de la llicència, i si la persona titular vol efectuar una altra rifa resta obligada a sol·licitar una nova llicència.
+Entre la data de finalització d’una rifa i la data d’inici de la rifa següent, independentment de si se sol·licita en la mateixa llicència o en una nova llicència, ha de transcórrer un termini mínim de noranta dies naturals.
+3. El sol·licitant pot demanar com a màxim una celebració de rifa per any i operador, quan l’objecte de la rifa sigui un bé immoble o drets lligats a aquest bé i sempre que el seu valor no sigui superior a sis-cents mil euros.

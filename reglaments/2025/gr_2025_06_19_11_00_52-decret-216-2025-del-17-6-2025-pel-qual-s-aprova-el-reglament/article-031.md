@@ -1,0 +1,10 @@
+## Capítol segon. Llicències de classe F
+## Secció primera. Disposicions generals de les llicències de classe F
+# Article 31. Sol·licitud de llicència
+1. Les persones físiques o jurídiques interessades a organitzar i explotar un o més jocs dels esmentats a l’apartat 2 de l’article 2 d’aquest Reglament tenen l’obligació de sol·licitar una llicència de classe F al CRAJ. S’ha de sol·licitar una llicència per cadascuna de les modalitats de joc d’atzar que permet explotar aquest tipus de llicència.
+La sol·licitud s’ha d’adreçar al CRAJ, mitjançant l’imprès oficial, amb una antelació mínima de quinze dies hàbils abans de la data en la qual es preveu que tingui lloc el joc del quinto tradicional i, en el cas de la rifa benèfica, abans de la data en la qual es preveu que s’iniciï la venda de les butlletes respectives.
+La presentació extemporània de la sol·licitud provoca que no sigui admesa a tràmit per part del CRAJ, així que la celebració del joc d’atzar no està autoritzada. De conformitat amb les disposicions de l’article 7 de la Llei, queda expressament prohibit organitzar, explotar i desenvolupar qualsevol modalitat de jocs d’atzar al territori del Principat d’Andorra, des de dins del país o des de l’estranger en qualsevol forma, directament o indirectament, sense la llicència prèviament atorgada pel CRAJ, sense perjudici de l’aplicació de la sanció respectiva.
+2. Les persones jurídiques que sol·licitin una llicència de classe F han de complir els requisits següents:
+a) Estar inscrites com una fundació, una associació o club esportiu al corresponent registre administratiu i gaudir dels drets que la legislació, per a cada supòsit concret, els atorgui.
+b) El seu objecte social ha de ser cultural, esportiu, benèfic o recreatiu i, en qualsevol dels casos, sense ànim de lucre.
+3. En tots els supòsits, cal aportar una descripció de les accions de caràcter cultural, esportiu, benèfic o recreatiu, segons correspongui en cada cas, que s’han de portar a terme mitjançant els fons que previsiblement s’obtinguin del joc d’atzar sol·licitat.

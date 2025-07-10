@@ -1,0 +1,7 @@
+## Secció cinquena. Participacions de loteria
+# Article 25. Definició i característiques particulars de les participacions de loteria
+1. S’entén per participacions de loteria qualsevol fraccionament de bitllet o butlleta o el seu equivalent electrònic, documentats en un títol. Si aquest fraccionament implica sobrepreu, ha de comptar amb l’autorització prèvia del CRAJ i ha de complir els requisits que es determinin en la llicència preceptiva.
+2. El fraccionament comporta l’edició i la comercialització de participacions, documentades en un títol degudament identificat i registrat pel CRAJ en el moment de presentar la sol·licitud d’autorització i d’acord amb el que es disposa als articles 3 i 28 d’aquest Reglament.
+3. L’explotació de participacions de loteria comporta l’adquisició, per part de l’operador de categoria 5 autoritzat, d’un determinat nombre de bitllets de loteria, degudament identificats i registrats pel CRAJ, a un distribuïdor de classe G, per ser posteriorment fraccionats i comercialitzats mitjançant participacions.
+4. En cap cas no es poden imprimir, editar, distribuir, vendre o cedir de qualsevol manera participacions de loteria en les quals el valor monetari total de la part que accedeix al sorteig sigui superior al valor total dels bitllets de loteria o de les fraccions dels mateixos bitllets, adquirits per l’operador d’acord amb l’apartat 3 d’aquest article.
+5. Les participacions sobrants per manca de venda, així com les declarades nul·les, sigui pel CRAJ o sigui pels tribunals competents, queden per compte de l’operador autoritzat.

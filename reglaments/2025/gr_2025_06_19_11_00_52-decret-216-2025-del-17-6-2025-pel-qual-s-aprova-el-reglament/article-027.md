@@ -1,0 +1,2 @@
+# Article 27. Nombre de participacions de loteria autoritzades per llicència
+El sol·licitant pot demanar un màxim de dos celebracions de participacions de loteria dins del termini de vigència de la llicència, sempre que l’import màxim total estimat de la venda de les participacions de loteria, deduïts els imports corresponents a l’adquisició dels bitllets de loteria i les despeses derivades de les seves respectives comercialitzacions, no sigui superior a cinc mil euros per sessió o sorteig.

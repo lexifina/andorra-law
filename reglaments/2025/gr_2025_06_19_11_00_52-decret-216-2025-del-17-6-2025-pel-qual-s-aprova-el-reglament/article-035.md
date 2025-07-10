@@ -1,0 +1,2 @@
+# Article 35. Durada de la llicència
+La durada de la llicència de classe F que empara l’explotació del quinto tradicional i les rifes benèfiques previstes en aquest Reglament té la validesa que figura en cada cas en la resolució d’atorgament prevista a l’article 34 d’aquest Reglament. La durada màxima, amb independència del període establert per al joc del quinto tradicional a l’article 39.1, és de tres mesos.
