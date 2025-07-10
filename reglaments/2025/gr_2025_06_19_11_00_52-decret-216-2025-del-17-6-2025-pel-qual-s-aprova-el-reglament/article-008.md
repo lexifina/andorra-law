@@ -1,0 +1,4 @@
+# Article 8. Cúmul de llicències i de períodes promocionals
+1. No són acumulables les llicències menors de classe E en possessió d’una mateixa persona física o jurídica, sigui directament o indirectament, personalment o mitjançant una altra persona física o jurídica. No es permet l’explotació de més d’una llicència durant el mateix període de vigència.
+2. Els períodes promocionals autoritzats mitjançant una llicència menor de classe E no són acumulables. No es permet l’explotació de més d’una promoció durant el mateix període, dins el termini de vigència de la llicència. El període promocional no pot superar els trenta dies hàbils.
+Entre la data de finalització d’una promoció de la modalitat de loteries de promoció o publicitàries i la data d’inici de la promoció següent, independentment de si se sol·licita en la mateixa llicència o en una nova llicència, ha de transcórrer un termini mínim de deu dies hàbils.
