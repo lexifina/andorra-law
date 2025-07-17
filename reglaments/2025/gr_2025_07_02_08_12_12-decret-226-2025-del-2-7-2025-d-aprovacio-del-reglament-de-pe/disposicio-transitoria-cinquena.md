@@ -1,0 +1,2 @@
+# Disposició transitòria cinquena
+A les persones de més de setanta anys que disposin de la categoria C1 vigent amb la menció autocaravana, categoria que permet conduir exclusivament una autocaravana amb una massa màxima autoritzada de 7.500 kg, en el moment de dur a terme la renovació se’ls atorgarà de nou la categoria C1 sense incloure la menció autocaravana i s’aplicaran els terminis de validesa establerts en aquest Reglament per a la categoria C1.

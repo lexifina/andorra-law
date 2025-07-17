@@ -1,0 +1,2 @@
+# Disposició final primera
+L’entrada en vigor de la convocatòria única, recollida per l’article 38.2 del Reglament en referència a la convocatòria única, en comptes de les tres convocatòries fins avui, s’ha de començar a aplicar una vegada el sistema de convocatòria actual s’hagi adaptat a la Seu electrònica. S’informarà per correu electrònic les autoescoles de l’entrada en funcionament d’aquesta nova plataforma.

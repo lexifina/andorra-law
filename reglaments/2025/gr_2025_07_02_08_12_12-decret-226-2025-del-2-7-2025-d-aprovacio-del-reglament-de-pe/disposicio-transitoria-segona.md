@@ -1,0 +1,2 @@
+# Disposició transitòria segona. Obtenció de la categoria A per a candidats que van obtenir la categoria A2 abans de l’1 de setembre del 2021
+Les persones que van obtenir la categoria A2 del permís de conduir abans de l’1 de setembre del 2021 poden demanar la categoria A del permís de conduir, amb les condicions de la normativa anterior, la Llei del Codi de la circulació, del 10 de juny del 1999, sense passar l’examen específic de la categoria. Només cal acreditar una antiguitat mínima de dos anys del permís de la categoria A2.

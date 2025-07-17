@@ -1,0 +1,3 @@
+# Article 8. Sol·licitud del permís de conduir
+1. L’expedició del permís de conduir se sol·licita al Registre de permisos de conduir, presentant al Servei de Tràmits del Govern la sol·licitud oficial degudament omplerta i signada per la persona interessada, acompanyada dels documents que s’indiquen en l’annex II, A.
+2. Si la persona que sol·licita és titular d’un permís de conduir estranger, aquest permís perd la validesa quan el titular obté el permís andorrà sol·licitat. El permís estranger s’ha de lliurar, prèviament a l’emissió del permís andorrà, al Registre de permisos de conduir, que el remet al país que el va expedir.

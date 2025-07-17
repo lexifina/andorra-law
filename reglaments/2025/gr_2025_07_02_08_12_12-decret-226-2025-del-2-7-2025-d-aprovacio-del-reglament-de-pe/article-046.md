@@ -1,0 +1,3 @@
+## Capítol quart. Proves que cal fer per obtenir l’autorització especial que habilita per conduir vehicles que transporten mercaderies perilloses
+# Article 46. Proves sobre la formació teòrica
+Tot conductor que sol·licita l’autorització administrativa especial per conduir vehicles que transporten mercaderies perilloses, o la seva ampliació, ha de demostrar que disposa dels coneixements raonats de comprensió i les aptituds necessàries per conduir vehicles que transporten mercaderies perilloses. Per això, ha de fer una prova teòrica comuna i una prova teòrica específica de coneixements sobre els temes previstos en l’annex V, A.
