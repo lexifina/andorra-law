@@ -1,0 +1,7 @@
+# Article 6. CAP acreditatiu de la qualificació inicial
+1. S’expedeix un CAP que acredita una qualificació inicial, amb la superació d’un examen.
+2. El conductor ha d’assistir de forma presencial o telemàtica als cursos impartits per l’associació autoritzada a fer la formació de conformitat amb allò que disposa l’annex II, secció 4 (“Associació autoritzada a fer la formació”). Els cursos tracten sobre totes les matèries previstes a l’annex II, secció 1. Aquesta formació acaba amb la superació de l’examen previst a l’annex II, secció 2, punt 2.1. L’examen està dirigit a comprovar si en les matèries previstes el candidat té el nivell de coneixements que s’hi exigeix.
+3. L’examen l’organitza el departament competent en matèria de transports. El departament, amb l’ajuda de l’associació autoritzada a fer la formació i que ha impartit el curs, supervisa la transparència i la integritat del procés.
+4. El departament competent en matèria de transports pot completar els requisits per a l’obtenció del CAP amb la superació d’una prova pràctica.
+5. Si el candidat supera l’examen, el Govern expedeix al conductor el CAP acreditatiu d’una qualificació inicial.
+6. L’acreditació és necessària per poder beneficiar-se de la reducció de l’edat mínima per obtenir els permisos de determinades categories. Aquesta acreditació també s’utilitza com a justificant provisional abans de la inscripció del codi al permís de conduir o per facilitar els controls administratius.
