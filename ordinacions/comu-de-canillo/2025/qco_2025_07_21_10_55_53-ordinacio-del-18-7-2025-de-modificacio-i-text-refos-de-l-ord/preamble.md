@@ -1,0 +1,6 @@
+Ordinació del 18-7-2025 de modificació i text refós de l’Ordinació reguladora de l’accés motoritzat i/o rodat al medi natural a la parròquia de Canillo.
+Vista l’Ordinació del 22-5-2024 de modificació de l’Ordinació reguladora de l’accés motoritzat i/o rodat al medi natural a la parròquia de Canillo, publicada al BOPA número 59 de data 29 de maig de 2024.
+Vista la necessitat d’introduir noves modificacions amb la voluntat d’equilibrar la convivència entre els usuaris, ja siguin aquells que vagin en vehicles motoritzats, en vehicles rodats, en animals o a peu, garantint un ús respectuós, segur i més flexible dels camins de la parròquia; així com de concretar determinats aspectes dels tràmits referents a les activitats, sortides i competicions esportives.
+Atesa la voluntat de facilitar la lectura i comprensió de l’Ordinació integrant les modificacions en un document únic, assegurant una coherència normativa i una major claredat per als usuaris.
+El Comú de Canillo, reunit en sessió de Consell de Comú celebrada el dia 27 de juny de 2025, ha acordat l’aprovació de la següent,
+Ordinació de modificació i text refós de l’Ordinació reguladora de l’accés motoritzat i/o rodat al medi natural a la parròquia de Canillo
