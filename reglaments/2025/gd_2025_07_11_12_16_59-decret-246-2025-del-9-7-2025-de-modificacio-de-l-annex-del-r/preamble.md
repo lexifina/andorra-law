@@ -1,0 +1,5 @@
+Decret 246/2025, del 9-7-2025, de modificació de l’annex del Reglament d’aplicació núm. 20, “Nomenclatura general d’actes professionals, procediments i pròtesis”, de la Caixa Andorrana de Seguretat Social, en relació amb la prova d’esforç en llit ergomètric.
+Vistos els articles 134, 135 i 136 de la Llei 17/2008, del 3 d’octubre, de la seguretat social vigent, que defineixen el sistema de nomenclatura i les tarifes de responsabilitat, i el procediment per establir-los i actualitzar-los;
+Vista la necessitat d’actualitzar la nomenclatura incloent-hi l’acte de diagnòstic d’afeccions cardíaques que consisteix en la prova d’esforç en llit ergomètric, indicada en pacients amb cardiopatia isquèmica, així com les condicions que han de complir els professionals que la duen a terme;
+Vist l’informe del Consell d’Administració de la Caixa Andorrana de Seguretat Social de data 25 de juny del 2025;
+Per tot el que s’ha exposat, a proposta de la ministra de Salut, el Govern, en la sessió del 9 de juliol del 2025, aprova aquest Decret amb el contingut següent:
