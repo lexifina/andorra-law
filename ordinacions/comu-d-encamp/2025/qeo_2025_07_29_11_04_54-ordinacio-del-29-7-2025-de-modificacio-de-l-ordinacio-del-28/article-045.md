@@ -1,0 +1,4 @@
+# Article 45. Nomenament, destitució o cessament del secretari dels cònsols
+1. El secretari dels cònsols és nomenat i destituït lliurement pel cònsol major o per delegació al cònsol menor, mitjançant un decret publicat al Butlletí Oficial del Principat d’Andorra, ha de prestar promesa o jurament davant del cònsol i ha de posar el seu càrrec a disposició quan cessa el cònsol que l’ha nomenat.
+2. El nomenament d’un funcionari com a secretari dels cònsols implica la reserva de plaça de procedència fins al moment de la destitució o cessament i l’assignació del complement de responsabilitat addicional a què es refereix l’article 80. Quan es produeix la destitució o el cessament, el funcionari concernit torna a la plaça de procedència i deixa de percebre el complement esmentat.
+3. En cas que l’ocupant de la plaça en el lloc de treball de secretari dels cònsols sigui extern de l’Administració, es regeix per les disposicions previstes pel personal de relació especial.

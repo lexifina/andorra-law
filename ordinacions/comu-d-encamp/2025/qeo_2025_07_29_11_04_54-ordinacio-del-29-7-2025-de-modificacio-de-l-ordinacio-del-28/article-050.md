@@ -1,0 +1,2 @@
+# Article 50. Nomenament definitiu
+Conclòs satisfactòriament el període de prova, el director o responsable del departament al qual estigui adscrit el funcionari ho ha de comunicar al Departament de Recursos Humans que tramet la proposta a la Junta de Govern perquè ho notifiqui a la persona interessada. Tot seguit, el secretari general ha de certificar el caràcter definitiu del nomenament per inscriure’l al Registre de personal del Comú d’Encamp i per publicar-lo al Butlletí Oficial del Principat d’Andorra.
