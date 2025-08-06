@@ -1,0 +1,4 @@
+# Article 44. Provisió de la plaça de secretari dels cònsols
+1. La plaça del lloc de treball de secretari dels cònsols pot ser proveïda mitjançant lliure designació, entre els funcionaris de l’Administració comunal. No obstant el que estableix l’apartat anterior, també es pot designar com a secretari dels cònsols, una persona que no sigui funcionària com a personal de relació especial.
+L’ocupant d’aquesta plaça li és d’aplicació la retribució salarial determinada pel cònsol, que ha d’integrar la taula salarial del cos general.
+2. En tot cas, el personal designat per ocupar el càrrec de secretari dels cònsols ha de tenir l’experiència i els coneixements adequats als requisits del lloc de treball. Si el Comú ho considera necessari, pot obrir processos de selecció interns per procedir al nomenament.”
