@@ -1,0 +1,2 @@
+# Article 48
+Quan entri en vigor, aquest Conveni derogarà i substituirà, en les relacions entre les Parts contractants, el Conveni internacional sobre la circulació d’automòbils i el Conveni internacional sobre la circulació viària, tots dos signats a París el 24 d’abril de 1926; el Conveni sobre la regulació de la circulació viària interamericà, obert a la signatura a Washington el 15 de desembre de 1943, i el Conveni sobre la circulació viària, obert a la signatura a Ginebra el 19 de setembre de 1949.

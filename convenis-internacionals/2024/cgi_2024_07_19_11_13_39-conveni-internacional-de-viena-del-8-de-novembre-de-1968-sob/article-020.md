@@ -1,0 +1,16 @@
+# Article 20. Requisits per als vianants
+1. Les Parts contractants o les seves subdivisions només podran fer aplicables les disposicions d’aquest article en els casos en què la circulació de vianants per la calçada sigui perillosa o dificulti la circulació de vehicles.
+2. Si hi ha, a la vora de la calçada, voreres o vorals que puguin ser utilitzats pels vianants, aquests darrers els hauran d’utilitzar. Tanmateix, prenent les precaucions necessàries:
+a) Els vianants que empenyen o carreguen objectes voluminosos podran utilitzar la calçada si la seva circulació per la vorera o el voral hagi de causar molèsties importants a la resta de vianants;
+b) Els grups de vianants encapçalats per un monitor, o que formen una comitiva, podran circular per la calçada.
+3. Si no fos possible l’ús de voreres o vorals o en absència d’aquests darrers, els vianants podran circular per la calçada; quan hi hagi un carril bici i quan la densitat de trànsit ho permeti, podran fer servir aquest carril bici, però sense entorpir el pas de ciclistes i ciclomotors.
+4. Quan els vianants circulin per la calçada d’acord amb els apartats 2 i 3 d’aquest article, s’hauran de situar tan a prop com sigui possible de la vora de la calçada.
+5. Es recomana que les lleis nacionals disposin que, quan els vianants circulin per la calçada, s’hagin de situar, tret que això pugui comprometre la seva seguretat, al costat oposat al que correspon al sentit de la circulació. No obstant això, les persones que empenyin una bicicleta, un ciclomotor o una moto amb la mà s’hauran de situar sempre al marge de la calçada corresponent al sentit de la circulació i el mateix passa amb els grups de vianants encapçalats per un monitor o en comitiva. Llevat que formin una comitiva, els vianants que circulin per la calçada, de nit o amb poca visibilitat, així com de dia si la densitat de la circulació viària ho requereix, hauran de caminar al màxim possible formant una sola fila.
+6. a) Els vianants hauran d’entrar en una calçada per creuar-la amb precaució; hauran d’utilitzar el pas de vianants quan n’hi hagi un a prop.
+b) Per creuar per un pas de vianants indicat com a tal o delimitat amb marques a la calçada:
+i) Si el pas està dotat de senyalització per als vianants, aquests darrers hauran d’obeir les instruccions que indiquin aquests llums;
+ii) Si el pas no està equipat amb aquesta senyalització, però la circulació dels vehicles està regulada per senyals lluminosos o per un agent de circulació, els vianants no hauran d’entrar a la calçada fins que el senyal lluminós o el gest de l’agent de circulació avisi que hi poden passar;
+iii) A la resta de passos de vianants, els vianants no podran entrar a la calçada sense tenir en compte la distància i la velocitat dels vehicles que s’hi acosten.
+c) Per travessar per fora d’un pas de vianants indicat com a tal o delimitat per senyals a la calçada, els vianants no podran entrar a la calçada abans d’haver-se assegurat que poden fer-ho sense dificultar la circulació dels vehicles.
+d) Un cop posats a travessar una calçada, els vianants no hauran d’allargar el seu recorregut, quedar-s’hi o aturar-s’hi innecessàriament.
+7. No obstant això, les Parts contractants o les seves subdivisions podran promulgar disposicions més estrictes per als vianants que creuen la calçada.

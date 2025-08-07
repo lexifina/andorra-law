@@ -1,0 +1,6 @@
+## Capítol VI. Disposicions finals
+# Article 45
+1. Aquest Conveni estarà obert a la seu de les Nacions Unides, a Nova York, fins al 31 de desembre de 1969 per a la signatura de tots els Estats membres de les Nacions Unides o membres de qualsevol de les seves agències especialitzades o l’Agència Internacional d’Energia Atòmica o les parts de l’Estatut del Tribunal Internacional de Justícia i qualsevol altre Estat convidat per l’Assemblea General de les Nacions Unides a esdevenir part en el Conveni.
+2. Aquest Conveni està subjecte a ratificació. Els instruments de ratificació seran dipositats en poder del secretari general de les Nacions Unides.
+3. Aquest Conveni romandrà obert a l’adhesió de qualsevol Estat a què es refereix l’apartat 1 d’aquest article. Els instruments d’adhesió seran dipositats en poder del secretari general.
+4. En el moment de signar aquest Conveni o de dipositar el seu instrument de ratificació o d’adhesió, cada Estat notificarà al secretari general el signe distintiu que hagi elegit utilitzar en el trànsit internacional per als vehicles que tingui matriculats, d’acord amb les disposicions de l’annex 3 d’aquest Conveni. Mitjançant una nova notificació al secretari general, qualsevol Estat podrà canviar un signe distintiu que hagi escollit anteriorment.
