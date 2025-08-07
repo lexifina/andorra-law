@@ -1,0 +1,2 @@
+# Article 19. Senyals de confirmació
+Els senyals de confirmació tenen com a objectiu recordar, quan les autoritats competents ho considerin necessari, per exemple, a la sortida de les poblacions importants, la direcció de la carretera. Aquests senyals porten el nom d’una o diverses poblacions en les condicions fixades a l’apartat 1 de l’article 16 d’aquest Conveni. Quan s’indiquin distàncies, les xifres que les expressen es col·locaran després del nom de la localitat.

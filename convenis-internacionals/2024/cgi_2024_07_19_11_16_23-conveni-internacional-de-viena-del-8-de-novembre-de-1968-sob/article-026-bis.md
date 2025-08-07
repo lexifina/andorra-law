@@ -1,0 +1,4 @@
+# Article 26 bis
+1. La senyalització de carrils reservats a determinades categories de vehicles, inclosos els carrils bici, s’efectuarà mitjançant línies que es distingeixin clarament de les altres línies contínues o discontínues traçades a la calçada, en particular per la seva major amplada i pels intervals més reduïts entre les línies.
+2. Quan un carril estigui reservat per a vehicles del servei de transport públic regular, la inscripció serà la paraula “BUS” o la lletra “A”. El senyal previst serà de tipus quadrat, d’acord amb l’annex 1, secció E, o de tipus rodó, d’acord amb l’annex 1, secció D, d’aquest Conveni, amb la silueta blanca d’un autobús sobre fons blau. Els diagrames 28a i 28b (vegeu l’annex 2 d’aquest Conveni) són il·lustracions de les marques de carril reservades als vehicles dels serveis de transport públic regular.
+3. La legislació nacional especificarà les condicions en què altres vehicles poden utilitzar el carril a què es refereix l’apartat 1.

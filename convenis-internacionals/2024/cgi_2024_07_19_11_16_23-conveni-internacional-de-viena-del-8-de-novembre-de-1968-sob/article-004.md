@@ -1,0 +1,4 @@
+# Article 4
+Les Parts contractants es comprometen a prohibir:
+a) Que figuri en un senyal, en el seu suport o en qualsevol altra instal·lació que serveixi per regular la circulació qualsevol cosa no relacionada amb l’objecte del senyal o la instal·lació; no obstant això, quan les Parts contractants o les seves subdivisions autoritzin una associació sense fins lucratius a col·locar senyals d’informació, podran permetre que l’emblema d’aquesta associació figuri en el senyal o en el seu suport, sempre que no es dificulti la comprensió del senyal esmentat;
+b) Que es col·loquin panells, cartells, marques o instal·lacions que es puguin confondre amb els senyals o amb altres instal·lacions destinades a regular la circulació, o que puguin reduir-ne la visibilitat i eficàcia, enlluernar els usuaris de la via o distreure la seva atenció de manera perillosa per a la seguretat de la circulació.
