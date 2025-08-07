@@ -1,0 +1,3 @@
+# Article 29. Vehicles sobre raïls
+1. Quan una via de ferrocarril utilitzi una calçada, qualsevol usuari de la carretera, quan s’acosta a un tramvia o un altre vehicle sobre raïls, haurà d’apartar-se de la carretera el més aviat possible per permetre el pas del vehicle ferroviari.
+2. Les Parts contractants o les seves subdivisions podran adoptar normes especials per a la circulació per carretera dels vehicles que circulin sobre raïls i per creuar-se amb aquests vehicles o avançar-los que difereixin de les establertes en aquest capítol. No obstant això, les Parts contractants o les seves subdivisions no poden adoptar disposicions contràries a les de l’apartat 7 de l’article 18 d’aquest Conveni.
