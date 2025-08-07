@@ -1,0 +1,3 @@
+# Article 16. Senyals de direcció
+1. En un mateix senyal de direcció hi podran figurar els noms de diverses poblacions; en aquest cas, aquests noms s’inscriuran els uns a sota dels altres en el senyal. No es podran utilitzar, per al nom d’una població, caràcters més grans que els utilitzats per als altres noms, tret que la població de què es tracti sigui la més important.
+2. Quan s’indiquin distàncies, les xifres que les expressin es col·locaran sempre a la mateixa altura que el nom de la població. En els senyals de direcció que tinguin forma de fletxa, aquestes xifres estaran col·locades entre el nom de la població i la punta de la fletxa; en els senyals de forma rectangular estaran col·locades després del nom de la població.

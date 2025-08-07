@@ -1,0 +1,2 @@
+# Article 17. Senyals d’identificació de carreteres
+Els senyals destinats a identificar les carreteres, ja sigui pel seu número, format per xifres, lletres o una combinació d’ambdós, ja sigui pel seu nom, estaran constituïts per aquest número o aquest nom enquadrats en un rectangle o en un escut. No obstant això, les Parts contractants que tinguin un sistema de classificació de carreteres podran substituir el rectangle per un símbol de classificació.

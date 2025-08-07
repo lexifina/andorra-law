@@ -1,0 +1,6 @@
+# Article 7
+1. Es recomana que les legislacions nacionals estableixin que, a fi que siguin més visibles i llegibles de nit, els senyals viaris, especialment els d’advertència de perill, els de reglamentació i els de direcció, estiguin il·luminats o proveïts de materials o retroreflectants sempre que això no produeixi l’enlluernament dels usuaris de la via.
+2. Les Parts contractants també poden permetre l’ús de materials fluorescents; en aquests casos han de definir els senyals que es poden equipar amb aquests materials.
+3. La legislació nacional hauria de definir normes per a l’ús de senyals lluminosos, retro-reflectants i fluorescents. També han d’especificar les situacions en què s’ha d’utilitzar cadascuna de les classes de materials retro-reflectants.
+4. Els símbols de diferents colors, foscos o clars, utilitzats en els senyals es podran delimitar mitjançant bandes estretes contrastades, clares o fosques, segons els casos.
+5. Res d’aquest Conveni no prohibeix l’ús, per transmetre informació, d’advertències o normes aplicables només en determinades hores o determinats dies, de senyals les indicacions dels quals només siguin visibles quan la informació que transmeten és rellevant.

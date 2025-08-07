@@ -1,0 +1,4 @@
+# Article 21. Requisits comuns pels diversos senyals d’informació
+1. Els senyals d’indicació previstos als articles 15 a 19 d’aquest Conveni es col·locaran al lloc on les autoritats competents ho considerin convenient. Els altres senyals d’informació es col·locaran, tenint degudament en compte les disposicions de l’apartat 1 de l’article 6, únicament allà on les autoritats competents considerin que són indispensables; concretament, només es col·locaran senyals F, 2 a F, 7 a les carreteres en què siguin escasses les possibilitats de trobar servei de reparacions urgents, estacions de servei de benzina, allotjament o restaurants.
+2. Els senyals d’informació es podran repetir. Un senyal addicional col·locat sota el senyal podrà indicar la distància entre el senyal i el lloc així assenyalat; la indicació d’aquesta distància podrà figurar també a la part inferior del mateix senyal.
+(Títol suprimit)
