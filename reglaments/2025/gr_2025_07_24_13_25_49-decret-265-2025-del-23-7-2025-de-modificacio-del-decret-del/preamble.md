@@ -1,0 +1,6 @@
+Decret 265/2025, del 23-7-2025, de modificació del Decret del 8-7-2020 d’aprovació del Reglament d’ordenació de les titulacions d’ensenyament superior estatals.
+Exposició de motius
+El 8 de juliol del 2020, el Govern va aprovar el Reglament d’ordenació de les titulacions d’ensenyament superior estatals, que es va desenvolupar per mandat legislatiu en virtut dels articles 7, 8 i 9 de la Llei 14/2018, del 21 de juny, de l’ensenyament superior, i de l’article 24 de la Llei 15/2018, del 21 de juny, de la Universitat d’Andorra.
+Aquest Decret regula les titulacions d’ensenyament superior estatals d’Andorra; és a dir, les que tenen validesa acadèmica per continuar estudis d’ensenyament superior fins a arribar als estudis de doctorat.
+Des de l’entrada en vigor del Reglament, les institucions d’ensenyament superior han anat adaptant el seu funcionament intern per adequar-lo a la norma. Tot i això, s’ha detectat la necessitat d’ampliar el termini inicial establert a la disposició transitòria del Reglament per donar més temps a les institucions d’ensenyament superior per fer l’adaptació.
+Ateses les consideracions esmentades, a proposta del ministre de Relacions Institucionals, Educació i Universitats, el Govern, en la sessió del dia 23 de juliol del 2025, aprova aquest Decret amb el contingut següent:
