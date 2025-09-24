@@ -1,0 +1,10 @@
+# Article 8. Tipus i característiques dels rètols comercials
+8.1. Únicament s’autoritzaran rètols comercials en les façanes dels edificis on es radiquin activitats comercials o professionals o empresarials degudament registrades i que facin referència al propi establiment o activitat, i sempre i quan no comporti una excessiva profusió d’aquells altres que estiguin ubicats en el mateix edifici, havent-se de respectar també tots els requisits de la present Ordinació, normes complementàries i/o generals i els paràmetres referits.
+8.2. Les característiques dels rètols comercials que autoritzarà el Comú variaran segons la clau urbanística en la qual es trobi radicat l’establiment comercial o activitat professional o empresarial, conforme al següent:
+i) Clau 1 (Casc antic) i Clau 7 (Zones de protecció): Hauran de complir les característiques detallades a l’Annex 1 de la present Ordinació.
+ii) Clau 2 (Zona urbana A) a Clau 6 (Zones suburbana): Hauran de complir les característiques detallades a l’Annex 2 de la present Ordinació.
+Per major identificació de la clau urbanística, s’adjunta:
+- Annex 3.1. plànol amb les zones qualificades en Clau 1 (Casc antic).
+- Annex 3.2. plànol amb les zones qualificades en Clau 7 (Zones de protecció).
+8.3. Els rètols comercials que s’ubiquin en edificis i espais inclosos al catàleg comunal i/o al catàleg de Patrimoni Nacional així com en espais o elements d’interès històric, monumental, artístic, turístic, cultural o ambiental, hauran de complir amb les mateixes característiques dels rètols comercials de Clau 1 (Casc antic) i Clau 7 (Zona de protecció) detallades a l’Annex 1, independentment de la clau urbanística en que es trobin ubicats, atès que aquests mereixen un major respecte i una especial cura.
+8.4. Pel que fa als rètols comercials relatius a activitats professionals, es permetrà la instal·lació d’una placa identificativa a l’entrada de l’edifici on es radiqui l’activitat professional. Aquesta placa només podrà contenir el nom i cognoms del/s professional/s i/o el del comerç o la marca degudament registrada que ho representi.
