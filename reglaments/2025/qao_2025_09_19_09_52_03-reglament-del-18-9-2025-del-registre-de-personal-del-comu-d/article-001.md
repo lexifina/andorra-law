@@ -1,0 +1,2 @@
+# Article 1. Definició
+El Registre de personal és aquell que conté els expedients referents a la vida administrativa del personal adscrit al Comú d’Andorra la Vella. La seva gestió és competència del departament encarregat dels recursos humans, que ha d’adoptar les mesures necessàries per assegurar la protecció i el caràcter reservat de les dades que hi figurin, complint amb els principis de responsabilitat proactiva i minimització de dades establerts a la normativa de protecció de dades vigent en cada moment.
