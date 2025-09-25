@@ -1,0 +1,11 @@
+# Article 331. Formalitats de sortida de les mercaderies
+(Article 267 del codi)
+1. Quan les mercaderies que hagin de sortir del territori duaner del Principat d’Andorra estiguin subjectes a controls duaners, la duana de sortida les ha d’examinar basant-se en la informació que rebi de la duana d’exportació.
+2. Quan la persona que presenti les mercaderies indiqui, o la duana de sortida constati, que falten algunes de les mercaderies declarades per a l’exportació, la reexportació o el perfeccionament passiu en el moment de presentar-les a la duana de sortida, aquesta duana n’ha d’informar la duana d’exportació.
+3. Quan la persona que presenti les mercaderies indiqui, o la duana de sortida constati, que algunes de les mercaderies presentades a la duana de sortida excedeixen les declarades per a l’exportació, la reexportació o el perfeccionament passiu, aquesta duana ha de denegar la sortida de les mercaderies en excés fins que s’hagi presentat una declaració d’exportació o reexportació en relació amb aquestes mercaderies. Aquesta declaració d’exportació o reexportació es pot presentar a la duana de sortida.
+4. Quan la persona que presenti les mercaderies indiqui, o la duana de sortida constati, que hi ha discrepàncies entre la naturalesa de les mercaderies declarades per a l’exportació, la reexportació o el perfeccionament passiu i la de les presentades a la duana de sortida, aquesta darrera n’ha de denegar la sortida fins que s’hagi presentat una declaració d’exportació o reexportació en relació amb aquestes mercaderies i n’ha d’informar la duana d’exportació. Aquesta declaració d’exportació o reexportació es pot presentar a la duana de sortida.
+5. El transportista ha de notificar la sortida de les mercaderies a la duana de sortida facilitant tota la informació següent:
+a) El número de referència de l’enviament o el número de referència del document de transport;
+b) Quan les mercaderies es presentin en embalums o en contenidors, el nombre d’embalums i, quan es presentin en contenidors, el número d’identificació d’aquests darrers;
+c) L’NDD de la declaració d’exportació o de reexportació, si escau.
+6. Als efectes de l’apartat 5, la persona que lliuri les mercaderies al transportista li ha de facilitar la informació que indica aquest apartat.

@@ -1,0 +1,3 @@
+# Article 116. Suspensió del termini de pagament en el cas de mercaderies que hagin de ser confiscades, destruïdes o abandonades en benefici de l’Estat
+(Article 108, apartat 3, lletra b, del codi)
+Les autoritats duaneres han de suspendre el termini per al pagament de l’import dels drets a la importació o a l’exportació corresponent a un deute duaner quan les mercaderies estiguin encara sota vigilància duanera i s’hagin de confiscar, destruir o abandonar en benefici de l’Estat, i les autoritats duaneres considerin que és probable que es compleixen les condicions per a la confiscació, la destrucció o l’abandó, fins que es prengui la decisió final sobre la confiscació, la destrucció o l’abandó.

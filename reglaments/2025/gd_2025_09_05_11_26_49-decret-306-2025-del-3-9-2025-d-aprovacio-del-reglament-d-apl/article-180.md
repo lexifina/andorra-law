@@ -1,0 +1,3 @@
+# Article 180. Declaració complementària
+(Article 167, apartat 4, del codi)
+En cas d’inscripció en els registres del declarant de conformitat amb l’article 182 del codi, quan la declaració complementària tingui caràcter general, periòdic o recapitulatiu i l’operador econòmic estigui autoritzat, en virtut de l’autoavaluació, a calcular l’import dels drets d’importació o d’exportació exigibles, el titular de l’autorització ha de presentar la declaració complementària o bé les autoritats duaneres poden autoritzar que aquesta declaració estigui disponible a través d’un accés electrònic directe al sistema del titular de l’autorització.

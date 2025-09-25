@@ -1,0 +1,3 @@
+# Article 87. Aplicació del tracte aranzelari preferencial a les mercaderies incloses en el règim de perfeccionament actiu
+(Article 86, apartat 3, del codi)
+A l’efecte d’aplicar l’article 86, apartat 3, del codi, quan, en el moment de l’admissió de la declaració a la duana per incloure les mercaderies en el règim de perfeccionament actiu, les mercaderies importades compleixin les condicions per acollir-se al tracte aranzelari preferencial en el marc de contingents aranzelaris o límits màxims aranzelaris, aquestes mercaderies tenen dret a qualsevol tracte aranzelari preferencial previst per a mercaderies idèntiques en el moment de l’admissió de la declaració per a la posada en lliure disposició.

@@ -1,0 +1,4 @@
+# Article 265. Controls i presentació d’una prova alternativa
+(Article 226, apartat 3, lletra a, i article 227, apartat 2, lletra a, del codi)
+1. Quan es posi fi al règim de trànsit de la Unió Europea, la duana de destinació ha de dur a terme controls duaners basant-se en les dades relatives a l’operació de trànsit de la Unió Europea rebudes de la duana de partida.
+2. Quan es posi fi al règim de trànsit de la Unió Europea, la duana de destinació no hi hagi detectat cap irregularitat i el titular del règim presenti el document d’acompanyament de trànsit o el document d’acompanyament de trànsit/seguretat, aquesta duana ha de visar el document a petició del titular del règim a l’efecte de presentar la prova alternativa, de conformitat amb l’article 269. El visat consisteix en un segell de la duana, la signatura del funcionari i la data, acompanyats de la menció següent: “Prova alternativa — 99202”.

@@ -1,0 +1,3 @@
+# Article 91. Termini per determinar el lloc on neix el deute duaner en el règim de trànsit de conformitat amb el Conveni ATA o el Conveni d’Istanbul
+(Article 87, apartat 2, del codi)
+Per a les mercaderies incloses en el règim de trànsit de conformitat amb el Conveni duaner sobre quaderns ATA per a la importació temporal de mercaderies, fet a Brussel·les el 6 de desembre de 1961 (Conveni ATA), incloses qualssevol modificacions ulteriors, o amb el Conveni relatiu a la importació temporal (Conveni d’Istanbul), incloses qualssevol modificacions ulteriors, el termini a què es refereix l’article 87, apartat 2, del codi és de set mesos a partir de la data en què les mercaderies s’haurien hagut de presentar a la duana de destinació.

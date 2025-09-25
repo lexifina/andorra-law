@@ -1,0 +1,6 @@
+# Article 237. Circulació d’enviaments postals que contenen tant mercaderies posades en lliure pràctica com mercaderies no posades en lliure pràctica
+(Article 226, apartat 3, lletra d, i article 227, apartat 2, lletra d, del codi)
+1. Quan un enviament postal contingui mercaderies posades en lliure pràctica i no posades en lliure pràctica, tant aquest enviament postal com els documents d’acompanyament relacionats han de portar una etiqueta que figura en l’annex 21.
+2. En relació amb les mercaderies posades en lliure pràctica incloses en un enviament del tipus que preveu l’apartat 1, cal remetre per separat a l’operador postal de destinació a la duana o adjuntar a l’enviament la prova de l’estatut duaner de mercaderies posades en lliure pràctica o una referència a l’NDD d’aquest mitjà de prova.
+En cas que la prova de l’estatut duaner de mercaderies posades en lliure pràctica es remeti per separat a l’operador postal de destinació, aquest últim ha de presentar-la a la duana de destinació, juntament amb l’enviament.
+En cas que la prova de l’estatut duaner de mercaderies posades en lliure pràctica o l’NDD s’adjuntin a l’enviament, aquest punt s’ha d’indicar clarament a l’exterior de l’embalum.

@@ -1,0 +1,8 @@
+# Article 36. Examen dels criteris
+(Article 22 del codi)
+1. A l’efecte d’examinar els criteris establerts en l’article 39, lletres b i e, del codi, l’autoritat duanera s’ha d’assegurar que es facin comprovacions sobre el terreny en tots els locals que siguin pertinents per a les activitats duaneres del sol·licitant.
+Quan el sol·licitant tingui un gran nombre de locals i el termini aplicable per prendre la decisió no permeti examinar-los tots, l’autoritat duanera pot decidir examinar-ne tan sols una proporció representativa si està convençuda que el sol·licitant aplica en tots les mateixes normes de seguretat i protecció i els mateixos procediments i normes comunes per mantenir els registres en tots.
+2. L’autoritat duanera pot tenir en compte els resultats de les avaluacions o les auditories dutes a terme, en la mesura que siguin pertinents per a l’examen dels criteris que preveu l’article 39 del codi.
+3. A l’efecte d’examinar si es compleixen els criteris establerts en l’article 39, lletres b, c i e, del codi, les autoritats duaneres poden tenir en compte les conclusions d’experts que proporcioni el sol·licitant, quan l’expert que les hagi formulades no estigui relacionat amb el sol·licitant en el sentit de l’article 64 d’aquest Reglament.
+4. Les autoritats duaneres han de tenir degudament en compte les característiques específiques dels operadors econòmics, en particular de les petites i mitjanes empreses, a l’hora d’examinar el compliment dels criteris que estableix l’article 39 del codi.
+5. L’examen dels criteris establerts en l’article 39 del codi i els seus resultats han de ser documentats per l’autoritat duanera.

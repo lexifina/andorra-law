@@ -1,0 +1,3 @@
+# Disposició derogatòria
+En el moment d’entrar en vigor aquest Reglament queden derogades totes les disposicions reglamentàries que s’oposin a aquest Reglament i, en especial, els reglaments d’aplicació de la Llei 5/2004, del 14 d’abril, del Codi de Duana relatius a les disposicions generals, al perfeccionament actiu, al perfeccionament passiu, al deute duaner, a l’admissió temporal, al sistema de la suspensió, als règims duaners econòmics i al dipòsit duaner, a les altres destinacions duaneres i les operacions privilegiades, a les mesures de seguretat i a la introducció de les mercaderies.
+Cosa que es fa pública per a coneixement general.

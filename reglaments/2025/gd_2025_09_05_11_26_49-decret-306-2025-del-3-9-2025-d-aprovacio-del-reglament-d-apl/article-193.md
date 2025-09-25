@@ -1,0 +1,5 @@
+# Article 193. Determinació de l’import dels drets d’importació o d’exportació exigibles
+(Article 185, apartat 1, del codi)
+1. Quan un operador econòmic estigui autoritzat a determinar l’import dels drets d’importació o d’exportació exigibles, de conformitat amb l’article 185, apartat 1, del codi, ha de determinar, en finalitzar el període fixat per les autoritats duaneres en l’autorització, l’import dels drets d’importació o d’exportació exigibles per a aquest període, de conformitat amb les normes establertes en l’autorització.
+2. Dins els deu dies següents a l’expiració del període fixat per les autoritats duaneres en l’autorització, el titular d’aquesta autorització ha de comunicar a la duana supervisora informació detallada sobre l’import determinat de conformitat amb l’apartat 1. El deute duaner es considera notificat en el moment d’aquesta comunicació.
+3. El titular de l’autorització ha de pagar l’import a què es refereix l’apartat 2 dins el termini establert en l’autorització i, a tot tardar, dins el termini fixat en l’article 108, apartat 1, del codi.

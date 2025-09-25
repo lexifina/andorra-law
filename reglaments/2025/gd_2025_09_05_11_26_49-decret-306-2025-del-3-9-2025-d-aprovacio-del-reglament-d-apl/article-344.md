@@ -1,0 +1,3 @@
+# Article 344. Mercaderies per a les quals s’hagi presentat una declaració sumària de sortida que no surtin del territori duaner del Principat d’Andorra
+(Article 174 del codi)
+Quan les mercaderies per a les quals s’hagi presentat una declaració sumària de sortida no hagin de sortir del territori duaner del Principat d’Andorra, la persona que tregui les mercaderies de la duana de sortida per transportar-les a un lloc dins aquest territori ha d’informar la duana de sortida que les mercaderies no sortiran del territori duaner del Principat d’Andorra i especificar l’NDD de la declaració sumària d’entrada.

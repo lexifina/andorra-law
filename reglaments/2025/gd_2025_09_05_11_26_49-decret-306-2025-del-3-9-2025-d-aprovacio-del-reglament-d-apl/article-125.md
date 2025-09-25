@@ -1,0 +1,17 @@
+# Article 125
+Exportació o destrucció sense vigilància duanera
+(Article 116, apartat 1, del codi)
+1. En els casos que preveuen l’article 116, apartat 1, paràgraf segon, l’article 118 o l’article 120 del codi, si l’exportació o la destrucció es van produir sense vigilància duanera, la devolució o la condonació en virtut de l’article 120 del codi està supeditada al següent:
+a) Que el sol·licitant presenti a l’autoritat duanera les proves necessàries per determinar si els productes per als quals se sol·licita la devolució o la condonació compleixen una de les condicions següents:
+i) Les mercaderies han estat exportades fora del territori duaner del Principat d’Andorra,
+ii) Les mercaderies han estat destruïdes sota la vigilància d’autoritats o de persones facultades per aquestes autoritats per certificar-ne la destrucció;
+b) Que el sol·licitant torni a l’autoritat duanera qualsevol document que certifiqui o contingui informació que confirmi l’estatut duaner de mercaderies posades en lliure disposició de les mercaderies en qüestió, i a l’empara del qual, si escau, aquestes mercaderies hagin abandonat el territori duaner del Principat d’Andorra, o presenti qualsevol prova que aquesta autoritat estimi necessària, a fi de cerciorar-se que el document de què es tracti no es pugui utilitzar posteriorment en relació amb mercaderies introduïdes al territori duaner del Principat d’Andorra.
+2. Les proves acreditatives que les mercaderies per a les quals se sol·licita la devolució o la condonació han estat exportades fora del territori duaner del Principat d’Andorra consisteixen en els documents següents:
+a) El certificat de sortida esmentat en l’article 334 d’aquest Reglament;
+b) L’original o una còpia certificada conforme de la declaració a la duana per al procediment que impliqui el naixement del deute duaner;
+c) Si calen, documents comercials o administratius que continguin una descripció completa de les mercaderies que es van presentar amb la declaració a la duana corresponent a aquest règim o amb la declaració a la duana relativa a l’exportació fora del territori duaner del Principat d’Andorra o amb la declaració a la duana de les mercaderies al país tercer de destinació.
+3. Les proves acreditatives que les mercaderies per a les quals se sol·licita la devolució o la condonació han estat destruïdes sota la vigilància d’autoritats o persones facultades per donar-ne fe oficialment consisteixen en un dels documents següents:
+a) L’acta o la declaració de destrucció redactada per les autoritats oficials sota la vigilància de les quals hagi tingut lloc la destrucció, o una còpia certificada conforme;
+b) Un certificat redactat per la persona habilitada per donar fe de la destrucció, acompanyat dels elements d’informació que en justifiquin l’habilitació.
+Aquests documents han d’incloure una descripció completa de les mercaderies destruïdes a fi d’establir, mitjançant la comparació amb les dades que figuren en la declaració per a un règim duaner que comporti el naixement del deute duaner i els documents justificatius, que les mercaderies destruïdes són les que s’havien inclòs en aquest règim.
+4. Si els elements de prova esmentats en els apartats 2 i 3 són insuficients per permetre a l’autoritat duanera prendre una decisió sobre el cas que se li hagi presentat o si no se’n poden presentar alguns, poden ser completats o substituïts per qualssevol altres elements que l’autoritat esmentada consideri necessaris.

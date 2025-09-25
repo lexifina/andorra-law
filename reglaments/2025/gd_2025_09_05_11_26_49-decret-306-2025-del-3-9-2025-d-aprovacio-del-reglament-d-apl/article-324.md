@@ -1,0 +1,4 @@
+# Article 324. Productes transformats o mercaderies que es consideren posats en lliure disposició
+(Article 215 del codi)
+1. En cas que l’autorització de perfeccionament actiu IM/EX especifiqui que els productes transformats o les mercaderies inclosos en el règim es consideren posats en lliure disposició si no s’han inclòs en un règim duaner posterior o reexportat després de l’expiració del termini de tancament, la declaració a la duana per a la posada en lliure disposició es considera presentada i admesa, i el dret a disposar concedit, en la data d’expiració del termini de tancament.
+2. En els casos que preveu l’apartat 1, els productes o les mercaderies inclosos en el règim de perfeccionament actiu IM/EX es converteixen en mercaderies posades en lliure disposició en el moment de la comercialització.

@@ -1,0 +1,8 @@
+# Article 58. Autorització d’exportador autoritzat
+(Article 64, apartat 1, del codi)
+1. Quan el règim preferencial amb un tercer país estableixi que la prova d’origen ha de tenir la forma d’una declaració en factura o una declaració d’origen estesa per un exportador autoritzat, els exportadors i reexpedidors establerts al territori duaner del Principat d’Andorra poden sol·licitar una autorització com a exportador autoritzat a l’efecte d’estendre i substituir aquestes declaracions.
+2. L’article 12, apartat 1, lletra c, i els articles 17, 18 i 19 d’aquest Reglament, pel que fa a les condicions d’acceptació de les sol·licituds i la suspensió de les decisions, no són aplicables a les decisions relatives a les autoritzacions d’exportador autoritzat.
+3. Únicament es concedeixen autoritzacions d’exportador autoritzat a les persones que compleixin les condicions establertes en les disposicions d’origen dels acords.
+4. Les autoritats duaneres han d’atorgar a l’exportador autoritzat un número d’autorització duanera, que ha de figurar en les proves d’origen preferencial. El número d’autorització duanera comença amb el codi de país AD.
+5. Quan el règim preferencial aplicable no precisi la forma que han d’adoptar les declaracions en factura o les declaracions d’origen, aquests documents s’han d’elaborar tenint en compte les dades contingudes a l’annex 9.
+6. Quan el règim preferencial aplicable no precisi el valor límit fins al qual els exportadors que no siguin exportadors autoritzats poden estendre una declaració en factura o una declaració d’origen, aquest valor és de 6.000 EUR per cada enviament.

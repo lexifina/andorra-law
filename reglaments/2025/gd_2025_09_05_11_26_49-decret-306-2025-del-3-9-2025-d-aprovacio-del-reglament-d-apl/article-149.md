@@ -1,0 +1,4 @@
+# Article 149. Prova de l’estatut duaner de mercaderies posades en lliure pràctica per als vehicles automòbils de carretera
+(Article 153, apartat 2, del codi)
+1. L’estatut duaner de mercaderies posades en lliure pràctica dels vehicles automòbils de carretera matriculats al Principat d’Andorra o en un estat membre de la Unió Europea que hagin sortit temporalment d’aquests territoris duaners i hi hagin tornat a entrar es considera acreditat quan aquests vehicles vagin acompanyats de les seves plaques i documents de matriculació, i les dades que figurin en aquestes plaques i documents demostrin inequívocament que la matriculació ha tingut lloc.
+2. Quan l’estatut duaner de mercaderies posades en lliure pràctica no es pugui considerar acreditat d’acord amb el que disposa l’apartat 1, la prova de l’estatut duaner de mercaderies posades en lliure pràctica s’ha d’aportar per un dels altres mitjans enumerats en l’article 143 d’aquest Reglament.

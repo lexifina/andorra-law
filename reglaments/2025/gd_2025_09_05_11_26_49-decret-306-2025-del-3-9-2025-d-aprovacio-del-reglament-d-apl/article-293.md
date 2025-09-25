@@ -1,0 +1,10 @@
+# Article 293. Utilització de mitjans de transport per persones físiques que tinguin la residència habitual al territori duaner del Principat d’Andorra
+(Article 250, apartat 2, lletra d, del codi)
+1. Les persones físiques que tinguin la residència habitual al territori duaner del Principat d’Andorra gaudeixen de l’exempció total de drets d’importació respecte als mitjans de transport que utilitzin a títol privat i ocasionalment, a petició del titular de la matrícula, sempre que aquest darrer es trobi al territori duaner del Principat d’Andorra en el moment de la utilització.
+2. Les persones físiques que tinguin la residència habitual al territori duaner del Principat d’Andorra gaudeixen de l’exempció total de drets d’importació respecte als mitjans de transport que hagin llogat en virtut d’un contracte escrit i utilitzin a títol privat amb un dels objectius següents:
+a) Tornar al seu lloc de residència al territori duaner del Principat d’Andorra;
+b) Sortir del territori duaner del Principat d’Andorra.
+3. Les persones físiques que tenen la seva residència habitual en el territori duaner del Principat d’Andorra es beneficien d’una exoneració total dels drets a la importació per als mitjans de transport terrestres que han llogat en virtut d’un contracte escrit conclòs amb un servei professional de lloguer de vehicles i que utilitzin a títol privat.
+4. Les persones físiques que tinguin la residència habitual al territori duaner del Principat d’Andorra gaudeixen de l’exempció total de drets d’importació respecte als mitjans de transport que utilitzin amb finalitats comercials o a títol privat, sempre que estiguin empleats pel propietari o l’arrendatari amb opció de compra o sense i que l’ocupador estigui establert fora d’aquest territori duaner.
+S’autoritza l’ús privat dels mitjans de transport en els trajectes entre el lloc de treball i el lloc de residència de l’empleat o per a l’acompliment per part d’aquest últim d’una tasca professional estipulada en el contracte de treball.
+A petició de les autoritats duaneres, la persona que utilitzi els mitjans de transport ha de presentar una còpia del seu contracte de treball.
