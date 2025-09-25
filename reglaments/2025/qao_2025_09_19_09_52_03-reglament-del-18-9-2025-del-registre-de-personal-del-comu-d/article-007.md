@@ -1,0 +1,2 @@
+# Article 7. Antiguitat
+El registre de l’antiguitat es referirà a la data en què cada persona haurà accedit al Comú i als períodes de temps en servei actiu complets, que a efectes de retribucions i d’antiguitat es reconeguin successivament, d’acord amb la normativa aplicable a cada cas. Hi constarà la data en què es produeixi el reconeixement i els períodes acumulats. Igualment, es farà constar l’antiguitat reconeguda pels serveis prestats en altres administracions públiques, si escau.
