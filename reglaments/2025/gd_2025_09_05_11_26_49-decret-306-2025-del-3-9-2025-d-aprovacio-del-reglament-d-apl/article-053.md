@@ -1,0 +1,4 @@
+# Article 53. Preferència unilateral per a certs productes del tabac
+(Article 64, apartat 3, del codi)
+1. L’aplicació de la preferència corresponent al 60% del tipus normal aplicable als productes del tabac codificats sota la sotsposició 240411 queda supeditada al fet que els productes hagin estat manufacturats a la Unió Europea a partir de tabac brut de la Unió Europea o prèviament posat en lliure pràctica.
+2. Aquesta preferència s’acredita amb el document establert a tal efecte que la Duana posa a disposició en la seva web, degudament diligenciat per les autoritats duaneres del país d’exportació, i queda supeditada a la condició que aquestes darreres assegurin un nivell de cooperació adequat amb les autoritats duaneres andorranes en el marc de les eventuals sol·licituds de control a posteriori.

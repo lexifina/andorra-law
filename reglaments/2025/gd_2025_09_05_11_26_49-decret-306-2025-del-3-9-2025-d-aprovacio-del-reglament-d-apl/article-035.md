@@ -1,0 +1,14 @@
+# Article 35. Nivells de protecció i seguretat
+(Article 39, lletra e, del codi)
+1. El criteri que estableix l’article 39, lletra e, del codi es considera complert si es compleixen les condicions següents:
+a) Els edificis que s’hagin d’utilitzar per dur a terme les operacions relatives a l’autorització d’AEOS ofereixen protecció davant la intrusió il·legal i estan construïts amb materials que resisteixen l’entrada il·legal;
+b) S’han establert mesures adequades per evitar l’accés no autoritzat a les oficines, les zones d’expedició, els molls de càrrega, les zones de càrrega i altres llocs pertinents;
+c) S’han adoptat mesures per manipular les mercaderies que garanteixen la protecció contra la introducció no autoritzada, l’intercanvi o la manipulació de mercaderies, així com la protecció contra l’alteració de les unitats de càrrega;
+d) El sol·licitant ha adoptat mesures que permeten identificar clarament els seus socis comercials i que asseguren, a través de l’aplicació d’acords contractuals adequats o altres mesures adequades d’acord amb el model de negoci del sol·licitant, que aquests socis comercials garanteixen la seguretat del seu tram de la cadena de subministrament internacional;
+e) El sol·licitant efectua, en la mesura que la legislació nacional ho permet, controls de seguretat dels possibles futurs empleats que puguin ocupar llocs sensibles respecte a la seguretat, i duu a terme, periòdicament i quan les circumstàncies ho justifiquen, controls generals dels empleats que ocupen actualment els llocs esmentats;
+f) El sol·licitant ha establert procediments de seguretat adequats per als proveïdors de serveis externs contractats;
+g) El sol·licitant garanteix que el personal les responsabilitats del qual estiguin relacionades amb les qüestions de seguretat participa regularment en programes de sensibilització sobre aquestes qüestions;
+h) El sol·licitant ha designat una persona de contacte competent per a les qüestions relacionades amb la seguretat i la protecció.
+2. Quan el sol·licitant sigui titular d’un certificat de protecció i seguretat expedit sobre la base d’un conveni internacional, una norma internacional de l’Organització Internacional de Normalització o una norma europea d’algun organisme europeu de normalització, aquest certificat s’ha de tenir en compte a l’hora de comprovar el compliment dels criteris establerts en l’article 39, lletra e, del codi.
+Els criteris es consideren complerts en la mesura que s’hagi establert que els criteris d’expedició d’aquest certificat són idèntics o equivalents als que estableix l’article 39, lletra e, del codi.
+Els criteris es consideren complerts quan el sol·licitant sigui titular d’un certificat de protecció i seguretat expedit per un tercer país amb el qual el Principat d’Andorra hagi subscrit un acord que prevegi el reconeixement d’aquest certificat.

@@ -1,0 +1,6 @@
+# Article 15. Data a partir de la qual la decisió esdevé efectiva
+(Article 22, apartats 4 i 5, del codi)
+La decisió esdevé efectiva a partir d’una data diferent de la data en què la rebi el sol·licitant o es consideri que l’ha rebuda, en els casos següents:
+a) Quan la decisió afecti favorablement el sol·licitant i aquest darrer hagi sol·licitat una altra data d’efecte; en aquest cas, la decisió esdevé efectiva a partir de la data sol·licitada pel sol·licitant, sempre que sigui posterior a la data en què el sol·licitant hagi rebut la decisió o es consideri que l’ha rebuda;
+b) Quan s’hagi pres una decisió anterior amb una limitació de temps i l’únic objectiu de la decisió actual sigui ampliar el període de validesa; en aquest cas, la decisió esdevé efectiva a partir de l’endemà de la data d’expiració del període de validesa de la decisió anterior;
+c) Quan l’efecte de la decisió estigui condicionat a la conclusió de certes formalitats per part del sol·licitant; en aquest cas, la decisió esdevé efectiva a partir de la data en què el sol·licitant rebi o es consideri que ha rebut la notificació de l’autoritat duanera en què se certifiqui que les formalitats s’han completat satisfactòriament.

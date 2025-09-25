@@ -1,0 +1,4 @@
+# Article 221. Termini de tancament d’un règim especial
+(Article 215, apartat 4, del codi)
+1. A petició del titular del règim, les autoritats duaneres poden prorrogar el termini de tancament previst en una autorització concedida de conformitat amb l’article 211, apartat 1, del codi, fins i tot després de l’expiració del termini concedit inicialment.
+2. Quan el termini de tancament expiri en una data determinada per al conjunt de les mercaderies incloses en el règim en un període determinat, les autoritats duaneres poden establir en l’autorització prevista per l’article 211, apartat 1, lletra a, del codi que el termini de tancament es prorrogui automàticament per a la totalitat de les mercaderies que encara es trobin a l’empara del règim en aquesta data. Les autoritats duaneres poden decidir posar fi a la pròrroga automàtica del termini respecte a la totalitat o a part de les mercaderies incloses en el règim.

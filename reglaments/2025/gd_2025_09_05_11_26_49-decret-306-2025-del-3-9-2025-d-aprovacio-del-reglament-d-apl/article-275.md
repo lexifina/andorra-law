@@ -1,0 +1,7 @@
+# Article 275. Formalitats relatives a l’ús d’un document de transport electrònic com a declaració de trànsit per al transport aeri o marítim
+(Article 233, apartat 4, lletra e, del codi)
+1. Les mercaderies són objecte del dret a disposar per ser incloses en el règim de trànsit de la Unió Europea quan les dades del document de transport electrònic s’hagin posat a la disposició de la duana de partida a l’aeroport, en cas de transport aeri, o de la duana de partida al port, en cas de transport marítim, d’acord amb els mitjans definits en l’autorització.
+2. Quan les mercaderies s’hagin d’incloure en el règim de trànsit de la Unió Europea, el titular del règim ha de consignar els codis oportuns al costat de tots els articles corresponents en el document de transport electrònic.
+3. El règim de trànsit de la Unió Europea finalitza quan les mercaderies es presentin a la duana de destinació a l’aeroport, en cas de transport aeri, o a la duana de destinació al port, en cas de transport marítim, i les dades del document de transport electrònic s’hagin posat a la disposició d’aquesta duana d’acord amb els mitjans definits en l’autorització.
+4. El titular del règim ha de notificar immediatament a les duanes de partida i de destinació totes les infraccions i les irregularitats que es produeixin.
+5. El règim de trànsit de la Unió Europea es considera tancat, llevat que les autoritats duaneres hagin rebut informació o hagin determinat que no s’hi ha posat fi correctament.

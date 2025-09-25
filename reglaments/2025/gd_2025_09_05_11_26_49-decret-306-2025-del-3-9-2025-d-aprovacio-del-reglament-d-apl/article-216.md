@@ -1,0 +1,6 @@
+# Article 216. Termini per a la presa d’una decisió relativa a una sol·licitud d’autorització a què es refereix l’article 211, apartat 1, del codi
+(Article 22, apartat 3, del codi)
+1. Les sol·licituds d’autorització previstes per l’article 211, apartat 1, lletra a, del codi, no obstant el que disposa l’article 22, apartat 3, paràgraf primer, del codi, s’han de resoldre sense demora, i a tot tardar dins els trenta dies següents a la data d’acceptació de la sol·licitud.
+Les sol·licituds d’autorització previstes en l’article 211, apartat 1, lletra b, del codi, no obstant el que disposa l’article 22, apartat 3, paràgraf primer, del codi, s’han de resoldre sense demora, i a tot tardar dins els seixanta dies següents a la data d’acceptació de la sol·licitud.
+2. Quan les condicions econòmiques s’hagin d’examinar de conformitat amb l’article 211, apartat 6, del codi, el termini a què es refereix l’apartat 1, paràgraf primer, d’aquest article pot ampliar-se seixanta dies suplementaris.
+Les autoritats duaneres han d’informar el sol·licitant, o el titular de l’autorització, de la necessitat d’examinar les condicions econòmiques i, si l’autorització encara no s’ha emès, de l’ampliació del termini de conformitat amb el paràgraf primer.

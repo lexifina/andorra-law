@@ -1,0 +1,5 @@
+# Article 23. Presentació de les sol·licituds d’una decisió relativa a les informacions vinculants
+(Article 22, apartat 1, del codi)
+1. Les sol·licituds de decisió relatives a les RCTV es presenten a les oficines habilitades de la Duana, o si escau via telemàtica a l’oficina virtual de la Duana mitjançant el formulari corresponent que la Duana posa a disposició en la seva web.
+2. Les sol·licituds de decisió relatives a les ROV han de contenir les dades establertes a l’annex 2 i es presenten a les oficines habilitades de la Duana, o si escau via telemàtica a l’oficina virtual de la Duana.
+3. En presentar una sol·licitud de decisió relativa a informacions vinculants, es considera que el sol·licitant està d’acord que es divulguin al públic a través del lloc web de la Duana totes les dades de la decisió, incloses qualssevol fotografies, imatges o fullets informatius, amb l’excepció de la informació confidencial. Qualsevol divulgació pública de dades ha de respectar el dret a la protecció de les dades personals.

@@ -1,0 +1,4 @@
+# Article 190. Dret a disposar de les mercaderies en cas de presentació d’una declaració a la duana en forma d’inscripció en els registres del declarant
+(Article 182 del codi)
+1. Quan l’autorització de presentació d’una declaració a la duana en forma d’inscripció en els registres del declarant estableixi un termini per informar el titular de l’autorització dels controls que s’han de dur a terme, es considera que les mercaderies han estat objecte del dret a disposar en la data del venciment d’aquest termini, llevat que la duana supervisora hagi indicat dins aquest termini la seva intenció de fer-ne un control.
+2. Quan l’autorització no estableixi el termini indicat en l’apartat 1, la duana supervisora ha de procedir al dret a disposar de les mercaderies, de conformitat amb el que disposa l’article 194 del codi.

@@ -1,0 +1,3 @@
+# Article 151. Prova de l’estatut duaner de mercaderies posades en lliure pràctica per a les mercaderies transportades en l’equipatge de mà dels viatgers
+(Article 153, apartat 2, del codi)
+L’estatut duaner de les mercaderies posades en lliure pràctica transportades en l’equipatge de mà dels viatgers que no tinguin finalitat comercial i hagin sortit temporalment del territori duaner del Principat d’Andorra o del territori duaner de la Unió Europea i hi hagin tornat a entrar es considera acreditat quan el viatger declari que disposen de l’estatut duaner de mercaderies posades en lliure pràctica i no hi hagi cap dubte respecte a la veracitat d’aquesta declaració.

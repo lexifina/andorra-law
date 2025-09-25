@@ -1,0 +1,3 @@
+# Article 278. Escorta duanera
+Per al trànsit de mercaderies d’alt valor, el declarant pot sol·licitar que el transport sigui escortat per la duana, i en aquests casos la duana pot dispensar el declarant de presentar una garantia.
+La petició ha de fer-se almenys quaranta-vuit hores abans de l’arribada de les mercaderies a la duana de partida, en aplicació de l’article 52 del codi, i està subjecta a la liquidació d’un preu públic. La duana valora cas per cas si el transport ha de ser escortat atenent les circumstàncies, el tipus de mercaderia i la disponibilitat d’efectius per poder fer aquesta escorta, i n’informa la persona interessada.

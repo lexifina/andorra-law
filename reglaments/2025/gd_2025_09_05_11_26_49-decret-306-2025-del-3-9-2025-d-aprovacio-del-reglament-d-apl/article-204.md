@@ -1,0 +1,4 @@
+# Article 204. Notificació del dret a disposar de les mercaderies
+(Article 6, apartat 3, lletra a, del codi)
+1. Quan la declaració d’inclusió en un règim duaner o de reexportació es presenti utilitzant mitjans diferents de les tècniques de tractament electrònic de dades, les autoritats duaneres poden, a l’efecte de notificar al declarant el dret a disposar de les mercaderies, utilitzar mitjans diferents de les tècniques de tractament electrònic de dades.
+2. Quan les mercaderies es trobin en dipòsit temporal abans de donar el dret a disposar, i les autoritats duaneres hagin d’informar el titular de l’autorització d’explotació d’instal·lacions d’emmagatzematge temporal pertinents del dret a disposar de les mercaderies, la informació es pot facilitar utilitzant mitjans diferents de les tècniques de tractament electrònic de dades.
