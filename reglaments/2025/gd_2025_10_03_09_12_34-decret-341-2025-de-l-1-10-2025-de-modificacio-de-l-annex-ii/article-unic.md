@@ -1,0 +1,2 @@
+# Article únic
+Es modifica l’annex II del Decret 405/2024, del 23-10-2024, pel qual s’aprova el Reglament de desenvolupament de la Llei 27/2022, del 14 de juliol, de creació del sistema de validació dels aprenentatges basats en l’experiència (VAE) en el que s’afegeixen, als expedients ja publicats, els expedients de validació dels aprenentatges basats en l’experiència dels diplomes de Tècnic de suport a la gestió administrativa (TSGA) i de Tècnic de suport de desenvolupament de programari (TSDP).
