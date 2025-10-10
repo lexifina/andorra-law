@@ -1,0 +1,2 @@
+# Article 8. Ampliació excepcional del nombre d’autoritzacions
+En cas que una persona jurídica hagi esgotat el nombre d’autoritzacions que li corresponia però el nombre global d’autoritzacions encara no estigui exhaurit, la ministra competent en matèria d’immigració, amb la sol·licitud prèvia de la persona jurídica interessada, pot acordar ampliar-ne el nombre que li corresponia de forma específica sempre que ho justifiqui i que no tingui cap deute pendent per incompliments de la normativa d’immigració.
