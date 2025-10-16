@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer, per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43 i 44 i del subgrup primari 3545007 de la Classificació nacional d’ocupacions (CNO), que entrarà en vigor el dia 1 d’octubre del 2025.
+Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43 i 44 i del subgrup primari 3545007 de la Classificació nacional d’ocupacions (CNO)
