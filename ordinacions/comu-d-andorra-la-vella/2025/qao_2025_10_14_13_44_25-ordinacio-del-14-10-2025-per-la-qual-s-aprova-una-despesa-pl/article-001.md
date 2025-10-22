@@ -1,0 +1,2 @@
+# Article 1
+Aprovar una ordinació de despesa pluriennal de 2.000.000 €, dels quals 750.000 € per a l’exercici 2026 i 1.250.000 € per a l’exercici 2027, a la partida 50102/15100/612000 (Habitatge i Cadastre/Habitatge. Gral./Millora d’edificis) per poder finançar les obres de rehabilitació de l’edifici situat entre l’avinguda Santa Coloma, 24 i el carrer Roureda de Sansa, 13 per convertir-lo en un edifici d’habitatges que formin part del programa Reviu.
