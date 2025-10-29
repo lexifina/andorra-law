@@ -1,0 +1,7 @@
+# Article 11. Procediment d’emissió d’informes
+1. Un cop rebuda la petició d’un informe per part d’un comú, el president del Consell la trasllada al secretari en el termini màxim de cinc dies hàbils des de la data de la recepció.
+2. Una vegada rebuda la petició d’informe per part del secretari, aquest últim ha d’elaborar un projecte d’informe i trametre’l per mitjans electrònics a tots els membres del Consell en el termini màxim de set dies hàbils.
+3. Si en un termini de cinc dies naturals des de la notificació del projecte d’informe cap membre del Consell no manifesta el seu desacord amb el seu contingut, el secretari comunica a tots els membres que l’informe queda aprovat pel Consell del Cens.
+4. Si algun membre manifesta el seu desacord amb el projecte d’informe dins del termini establert anteriorment, el president convoca una sessió del Consell del Cens per deliberar i aprovar l’informe. Aquesta sessió s’ha de celebrar en un termini no superior a set dies hàbils a comptar de la manifestació del desacord.
+5. Un cop aprovat l’informe, el secretari el tramet al comú sol·licitant.
+6. Els membres del Consell que discrepin poden adjuntar vots particulars als informes aprovats. A aquest efecte, disposen de tres dies hàbils per lliurar al secretari el seu vot particular, a comptar del moment en què quedi fixada la redacció definitiva de l’informe. Tan bon punt li són lliurats, el secretari del Consell tramet els informes i, si escau, els vots particulars al sol·licitant.
