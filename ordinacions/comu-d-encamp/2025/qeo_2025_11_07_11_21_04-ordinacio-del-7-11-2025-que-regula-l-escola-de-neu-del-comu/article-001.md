@@ -1,0 +1,2 @@
+# Article 1. Objecte i àmbit d’aplicació
+Aquest reglament regula el funcionament, conducta i seguretat de l’Escola de Neu, com una activitat extraescolar oferta pel Departament d’Esports del Comú d’Encamp. Aquesta ordinació és d’obligat compliment per a tots els infants inscrits, les famílies i el personal implicat que hi intervé, dins i fora de les instal·lacions o espais vinculats a l’activitat.
