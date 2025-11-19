@@ -1,0 +1,9 @@
+Decret 412/2025, del 12-11-2025, pel qual s’aprova la modificació del Reglament de l’impost sobre la renda dels no-residents fiscals.
+Exposició de motius
+Vist el Decret 594/2023, del 29-12-2023, pel qual s’aprova el Reglament de l’impost sobre la renda dels no-residents fiscals;
+Vist el Decret 464/2024, del 27-11-2024, pel qual s’aprova la modificació del Reglament de l’impost sobre societats, del Reglament de l’impost sobre la renda de les persones físiques i del Reglament de l’impost sobre la renda dels no-residents;
+Vist el Decret 99/2025, del 26 de març del 2025, pel qual s’aprova la modificació del Reglament de l’impost sobre societats, del Reglament de l’impost sobre la renda de les persones físiques i del Reglament de l’impost sobre la renda dels no-residents;
+Vist el Decret 141/2025, del 16 d’abril del 2025, pel qual s’aprova la modificació del Reglament de l’impost sobre transmissions patrimonials immobiliàries, del Reglament de l’impost sobre la renda dels no-residents fiscals, del Reglament de l’impost sobre societats i del Reglament de l’impost sobre la renda de les persones físiques;
+Considerant que, per a una gestió més eficient dels recursos en el procediment d’acolliment al règim especial per a treballadors fronterers i temporers, els empresaris i professionals que contracten treballadors fronterers i temporers han de poder dur a terme aquesta gestió per compte del treballador;
+Per tal de simplificar el procediment per acollir-se al règim especial esmentat, s’estableix la possibilitat que en alguns supòsits els treballadors s’hi acullin de forma automàtica amb la comunicació de l’empresari o professional que els ha contractat, sense necessitat de presentar una sol·licitud.
+A proposta del ministre de Finances, el Govern, en la sessió del 12 de novembre del 2025, aprova aquest Decret, que entra en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra, amb el contingut següent:
