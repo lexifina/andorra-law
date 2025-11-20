@@ -1,0 +1,7 @@
+# Article 12. Gestió dels acompanyants
+1. Correspon als centres escolars disposar d’un nombre suficient d’acompanyants, en funció del nombre i l’edat dels alumnes que practiquin l’esquí escolar. El quocient no pot ser inferior al d’un acompanyant per cada deu alumnes en l’esquí alpí, o disciplines associades, i al d’un acompanyant per cada dotze alumnes en l’esquí nòrdic.
+2. Pel que fa a l’activitat de l’esquí alpí a primer cicle, primer i segon, i CP i CE1, el nombre d’acompanyants no pot ser inferior al d’un acompanyant per cada cinc alumnes en l’esquí alpí, o disciplines associades, i al d’un acompanyant per cada deu alumnes en l’esquí nòrdic.
+3. Els responsables dels centres escolars vetllen perquè el nivell tècnic de l’acompanyant en la pràctica de l’activitat s’adeqüi al nivell del grup que té a càrrec.
+4. A primera ensenyança, els responsables dels centres escolars vetllen perquè els acompanyants que tinguin un forfet subvencionat extraescolar els acompanyin un mínim de cinc dels set dies en les jornades d’esquí escolar.
+5. A segona ensenyança, els responsables dels centres escolars vetllen perquè els acompanyants que tinguin un forfet subvencionat extraescolar els acompanyin els cinc dies complets del programa d’esquí escolar.
+6. En els casos en què es comprovi que no s’han complert els dies obligatoris d’acompanyament, sense un motiu degudament justificat, la persona implicada no podrà sol·licitar el forfet subvencionat la temporada següent.

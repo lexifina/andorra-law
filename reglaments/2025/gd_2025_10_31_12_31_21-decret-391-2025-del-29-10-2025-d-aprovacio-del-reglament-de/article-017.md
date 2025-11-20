@@ -1,0 +1,4 @@
+# Article 17. Seguretat
+1. Les activitats d’esquí escolar s’han de fer dins els límits de les pistes abalisades de les estacions.
+2. És obligatori l’ús del casc homologat, segons la normativa europea, en totes les activitats d’esquí alpí, o disciplines associades programades per la unitat encarregada de l’esquí escolar. Aquesta obligació és per a alumnes, docents, acompanyants, coordinadors i monitors. L’activitat d’esquí nòrdic queda exempta d’aquesta obligació.
+3. És obligatori l’ús de protector d’esquena homologat, segons la normativa europea, per a tots els alumnes que participen en l’esquí alpí, o disciplines associades programades per la unitat encarregada de l’esquí escolar. També és aconsellable per a la resta de persones implicades en l’esquí escolar. Les activitats a l’estació d’esquí nòrdic i de patinatge sobre gel queden exemptes d’aquesta obligació.
