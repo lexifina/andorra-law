@@ -1,0 +1,2 @@
+# Article 5. Règim aplicable als membres de la Comissió
+1. Els membres de la Comissió gaudeixen d’independència en l’exercici de les seves funcions. Cessen en el seu càrrec quan ha transcorregut el període del mandat, per dimissió, per incórrer en causa d’incompatibilitat, per condemna penal per delicte dolós i per negligència greu en l’exercici de les seves funcions, apreciada per la majoria dels membres de la Comissió.
