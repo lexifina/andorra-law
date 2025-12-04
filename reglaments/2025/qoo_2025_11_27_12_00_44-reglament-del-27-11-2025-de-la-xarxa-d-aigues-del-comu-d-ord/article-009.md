@@ -1,0 +1,3 @@
+# Article 9. Interrupció puntual del subministrament
+1. Les interrupcions del servei d’aigua, degudes a variacions de pressió, presència d’aire o sorra a les canonades, reparacions i manteniment, posades a punt de la xarxa, no donen dret a l’usuari a reclamar indemnitzacions contra el Comú d’Ordino.
+2. En cas de sequera i/o temps de poca precipitació el Comú es reserva el dret a emetre circulars de consum responsable així com de sancionar actuacions que portin al malbaratament de l’aigua potable. De la mateixa manera, en aquests períodes, queda totalment prohibit utilitzar l’aigua de xarxa que no sigui amb la finalitat de consum humà.
