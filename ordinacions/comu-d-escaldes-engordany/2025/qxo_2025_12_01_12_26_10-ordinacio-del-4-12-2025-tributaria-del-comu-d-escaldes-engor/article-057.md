@@ -1,0 +1,7 @@
+## Secció segona. Pagament
+# Article 57. Modalitats de pagament
+1. Amb caràcter general, els deutes tributaris que es meriten periòdicament, es faran efectius mitjançant càrrec domiciliat al compte corrent d’una entitat bancària domiciliada en qualsevol dels països membres de la zona SEPA, en quin cas, es demanarà la signatura de l’ordre de domiciliació conforme a la normativa en vigor.
+Els terminis de pagament periòdic es fixaran anualment mitjançant publicació del calendari fiscal al BOPA i/o qualsevol altre canal de comunicació oficial establert.
+2. Amb caràcter general, els deutes tributaris que es meriten ocasionalment, a la data de presentació de la sol·licitud o a la de l’autorització, així com els que es meriten en els casos de primeres autoritzacions o inscripcions, es pagaran en efectiu o mitjançant targeta de crèdit o dèbit, xec o taló conformat directament a les oficines comunals o mitjançant transferència bancària, en quin cas, per a la retirada de la resolució s’haurà d’aportar el justificant de la seva realització. Excepcionalment, es poden fer efectius mitjançant càrrec domiciliat.
+3. La quantitat màxima que es pot pagar en efectiu és de 3.000 €.
+4. El pagament en termini voluntari o executiu pot realitzar-se en espècie i mitjançant béns d’interès general, culturals o d’altra naturalesa, a sol·licitud de l’obligat tributari. El procediment d’aquesta modalitat de pagament serà el regulat a l’article 14 del Decret pel qual s’aprova el Reglament de recaptació dels tributs.
