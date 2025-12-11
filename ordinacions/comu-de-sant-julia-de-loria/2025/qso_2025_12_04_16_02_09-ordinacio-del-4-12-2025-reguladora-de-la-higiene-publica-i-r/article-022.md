@@ -1,0 +1,2 @@
+# Article 22. Servei de deixalleria
+Els particulars, veïns de la parròquia de Sant Julià de Lòria, disposen de les instal·lacions de la deixalleria comunal, la mini deixalleria i la mini deixalleria mòbil, per gestionar correctament els residus generats als seus domicilis. La seva regulació, el funcionament, els horaris i gestió de les mateixes es regula a l’Ordinació de deixalleries comunals del Comú de Sant Julià de Lòria.

@@ -1,0 +1,4 @@
+# Article 5. Neteja de voravies
+1. Per tal de col·laborar amb els serveis de neteja del Comú, és obligació del propietari i/o de la persona que ocupa en qualsevol qualitat el terreny, el local, el comerç, l’edifici o la fina en general, la neteja de voreres i paviments que hi confronten, com també la neteja i conservació de les connexions de les finques particulars a la xarxa general de clavegueram.
+2. Aquesta obligació inclou la retirada de residus, elements obstructius i qualsevol material que pugui comprometre la salubritat, la seguretat o la lliure circulació dels vianants.
+3. Quan les condicions climatològiques puguin comportar risc de gel queda prohibit netejar amb aigua les voreres i paviments, així com tampoc està permès l’ús de productes químics susceptibles d’afectar la salut de les persones, els animals que hi transiten o el medi ambient.

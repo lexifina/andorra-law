@@ -1,0 +1,2 @@
+# Article 31. Prescripció
+Els terminis de prescripció de les infraccions és de tres (3) anys per a les molt greus, dos (2) anys per a les greus i sis (6) mesos per a les lleus, a comptar des de la data de comissió de la infracció o, si aquesta és continuada, des de la data en què es comet la darrera acció constitutiva d’infracció. Si la infracció és desconeguda, des de la data en què s’hagi pogut incoar el procediment sancionador en aparèixer signes externs que hagin permès conèixer els fets constitutius de la infracció.

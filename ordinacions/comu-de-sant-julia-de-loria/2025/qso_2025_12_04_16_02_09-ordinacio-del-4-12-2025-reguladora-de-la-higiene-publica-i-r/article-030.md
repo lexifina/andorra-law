@@ -1,0 +1,4 @@
+# Article 30. Graduació de les Sancions
+a) Les sancions s’han de graduar tenint en compte les circumstàncies de la infracció i, molt especialment, els criteris següents: la intencionalitat o el grau de negligència, la reiteració, el benefici obtingut, el perill en què s’hagi posat a les persones i el grau del dany causat al medi ambient.
+b) La imposició de qualsevol sanció prevista per aquesta Ordinació no exclou la responsabilitat civil o penal i la indemnització per danys i perjudicis eventuals que puguin correspondre a la persona sancionada. Si hi ha un procés penal en curs se suspèn la tramitació del procediment administratiu fins que es dicti sentència ferma en via penal.
+c) Als efectes d’aquesta Ordinació s’entén per reincidència el fet que hi hagi dues resolucions fermes per infraccions diferents o de la mateixa naturalesa en el període d’un any.
