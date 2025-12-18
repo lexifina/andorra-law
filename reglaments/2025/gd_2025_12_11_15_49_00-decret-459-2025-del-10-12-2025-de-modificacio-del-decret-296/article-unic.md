@@ -1,0 +1,3 @@
+# Article únic
+Es modifica la disposició final del Reglament que regula les obligacions de facturació, aprovat pel Decret 296/2024, del 24-7-2024, que queda redactada com segueix:
+“Aquest Decret entrarà en vigor l’endemà de ser publicat al Butlletí Oficial del Principat d’Andorra, a excepció del Portal de factures electròniques i Registre de factures electròniques del sector públic (article 23, apartats 1 i 3), que es posa en funcionament l’1 d’octubre del 2024 per a l’Administració general i l’1 de gener del 2026 per als comuns i la resta d’entitats del sector públic (article 23, apartats 1 i 4). Excepcionalment, per raons tècniques, els comuns i les entitats del sector públic disposen fins a l’1 de gener del 2027 per adherir-s’hi.”
