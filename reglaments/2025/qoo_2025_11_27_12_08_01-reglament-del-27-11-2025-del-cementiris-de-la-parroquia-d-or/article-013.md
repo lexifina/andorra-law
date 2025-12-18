@@ -1,0 +1,3 @@
+# Article 13. Caducitat per no conservació
+1. Totes les concessions, es poden declarar caducades en el cas que els drethavents no compleixin les obligacions de conservació o no paguin la taxa de manteniment així com les obligacions recollides en el present reglament.
+2. Abans de declarar la caducitat, el Comú s’ha d’adreçar als drethavents, recordant- los l’obligació de conservar i de satisfer el manteniment, i si en el termini de trenta (30) dies naturals no s’han posat al corrent de les obligacions esmentades, les concessions es declararan caducades, seguint els tràmits establerts en el Codi de l’Administració i fent-se càrrec el concessionari de les despeses associades a les actuacions previstes a l’article 15.

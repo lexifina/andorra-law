@@ -1,0 +1,6 @@
+# Article 21. Manteniment
+1. El Comú d’Ordino és l’òrgan competent per a la conservació i neteja general dels cementiris comunals.
+2. La neteja i la conservació de les sepultures i dels objectes i instal·lacions seran a càrrec dels particulars. El concessionari ha de mantenir els llocs concedits de manera a assegurar el decòrum i les normes de sanitat necessàries. Les reparacions, el manteniment, i la renovació d’elements malmesos o gastats pel temps són a càrrec del concessionari.
+3. En el cas de voler realitzar obres o intervencions sobre les concessions, els concessionaris estan obligats a informar de forma prèvia al Comú.
+4. Davant l’incompliment del deure de neteja i conservació de les sepultures, i/o quan s’apreciï estat de deteriorament, el Comú requerirà al titular afectat per a què regularitzi la situació de la concessió. De no fer-se en el termini assenyalat el Comú realitzarà les tasques de forma subsidiària a càrrec del titular del dret funerari.
+5. El Comú s’autoritza a realitzar les intervencions escaients per assegurar una correcta gestió i administració del cementiri i especialment quan es tracti de fer reparacions per evitar possibles situacions de perill físic per als usuaris.
