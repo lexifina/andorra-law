@@ -1,0 +1,2 @@
+# Article 1
+S’aprova suplement de crèdit a la partida 10101/92000/482900 (Secretaria General/Adm.Gral./Altres col·laboracions) per un import de 2.600,00 € per poder completar el pagament corresponent a l’import de l’aportació econòmica que cada Comú ha de satisfer a l’Associació de Ramaders per cap de bestiar adult que els ramaders de la parròquia porten a pasturar, segons el conveni signat, amb un màxim de 2.600 € d’aportació per cada Comú.
