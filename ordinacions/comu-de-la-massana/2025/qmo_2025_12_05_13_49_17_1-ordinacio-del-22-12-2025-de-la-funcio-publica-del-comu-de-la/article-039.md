@@ -1,0 +1,6 @@
+# Article 39. Proposta de nomenament
+1. Finalitzat el procés selectiu, el Comitè Tècnic de Selecció ha d’aixecar acta dels resultats del procés selectiu i proposar per escrit a la Junta de Govern el candidat o els candidats que, havent superat el procés de selecció, hagin obtingut la millor qualificació global, d’acord amb les bases de la convocatòria, perquè siguin nomenats funcionaris en període de prova.
+2. El nombre de candidats proposats pel Comitè Tècnic de Selecció no pot superar en cap cas el de les places vacants o de nova creació que s’han de cobrir. No obstant això, la resta de candidats que hagin superat el procés de selecció queden en situació de reserva.
+3. En el supòsit que es produeixi una o més vacants en els divuit mesos següents a la finalització del procés selectiu, els candidats declarats en situació de reserva i que hagin obtingut la millor qualificació poden aspirar a una plaça del mateix lloc de treball.
+4. El nomenament com a funcionari en període de formació o en període de prova s’ha d’inscriure en el Registre de personal del Comú de la Massana.
+5. Les disposicions precedents s’apliquen als cossos especials, en tot allò no previst en la seva normativa específica.

@@ -1,0 +1,5 @@
+# Article 117. Treball nocturn
+1. El temps comprès entre les 22 hores i les 6 hores de l’endemà, té la consideració de treball nocturn i el personal que treballi durant aquesta franja ha de percebre una prima de nocturnitat, sempre que aquesta circumstància no estigui determinada en el seu lloc de treball.
+2. La prima de nocturnitat es divideix en un import mensual (pel personal que durant llargs períodes temporals realitzi un horari nocturn) i en un import per jornada individual (pel personal que de manera esporàdica i puntual realitza l’horari nocturn) que se satisfà juntament amb la nòmina mensual i que serà quantificada per la Junta de Govern.
+3. En el cas que un treballador que, de manera esporàdica i puntual, pernocta fora del seu domicili mentre realitza les tasques assignades al seu lloc de treball, a banda de la prima de nocturnitat, tindrà dret a recuperar 8 hores ordinàries de treball efectiu que es pactaran amb el director o cap.
+4. El director o cap del departament corresponent ha d’identificar documentalment les persones que han realitzat l’horari nocturn.

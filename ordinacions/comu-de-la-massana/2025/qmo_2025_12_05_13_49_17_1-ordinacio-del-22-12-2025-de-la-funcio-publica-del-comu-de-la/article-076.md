@@ -1,0 +1,3 @@
+# Article 76. Ponts
+1. El cap de departament ha de planificar els ponts dels quals poden gaudir els treballadors de llurs equips durant l’any i informar abans de l’1 de febrer al departament de recursos humans per la seva validació final. A l’hora de fer aquesta planificació, el cap ha de garantir que el departament no desatén el servei que li correspon. El criteri prioritari és que cada treballador gaudeixi de manera alterna el pont que li correspon.
+2. Els caps o responsables de departament, sempre que no afecti el bon funcionament del servei, poden autoritzar els canvis de data entre els seus treballadors.

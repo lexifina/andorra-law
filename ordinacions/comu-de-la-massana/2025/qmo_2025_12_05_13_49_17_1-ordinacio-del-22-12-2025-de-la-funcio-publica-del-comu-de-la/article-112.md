@@ -1,0 +1,2 @@
+# Article 112. Treball nocturn inherent al lloc de treball continuat o periòdic
+És la circumstància laboral estructural, no subjecta a compensació econòmica, inherent a certs llocs de treball i especificat a la seva descripció de lloc de treball per la qual, de forma continuada o periòdica, el personal que ocupa aquests llocs presta el servei completament, o en part, durant el període comprès entre les 22 hores i les 6 hores.

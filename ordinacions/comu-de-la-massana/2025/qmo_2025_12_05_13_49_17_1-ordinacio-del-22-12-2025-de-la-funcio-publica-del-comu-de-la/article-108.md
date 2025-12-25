@@ -1,0 +1,3 @@
+# Article 108. Redistribució horària
+1. La redistribució horària permet que, per necessitats del servei, el personal del Comú pugui prestar la seva jornada -totalment o parcialment-, en festius o caps de setmana, sempre que no se superi la durada màxima diària de 10 hores, que el màxim d’hores treballades durant la setmana no sobrepassi les 48 hores, que es respecti el descans diari de 12 hores entre jornades i que hi hagi, almenys, una jornada completa de descans setmanal.
+2. La redistribució horària ha de ser autoritzada pel director o cap del departament corresponent i comunicada amb antelació suficient segons el funcionament propi de cada departament, i és de compliment obligatori quan existeixin raons de servei o d’interès general.

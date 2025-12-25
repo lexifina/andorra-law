@@ -1,0 +1,3 @@
+# Article 83. Permís administratiu per raó d’una malaltia greu
+1. El personal del Comú té el dret a obtenir un permís administratiu retribuït de dos dies naturals, amb un màxim anual de tres permisos, a comptar del dia en què deixa el seu lloc de treball per raó d’una malaltia greu de la persona amb qui està unida en una situació legal o de fet equivalent, d’un familiar fins al segon grau de consanguinitat, o d’un familiar a càrrec, amb certificació mèdica que consti que és malaltia greu i que requereix acompanyament.
+2. De manera complementària, podrà obtenir un permís administratiu no retribuït de dos dies naturals.

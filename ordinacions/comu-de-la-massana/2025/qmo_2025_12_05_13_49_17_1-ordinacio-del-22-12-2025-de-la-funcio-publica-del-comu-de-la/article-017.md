@@ -1,0 +1,3 @@
+# Article 17. Integració dels funcionaris i dels treballadors públics interins en cossos
+1. Els funcionaris i els treballadors públics interins del Comú s’integren en el cos general o en els cossos especials, segons la naturalesa de la seva prestació. En qualsevol dels casos, la integració esmentada implica l’adscripció a un lloc de treball classificat dins d’un grup professional i vinculat a una plaça amb dotació pressupostària.
+2. Les condicions de treball dels funcionaris comunals integrats en algun cos especial es regeixen supletòriament per aquesta Ordinació, en tot el que no estigui expressament regulat per la llei de creació del cos especial de què es tracti i per les normes que la desenvolupen.

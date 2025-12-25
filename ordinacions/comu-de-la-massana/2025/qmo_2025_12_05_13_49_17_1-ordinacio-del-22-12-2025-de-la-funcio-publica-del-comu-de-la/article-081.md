@@ -1,0 +1,3 @@
+# Article 81. Permís administratiu per naixement o adopció d’un fill.
+1. El personal del Comú té el dret a obtenir un permís administratiu retribuït de quatre dies naturals, a comptar de la data del part de la persona a la qui està unida en una situació legal o de fet equivalent o de la data en què l’interessat deixa el seu lloc de treball per raó d’acollida de l’infant adoptat. Si el part és per cesària el permís administratiu és de cinc dies naturals a comptar de la data del part.
+2. De manera successiva al permís anterior, podrà obtenir un permís administratiu no retribuït de cinc dies naturals que se sumaran als del permís retribuït.
