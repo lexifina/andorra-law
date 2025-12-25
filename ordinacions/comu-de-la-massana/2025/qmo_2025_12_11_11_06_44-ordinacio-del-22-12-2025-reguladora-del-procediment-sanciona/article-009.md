@@ -1,0 +1,3 @@
+# Article 9. Pagament voluntari de sancions d’estacionament
+La persona que hagi estat objecte d’un constat d’infracció per haver superat el temps d’estacionament autoritzat, per no haver col·locat tiquet d’estacionament visible o per no haver obtingut autorització vàlida, podrà efectuar el pagament voluntari de la sanció previst a l’article anterior mitjançant els dispositius o màquines expenedores de títols habilitants, sempre que aquestes opcions estiguin degudament habilitades.
+L’import liquidat mitjançant els referits dispositius inclourà un import fix de 5 euros en concepte de pupil·latge, i la resta en concepte d’anul·lació de la sanció.

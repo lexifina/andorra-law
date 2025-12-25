@@ -1,0 +1,3 @@
+# Article 7. Notificació
+1. Les notificacions en el marc del procediment sancionador es practicaran de conformitat amb el que disposa el Codi de l’Administració, per mitjans que garanteixin la recepció i constància de la notificació, garantint el coneixement efectiu per part de la persona interessada.
+2. La notificació de l’acord d’inici del procediment sancionador podrà acumular-se, quan sigui procedent, amb altres denúncies o constats d’infracció que afectin la mateixa persona física o jurídica, sempre que es tracti de fets independents o diversos, i que els procediments corresponents es tramitin d’acord amb la normativa aplicable, sense que aquesta acumulació perjudiqui el dret de defensa ni els drets processals de la persona interessada.
