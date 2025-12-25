@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Les sol·licituds presentades durant el mes de desembre del 2025 o el primer trimestre del 2026 que siguin resoltes favorablement produiran efectes a partir de l’1 de gener del 2026 o a comptar de la data d’entrada en vigor del contracte d’arrendament formalitzat durant aquest període, sempre que la persona sol·licitant hagi aportat tota la informació i documentació requerides.
