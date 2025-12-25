@@ -1,0 +1,4 @@
+# Article 5 Funcionaris
+1. Els funcionaris estan vinculats amb el Comú per una relació de treball estatutària, regulada pel dret administratiu, que està definida per la Llei de la funció pública, per aquesta Ordinació i per les normes que les desenvolupen.
+2. Són funcionaris els nomenats per ocupar llocs de treball de caràcter permanent, a temps parcial o a temps complert, amb atribucions que impliquen l’exercici de l’autoritat o la participació directa o indirecta en l’exercici de les prerrogatives de potestat pública comunal.
+3. Els funcionaris, després del seu nomenament definitiu, queden vinculats al Comú per una relació d’ocupació de caràcter estable, subjecta al dret administratiu, i només poden ser separats del servei per les causes i en les condicions que s’estableixen en aquesta Ordinació.

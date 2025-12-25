@@ -1,0 +1,3 @@
+# Article 73. Descans en funció de la jornada laboral diària
+1. En les jornades diàries iguals o superiors a sis hores ininterrompudes, la persona assalariada té dret a un descans d’una durada no superior a trenta minuts, fixat pel Comú, per realitzar àpats, refrigeris i fumar, el qual es considera que el treballador roman a disposició del Comú.
+2. En les jornades diàries de sis o més hores amb interrupció, el descans ha de ser almenys mitja hora, no retribuïda, durant la qual la persona assalariada no roman a disposició del Comú. En aquest cas, el personal disposa d’un temps no superior a 10 minuts diaris per refrigeris i fumar.

@@ -1,0 +1,13 @@
+# Article 18. Grups funcionals i nivells de classificació
+1. El sistema de classificació professional inclou els grups següents:
+a) Grup A: integra els llocs de treball de director que tenen com a funcions principals dirigir, planificar i organitzar el treball dels departaments, i definir les directrius generals i el desenvolupament dels grans objectius de l’organització, o contribuir-hi. Són el suport tècnic de la Junta de Govern i del conseller comunal del qual depenen orgànicament.
+També s’integren en aquest grup aquells llocs de treball que, tot i no ser llocs de director, realitzen activitats d’especial nivell tècnic o de comandament.
+b) Grup B: integra tots els llocs de treball que requereixen tenir coneixements i habilitats especialitzats, o desenvolupen funcions tècniques complexes, ja sigui pel seu caràcter purament especialitzat, ja sigui perquè les seves finalitats es compleixen mitjançant la gestió i l’organització d’equips de treball i de recursos que hagin de resoldre problemes complexos i de gran varietat, des d’un pla tàctic o operatiu.
+c) Grup C: integra, per una banda, els llocs de treball que desenvolupen la seva tasca en un àmbit tècnic, i que requereixen tenir coneixements i habilitats que poden ser adquirits a través d’una formació acadèmica específica o a través de l’experiència; i, d’altra banda, els llocs que desenvolupen la seva tasca en un àmbit tecnicoadministratiu, administratiu o d’oficis.
+En general, aquests llocs de treball poden ser responsables de processos funcionals i grups de persones; els seus resultats s’orienten cap al pla tècnic o operatiu.
+d) Grup D: integra els llocs de treball de suport bàsic que es caracteritzen per l’execució de tasques de caràcter operatiu o d’assistència general, que no requereixen coneixements tècnics especialitzats ni experiència prèvia.
+Aquest grup dona cobertura a necessitats de suport immediat en tasques bàsiques que garanteixen el funcionament ordinari dels serveis comunals, i permeten reforçar serveis durant períodes de major activitat.
+2. Els llocs de treball es classifiquen en vuit nivells. L’assignació del nivell corresponent a un lloc de treball depèn del seu contingut organitzatiu, mesurat en termes de tres factors i vuit elements, d’acord amb el sistema de valoració establert al Comú, que són els següents:
+a) La competència, que inclou la competència tècnica, la competència gerencial i la interacció humana.
+b) La solució de problemes, que inclou el marc de referència i l’exigència dels problemes.
+c) La responsabilitat, que inclou la llibertat per actuar, la magnitud i l’impacte.

@@ -1,0 +1,8 @@
+# Article 116. Treball amb disponibilitat horària o guàrdia localitzable
+1. És la circumstància per la qual el personal està a disposició del Comú, fora del lloc de treball i fora de la seva jornada laboral o els dies de descans setmanal o els dies festius, durant una permanència horària determinada, amb l’objectiu que el Comú pugui garantir la prestació continuada d’un servei públic.
+La prestació i la guàrdia és obligatòria per al personal adscrit als departaments que tinguin assignada aquesta permanència en la descripció del lloc de treball.
+Aquesta disponibilitat implica quedar-se dintre del territori nacional o a una distància que permeti el desplaçament al lloc de treball, com a màxim, en mitja hora.
+2. El Comú pot proveir als comandaments dels sistemes de localització que consideri necessaris i la resta de personal ha de disposar d’un telèfon de contacte, per poder dur a terme la guàrdia localitzable.
+3. Les permanències es poden distribuir en guàrdies mensuals, setmanals, quinzenals i en guàrdies per jornada individual, que han de ser aprovades per la Junta de Govern, juntament amb la seva quantificació.
+4. La remuneració de les guàrdies localitzables s’abona mitjançant una prima que se satisfà juntament amb la nòmina mensual. L’hora efectiva treballada en situació de guàrdia localitzable es remunera mitjançant un import fix o mitjançant hora efectiva treballada. Dita hora efectiva treballada se satisfà segons sigui hora ordinària o hora extraordinària.
+5. El director o cap del departament corresponent ha d’elaborar mensualment el llistat de les guàrdies efectuades pel seu personal, distingint el tipus de guàrdia, el qual ha de ser tramès al responsable del departament de recursos humans.

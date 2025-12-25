@@ -1,0 +1,6 @@
+## Secció segona. Sistema de compensacions
+# Article 107. Disposicions generals
+1. El criteri prioritari per a l’organització i la planificació del personal del Comú, tant per les circumstàncies estructurals com per a les circumstàncies no estructurals, és l’aplicació de la redistribució horària.
+No obstant l’anterior i amb caràcter subsidiari, quan no es pugui aplicar la redistribució horària, es retribuirà segons el sistema de compensacions establert.
+2. El sistema de compensacions retribueix les circumstàncies laborals estructurals i les circumstàncies laborals no estructurals, quines es regulen als articles 109 i 110. Aquestes retribucions se satisfan, en temps de descans o amb remuneració, quan es realitza per part del treballador la circumstància que l’ha generat. No són consolidables a l’estructura retributiva i deixen de percebre’s quan finalitzen les causes que han motivat llur concessió o per raó d’un canvi de lloc de treball.
+3. Als efectes de càlcul dels conceptes retributius, el preu, hora és el resultat de multiplicar el salari mensual per dotze mesos i dividir el resultat entre cinquanta-dues setmanes i entre 40 hores, tenint en compte tots els conceptes salarials a excepció del complement que se satisfà en concepte de guàrdies localitzables, hores extraordinàries, complement de nocturnitat i complements per beneficis socials.

@@ -1,0 +1,7 @@
+## Secció segona. Provisió de les places de direcció
+# Article 41. Provisió de les places dels llocs de treball de direcció
+1. Les places dels llocs de treball de direcció són proveïdes mitjançant lliure designació de la Junta de Govern, per un període no superior a la durada del mandant comunal, d’entre els funcionaris que ocupin llocs de treball corresponents al grup A i B.
+2. No obstant això, es pot proveir la plaça del lloc de direcció mitjançant un procediment d’ingrés extern. La persona contractada per aquest procediment no adquireix l’estatut de funcionari i és nomenada per un període no superior a la durada del mandat comunal, aplicant-se, per via d’analogia, el règim de relació especial en tot allò que no estigui especificat al seu contracte.
+3. Les direccions són alts càrrecs del Comú, i tenen les funcions que els atribueix la normativa vigent, i també les que els encomani la Junta de Govern, els cònsols o consellers de qui depenguin. Entre altres, tenen les funcions de direcció, comandament i coordinació d’equips de treball sota la seva responsabilitat.
+4. Les direccions dels cossos especials tenen assignades totes les atribucions i les competències específiques del cos, i també les que d’acord amb la normativa vigent siguin necessàries per al desenvolupament correcte de les seves funcions.
+5. En tot cas, el personal designat per ocupar un càrrec de direcció o de direcció adjunta ha de tenir l’experiència i els coneixements adequats als requisits del lloc de treball.

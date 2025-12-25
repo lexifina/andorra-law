@@ -1,0 +1,5 @@
+# Article 138. Inici del procediment
+1. El procediment disciplinari contra un funcionari o un treballador públic interí s’inicia per acord de l’òrgan competent d’ofici, a instància de part, a conseqüència d’un informe del cap o responsable de la persona treballadora, de la petició raonada d’altres òrgans administratius, o d’una denúncia.
+2. En l’acord d’inici de l’expedient disciplinari també s’ha de designar la persona instructora.
+3. L’abstenció i la recusació de la persona instructora s’han de plantejar davant de l’òrgan competent per resoldre l’expedient disciplinari, que resol en un termini màxim de deu dies hàbils. Aquesta resolució no és susceptible de recurs, sense perjudici que es pugui al·legar posteriorment en el recurs que es formuli contra la resolució definitiva de l’expedient disciplinari.
+4. La resolució mitjançant la qual s’acorda la incoació de l’expedient disciplinari, que ha d’incorporar la identitat de l’instructor, la notifica per escrit a la persona objecte de l’expedient disciplinari.

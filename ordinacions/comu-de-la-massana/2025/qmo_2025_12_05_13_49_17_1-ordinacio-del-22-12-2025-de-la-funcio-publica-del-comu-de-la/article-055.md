@@ -1,0 +1,7 @@
+# Article 55. Jubilació
+1. El funcionari es troba en situació de jubilació quan se separa definitivament del servei actiu pel compliment de l’edat de jubilació.
+2. La jubilació obligatòria dels funcionaris del Comú es declara d’ofici quan el funcionari compleix l’edat que li permet percebre la pensió de jubilació de conformitat amb la normativa aplicable de la seguretat social.
+3. No obstant el que preveu l’apartat precedent, el funcionari afectat i el Comú poden pactar la prolongació de la relació de treball per períodes màxims d’un any, renovables, fins que el funcionari compleixi els setanta anys d’edat.
+4. També escau declarar la jubilació forçosa, bé d’ofici o bé a petició del funcionari, i sempre amb la instrucció prèvia de l’expedient corresponent, quan es trobi en situació d’incapacitat permanent per exercir les seves funcions, i no es pot reubicar en cap altre lloc de treball del Comú vacant que s’ajusti a les restriccions que pugui tenir i al seu perfil professional o acadèmic.
+Un cop acordada la declaració per part de la Junta de Govern, el secretari general notifica la dita resolució, juntament amb la liquidació de retribucions meritades fins al darrer dia de treball, i a més, amb el pagament d’una indemnització per causes objectives prevista en la normativa laboral.
+En aquest cas, el funcionari té dret a percebre les prestacions de jubilació que puguin derivar dels programes regulats en desenvolupament de l’article 132.3.

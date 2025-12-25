@@ -1,0 +1,3 @@
+# Article 92. Altres permisos
+1. El personal del Comú pot obtenir un permís administratiu no retribuït per fer-se càrrec d’un fill, després de la baixa de maternitat i el permís d’alletament, o d’un familiar a càrrec afectat d’una malaltia o una discapacitat greu fins al segon grau de consanguinitat o afinitat, per un termini màxim d’un any.
+2. La Junta de Govern pot autoritzar altres permisos administratius no retribuïts, de forma excepcional i discrecional, sempre que concorrin causes degudament justificades i a sol·licitud de la persona interessada. L’atorgament d’aquests permisos requereix, en tot cas, l’informe previ i favorable del cap o responsable de l’àrea corresponent i del departament de recursos humans.
