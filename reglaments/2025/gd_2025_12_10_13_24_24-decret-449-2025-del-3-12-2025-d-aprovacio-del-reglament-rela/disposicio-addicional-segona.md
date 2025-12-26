@@ -1,0 +1,3 @@
+# Disposició addicional segona
+L’avaluació següent s’efectua l’any 2027 per mitjà de la contractació dels serveis d’una entitat externa independent degudament acreditada en matèria d’avaluació dels principis i criteris pels quals es regeix el benestar animal a les explotacions ramaderes equines, ovines i caprines. Els resultats de les puntuacions obtingudes en aquesta segona avaluació serveixen de base per efectuar el càlcul dels pagaments respectius de l’ajut a la bonificació del benestar animal per als exercicis del 2027 i del 2028.
+S’aplica aquesta metodologia fins a arribar al vuitè any d’aplicació del Reglament, moment en el qual s’ha de poder iniciar el procés d’auditoria i certificació del benestar animal del sector ramader equí, oví i caprí.
