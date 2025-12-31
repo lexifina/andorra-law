@@ -1,0 +1,7 @@
+## Secció segona. Provisió de les places de direcció i secretari dels cònsols
+# Article 42. Provisió de les places dels llocs de treball de direcció
+1. Les places dels llocs de treball de director poden ser proveïdes mitjançant lliure designació, entre els funcionaris que siguin titulars de les places dels llocs de treball que estiguin inclosos en la família professional de comandament i de tècnics del sistema de classificació establert. L’ocupant d’aquesta plaça li és d’aplicació la retribució salarial que equival a la família professional de comandament de la taula salarial aprovada.
+No obstant el que estableix l’apartat anterior, també es pot designar com a director, una persona que no sigui funcionària.
+2. Els directors són els alts càrrecs de l’Administració comunal, i tenen les funcions que els atribueix la normativa vigent, i també les que els encomani el Consell de Comú o l’òrgan en què hagi delegat.
+3. Els directors dels cossos especials, tenen assignades totes les atribucions i les competències específiques del cos, i també les que d’acord amb la normativa vigent siguin necessàries per al desenvolupament correcte de les seves funcions.
+4. En tot cas, el personal designat per ocupar un càrrec de direcció o de direcció adjunta ha de tenir l’experiència i els coneixements adequats als requisits del lloc de treball. Si el Comú ho considera necessari, pot obrir processos de selecció interns per procedir als nomenaments.
