@@ -1,0 +1,3 @@
+# Article 71. Dispensa de garanties en l’ajornament i el fraccionament
+Ateses les circumstàncies del deutor, el Comú pot dispensar total o parcialment de garantia l’obligat tributari per les sol·licituds d’ajornament i fraccionament quant l’import en conjunt dels deutes que es trobin tant en període voluntari com executiu no excedeixin de 2.500 euros.
+Per a determinar la referida quantitat, s’acumulen en el moment de la sol·licitud els deutes a què es refereix aquesta així com qualsevol altres del mateix deutor per als quals s’hagi sol·licitat i no resolt ajornament o fraccionament, així com l’import dels venciments pendents d’ingrés dels deutes ajornats o fraccionats, excepte aquells que es trobin degudament garantits.
