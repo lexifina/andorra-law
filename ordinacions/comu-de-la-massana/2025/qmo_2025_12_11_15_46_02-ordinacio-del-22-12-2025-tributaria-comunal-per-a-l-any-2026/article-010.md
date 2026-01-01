@@ -1,0 +1,5 @@
+# Article 10. Entitats totalment exemptes
+1. Estan exempts de les taxes regulades en aquesta Ordinació els Coprínceps, el Consell General, el Govern, els comuns i els quarts.
+2. Resten també exempts els organismes i entitats quina legislació emana dels acords internacionals subscrits amb el Principat d’Andorra, sempre que no estiguin destinats a la realització d’activitats econòmiques lucratives.
+3. Les entitats parapúbliques i els organismes autònoms públics estan exempts de les taxes comunals per la utilització privativa o l’aprofitament especial del domini públic quan estiguin directament afectats a la prestació de serveis públics. L’exempció no es fa extensiva a les taxes per les llicències d’obres, ni per l’ocupació temporal de domini públic que sigui necessària per executar els treballs.
+4. El Fons d’Habitatge, regulat mitjançat la Llei de creació de l’Institut Nacional de l’Habitatge, està totalment exempt de les taxes derivades de la promoció i rehabilitació d’edificis per a destinar-los a habitatges de preu assequible.

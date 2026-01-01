@@ -1,0 +1,2 @@
+# Article 4. Exercici de la potestat sancionadora
+El Comú és competent per regular infraccions i aplicar multes i sancions administratives per incompliment de les ordinacions, reglaments i decrets, d’acord amb les potestats que té atribuïdes. Per al seu cobrament, s’ha de recórrer a l’execució forçosa, per la via de constrenyiment patrimonial, d’acord amb les normes que regulen el procediment de recaptació tributària en període executiu.
