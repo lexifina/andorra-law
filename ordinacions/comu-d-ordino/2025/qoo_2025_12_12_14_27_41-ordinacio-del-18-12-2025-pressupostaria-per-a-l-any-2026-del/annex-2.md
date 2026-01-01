@@ -1,0 +1,15 @@
+# Annex 2. Comú d’Ordino - Informe d’impacte de gènere
+Comissió de Finances i Intervenció
+Atesa la Llei 13/2019 per a la igualtat de tracte i la no-discriminació, publicada al BOPA 27 del 20 de març del 2019 de la qual es desprèn que les administracions públiques, incloses els comuns, han d’integrar el principi d’igualtat de tracte i d’oportunitats entre dones i homes en totes les seves actuacions i en l’adopció i l’execució de les disposicions normatives i les polítiques públiques de caràcter general.
+Atesa la Llei 6/2022 del 31 de març, publicada al BOPA 48 del 20 d’abril del 2022 per a l’aplicació efectiva del dret a la igualtat de tracte i d’oportunitats i a la no-discriminació entre dones i homes.
+Vist l’article 30 “Informes d’impacte de gènere” d’aquesta Llei del qual es desprèn que el projecte d’Ordinació pressupostària per a l’exercici 2026 del Comú d’Ordino ha d’incloure un informe sobre llur impacte de gènere que faci visible l’impacte diferenciat sobre les dones i els homes de les mesures projectades, i atengui especialment els factors interseccionals i les situacions d’especial vulnerabilitat de determinats col·lectius de dones.
+S’informa que en el mes de març del 2024 el Comú d’Ordino va adoptar un Pla d’Igualtat de gènere, que entre altres disposicions va incloure les mesures a desenvolupar en el període 2024 a 2028.
+Des del departament que gestiona el desenvolupament humà del Comú es van executant aquestes accions. S’ha dotat llocs de “menstrual point”, on el personal pot accedir a material d’higiene femenina quan ho requereixi.
+Els estudis realitzats indiquen que el 56% del total del personal és femení i es conclou que no existeix bretxa salarial diferencial entre gèneres.
+El Consell general i la Junta de Govern es composen, ambdós òrgans, al 50% de gènere.
+Pel que fa als òrgans funcionaris responsables de gestió el 57% és femení.
+Analitzat i revisat el projecte de revisió del marc pressupostari per al mandat 2024/2027 i el projecte d’Ordinació pressupostària i detall del pressupost econòmic per a l’exercici 2026, així com les Ordinació tributària i de preus públics per a l’exercici 2026, es conclou que es considera de manera adequada la perspectiva de gènere, promovent una distribució equitativa dels recursos i no s’identifiquen accions que afectin a homes i dones de manera diferent que provoquin desigualtats.
+Pel que fa a la consideració de situacions especials de vulnerabilitat, l’Ordinació tributària i la de preus públics, inclouen bonificacions i accions per facilitar l’accés als serveis i a les tramitacions administratives dirigides especialment a famílies monoparentals i a la gent gran.
+Com a despesa en execució es destaca les inversions en adaptar tots els passos de vianants de la parròquia amb rampes per una millor accessibilitat amb equipaments rodats (cadires, cotxets de bebè) i zones d’aparcament per a dones embarassades.
+Per tot l’exposat, s’inclou el present informe en l’expedient que es sotmet a tràmit al proper Consell de Comú del 18 de desembre del 2025 per l’aprovació del pressupost 2026.
+Document associat
