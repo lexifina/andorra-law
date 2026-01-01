@@ -1,0 +1,8 @@
+Ordinació del 29-12-2025 de modificació de l’Ordinació reguladora de la convivència ciutadana, medi ambient i higiene de la parròquia d’Andorra la Vella, del 27 de setembre del 2018.
+Exposició de motius
+Atès l’increment experimentat en els darrers anys en el nombre d’establiments de restauració i similars, que en determinades zones de la parròquia d’Andorra la Vella ha provocat tensions en l’ús de l’espai públic i ha ocasionat notables molèsties tant a la població resident com als visitants;
+Atesa la transcendència d’aquesta realitat, esdevé necessari regular de manera especifica aquest aspecte de l’ús comú de la via pública, amb l’objectiu de garantir una parròquia accessible i inclusiva per tothom, preservar la seguretat de les persones; i assegurar que l’espai públic continuï essent un lloc de convivència i civisme;
+Atesa la Llei 24/2025, del 13 de novembre, d’accessibilitat universal i el seu reglament;
+Atès que l’Ordinació, del 27-9-2018, reguladora de la convivència ciutadana, medi ambient i higiene de la parròquia d’Andorra la Vella, ja preveu en el seu títol I, “La convivència ciutadana” i en capítol segon “Ús i ocupació dels espais públics”, es modifica l’Article 7 de l’esmentada Ordinació, amb la finalitat d’adaptar-lo a les noves necessitats, reforçant la protecció de l’accessibilitat i la seguretat en l’espai públic, i garantint un equilibri entre l’activitat econòmica i el dret de la ciutadania a gaudir d’una mobilitat segura i respectuosa;
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 29 de desembre del 2025, ha aprovat la següent:
+Ordinació de modificació de l’Ordinació reguladora de la convivència ciutadana, medi ambient i higiene de la parròquia d’Andorra la Vella, del 27 de setembre del 2018
