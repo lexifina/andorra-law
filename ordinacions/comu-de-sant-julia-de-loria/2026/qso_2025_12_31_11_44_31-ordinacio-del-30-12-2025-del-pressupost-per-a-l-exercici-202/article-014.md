@@ -1,0 +1,3 @@
+# Article 14. Publicació de las adjudicacions
+Les adjudicacions definitives corresponents a la totalitat dels contractes inclosos en la Llei de contractació pública, quan l’import del contracte o de les seves modificacions siguin iguals o superiors a 24.000 € pels contractes d’obra i iguals o superiors a 15.000 € pels contractes de serveis o de subministraments, es publicaran en el Butlletí Oficial del Principat d’Andorra.
+En l’edicte corresponent ha de constar l’òrgan contractant, la forma d’adjudicació, la modalitat de contractació, la identitat de l’adjudicatari, la denominació i localització del contracte, la partida pressupostària, el preu del contracte (impostos inclosos) i el termini d’execució.
