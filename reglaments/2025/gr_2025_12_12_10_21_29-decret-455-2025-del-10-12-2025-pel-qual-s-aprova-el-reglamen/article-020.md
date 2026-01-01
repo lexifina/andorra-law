@@ -1,0 +1,7 @@
+# Article 20. Interdiccions d’accés al joc i arxius d’interdiccions
+1. L’entrada a les sales de joc del casino està prohibida a les persones a què es refereixen els articles 9 i 10 de la Llei.
+2. El director de joc del casino ha de tenir accés als arxius de les persones que tenen prohibit l’accés a l’establiment de joc. Aquests arxius estan informatitzats de conformitat amb la Llei qualificada de protecció de dades personals vigent.
+3. El control respecte de les prohibicions a què es refereix aquest article és exercit pels serveis d’admissió del casino. Si el director de joc adverteix la presència a la sala d’alguna persona compresa en les prohibicions esmentades, l’ha d’invitar a abandonar-la immediatament.
+4. Així mateix, s’ha d’impedir l’accés a les persones respecte de les quals es constati la falsedat de documents d’identificació, en l’exercici del que preveu l’article 15 de la Llei, sense perjudici d’altres responsabilitats que es puguin derivar de la falsedat esmentada.
+5. El director de joc del casino o la persona que el substitueixi ha d’expulsar del casino les persones amb actituds violentes o que puguin comportar perill o molèsties, o impedir-los l’accés. Aquestes expulsions s’han de comunicar al CRAJ a l’efecte d’informació.
+6. Es poden exigir determinades condicions relatives a la vestimenta o l’etiqueta, o altres condicions especials, a qui vulgui accedir al casino de joc, tant amb caràcter permanent com restrictiu en certes èpoques, jornades o hores de funcionament de les sales de joc.
