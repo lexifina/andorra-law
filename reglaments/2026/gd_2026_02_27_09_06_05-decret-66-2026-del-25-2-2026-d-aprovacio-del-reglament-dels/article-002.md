@@ -1,0 +1,2 @@
+# Article 2. Cofinançament
+D’acord amb el principi de corresponsabilitat, el finançament de les prestacions del sistema de serveis socials i sociosanitaris correspon a les administracions públiques i parapúbliques competents i a les persones beneficiàries i, si escau, als familiars i a altres persones obligades sense perjudici que, si no disposen de recursos econòmics suficients, tinguin accés als ajuts econòmics ocasionals regulats al Reglament de les prestacions econòmiques dels serveis socials i sociosanitaris en els termes establerts legalment.
