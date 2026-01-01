@@ -1,0 +1,9 @@
+# Article 7. Espectacles
+A) Temporada de Teatre per a adults i infants
+1. Constitueix el fet generador la venda d’entrades per l’assistència a les diferents representacions.
+2. Els preus aplicables figuren a l’annex 2.
+3. El pagament s’efectua d’acord amb l’establert per a cada cas.
+B) Altres espectacles
+1. Constitueix el fet generador la venda d’entrades per l’assistència a les diferents representacions.
+2. Els preus aplicables s’estableixen per a cada espectacle.
+3. El pagament s’efectua d’acord amb l’establert per a cada cas.
