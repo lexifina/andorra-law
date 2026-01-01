@@ -1,0 +1,17 @@
+# Article 20 bis. Ocupació de la via pública per venda ambulant
+1. Naturalesa jurídica i fet generador
+La taxa pel concepte d’ocupació per venda ambulant grava l’ocupació temporal i puntual de la via pública.
+Constitueix el fet generador l’autorització d’ocupació de la via pública de la parròquia de forma puntual durant fires, festes commemoratives o tradicionals, mercats i exposicions artesanals.
+2. Obligats tributaris
+L’obligat tributari d’aquesta taxa és la persona física o jurídica que sol·licita l’emplaçament d’una instal·lació eventual, portàtil o desmuntable a la via pública.
+3. Quota tributària
+La taxa a satisfer per aquesta ocupació és de:
+3.1. Festa Major: 10,95 € per m2, inclosa la despesa en concepte de neteja, aigua i llum (import total pels quatre dies de la Festa Major), amb un màxim de 2.000,00 €.
+3.2. Vila Medieval: parades per a una única zona i segons tipus de producte. No inclou el material de la parada. La ubicació de la parada i l’ocupació queda subjecta a les bases del Mercat de la Vila Medieval. Import total pels tres dies de la Vila Medieval:
+Productes no alimentaris: 15,00 € el metre lineal
+Productes alimentaris: 25,00 € el metre lineal
+3.3. Per la resta de fires, festes commemoratives o tradicionals, mercats i exposicions artesanals i altres no especificats en aquest article, l’emplaçament serà gratuït.
+4. Període impositiu i meritament
+La taxa per l’ocupació de la via pública per l’emplaçament es merita el dia d’obtenció de l’autorització d’ocupació de la via pública.
+5. Gestió, declaració i liquidació del tribut
+L’import de la taxa se satisfà en el moment d’obtenir l’autorització d’emplaçament directament a les oficines del Comú.
