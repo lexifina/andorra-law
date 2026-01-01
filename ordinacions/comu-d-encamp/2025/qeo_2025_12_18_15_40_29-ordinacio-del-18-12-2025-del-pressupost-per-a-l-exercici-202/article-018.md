@@ -1,0 +1,4 @@
+## Capítol tercer. De les despeses de personal i dels cònsols i consellers
+# Article 18. Retribucions del personal
+1. S’aplicarà l’increment corresponent a la variació interanual de l’índex de preus al consum (IPC) en el període desembre 2025, publicat pel Departament d’Estadística del Govern d’Andorra, a les retribucions dels funcionaris, treballadors públics de caràcter interí, nomenaments, directors i personal de relació especial, d’acord amb el que disposen els apartats 3 i 4 de la disposició addicional cinquena de l’Ordinació de la Funció Pública del Comú d’Encamp, on es fixa l’augment dels diferents conceptes retributius inclosos en l’estructura salarial establerta a l’article 78 de la mateixa ordinació.
+2. S’aplicarà l’increment corresponent a la variació interanual de l’índex de preus al consum (IPC) en el període desembre 2025, publicat pel Departament d’Estadística del Govern d’Andorra, a les retribucions dels cònsols i consellers comunals.
