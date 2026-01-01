@@ -1,0 +1,12 @@
+# Article 8. Sol·licitud de la llicència de classe A i resolució d’atorgament
+1. La llicència es concedeix un cop adjudicat el concurs, amb la presentació d’una sol·licitud prèvia al CRAJ, a partir dels formularis proporcionats per l’entitat reguladora, que ha de comprendre obligatòriament la informació establerta a l’article 26.2 de la Llei, i després de finalitzada la instrucció. En el marc de la instrucció per atorgar la llicència, l’entitat reguladora del joc pot requerir els informes escaients de la Unitat d’Intel·ligència Financera d’Andorra, de l’Autoritat Financera Andorrana, de l’Agència Andorrana de Protecció de Dades o d’Andorra Telecom, SAU, segons correspongui.
+Si hi ha silenci administratiu, transcorregut el termini establert al Codi de l’Administració vigent, després de la data de presentació de la sol·licitud de llicència, es considera silenci negatiu, amb el benentès que la decisió d’estendre la instrucció per part del CRAJ atura aquest termini.
+2. La resolució que atorga la llicència de classe A per explotar el casino de joc és dictada pel CRAJ i ha d’expressar:
+a) La denominació, la durada, el domicili de la societat titular i el capital social.
+b) La relació dels socis, amb especificació de les seves aportacions o participacions respectives en el capital, i els membres dels òrgans d’administració i representació de la societat i els apoderaments.
+c) El nom comercial i la localització del casino.
+d) El termini màxim per sol·licitar l’autorització d’obertura i funcionament del casino, i fer constar l’obligació d’obtenir prèviament les llicències corresponents de les administracions competents.
+3. La llicència de joc és la prevista a l’article 24 de la Llei, concedida pel CRAJ als operadors de la categoria 1, definits a l’article 5.a de la mateixa Llei.
+La decisió de concedir la llicència determina el nombre i la naturalesa dels jocs d’atzar autoritzats, la durada i els horaris d’obertura i de tancament de les sales de joc.
+A més, la llicència preveu la prohibició de delegar l’explotació de les activitats del casino; la prohibició al gerent i als membres del comitè de direcció de participar en els jocs, directament o mitjançant un intermediari, i la prohibició de transferir a títol onerós o gratuït la llicència de joc.
+4. La llicència és una autorització administrativa intuitu personae (‘en atenció a la persona’), té una durada determinada i és intransferible.

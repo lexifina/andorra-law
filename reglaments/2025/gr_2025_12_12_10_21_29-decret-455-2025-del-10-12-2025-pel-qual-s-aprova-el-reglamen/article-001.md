@@ -1,0 +1,9 @@
+## Títol preliminar. Disposicions generals
+## Capítol únic. Objecte i àmbit d’aplicació, règim jurídic i jocs autoritzats del Reglament de les llicències majors
+# Article 1. Objecte i àmbit d’aplicació
+Aquest Reglament té per objecte la regulació de:
+1. L’autorització, l’organització i el desenvolupament dels jocs d’atzar explotats al casino de joc, i que estan subjectes a les disposicions que conté la Llei 14/2024, del 7 de novembre, dels jocs d’atzar, el Reglament de les llicències menors, aquest Reglament i els seus annexos, el Reglament dels equipaments de jocs d’atzar i la resta de disposicions de caràcter general o complementari que siguin decretades o resultin aplicables.
+2. L’explotació del joc del bingo, definit a l’article 4 de la Llei 14/2024, del 7 de novembre, dels jocs d’atzar (d’ara endavant “la Llei”), que la llicència de classe B permet explotar als operadors de la categoria 2.
+L’explotació del joc del bingo, de màquines de videobingo i de màquines recreatives amb premi programat està subjecta a les disposicions contingudes en la Llei, el Reglament de les llicències menors, aquest Reglament, el Reglament dels equipaments de jocs d’atzar i les disposicions que, amb caràcter general o complementari, siguin decretades o resultin aplicables.
+3. L’explotació de jocs d’atzar pur de sorteig i presortejats, entre els quals les loteries i jocs mixtos d’atzar i habilitat, d’apostes mútues esportives, hípiques o altres, destinades a ser distribuïdes en llocs físics del territori del Principat d’Andorra i/o en línia, definits a l’apartat primer de l’article 4 de la Llei, que les llicències de classe C i C@ permeten explotar als operadors de la categoria 3.
+L’explotació i l’obtenció d’aquestes llicències estan subjectes a les disposicions contingudes en la Llei, aquest Reglament i les disposicions que, amb caràcter general o complementari, siguin decretades o resultin aplicables.

@@ -1,0 +1,2 @@
+# Article 76. Comunicació de les dades
+El procediment en la comunicació de dades efectuat entre el CRAJ i l’operador autoritzat, quant a les persones que tenen prohibit o limitat l’accés a les sales de jocs d’atzar, les modalitats pràctiques d’admissió i enregistrament dels jugadors i les condicions d’accés als registres, i altres disposicions es determinen en el Reglament del Registre General del Consell Regulador Andorrà del Joc.

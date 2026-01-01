@@ -1,0 +1,3 @@
+# Disposició derogatòria
+Amb l’entrada en vigor d’aquest Decret queden derogades les disposicions de rang igual o inferior que s’hi oposin o en contradiguin el contingut, i especialment les disposicions del Decret 222/2022, de l’1 de juny del 2022, pel qual s’aprova el Reglament del joc del bingo i el seu annex; del Decret 224/2022, de l’1 de juny del 2022, pel qual s’aprova el Reglament del casino de joc i els seus annexos, i les disposicions del capítol segon del Decret del 16 de desembre del 2020 d’aprovació del Reglament regulador de les llicències de classe C, C@, G i H i de la llicència de classe I per exercir l’activitat relacionada amb aquestes llicències.
+Cosa que es fa pública per a coneixement general.
