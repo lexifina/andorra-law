@@ -1,0 +1,7 @@
+Decret 480/2025, del 23-12-2025, pel qual es modifiquen el Decret del 9-6-2010 d’aprovació del Reglament del Registre de Dipòsit de Comptes i el Decret del 16-4-2014 d’aprovació del Reglament d’aplicació de la Llei de societats anònimes i de responsabilitat limitada.
+Exposició de motius
+En publicar-se el Decret 479/2025, del 23-12-2025, pel qual s’aprova el Pla general de comptabilitat amb nou contingut normatiu, s’ofereix un procediment més eficient en la formulació, la presentació i el dipòsit de comptes anuals per part dels empresaris. Això permet que la informació que s’ha d’incloure en el balanç, en el compte de pèrdues i guanys, en l’estat de canvis en el patrimoni net, en l’estat de fluxos d’efectiu i en la memòria, reflecteix de forma acurada i s’ajusti a la realitat econòmica de l’empresari, l’empresa o negoci.
+En aquest sentit, i per reduir procediments administratius, a fi de suprimir càrregues innecessàries i agilitzar els tràmits interns propis de l’Administració, es modifiquen els models oficials per a la formulació i la presentació dels comptes anuals, per dipositar-los davant el Registre del Dipòsit de Comptes.
+Així doncs, per donar compliment als canvis normatius, es modifiquen els articles 16, 16 bis i 19 del Reglament d’aplicació del Registre de Dipòsit de Comptes i els articles 45 i 45 bis del Reglament d’aplicació de la Llei de societats anònimes i de responsabilitat limitada.
+A proposta de la Ministra de Presidència, Economia, Treball i Habitatge, en la sessió del 23 de desembre del 2025, el Govern
+Acorda

@@ -1,0 +1,6 @@
+# Article 2
+Es modifica l’article 16 bis del Reglament de Dipòsit de Comptes amb el redactat següent:
+“Article 16 bis. Dipòsit de comptes anuals
+1. Per als exercicis iniciats amb anterioritat a l’1 de gener del 2025 la presentació del dipòsit de comptes anuals s’ha de realitzar de conformitat amb les disposicions anteriors a l’entrada en vigor d’aquest Decret, excepte que hagi transcorregut el termini de prescripció establert en la Llei 21/2014, del 16 d’octubre, de bases de l’ordenament tributari en relació a la declaració tributària corresponent a l’exercici dels comptes que es dipositen, cas en què la presentació s’ha de dur a terme a les oficines del Servei de Tràmits del Govern.
+2. Totes les comunicacions en relació amb el dipòsit dels comptes anuals dels exercicis fiscalment prescrits s’han de fer mitjançant l’adreça electrònica facilitada en els formularis oficials.
+3. Pel que fa a les sucursals andorranes titularitat de societats mercantils estrangeres la legislació de les quals preceptuï la formulació de comptes anuals amb un contingut equivalent a la legislació andorrana, així com la seva inscripció registral, han de presentar la documentació prevista a l’article 4, amb la forma prevista a l’apartat 1 d’aquest article.”
