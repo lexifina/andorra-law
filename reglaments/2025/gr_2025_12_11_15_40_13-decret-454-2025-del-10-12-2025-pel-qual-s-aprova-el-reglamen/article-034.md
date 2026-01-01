@@ -1,0 +1,5 @@
+## Secció tercera. Règim d’homologació
+# Article 34. Homologació i inscripció al Registre de models
+1. La sol·licitud d’homologació i inscripció dels sistemes tècnics i materials d’apostes en el Registre de models ha de formular-se al CRAJ, mitjançant l’imprès oficial, i ha de complir els requisits i les condicions establerts en les disposicions del Reglament de les llicències menors.
+2. A més de les condicions previstes en la Llei i en el Reglament de les llicències menors, l’empresa subministradora d’equipaments de jocs d’atzar ha de presentar un certificat d’una empresa auditora externa, amb personal acreditat en auditories de seguretat informàtica, sobre la solvència tècnica del sistema informàtic real emprat en l’explotació d’apostes.
+Així mateix, ha de presentar un informe dels assaigs previs, redactat en llengua catalana i emès per un laboratori d’assaigs autoritzat pel CRAJ, del sistema d’apostes i dels seus components. Esdevé necessària l’autorització prèvia del CRAJ per al cas de les modificacions substancials del sistema d’apostes.
