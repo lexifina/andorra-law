@@ -1,0 +1,3 @@
+# Article 30. Recaptació en període executiu
+1. D’acord amb el Codi de l’Administració i l’article 49.3 de la Llei 36/2021, del 16 de desembre, de les finances comunals, modificada per la Llei 41/2022, de l’1 de desembre, de mesures de protecció, d’estímul de mercat i de governança en l’àmbit de l’habitatge, els deutes derivats de preus públics que no hagin estat satisfets dins el període voluntari de pagament, s’exigiran per la via executiva i de constrenyiment, seguint el procediment de recaptació de l’Ordinació tributària vigent.
+2. En període executiu, tampoc es poden ajornar o fraccionar els deutes que derivin de preus públics, en tot cas es permet realitzar pagaments a compte.
