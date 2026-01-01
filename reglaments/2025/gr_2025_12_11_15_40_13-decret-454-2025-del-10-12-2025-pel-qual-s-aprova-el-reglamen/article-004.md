@@ -1,0 +1,3 @@
+# Article 4. Joc responsable
+1. L’operador del casino ha d’establir les directrius sobre mesures, procediments i sistemes tècnics que afavoreixin la pràctica responsable i ha de preveure aspectes com la comunicació i la publicació de missatges d’advertiment sobre joc responsable, adreçats a les persones jugadores, i l’habilitació d’espais o funcions amb informació d’interès. Quan aquestes directrius impliquin qüestions relacionades amb el joc patològic i amb l’atenció sanitària, s’han d’elaborar amb el departament competent en matèria de salut del Govern.
+2. Aquestes directrius, procediments i sistemes tècnics han de ser autoritzats, prèviament a l’aplicació, pel Consell Regulador Andorrà del Joc.
