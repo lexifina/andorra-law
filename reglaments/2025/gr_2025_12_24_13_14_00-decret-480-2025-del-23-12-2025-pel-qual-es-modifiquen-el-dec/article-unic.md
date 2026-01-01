@@ -1,0 +1,2 @@
+# Article únic
+S’aprova la modificació del Decret del 9-6-2010 d’aprovació del Reglament del Registre de Dipòsit de Comptes i del Decret del 16-4-2014 d’aprovació del Reglament d’aplicació de la Llei de societats anònimes i de responsabilitat limitada. Aquest Decret entra en vigor l’endemà de publicar-se al Butlletí Oficial del Principat d’Andorra i s’aplica al dipòsit dels comptes anuals corresponents als exercicis iniciats a partir de l’1 de gener del 2025.
