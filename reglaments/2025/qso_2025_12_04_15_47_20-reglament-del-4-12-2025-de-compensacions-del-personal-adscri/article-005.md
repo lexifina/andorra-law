@@ -1,0 +1,4 @@
+# Article 5. Treball nocturn continuat o periòdic
+1. Es considera treball nocturn la circumstància per la qual el personal del Comú de Sant Julià de Lòria presta el servei totalment o parcialment, durant el període comprès entre les 22.00 h i les 06.00 h.
+2. El personal del Comú de Sant Julià de Lòria que, per raó del seu torn de treball, presta el servei durant la totalitat o més de la meitat del període comprès entre les 22.00 h i les 6.00 h, serà compensat amb 17,58 € bruts la nit treballada.
+3. El personal del Comú de Sant Julià de Lòria que de manera puntual, per raons del servei, acompleixi tasques durant el període comprès entre les 22.00 h i les 06.00 h, rebrà la compensació corresponent per hores efectivament treballades, segons el que estableix l’Annex 2. En aquest càlcul del valor de l’hora nocturna, es té en compte la totalitat dels complements salarials que la persona treballadora percep (carrera, antiguitat…)

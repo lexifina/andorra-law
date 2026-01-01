@@ -1,0 +1,2 @@
+# Disposició transitòria primera
+Les persones treballadores que a l’entrada en vigor del present reglament ja estiguin percebent un complement que sigui -o es pugui encabir en- un Complement de Responsabilitat Addicional Complet, un Complement de Responsabilitat Addicional Parcial, un Complement per encàrrec específic o un Complement de noves competències, continuaran percebent la quantitat que se’ls retribuïa per dits complements, tret que el càlcul resultant de l’aplicació de les disposicions del present reglament sigui més favorable a la persona treballadora.
