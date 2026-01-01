@@ -1,0 +1,2 @@
+# Disposició transitòria segona
+Les disposicions en matèria de l’equip de treta de neu de carreteres compreses a l’article 13 del present Reglament, seran aplicables a partir de l’inici de la temporada de l’any 2026 (a partir, doncs de l’1/11/2026). Per l’època en curs, restarà vigent el contingut dels articles relatius a la treta de neu en carretera del Reglament del 12-3-2021 de compensacions del personal adscrit al Comú de Sant Julià de Lòria i les modificacions que afectin a aquest equip.

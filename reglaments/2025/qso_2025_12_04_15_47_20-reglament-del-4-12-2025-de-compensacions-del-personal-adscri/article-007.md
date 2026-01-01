@@ -1,0 +1,7 @@
+# Article 7. Complement de responsabilitat addicional parcial
+1. El complement de responsabilitat addicional parcial contempla la circumstància per la quina una persona treballadora assumeix un 50% o menys de les tasques laborals d’un lloc de treball de nivell superior. En el cas que la persona treballadora assumeixi més del 50% de les tasques d’un lloc de treball de nivell superior, s’haurà d’equiparar la retribució al complement de responsabilitat addicional complet, regulat a l’article anterior.
+2. El càlcul per a establir l’import de la compensació del complement es determinarà en funció del volum de les tasques assignades a la persona treballadora, segons:
+a) Si assumeix entre més d’un 25% i un 50% de les tasques del lloc de treball de nivell superior, la compensació a la persona treballadora serà del 50% del valor del complement de responsabilitat complet que li correspongués.
+b) Si assumeix fins a un 25% de les tasques del lloc de treball de nivell superior, la compensació a la persona treballadora serà del 25% del valor del complement de responsabilitat complet que li correspongués.
+3. La compensació per aquesta circumstància és un complement retributiu mensual determinat segons el nivell del lloc de treball que assumeixi la persona treballadora i es deixarà de percebre en el moment en què cessin les funcions assumides.
+4. L’atorgament d’aquest complement de responsabilitat addicional parcial queda supeditat obligatòriament als requisits establerts a l’Annex 3 del present reglament.

@@ -1,0 +1,4 @@
+# Article 3. Caràcter no consolidable
+1. La compensació per les circumstàncies laborals, estructurals i no estructurals, i també pels conceptes no salarials definits en aquest reglament, no té caràcter consolidable i es deixen de percebre quan finalitzen les causes que han motivat la seva concessió, o per raó d’un canvi de lloc de treball.
+2. Per defecte i en els casos que sigui possible, la compensació s’efectua mitjançant un atorgament del temps de descans en virtut dels annexos 1 i 2. El temps a compensar es pactarà entre la persona interessada amb el seu comandament, comunicant-ho posteriorment al Departament de Gestió i Desenvolupament de Persones.
+3. La compensació en retribució monetària es farà per acord exprés de la Junta de Govern, previ informe de la persona que interessa la compensació i l’informe del comandament de la dita persona, endemés de la validació per part del funcionari designat del Departament de Gestió i Desenvolupament de Persones.
