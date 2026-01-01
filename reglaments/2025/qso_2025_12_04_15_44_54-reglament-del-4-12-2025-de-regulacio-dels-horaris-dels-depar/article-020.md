@@ -1,0 +1,9 @@
+# Article 20. Departament de Circulació i Aparcaments
+1. L’Equip d’Aparcaments ha de prestar el servei les 24 hores els 365 l’any, havent de cobrir la franja de la totalitat horària per torns i jornades de màxim 8 hores diàries per persona treballadora.
+2. En el cas dels comandaments de l’Equip d’Aparcaments que no desenvolupin la seva tasca laboral per torns de màxim 8 hores diàries, el seu horari serà de 7 hores i 30 minuts diàries, tret dels supòsits establerts a l’article 4.3 i 4.4, a realitzar dins de la franja horària de dilluns a divendres de 8.00 h a 18.00 h. Aquests comandaments no percebran la compensació de l’article 4.9 del present reglament.
+3. El personal administratiu -no agents- del Servei de Circulació Comunal té un horari de 7 hores i 30 minuts diàries, tret dels supòsits establerts a l’article 4.3 i 4.4, a realitzar dins de la franja horària de dilluns a divendres de 8.00 h a 18.00 h.
+4. El comandament té la potestat de demanar la modificació de l’horari concret de cada lloc de treball per poder complir amb les necessitats del servei i la conciliació de la vida personal de les persones treballadores, seguint l’antelació prevista a l’article 3.4 del present reglament.
+## Disposicions addicionals
+1. Tots els casos excepcionals no previstos en aquest reglament necessitaran l’autorització prèvia i expressa de la Junta de Govern.
+2. L’incompliment de les disposicions d’aquest Reglament pot donar lloc a l’exigència de responsabilitats disciplinàries, d’acord amb el que estableix la vigent Ordinació de la funció pública del Comú de Sant Julià de Lòria i la resta de normativa i legislació aplicable.
+3. Tot allò no específicament previst al present reglament, serà d’aplicació el previst a la vigent Ordinació de la funció pública del Comú de Sant Julià de Lòria i la resta de normativa i legislació aplicable.
