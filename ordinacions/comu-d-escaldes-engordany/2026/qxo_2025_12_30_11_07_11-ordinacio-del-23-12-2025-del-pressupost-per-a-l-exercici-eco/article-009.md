@@ -1,0 +1,5 @@
+# Article 9. Contractes de subministrament i de serveis
+1. El Comú pot contractar, mitjançant contractació directa, subministraments i serveis de reconeguda urgència per un import màxim de 15.000 €.
+No es poden desagregar els subministraments que, sent de la mateixa naturalesa, s’adquireixen en el mateix mes de cada exercici pressupostari.
+Els contractes de subministrament i de serveis no poden tenir un termini de vigència superior a quatre anys. Si es preveuen en el contracte la modificació i la pròrroga de mutu acord, la durada del contracte, incloses les pròrrogues, no pot excedir els sis anys.
+En tot cas, el Comú, sempre que sigui possible, ha de demanar pressupost o oferta per escrit almenys a tres operadors econòmics amb capacitat per a l’execució del contracte, amb l’aprovació prèvia del plec de clàusules administratives i de prescripcions tècniques corresponent per part de la Junta de Govern per a concursos i subhastes i per part de Secretaria i/o Intervenció per a contractes menors a partir de 5.000 €.
