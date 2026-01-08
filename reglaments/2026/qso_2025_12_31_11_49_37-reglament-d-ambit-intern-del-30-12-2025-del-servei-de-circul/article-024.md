@@ -1,0 +1,2 @@
+# Article 24. Promoció a agent de primera
+La promoció a agent de primera es produeix després d’haver superat els cursos específics de perfeccionament establerts o d’especialització en una disciplina concreta, realitzats en el marc del Pla de formació dels agents de circulació, o després d’haver assolit una antiguitat de tres anys en el càrrec d’agent amb una qualificació d’apte per part del Cap del Servei.

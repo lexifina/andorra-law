@@ -1,0 +1,3 @@
+# Article 6. Descriptius de llocs de treball
+Les fitxes descriptives dels llocs de treball són documents que contenen la identificació del lloc, el seu enquadrament jeràrquic, la descripció funcional, el perfil professional i competencial i els criteris de valoració que es requereixen per ocupar-los.
+Aquestes fitxes s’actualitzen, prèvia proposta al departament de Gestió i Desenvolupament de Persones, i posterior aprovació de la Junta de Govern, en el cas que algun dels llocs de treball hagi modificat substancialment les seves funcions, requisits o valoració o en el cas d’acord de l’Òrgan Interparroquial de coordinació dels Serveis de Circulació.
