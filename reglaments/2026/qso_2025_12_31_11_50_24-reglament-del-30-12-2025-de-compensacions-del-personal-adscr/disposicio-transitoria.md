@@ -1,0 +1,2 @@
+# Disposició transitòria
+Els agents del Servei de Circulació Comunal que a l’entrada en vigor del present reglament ja estiguin percebent un complement que sigui -o es pugui encabir en- un Complement de Responsabilitat Addicional Complert o un Complement per encàrrec específic, continuaran percebent la quantitat que se’ls retribuïa per els dits complements, tret que el càlcul resultant de l’aplicació de les disposicions del present reglament sigui més favorable a la persona treballadora.
