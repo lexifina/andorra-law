@@ -1,0 +1,2 @@
+# Article 62. Responsabilitats del servei mal executat
+L’aplicació de qualsevol sanció per incompliment és independent de l’obligació del contractista de fer-se càrrec de les despeses ocasionades per la reparació del servei mal executat, ja sigui per si mateix o a través d’una altra empresa que el Servei de Transport Escolar hagi hagut de contractar. Així mateix, el contractista ha d’assumir la responsabilitat civil que es pugui desprendre de la seva actuació.

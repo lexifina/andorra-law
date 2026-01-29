@@ -1,0 +1,2 @@
+# Article 45. Oblit o pèrdua de material dins de l’autobús
+En cas d’oblit o de pèrdua dins de l’autobús de transport escolar de material personal, l’usuari ha de trucar per telèfon a l’empresa de transport i demanar si han trobat l’objecte perdut per anar-lo a buscar a les dependències de l’empresa corresponent. Si l’usuari desconeix el nom de l’empresa de transport, pot trucar al Servei de Transport Escolar perquè l’informi.

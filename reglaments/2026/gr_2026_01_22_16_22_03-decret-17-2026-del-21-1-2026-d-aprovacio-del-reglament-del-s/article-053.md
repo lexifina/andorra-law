@@ -1,0 +1,5 @@
+# Article 53. Acompanyament dels alumnes amb una discapacitat reconeguda oficialment a Andorra
+1. Els alumnes escolaritzats a qualsevol nivell educatiu amb una discapacitat reconeguda oficialment a Andorra i que estiguin adscrits a un programa de suport a l’escolarització ordinària poden disposar dels serveis d’un acompanyant especialitzat al llarg del trajecte del transport escolar o un vehicle adaptat per a persones amb mobilitat reduïda.
+2. Per disposar dels serveis d’un auxiliar especialitzat, els responsables legals han de sol·licitar-ho en l’apartat específic de la sol·licitud del carnet de transport escolar.
+3. Un cop validada la sol·licitud pels serveis tècnics encarregats de l’atorgament de recursos especialitzats del ministeri encarregat de l’educació, aquests serveis gestionaran la sol·licitud a l’entitat prestadora del servei.
+4. Els serveis tècnics encarregats de l’atorgament de recursos especialitzats del ministeri encarregat de l’educació es coordinaran amb els tècnics del Servei de Transport Escolar per garantir la disponibilitat de places suficients als autobusos per als auxiliars especialitzats.
