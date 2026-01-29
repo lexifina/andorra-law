@@ -1,0 +1,2 @@
+# Article 28. Data màxima de recollida dels carnets de transport escolar
+La data límit de recollida dels carnets del transport escolar al Servei de Tràmits són els primers vint dies hàbils del curs escolar. A partir d’aquesta data, els carnets de transport escolar que no hagin estat recollits poden ser utilitzats per a noves demandes de transport escolar i, per tant, es perd la plaça sol·licitada.

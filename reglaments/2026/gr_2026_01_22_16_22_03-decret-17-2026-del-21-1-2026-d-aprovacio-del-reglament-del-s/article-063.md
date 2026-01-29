@@ -1,0 +1,2 @@
+# Article 63. Registre de sancions
+El Servei de Transport Escolar crea un registre en què consten els avisos i les sancions interposats a les empreses i al personal de les empreses que presten el servei del transport escolar (companyies de transport escolar, d’acompanyament i d’inspecció de transport escolar). El registre que contingui aquestes dades s’ha de fer d’acord amb la Llei de protecció de dades vigent.
