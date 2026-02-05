@@ -1,0 +1,8 @@
+Reglament del 22-1-2026 de regulació de l’ús dels dispositius mòbils de videovigilància per part dels agents de circulació del Servei de Circulació del Comú de Canillo.
+La Llei 9/2023, del 30 de gener, dels agents de circulació comunals estableix en el seu article 8 que els agents de circulació comunals han de disposar dels mitjans tècnics i operatius necessaris per al compliment de les seves funcions, entre els quals, els dispositius mòbils de videovigilància.
+El punt 2 de dit article determina que:
+“L’ús de dispositius mòbils de videovigilància per part dels agents de circulació i el tractament de les dades personals que s’obtinguin es justifiquen en la necessitat del correcte exercici de les competències que els hi són assignades en aquesta Llei i suposa un interès públic per part dels comuns, la protecció personal dels agents de circulació i de l’administrat.
+Els comuns desenvoluparan reglamentàriament el port dels dispositius mòbils de videovigilància i els procediments a seguir per a l’obtenció i tractament de les dades personals amb subjecció a l’establert a la Llei qualificada de seguretat pública i a la Llei qualificada de protecció de dades personals vigents.”
+D’acord amb la normativa invocada, aquest Reglament té per objecte regular l’ús dels dispositius mòbils de videovigilància i els procediments corresponents, donant compliment al precepte ans transcrit, i s’estructura en sis capítols i tretze articles.
+Ateses les consideracions esmentades, el Comú de Canillo en la seva sessió de Consell celebrada el dia 21 de gener de 2026, ha aprovat el següent:
+Reglament de regulació de l’ús dels dispositius mòbils de videovigilància per part dels agents de circulació del Servei de Circulació del Comú de Canillo
