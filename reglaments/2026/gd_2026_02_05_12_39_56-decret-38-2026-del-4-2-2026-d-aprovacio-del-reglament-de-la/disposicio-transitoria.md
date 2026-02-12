@@ -1,0 +1,2 @@
+# Disposició transitòria. Licitació amb caràcter nacional
+Mentre regeixi la disposició transitòria vuitena de la Llei de contractació pública, les clàusules administratives particulars poden establir que la licitació tingui caràcter nacional. En aquest cas únicament són admesos els licitadors que siguin persones físiques o jurídiques andorranes, o bé unions temporals d’empreses en què ho siguin tots els membres que hi participin.

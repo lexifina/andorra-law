@@ -1,0 +1,2 @@
+# Article 3. Contractes exclosos
+Els contractes que l’article 3 de la Llei de contractació pública declara exclosos del seu àmbit d’aplicació es regeixen, en primer lloc, per les seves normes pròpies. Quan l’aplicació de les normes pròpies d’aquells contractes plantegi dubtes o llacunes, i per interpretar-les o suplir-les, s’ha de recórrer als principis generals establerts en la Llei de contractació pública.

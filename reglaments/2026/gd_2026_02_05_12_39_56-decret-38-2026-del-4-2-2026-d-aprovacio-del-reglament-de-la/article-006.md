@@ -1,0 +1,4 @@
+## Capítol segon. Parts en el contracte
+# Article 6. Prevenció de conflictes d’interessos
+1. Els poders adjudicadors prenen les mesures adequades per lluitar contra el frau, el favoritisme i la corrupció, i prevenir, detectar i solucionar de manera efectiva els conflictes d’interessos que puguin sorgir en els procediments de licitació, amb la finalitat d’evitar qualsevol distorsió de la competència i garantir la transparència en el procediment i la igualtat de tracte a tots els licitadors.
+2. Es considera susceptible de conflicte d’interessos qualsevol situació en la qual el personal al servei del poder adjudicador que participi en el desenvolupament del procediment de licitació o que pugui influir-hi tingui directament o indirectament un interès financer, econòmic o personal que comprometi, o pugui semblar que compromet, la seva imparcialitat i independència en el context del procediment de licitació.
