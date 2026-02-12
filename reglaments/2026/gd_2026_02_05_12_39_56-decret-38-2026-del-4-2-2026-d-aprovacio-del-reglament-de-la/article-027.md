@@ -1,0 +1,3 @@
+# Article 27. Publicitat de l’adjudicació
+1. La resolució d’adjudicació del contracte es publica al Butlletí Oficial del Principat d’Andorra i en el perfil del contractant en el termini màxim de quinze dies a comptar de la data de la resolució, d’acord amb el que està establert a l’article 19 d’aquest Reglament. Com a excepció, en els supòsits que esmenta l’article 41.4 de la Llei de contractació pública, la publicació es pot fer immediatament després de l’execució del contracte.
+2. En el cas que l’adjudicació es declari deserta, aquesta declaració es publica també al Butlletí Oficial del Principat d’Andorra i al perfil del contractant.

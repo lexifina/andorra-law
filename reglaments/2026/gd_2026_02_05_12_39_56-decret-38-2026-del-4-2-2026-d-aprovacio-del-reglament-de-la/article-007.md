@@ -1,0 +1,2 @@
+# Article 7. Legitimació per contractar i prohibicions de contractar
+La inscripció en el Registre oficial de licitadors i empreses classificades acredita davant dels òrgans de contractació del poder adjudicador, llevat de prova en contrari, les circumstàncies relatives a la solvència, la capacitat i l’absència de prohibicions de contractar establertes al règim normatiu. Aquestes circumstàncies s’han de donar en la data de presentació de l’oferta i han de seguir vigents quan es formalitza el contracte.
