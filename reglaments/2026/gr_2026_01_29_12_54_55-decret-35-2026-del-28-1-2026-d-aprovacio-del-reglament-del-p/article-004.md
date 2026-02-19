@@ -1,0 +1,3 @@
+# Article 4. Prescripció de les vacunes i dels fàrmacs inclosos en el calendari d’immunitzacions sistemàtiques de l’adult
+1. No és necessària la prescripció mèdica de les vacunes i els fàrmacs inclosos en el calendari d’immunitzacions sistemàtiques de l’adult per administrar-los.
+2. El ministeri encarregat de la salut pot determinar en quins casos i en quines condicions l’administració de vacunes o fàrmacs inclosos en el Pla d’immunitzacions sistemàtiques de l’adult pot requerir una prescripció mèdica. Aquest requeriment es pot fer via comunicat als professionals i ha d’estar publicat en el web del ministeri.

@@ -1,0 +1,3 @@
+# Article 5. Administració de les vacunes i els fàrmacs inclosos en el pla
+L’administració de les vacunes del Pla d’immunitzacions sistemàtiques de l’adult es porta a terme d’acord amb el que estableix l’article 7, punt 1, del Decret del 20-6-2007 de modificació del Reglament que regula el Pla de vacunacions sistemàtiques obligatòries, i les seves modificacions posteriors.
+El personal d’infermeria dels centres administradors de vacunes pot administrar les vacunes i els fàrmacs inclosos en el calendari sistemàtic d’immunitzacions de l’adult sense necessitat de prescripció mèdica amb l’objectiu de facilitar-ne l’accessibilitat.
