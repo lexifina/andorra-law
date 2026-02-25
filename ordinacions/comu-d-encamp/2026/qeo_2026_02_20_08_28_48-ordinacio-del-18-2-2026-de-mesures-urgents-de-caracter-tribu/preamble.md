@@ -1,0 +1,9 @@
+Ordinació del 18-2-2026 de mesures urgents de caràcter tributari i econòmic per pal·liar els efectes del tancament de l’accés a Andorra per l’RN20 sobre el teixit empresarial del Pas de la Casa.
+Exposició de motius
+El Pas de la Casa viu una situació d’excepcionalitat econòmica derivada del tancament de l’accés per la carretera RN20 des de França. Aquest fet, aliè a la voluntat dels empresaris i ciutadans, ha provocat una interrupció sobtada del flux de visitants, amb un impacte directe en l’activitat econòmica dels establiments comercials de la localitat.
+El Comú d’Encamp, conscient de la seva responsabilitat com a administració més propera al ciutadà i en l’exercici de les seves competències de foment de l’activitat econòmica i gestió tributària, considera inajornable l’adopció de mesures extraordinàries per pal·liar els efectes negatius d’aquesta situació sobrevinguda.
+Vista la memòria d’aquesta ordinació la qual justifica la necessitat i urgència de l’aprovació de les mesures de caràcter tributari i econòmic així com del suplement de crèdit corresponent.
+El Comú d’Encamp proposa l’aprovació d’una ordinació que s’estructura en quatre eixos: l’ajornament de les obligacions tributàries per alleugerir la tresoreria, la bonificació d’impostos i taxes per reduir la càrrega fiscal en proporció a la pèrdua d’ingressos, la creació d’un programa d’ajuts directes per compensar les pèrdues operatives, així com facilitar la mobilitat dels treballadors fronterers i visitants mitjançant la gratuïtat del transport públic conjuntament amb el Govern d’Andorra.
+El Comú d’Encamp, en la sessió del Consell de Comú del 18 de febrer del 2026, ha acordat aprovar l’Ordinació amb la redacció següent:
+Ordinació mesures urgents de caràcter tributari i econòmic per pal·liar els efectes del tancament de l’accés a Andorra per l’RN20 sobre el teixit empresarial del Pas de la Casa
+Primer. Disposicions generals

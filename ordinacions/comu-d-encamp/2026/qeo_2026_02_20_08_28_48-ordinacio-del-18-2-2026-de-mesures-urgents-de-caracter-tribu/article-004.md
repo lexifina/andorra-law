@@ -1,0 +1,2 @@
+# Article 4. Ajornament fiscal
+Es modifica, amb caràcter excepcional per a l’exercici 2026, el calendari fiscal publicat en l’annex 1 de l’Ordinació del 18-12-2025 del pressupost per a l’exercici 2026, i es fixa la liquidació de l’impost de radicació d’activitats comercials, empresarials i professionals així com la taxa d’higiene pública de radicació de l’1 al 15 d’octubre, pels establiments situats a la urbanització Sant Pere del Pas de la Casa.
