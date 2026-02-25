@@ -1,0 +1,13 @@
+# Article 6. Programa d’ajuts directes
+1. S’aprova una línia d’ajuts directes amb una dotació màxima de 1.560.000 euros.
+2. L’objectiu d’aquesta tipologia d’ajut directe és compensar parcialment el resultat negatiu d’explotació dels comerços afectats
+3. Càlcul de l’ajut: L’ajut consistirà en subvencionar el 25% de les pèrdues del període, tenint en compte com a pèrdues l’EBITDA deduint els interessos de les pòlisses i dels préstecs del període (EBITDA-i) negatiu, generat des de l’1 de desembre del 2025 fins a l’últim dia del mes en què es presenti la sol·licitud o finalitzi el tancament viari. En el càlcul de l’EBITDA-i, caldrà descomptar els ajuts sol·licitats (encara que estiguin pendents de resolució) d’altres administracions públiques.
+S’entén per EBITDA-i, l’indicador comptable que proporciona informació sobre el benefici brut d’una empresa calculat sense incloure les despeses per impostos, ni les disminucions de valor per depreciacions o amortitzacions, i que serveix per a avaluar la rendibilitat econòmica de l’organització.
+4. Límits: S’estableix un límit màxim d’ajut de 10.000 euros per persona física o jurídica titular d’establiments comercials i per tota la durada del tancament.
+5. No tindran dret a percebre l’ajut els comerços que tinguin EBITDA-i positiu.
+6. Empreses de temporada: Per als establiments que operen exclusivament durant la temporada d’hivern, en el càlcul de les despeses fixes per determinar l’EBITDA-i, es podrà incorporar el prorrateig proporcional en els mesos d’obertura, les despeses corresponents als mesos de tancament.
+7. Les sol·licituds es presentaran, d’acord amb el Codi de l’Administració, electrònicament a través del portal de la Seu Electrònica del Comú d’Encamp i es tractaran per ordre d’entrada d’acord amb el segell de temps. Serà un requisit essencial aportar tota la documentació que s’indiqui en el tràmit (documentació comptable, bancària, etc.).
+8. La sol·licitud es podrà presentar en qualsevol fracció mensual fent múltiples presentacions o una única al final del període de tancament. En cas de fer múltiples presentacions, a cada sol·licitud es tornarà a calcular l’ajut corresponent al que se li restarà els ajuts ja atorgats en anteriors presentacions sense mai superar el límit màxim d’atorgament previst.
+9. En cas d’exhaurir-se la partida pressupostària i no ser suplementada pel Consell de Comú, les sol·licituds que no es puguin satisfer, d’acord a l’ordre establert en el punt anterior, es desestimaran.
+10. La data màxima de presentació de sol·licituds serà l’1 de setembre del 2026.
+Cinquè. Control i règim sancionador
