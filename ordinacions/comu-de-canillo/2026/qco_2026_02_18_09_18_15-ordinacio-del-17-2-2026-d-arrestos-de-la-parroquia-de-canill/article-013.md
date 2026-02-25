@@ -1,0 +1,2 @@
+# Article 13
+La sanció a imposar en tots els vedats de la parròquia serà d’1€ per cap de bestiar menut. En els boscos replantats la sanció serà d’1€ per cap de bestiar menut a més de totes les despeses, danys i perjudicis que ocasionin.
