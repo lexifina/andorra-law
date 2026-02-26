@@ -1,0 +1,9 @@
+# Article 7. Altres activitats
+1. Els particulars podran circular lliurement pels camins públics de la parròquia, havent de respectar el medi, els béns i els drets dels titulars dels terrenys i la resta d’usuaris, segons les previsions de la present ordinació.
+D’altra banda, la circulació permesa no ha de causar perill, perjudicis ni molèsties innecessàries a les persones, a la ramaderia i als ecosistemes naturals.
+2. Qualsevol persona que circuli per camins de muntanya té l’obligació de tancar els portells o altres elements similars, després d’haver-los traspassat a fi d’evitar que el bestiar que pugui estar peixent s’escapi i pugui causar danys a tercers.
+3. Es prohibeix als propietaris dels terrenys o dels masovers que tanquin la propietat en la part que limita amb qualsevol tipus de camí amb filferro espinós o amb qualsevol altre material de rebuig com poden ser portes, persianes, somiers, pneumàtics, etc.
+4. Queda prohibit tancar els camins públics amb finalitats ramaderes o amb altres finalitats sense el permís escrit del Comú. En cas de disposar del permís corresponent, la tanca utilitzada ha de ser visible i fàcilment superable tant pels usuaris com pels vehicles autoritzats a circular-hi. Els materials utilitzats per fer les tanques han de ser respectuosos amb el medi ambient.
+Els materials que s’utilitzin per a les tanques amb autorització temporal s’han de retirar de l’indret a la fi del termini concedit i no es poden emmagatzemar “in situ”.
+5. L’acampada lliure per a grups de més de tres tendes o quan acampin més de dues nits i d’acord amb l’establert a l’Ordinació d’ús de les vies i espais públics i dels terrenys comunals de la parròquia vigent haurà d’autoritzar-se per part del Comú.
+6. Tota encesa de foc agrícola, forestal, de campament, barbacoa i de qualsevol acte festiu, s’ha de comunicar al Comú i es regirà segons l’establert a la normativa sectorial d’aplicació.
