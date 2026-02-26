@@ -1,0 +1,9 @@
+# Article 11. Condicions per a la circulació amb vehicles motoritzats i/o rodats
+1. El trànsit de vehicles motoritzats i/o rodats ha de respectar els drets dels excursionistes i la resta d’usuaris, i no ha de causar perill, perjudicis, ni molèsties innecessàries a les persones, a la ramaderia i als ecosistemes naturals.
+2. Es permet la circulació d’un màxim de cinc vehicles motoritzats i/o rodats pels camins d’amplades superiors als 2,5 metres de mitjana, excepte els camins on està expressament prohibit circular.
+3. Es permet únicament la circulació de motocicletes de trial i bicicletes autoritzades d’acord amb l’article 9, en un grup sempre inferior a cinc motocicletes o bicicletes pels camins inferiors als 2,5 metres d’amplada, excepte en els camins on està expressament prohibit circular.
+4. Cada grup ha de mantenir una distància de 200 metres amb la resta de grups que estiguin circulant pel camí en el mateix sentit. És responsabilitat del grup que es troba més endarrerit respectar la distància esmentada. Així mateix, hauran de seguir el camí marcat i no sortir mai d’aquest.
+5. En absència de senyals que estableixin limitacions específiques de velocitat màxima de circulació pels camins, es considera que tots els vehicles sempre han de circular a una velocitat inferior a 20 km/h.
+6. Els veïns que vulguin accedir a una propietat privada poden circular, únicament pels camins que donin accés a la dita propietat, amb qualsevol tipus de vehicle motoritzat i/o rodat. Aquests veïns poden accedir-hi de forma individual o acompanyada, sempre que el grup sigui igual o inferior a cinc vehicles.
+No obstant això, s’ha de tenir en compte que el vehicle, per les característiques de pes i d’amplada, no causi danys als camins per on passa.
+7. Quan se sobrepassi el límit de la propietat privada, els usuaris hauran de respectar les disposicions dels punts anteriors.
