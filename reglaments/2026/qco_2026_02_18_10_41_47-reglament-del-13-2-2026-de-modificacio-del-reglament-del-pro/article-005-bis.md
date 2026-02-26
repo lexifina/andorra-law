@@ -1,0 +1,3 @@
+# Article 5 bis. Termini de presentació de les sol·licituds
+El personal funcionari que desitgi acollir-se al Programa de jubilació voluntària haurà de presentar la corresponent sol·licitud per davant del departament de Recursos Humans amb una antelació mínima de quatre (4) mesos respecte la data prevista d’inici de la jubilació.
+La presentació de la sol·licitud dins d’aquest termini és un requisit indispensable per poder optar al Programa, sense prejudici de la valoració i aprovació posterior per part de la Comissió de seguiment i la Junta de Govern, d’acord amb el que estableix aquest Reglament.
