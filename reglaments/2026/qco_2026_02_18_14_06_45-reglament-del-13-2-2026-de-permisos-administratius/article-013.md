@@ -1,0 +1,6 @@
+# Article 13. Permís administratiu per raó de proves o exàmens oficials
+1. El personal del Comú de Canillo té dret de gaudir d’un permís administratiu retribuït per poder concórrer a proves i exàmens oficials durant les hores que tinguin lloc sempre que aquests estiguin directament relacionats amb la plaça que ocupa o amb altres places relacionades amb l’Administració pública.
+2. El personal del Comú de Canillo té dret de gaudir d’un permís administratiu de sis (6) dies laborables o dotze (12) mitges jornades dins d’un (1) any natural, per poder concórrer a exàmens i proves oficials.
+3. Aquest permís administratiu inclou tant el temps de realització de les proves o exàmens com el temps necessari per al corresponent desplaçament fins al lloc on aquests es realitzen.
+4. Les sol·licituds dels permisos administratius retribuïts per concórrer a proves o exàmens oficials s’han de presentar amb una antelació mínima d’un (1) mes, salvat d’aquells casos que, degudament justificats, impedeixin aquesta antelació, adjuntant la convocatòria de l’examen o prova i indicant les hores que es volen gaudir de permís, les qual han d’incloure necessàriament el temps per realitzar l’examen o prova.
+5. La realització de la prova s’ha d’acreditar en el termini d’un (1) mes a comptar de la data de reincorporació al lloc de treball.

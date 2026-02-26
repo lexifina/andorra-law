@@ -1,0 +1,4 @@
+# Article 20. Permís administratiu no retribuït complementari per naixement, adopció o acolliment
+1. El personal del Comú de Canillo pot obtenir un permís administratiu no retribuït de fins a dos (2) dies laborables consecutius complementaris al permís administratiu retribuït per naixement, adopció o acolliment.
+2. Les sol·licituds dels permisos administratius no retribuïts per naixement, adopció o acolliment s’han de presentar de manera conjunta amb la sol·licitud de permís retribuït per naixement, adopció o acolliment indicant els dies que es volen gaudir de permís, els quals s’han de gaudir a continuació dels permisos administratius retribuïts atorgats pel mateix fet causant.
+3. Si hi ha més d’una persona titular d’aquest dret pel mateix fet causant, el temps de gaudi pot prorratejar-se entre elles.

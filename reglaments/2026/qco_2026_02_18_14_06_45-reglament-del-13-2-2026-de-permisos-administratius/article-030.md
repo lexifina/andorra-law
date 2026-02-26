@@ -1,0 +1,9 @@
+# Article 30. Resolució de la sol·licitud
+1. L’atorgament o la denegació dels permisos administratius retribuïts i no retribuïts complementaris és competència conjuntament del Departament de Recursos Humans i del director/a o cap del departament al qual està adscrit el personal sol·licitant
+2. L’atorgament o la denegació dels permisos administratius proporcionalment retribuïts i no retribuïts és competència de la Junta de Govern.
+3. En cas d’acumulació de fets causants que puguin donar dret a més d’un permís previst en el present Reglament, la concessió o denegació dels permisos serà competència de la Junta de Govern, prèvia presentació d’un informe del Departament de Recursos Humans.
+4. Tots aquells permisos no justificats degudament quedaran automàticament denegats. Per la resta de casos en què es denegui un permís administratiu, el personal del Comú té dret a rebre una resposta motivada per escrit.
+5. L’atorgament o denegació dels permisos administratius retribuïts per assumptes personals regulats a l’article 15 és competència de la persona responsable del departament al qual està adscrit el personal sol·licitant. Aquest serà responsable de dur el registre actualitzat dels permisos concedits, registre que podrà ser requerit pel Departament de Recursos Humans en qualsevol moment.
+6. L’atorgament o denegació dels permisos administratius retribuïts per assumptes personals dels/de les directors/es i caps de departament i relacions especials regulats a l’article 15 és competència del Departament de Recursos Humans.
+7. L’atorgament o denegació dels permisos administratius retribuïts per assumptes personals del/la directora o cap de departament de Recursos Humans regulats a l’article 15 és competència del/la Secretari/ària general.
+8. Tots els permisos atorgats quedaran degudament registrats pel Departament de Recursos Humans.
