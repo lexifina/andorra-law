@@ -1,0 +1,3 @@
+# Article 5. Permís administratiu retribuït per naixement, adopció o acolliment
+1. Pel naixement d’un fill, adopció o acolliment el personal del Comú té dret de gaudir d’un permís administratiu retribuït de quatre (4) dies laborables consecutius. Aquest permís és ampliable a cinc (5) dies en cas de part, adopció o acolliment múltiples o en cas de part per cesària.
+2. Les sol·licituds d’aquests permisos administratius retribuïts s’han de presentar indicant la data del part o de l’arribada efectiva de l’adoptat o acollit a la llar familiar i el període s’inicia des de la mateixa data del part o de l’arribada efectiva de la persona adoptada o acollida a la llar familiar.

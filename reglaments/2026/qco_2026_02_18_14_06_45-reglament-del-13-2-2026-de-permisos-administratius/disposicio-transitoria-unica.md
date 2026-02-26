@@ -1,0 +1,2 @@
+# Disposició transitòria única
+Els permisos administratius sol·licitats abans de l’entrada en vigor d’aquest Reglament i que estiguin pendents de gaudiment o que estiguin en procés de gaudiment, es continuen regint per les disposicions reglamentàries vigents a la data de la sol·licitud del permís, llevat que les disposicions substantives d’aquest Reglament siguin més beneficioses per a la persona concernida.

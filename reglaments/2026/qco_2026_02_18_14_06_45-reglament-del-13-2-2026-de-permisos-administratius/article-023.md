@@ -1,0 +1,4 @@
+# Article 23. Permís administratiu no retribuït complementari per assumptes personals
+1. El personal del Comú de Canillo pot obtenir un permís administratiu no retribuït de fins a dos (2) dies laborables o quatre (4) mitges jornades, a l’any, complementaris/àries al permís administratiu retribuït per assumptes personals.
+2. Les sol·licituds dels permisos administratius no retribuïts complementaris per assumptes personals s’han de presentar indicant els dies o mitges jornades que es volen gaudir de permís. La sol·licitud s’ha de presentar almenys amb set (7) dies d’antelació a la data en què es vol iniciar el permís, salvat d’aquells casos que, degudament justificats, impedeixin aquesta antelació.
+3. La causa que ha originat el permís s’ha d’acreditar en el termini d’un (1) mes a comptar de la data de reincorporació al lloc de treball.

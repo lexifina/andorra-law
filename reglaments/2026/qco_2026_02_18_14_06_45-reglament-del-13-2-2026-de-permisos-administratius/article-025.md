@@ -1,0 +1,4 @@
+# Article 25. Permís administratiu no retribuït per atendre un familiar a càrrec afectat d’una discapacitat greu
+1. El personal del Comú de Canillo pot obtenir un permís administratiu no retribuït d’un (1) a dotze (12) mesos, prorrogable per períodes iguals fins a dos (2) anys com a màxim, per atendre un familiar a càrrec afectat d’una malaltia o discapacitat greus.
+2. Les sol·licituds d’aquests permisos administratius no retribuïts s’han de presentar indicant la causa que l’origina i el període durant el qual es vol gaudir del permís. La sol·licitud s’ha de presentar amb almenys tres (3) mesos d’antelació a la data en què es vol iniciar el permís salvat d’aquells casos que, degudament justificats, impedeixin aquesta antelació.
+3. Si hi ha més d’una persona titular d’aquest dret pel mateix fet causant, el temps de gaudi pot prorratejar-se entre elles.

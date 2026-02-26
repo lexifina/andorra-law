@@ -1,0 +1,3 @@
+# Article 24. Permís administratiu no retribuït complementari per raó de proves o exàmens
+1. El personal del Comú de Canillo pot obtenir un permís administratiu no retribuït de fins a quatre (4) dies laborables o vuit (8) mitges jornades, dins d’un (1) any natural, per poder assistir als exàmens o proves que hagi de realitzar per motius de formació.
+2. Les sol·licituds d’aquests permisos administratius no retribuïts s’han de presentar indicant els dies o mitges jornades de què es vol gaudir de permís. La sol·licitud s’ha de presentar amb una antelació mínima d’un (1) mes, salvat d’aquells casos que, degudament justificats, impedeixin aquesta antelació.
