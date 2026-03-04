@@ -1,0 +1,5 @@
+Ordinació del 24-2-2026 de suplement de crèdit per fer front a la compra d’un vehicle especial per a la treta de neu.
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei 36/2021, del 16 de desembre, de les finances comunals, serveis i infraestructures per a procedir a la licitació d’un vehicle per a la treta de neu, atès que l’existent s troba molt deteriorat;
+Vist que dels crèdits previstos a pressupost 2026 a tal efecte es van emprar en contractar amb caràcter d’emergència 2 pales i 2 saladores per a dos vehicles comunals atès les condicions climàtiques d’aquesta temporada d’hivern;
+Vist que al pressupost vigent la partida de pressupost existent a tal efecte disposa d’un crèdit pressupostari de 126.321,16 €, però cal dotar-la de crèdit pressupostari;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 80 de la Llei 36/2021, del 16 de desembre de les finances comunals, en la sessió de Consell de Comú celebrada en data 24 de febrer de 2026, aprova la següent l’Ordinació de suplement de crèdit per fer front a la compra d’un vehicle especial per a la treta de neu:
