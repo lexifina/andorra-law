@@ -1,0 +1,6 @@
+Decret 54/2026, de l’11-2-2026, d’aprovació del Reglament de les tarifes i els preus públics dels serveis del Cos de Policia.
+La Llei 4/2025, del 30 de gener, del pressupost per a l’exercici del 2025 va modificar la Llei 8/2004, del 27 de maig, qualificada del Cos de Policia amb la finalitat de permetre a la Direcció del Cos de Policia reclamar el preu públic corresponent a la persona física o jurídica que sol·liciti mitjans humans o materials del Cos de Policia per a determinats serveis, i sempre que aquests serveis no estiguin vinculats a la resolució urgent de les actuacions pròpies del Cos de Policia.
+En aquest sentit, es va introduir l’article 10 bis a la Llei 8/2004, del 27 de maig, qualificada del Cos de Policia, el qual regula els aspectes relatius a la prestació dels serveis esmentats per part del Cos de Policia.
+L’apartat 1 de l’article 10 bis del text legal esmentat disposa que l’import del preu públic corresponent a la prestació dels serveis esmentats es fixa per la via reglamentària.
+Amb la voluntat de donar compliment a l’apartat 1 de l’article 10 bis de la Llei de referència, mitjançant aquest Decret es fixen les tarifes i els preus públics dels serveis del Cos de Policia.
+Així doncs, a proposta de la ministra de Justícia i Interior, el Govern, en la sessió de l’11 de febrer del 2026, aprova aquest Decret amb el contingut següent:
