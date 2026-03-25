@@ -1,0 +1,7 @@
+Decret 95/2026, del 18-3-2026, de derogació del Decret d’aprovació del Reglament regulador del carnet de caçador i del carnet de pescador, del 10 de febrer del 2016.
+Exposició de motius
+Vista la Llei 26/2021, del 25 d’octubre, de text consolidat de pesca i gestió del medi aquàtic;
+Vist el Decret d’aprovació del Reglament regulador del carnet de caçador i del carnet de pescador, del 10 de febrer del 2016, que va ser derogat, únicament, pel que respecta a l’expedició i la regulació del carnet de caçador, pel Decret pel qual s’aprova el Reglament d’obtenció i expedició del carnet de caçador, del 28 de novembre del 2018, i del qual van quedar vigents la resta de disposicions;
+La Comissió de Seguiment de la Pesca, reunida en sessió ordinària anual, celebrada el dia 27 de febrer del 2026, va acordar anul·lar la necessitat del carnet del pescador, creat mitjançant el Decret d’aprovació del Reglament regulador del carnet de caçador i del carnet de pescador, del 10 de febrer del 2016.
+L’existència de molts mitjans acreditatius de la identitat de les persones i particularment la creació de la cartera digital fan innecessari mantenir el carnet del pescador, i pels motius exposats es deroga el Decret esmentat íntegrament.
+En conseqüència, i tenint en compte el que s’ha exposat, el Govern, en la sessió del 18 de març del 2026, i a proposta del ministre de Medi Ambient, Agricultura i Ramaderia, aprova aquest Decret amb el contingut següent:
