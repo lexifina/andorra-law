@@ -1,0 +1,5 @@
+# Article 2. Normativa aplicable
+L’ampliació de la quota general que és objecte d’aquest Reglament i la concessió de les autoritzacions que es poden lliurar en el marc d’aquesta quota general ampliada es regeixen per les disposicions del Decret 335/2025, del 24-9-2025, pel qual s’aprova el Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer, en allò que els sigui aplicable.
+Article 3. Nombre d’autoritzacions
+El nombre total d’autoritzacions de residència i treball que es poden lliurar és de 135 i el nombre total d’autoritzacions de treball fronterer que es poden lliurar és de 15, la qual cosa representa un nombre global de 150 autoritzacions. Tanmateix, es pot concedir a la persona o l’empresa sol·licitant l’autorització d’immigració que demana, malgrat que el nombre total del tipus d’autorització de què es tracti s’hagi exhaurit, si encara no s’ha esgotat el nombre global d’autoritzacions fixat en aquest apartat.
+Cosa que es fa pública per a coneixement general.
