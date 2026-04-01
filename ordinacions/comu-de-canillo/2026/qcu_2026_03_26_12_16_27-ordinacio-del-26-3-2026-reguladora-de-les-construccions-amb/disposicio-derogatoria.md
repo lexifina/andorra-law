@@ -1,0 +1,2 @@
+# Disposició derogatòria
+La present Ordinació deroga i substitueix l’Ordinació del 14-10-2024 reguladora de les construccions amb caràcter provisional en totes les unitats d’actuació del POUP de la parròquia de Canillo de sòl urbanitzable, que tinguin adscrita la clau 7 (zones de protecció), publicada en data 16 d’octubre de 2024 (BOPA 112/2024), i posterior modificació, que queda derogada a tots els efectes en dret procedents.
