@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. El present reglament és aplicable al personal funcionari del Comú de Canillo segons les condicions que s’estableixen en el present reglament i els/les titulars de les places dels llocs de treball proveïdes mitjançant lliure designació mentre duri la seva relació d’ocupació, sense perjudici de la normativa que els sigui aplicable pel que fa a la seva vinculació administrativa, quan les formacions siguin d’interès per al lloc de treball.
+2. El reglament també és aplicable als/les treballadors/es públics/ques de caràcter interí i al personal funcionari en període de prova que poden accedir-hi sempre i quan, sigui una formació relacionada amb el seu lloc de treball, prèvia aprovació de la Junta de Govern.
