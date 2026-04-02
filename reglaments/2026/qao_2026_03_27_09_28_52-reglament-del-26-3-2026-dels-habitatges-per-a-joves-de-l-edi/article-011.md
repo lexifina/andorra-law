@@ -1,0 +1,3 @@
+# Article 11. Subscripció d’assegurança de responsabilitat civil
+11.1 L’obligació de subscriure una assegurança de responsabilitat civil queda establerta en l’Ordinació reguladora dels programes en matèria d’habitatge del Comú.
+11.2 En cas que l’adjudicatari sigui propietari d’un animal domèstic, la pòlissa d’assegurança haurà d’incloure obligatòriament la cobertura dels danys materials o personals que aquest pugui ocasionar a tercers, sigui dins l’habitatge o a les zones comunes de l’edifici, garantint així una protecció adequada davant possibles perjudicis derivats de la tinença de l’animal.
