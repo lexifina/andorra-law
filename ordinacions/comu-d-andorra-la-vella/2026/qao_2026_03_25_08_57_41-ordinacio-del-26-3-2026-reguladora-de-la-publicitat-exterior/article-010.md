@@ -1,0 +1,5 @@
+# Article 10. Responsabilitat
+El titular de l’autorització és responsable del manteniment del material publicitari i dels seus elements de suport. En cas que aquests presentin símptomes de degradació, ha de procedir a la seva substitució immediata. Igualment, assumeix la responsabilitat davant de tercers per qualsevol dany que se’n pugui derivar, motiu pel qual ha de disposar d’una pòlissa d’assegurança de responsabilitat civil vigent.
+Així mateix, els titulars administratius són responsables del contingut de l’anunci que haurà de respectar la legislació existent en cada moment al respecte.
+El comú resta exempt de qualsevol tipus de responsabilitat que es pogués derivar de l’incompliment de la normativa vigent així com dels danys o perjudicis que se’n derivin.
+Quan el contingut publicitari incorpori dades personals, imatges o qualsevol element que permeti identificar persones físiques, el titular haurà d’acreditar, sota la seva responsabilitat, que el tractament i la difusió d’aquestes dades s’ajusten a la normativa vigent en matèria de protecció de dades i, si escau, de drets d’imatge.

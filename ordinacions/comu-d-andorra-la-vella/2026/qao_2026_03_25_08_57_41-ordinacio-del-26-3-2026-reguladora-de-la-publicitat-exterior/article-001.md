@@ -1,0 +1,5 @@
+# Article 1. Objecte
+1. Aquesta Ordinació té per objecte regular les ubicacions, característiques, dimensions i condicions de la publicitat perceptible des de l’espai públic de la parròquia d’Andorra la Vella, garantint la seguretat, la sostenibilitat i la qualitat paisatgística.
+2. Als efectes d’aquesta ordinació, s’entén per publicitat tota activitat encaminada a difondre productes, serveis, activitats econòmiques, culturals, esportives o professionals mitjançant qualsevol suport físic o digital instal·lat en l’espai públic o privat amb afectació a la via pública.
+3. Tindran consideració de publicitat exterior el rètols que estiguin a l’interior de negocis amb afectació a la via pública.
+4. Queden exclosos d’aquesta ordinació els rètols d’establiments comercials o activitats professionals mitjançant rètols ubicats on es desenvolupin l’activitat professional o on tingui la seu social, que indiquin el nom del seu negoci o franquícia. També s’exclouen els rètols indicadors d’allotjaments turístics, els rètols indicadors de càmping, hotels i restaurants, i les concessions públiques.
