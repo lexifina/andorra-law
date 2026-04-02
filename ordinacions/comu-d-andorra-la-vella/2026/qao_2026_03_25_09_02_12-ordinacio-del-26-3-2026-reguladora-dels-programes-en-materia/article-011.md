@@ -1,0 +1,2 @@
+# Article 11. Subscripció d’assegurança de responsabilitat civil
+La persona adjudicatària ha de subscriure amb una entitat asseguradora autoritzada per operar al Principat d’Andorra una pòlissa d’assegurança que cobreixi suficientment els danys i els perjudicis que puguin ocasionar a la part cedent o a terceres persones i transmetre una còpia al Comú, així com justificant del pagament anual. El no lliurament d’aquest justificant pot comportar la rescissió del contracte.
