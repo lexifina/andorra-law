@@ -1,0 +1,4 @@
+# Article 9. Responsabilitats dels interventors
+1. La Responsabilitat de la Intervenció Comunal queda regulada en la Llei de finances comunals.
+2. Pel que fa als informes de fiscalització que són desfavorables, favorables condicionats, o de reparament, correspon a l’òrgan de gestió que té la competència d’autoritzar les despeses; d’agafar coneixement de l’informe i actuar en conseqüència.
+3. Si en l’exercici de la funció interventora la Intervenció Comunal es manifesta en desacord amb el fons o amb la forma dels actes, documents o expedients examinats ha de formular les seves objeccions per escrit abans de l’adopció de l’acord o resolució, posant-ho en coneixement de la Secretaria Comunal. En el cas que els actes fiscalitzats poguessin ser constitutius de delicte, els mateixos son objecte de denúncia d’acord amb el que preveu el Codi de Procediment Penal.
