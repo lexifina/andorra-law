@@ -1,0 +1,5 @@
+## Capítol 2. Tipus i metodologies de formació
+# Article 5. Formació inicial per a noves incorporacions
+1. La formació inicial per a noves incorporacions és la que permet acompanyar a una nova incorporació en les seves primeres setmanes al Comú de Canillo. El departament de Recursos Humans conjuntament amb el/la cap del departament al qual s’incorpora la nova persona treballadora, fan l’acollida de la nova persona treballadora per ajudar-la a integrar-se en la cultura i l’entorn del Comú de Canillo, així com per facilitar-li la normativa aplicada general o específica i per informar-la de les eines informàtiques necessàries en el desenvolupament de la seva relació d’ocupació.
+2. Aquesta formació és de caràcter obligatori per la persona treballadora i es duu a terme durant l’horari laboral.
+3. Les noves incorporacions s’han de comunicar a tot el personal del Comú i han de ser presentades presencialment a tot el departament al qual s’incorporen, amb l’objectiu de facilitar la seva integració i el coneixement mutu entre els membres de l’equip.

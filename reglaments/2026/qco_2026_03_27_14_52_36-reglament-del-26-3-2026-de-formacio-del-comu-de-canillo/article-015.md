@@ -1,0 +1,7 @@
+# Article 15. Formació planificada i formació no planificada
+1. La formació planificada està constituïda per accions formatives establertes dins la planificació anual o plurianual del Pla de Formació del Comú de Canillo, per tal de cobrir les necessitats formatives detectades prèviament i tenint en compte la disponibilitat pressupostària.
+2. La formació no planificada està constituïda per accions formatives derivades de necessitats detectades posteriorment a l’elaboració del Pla de formació, de caràcter puntual, o que plantegin dificultats per planificar-se amb l’antelació suficient, sempre i quan hi hagi disponibilitat pressupostària i no superin el 50% de la partida corresponent. L’accés a aquestes formacions s’haurà de garantir de manera equitativa per a tot el personal.
+3. Les demandes de formació no planificada del personal del Comú de Canillo poden ser formulades a proposta:
+• Individual: la persona interessada detecta una necessitat puntual i la comunica al/la seu/seva superior jeràrquic/a, qui la trametrà a la seva Comissió i una vegada aprovada, al departament de Recursos Humans per a elevar a la Junta de Govern.
+• Dels comandaments: els quals han de presentar la demanda a la seva Comissió i una vegada aprovada, al departament de Recursos Humans per a elevar a la Junta de Govern.
+• Del mateix departament de Recursos Humans: qui presentarà la demanda a la Comissió corresponent per a ser, posteriorment, elevada a la Junta de Govern.

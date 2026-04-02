@@ -1,0 +1,3 @@
+# Article 22. Còmput horari de la formació
+a) Les hores emprades per la formació, es consideren com a temps de treball a tots els efectes. Les formacions s’estableixen preferentment dins de la jornada laboral. En cas que es realitzin fora de la jornada laboral, les hores d’assistència s’han de compensar en temps de descans equivalent, per mitjà de la redistribució horària.
+b) Les hores destinades a formacions acadèmiques reglades, màsters, postgraus o cursos d’especialització, reglats o no reglats, i processos de validació dels aprenentatges basats en l’experiència, aniran a càrrec de la persona treballadora.
