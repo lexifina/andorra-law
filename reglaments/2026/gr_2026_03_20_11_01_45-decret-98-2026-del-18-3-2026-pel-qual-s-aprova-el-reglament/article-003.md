@@ -1,0 +1,3 @@
+# Article 3. Manual descriptiu de llocs de treball
+1. El Departament de Funció Pública elabora i manté actualitzat el Manual descriptiu de llocs de treball, que, de conformitat amb l’article 26.1 de la Llei 1/2019, del 17 de febrer, de la funció pública, és el document que conté el conjunt de funcions bàsiques que es desenvolupen en cadascun dels llocs de treball, així com els requisits de formació, coneixements, experiència, capacitats, habilitats i competències que es requereixen per ocupar-los.
+2. D’acord amb el que estableix l’article 26.2 de la Llei referida, el Manual s’actualitza en el cas que algun lloc de treball hagi modificat substancialment les seves funcions o requisits.
