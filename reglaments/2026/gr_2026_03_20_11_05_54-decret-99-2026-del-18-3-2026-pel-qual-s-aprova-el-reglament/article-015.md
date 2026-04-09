@@ -1,0 +1,5 @@
+# Article 15. No disponibilitat temporal
+1. Les persones integrants de borses de treballadors públics interins poden sol·licitar a l’òrgan gestor passar a una situació de no disponibilitat temporal. La no disponibilitat temporal pot sol·licitar-se respecte d’una o diverses borses, quan una persona formi part de més d’una borsa.
+2. La sol·licitud de no disponibilitat ha d’indicar el període durant el qual s’estén la situació de no disponibilitat, sense que pugui tenir caràcter indefinit, i amb una durada màxima que no pot excedir un any, amb la possibilitat d’una única renovació per un període equivalent.
+3. Durant el període de no disponibilitat temporal, la persona de què es tracti no pot ser objecte de crida, sense que això comporti la pèrdua de la condició d’integrant de la borsa o les borses corresponents.
+4. Finalitzat el període de no disponibilitat, la persona de què es tracti recupera automàticament la situació de disponibilitat, en la posició que li correspongui d’acord amb el que s’estableix en l’article 9 d’aquest Reglament.

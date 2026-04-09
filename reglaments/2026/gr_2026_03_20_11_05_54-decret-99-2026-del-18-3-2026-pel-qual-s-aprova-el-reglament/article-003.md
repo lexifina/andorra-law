@@ -1,0 +1,4 @@
+# Article 3. Finalitat de les borses dels treballadors públics interins
+1. La finalitat de les borses de treballadors públics interins és permetre la cobertura immediata i temporal de necessitats de personal al servei del Cos General de l’Administració general degudament justificades, quan s’esdevé alguna de les raons previstes a la Llei de la funció pública.
+Amb aquesta cobertura, es garanteix la continuïtat i el correcte funcionament dels serveis públics, i s’assegura alhora el respecte als principis d’igualtat, objectivitat i eficàcia en la gestió dels recursos humans de l’Administració general.
+2. Les borses de treballadors públics interins no poden ser utilitzades com a mecanisme de provisió definitiva de llocs de treball a l’Administració general ni com a via alternativa als sistemes ordinaris d’accés a la funció pública.

@@ -1,0 +1,3 @@
+# Article 10. Custòdia, conservació i actualització de la informació i documentació dels treballadors públics interins
+1. L’òrgan gestor ha de garantir la custòdia, la conservació i l’actualització de la informació i la documentació dels treballadors públics interins en relació amb l’aplicació d’aquest Reglament, d’acord amb la normativa aplicable en matèria de gestió documental, protecció de dades personals i transparència vigent en cada moment, i de qualsevol altra normativa eventual aplicable al respecte.
+2. La informació i la documentació referida a l’apartat anterior s’han d’incorporar, quan escaigui, al Registre de personal de l’Administració general, en els termes regulats a la Llei de la funció pública.

@@ -1,0 +1,10 @@
+# Article 9. Ordenació de les persones integrants de les borses de treballadors públics interins
+1. Les persones integrants de cada borsa de treballadors públics interins s’ordenen d’acord amb l’ordre de prelació establert.
+2. L’ordre de prelació referit a l’apartat anterior és vinculant per a totes les crides, sens perjudici de les eventuals alteracions en l’ordre de prelació que es derivin de l’aplicació d’aquest Reglament.
+3. L’ordre de prelació dins de cada borsa s’estableix, d’acord amb la seqüència següent, de la nota més alta a la més baixa:
+a) En primer lloc, les persones que hagin superat un procés selectiu d’accés a la funció pública i hagin quedat en reserva, ordenades amb la puntuació obtinguda a la convocatòria.
+b) En segon lloc, les persones que finalitzen els serveis com a treballadors públics interins al Cos General de l’Administració general, que s’incorporen a la borsa corresponent llevat que manifestin expressament la seva voluntat de no formar-ne part en el termini que s’estableixi a la comunicació d’integració.
+c) Finalment, les persones que s’incorporin a la borsa com a resultat dels processos selectius convocats específicament per a borses de treballadors públics interins, ordenades amb la puntuació obtinguda a la convocatòria.
+4. En el cas de les persones a què fa referència la lletra b de l’apartat 3, l’ordenació s’estableix d’acord amb el resultat de la valoració obtinguda en funció dels serveis prestats al darrer nomenament al Cos General de l’Administració general, que consten a la fitxa de la persona integrant, en els termes que s’hagin previst a la decisió de creació de la borsa específica de què es tracti.
+5. En el cas de les persones a què fan referència les lletres a i c, un cop han estat nomenades com a treballadors públics interins i finalitzen els serveis prestats, s’incorporen a l’apartat b segons s’estableix a l’ordre de prelació.
+6. En el cas que l’òrgan gestor decideixi extingir una borsa, les persones integrants queden excloses d’aquesta borsa i si en un futur es torna a constituir una borsa amb el mateix perfil podran tornar a accedir-hi segons el que s’estableix en l’ordre de prelació.

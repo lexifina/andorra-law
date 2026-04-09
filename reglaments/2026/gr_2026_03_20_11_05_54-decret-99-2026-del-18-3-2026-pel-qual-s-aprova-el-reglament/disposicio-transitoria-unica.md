@@ -1,0 +1,6 @@
+# Disposició transitòria única. Règim transitori d’incorporació del personal interí preexistent
+1. Les persones que, en el moment de l’entrada en vigor d’aquest Reglament, es trobin prestant o hagin prestat serveis com a treballadors públics interins al Cos General de l’Administració general des de l’1 de gener del 2025 fins a l’entrada en vigor d’aquest Reglament han de ser incorporades en la borsa de treballadors públics interins corresponent llevat que manifestin expressament la voluntat de no formar-ne part.
+2. Aquesta catalogació s’ha d’efectuar respectant la situació administrativa de les persones afectades i sense interrupció de la prestació de serveis públics que, si escau, estiguin duent a terme.
+3. A aquests efectes, l’òrgan competent en matèria de funció pública ha de crear les fitxes personals de les persones afectades, amb la finalitat de donar compliment als requisits de funcionament, documentació i gestió establerts en aquest Reglament.
+4. La inclusió a la borsa específica de què es tracti no genera drets diferents dels previstos amb caràcter general en aquest Reglament, ni altera la naturalesa temporal del nomenament interí.
+Cosa que es fa pública per a coneixement general.

@@ -1,0 +1,4 @@
+# Article 16. Mecanisme de contacte i manca de comunicació efectiva
+1. El mecanisme de contacte amb les persones integrants de les borses de treballadors públics interins i els mitjans utilitzables a aquest efecte s’han d’establir a la decisió de creació de la borsa corresponent.
+2. Quan no sigui possible establir una comunicació efectiva amb una persona integrant d’una borsa, l’òrgan gestor ha d’efectuar fins a tres intents de contacte en un període màxim de vint-i-quatre hores, a través dels mitjans de contacte previstos a la decisió de creació de la borsa corresponent.
+3. En cas que, transcorregut el termini indicat a l’apartat anterior, no s’hagi pogut establir una comunicació efectiva, l’òrgan gestor ha de continuar el procediment de crida amb la persona següent segons l’ordre de prelació de la borsa, sense que aquesta circumstància comporti, per si mateixa, cap efecte sobre la posició de la persona no localitzada.
