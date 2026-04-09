@@ -1,0 +1,3 @@
+# Article 1. Objecte
+1. Aquest Reglament regula el procediment de cancel·lació d’ofici de la inscripció de l’HUT al Registre d’habitatges d’ús turístic (HUT) i d’empreses de gestió d’habitatges d’ús turístic (EGHUT) per inactivitat, de conformitat amb l’article 35 bis, apartat 3, de la Llei 16/2017, del 13 de juliol, general de l’allotjament turístic.
+2. S’entén per inactivitat el fet de no registrar cap client al ROAT durant dotze mesos continus. El fet de registrar un client una vegada transcorregut el període de dotze mesos continus, no obsta a l’aplicació de la disposició de la Llei 16/2017 referida a l’apartat anterior.
