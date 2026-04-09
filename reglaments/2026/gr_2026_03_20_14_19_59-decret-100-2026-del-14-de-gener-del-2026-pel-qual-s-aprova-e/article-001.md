@@ -1,0 +1,9 @@
+## Capítol primer. Disposicions generals
+# Article 1. Definicions
+En addició a les definicions aplicables en virtut de la Llei 15/2025, del 15 de juliol, del dipòsit legal (d’ara endavant, “la Llei del dipòsit legal”), a efectes d’aquest Reglament, s’entén per:
+a) Captura: identificació i recol·lecció de publicacions en línia (incloent-hi llocs web), ja sigui de manera manual o mitjançant la utilització de programes informàtics de seguiment d’enllaços, per tal d’arxivar els continguts que formen una publicació en línia determinada.
+b) Persona encarregada de l’edició o titular d’un lloc web: persona física o jurídica titular del lloc web on s’allotja la pàgina web o, si escau, persona física o jurídica a la qual el titular del domini d’Internet hagi cedit vàlidament el dret a la utilització, la gestió i l’explotació d’aquest lloc web i, en particular, la decisió editorial sobre els continguts allotjats o accessibles al lloc web o les pàgines que el formen.
+c) Publicació en línia: informació o contingut de qualsevol naturalesa, en un suport electrònic, arxivat amb un format determinat i susceptible d’identificació i tractament diferenciat, que sigui objecte de difusió. Les pàgines web agrupades dins d’un lloc web es consideren publicacions en línia.
+d) Xarxa privada: xarxa que s’utilitza per connectar equips d’una organització (Intranet) o de diverses organitzacions (Extranet), utilitzant un espai d’adreces que no és accessible a través d’una xarxa pública.
+e) Repositori segur: plataforma d’emmagatzematge i conservació que compleix els requisits i els criteris establerts per la Biblioteca Nacional i l’Arxiu Nacional per a plataformes d’allotjament de materials objecte de dipòsit legal, basats en les normes tècniques internacionals més rellevants per a l’auditoria i la certificació de la fiabilitat dels repositoris.
+f) Lloc web: punt d’accés electrònic format per una o diverses pàgines web agrupades en un domini d’Internet.

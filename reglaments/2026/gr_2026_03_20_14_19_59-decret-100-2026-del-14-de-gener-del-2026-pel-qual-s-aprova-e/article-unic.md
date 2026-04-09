@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament de desenvolupament de determinades qüestions previstes a la Llei 15/2025, del 15 de juliol, del dipòsit legal, relatives a la constitució i la gestió del dipòsit legal de les publicacions en línia, i a altres qüestions procedimentals, que entrarà en vigor l’endemà de publicar-se al Butlletí Oficial del Principat d’Andorra.
+Reglament de desenvolupament de determinades qüestions previstes a la Llei 15/2025, del 15 de juliol, del dipòsit legal, relatives a la constitució i la gestió del dipòsit legal de les publicacions en línia, i a altres qüestions procedimentals
