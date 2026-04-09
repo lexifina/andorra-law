@@ -1,0 +1,5 @@
+# Disposició transitòria
+1. La primera etapa d’avaluació de l’acompliment s’inicia durant el segon semestre de l’any 2026. No obstant això, en el cas del Cos d’Educació i del Cos Diplomàtic, aquesta etapa comença durant el quart trimestre de l’any 2026.
+2. Per a tots els cossos que integren l’Administració general, la durada de la fase d’execució i seguiment de la primera etapa d’avaluació de l’acompliment queda fixada en un màxim de dotze mesos.
+3. En el supòsit que, durant les fases inicials de la primera etapa d’avaluació de l’acompliment, es produeixin incidències en el funcionament de la plataforma digital, el Departament de Funció Pública pot adoptar mecanismes alternatius o equivalents amb la finalitat de garantir la continuïtat de l’etapa esmentada. Tanmateix, es pot reduir la durada de la fase en què es produeixi la incidència.
+4. En cap cas la reducció dels terminis de les fases derivada de l’aplicació d’aquesta disposició transitòria no comporta una minoració de l’import ni del percentatge de la prima vinculada a la primera etapa d’avaluació de l’acompliment.
