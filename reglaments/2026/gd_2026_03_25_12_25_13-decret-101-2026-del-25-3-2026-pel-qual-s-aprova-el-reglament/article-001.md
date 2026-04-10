@@ -1,0 +1,5 @@
+# Article 1. Objecte
+D’acord amb el que estableix l’apartat 7 de l’article 23 de la Llei 9/2012, del 31 de maig, de modificació de la Llei qualificada d’immigració, el Govern fixa en aquest Reglament una ampliació de la quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer que afecta únicament, a més a més de totes les ocupacions indicades al Decret 73/2026, l’ocupació de conductor d’autobús en general.
+Article 2. Normativa aplicable
+L’ampliació de la quota general que és objecte d’aquest Reglament i la concessió de les autoritzacions que es poden lliurar en el marc d’aquesta quota general ampliada es regeixen per les disposicions del Decret 335/2025, del 24-9-2025, pel qual s’aprova el Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer, en allò que els sigui aplicable, i del Decret 73/2026, de l’11 de març del 2026, d’ampliació de la quota general.
+Cosa que es fa pública per a coneixement general.
