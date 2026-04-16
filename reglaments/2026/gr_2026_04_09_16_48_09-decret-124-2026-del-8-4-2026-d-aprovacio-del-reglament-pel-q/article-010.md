@@ -1,0 +1,4 @@
+# Article 10. Persones voluntàries
+1. La persona voluntària que participi en accions o programes de voluntariat que comportin un contacte habitual amb infants o adolescents, o l’accés a les seves dades personals, ha de presentar el certificat d’antecedents penals per delictes contra la llibertat sexual davant la persona responsable de l’entitat de voluntariat.
+2. En cas de participar en accions o programes de voluntariat de manera no continuada a la mateixa entitat, cal aportar un nou certificat abans de reincorporar-s’hi, sempre que hagi transcorregut més d’un any des de la finalització de la seva activitat.
+3. La persona voluntària té dret a rescabalar-se de la despesa ocasionada per la sol·licitud del certificat i a rebre, per part de l’entitat, l’import corresponent a la dita despesa, d’acord amb el que disposa la normativa vigent en matèria de voluntariat.
