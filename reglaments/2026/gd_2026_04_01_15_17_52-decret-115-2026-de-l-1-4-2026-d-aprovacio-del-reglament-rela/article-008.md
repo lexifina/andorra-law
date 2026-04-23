@@ -1,0 +1,5 @@
+# Article 8. Bases de la convocatòria
+1. El procediment selectiu es regeix per la Llei de la carrera diplomàtica, els seus reglaments i, de manera complementària i supletòria, per les disposicions de la Llei de la funció pública i de les normes que la desenvolupen en tots els aspectes que no estiguin expressament regulats.
+2. Aquest procediment s’inicia amb una primera convocatòria en promoció interna, mitjançant un comunicat de mobilitat interna obert a l’Administració general.
+3. Si una plaça no es cobreix per aquesta via, s’obre una nova convocatòria en promoció interna, mitjançant un comunicat de mobilitat interna obert a l’Administració general, l’Administració de justícia, els comuns, el Consell General i els organismes adscrits al Consell General.
+4. Si una plaça no es cobreix per aquesta segona via s’inicia el procediment selectiu extern, que consisteix en la incorporació d’una persona externa candidata al Cos Especial, mitjançant la publicació de l’edicte corresponent i la superació del procés de selecció d’acord amb les bases de la convocatòria.
