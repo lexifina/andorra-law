@@ -1,0 +1,4 @@
+# Article 3. Rangs diplomàtics, funcions i ordre de prelació
+1. El Cos Especial de la Carrera Diplomàtica queda integrat per agents diplomàtics amb un rang diplomàtic determinat d’acord amb una escala jerarquitzada que s’inicia al començament de la carrera diplomàtica amb el rang de tercer secretari.
+2. Els agents diplomàtics desenvolupen la seva carrera als serveis centrals del ministeri i a les missions diplomàtiques.
+3. Pel que fa a l’organització de les missions diplomàtiques, l’ordre de prelació s’estableix en funció del rang més alt. En cas que els agents diplomàtics tinguin el mateix rang, s’estableix la prioritat en funció de la data d’arribada a la missió diplomàtica concernida. No obstant això, el ministre encarregat dels afers exteriors (en endavant, “el ministre”), pot decidir altrament, en funció de les necessitats del servei.
