@@ -1,0 +1,2 @@
+# Article 9. Terrasses privades d’ús públic
+Són aplicables a les terrasses d’ús públic destinades a usos de restauració situades en terreny privat, però que siguin visibles des de la via pública, les normes d’aquesta Ordinació que regulen els horaris, el soroll i les condicions higièniques (articles 11, 12.4, 12.5 i 12.7), així com les disposicions que regulen la publicitat i la tipologia del mobiliari (articles 5 i 6).
