@@ -1,0 +1,13 @@
+# Annex I. Àrees dels laboratoris d’anàlisis clíniques
+a) Àrea de recepció i espera de pacients: àrea destinada als processos de citació i registre dels pacients. Hi ha d’haver una cadira per a cada persona que pugui haver-hi a la sala i ha de fer confortable l’espera. Ha de tenir accés al lavabo d’ús públic.
+b) Àrea administrativa: àrea destinada a les tasques administratives, ha de tenir prou espai per a la quantitat de persones que, normalment, utilitzen aquest servei.
+c) Àrea d’obtenció i recepció de mostres biològiques: espai on s’obtenen físicament les mostres biològiques. Aquesta àrea ha d’estar ubicada de forma que es garanteixi la intimitat dels pacients i estar dimensionada en funció del nombre de pacients. Pel que fa a l’extracció, cada punt ha d’estar dotat amb un punt d’aigua amb aixeta d’accionament no manual, dispensador de sabó i sistema eixugamans d’un sol ús, una cadira o butaca per al pacient, taula, i reposabraços adequat per dur a terme l’extracció, una taula auxiliar per al material d’extracció i un recipient per a l’eliminació de residus sanitaris, amb una atenció especial a l’eliminació d’objectes punyents. Pot estar formada per un o més mòduls, cadascun d’una superfície mínima de 6 m2. Tots els mòduls han de comptar amb una llitera o butaca reclinable per a les extraccions.
+d) Àrea d’anàlisi i de processament de mostres biològiques: espai del laboratori on es processen i s’analitzen les mostres biològiques. Aquesta àrea ha de disposar del nivell de protecció adequat en funció de les substàncies i els materials que es processen o es produeixen en aquesta àrea.
+e) Àrea de neteja de material i eliminació de residus: aquesta àrea ha de disposar d’espais diferenciats destinats a la neteja d’utensilis de laboratori i a l’eliminació de residus la naturalesa dels quals no exigeixi un tractament específic per una persona gestora autoritzada, d’acord amb la normativa vigent.
+f) Àrees de suport: resta d’espais necessaris per al funcionament adequat del laboratori:
+- Serveis de personal i de pacients.
+- Vestidors del personal.
+- Magatzems (que han de ser adequats al tipus de matèries emmagatzemades).
+- Sala tècnica on s’ubiquin els dispositius de control de les instal·lacions dels locals.
+g) S’ha de tenir, com a mínim, un lavabo adaptat per a l’ús de persones amb algun tipus de discapacitat, en un lloc pròxim a l’àrea d’obtenció de mostres biològiques. El lavabo ha d’estar equipat amb un rentamans.
+h) En el cas que els laboratoris facin la manipulació de microorganismes o substàncies susceptibles de formar aerosols potencialment perillosos, han de disposar, a més, d’una àrea de microbiologia degudament separada.

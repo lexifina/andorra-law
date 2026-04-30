@@ -1,0 +1,4 @@
+# Article 1. Objecte
+1. Aquest Reglament té per objecte establir les condicions i els requisits tècnics que han de complir els laboratoris d’anàlisis clíniques i els centres d’obtenció de mostres biològiques d’origen humà per instal·lar-se i funcionar al Principat d’Andorra.
+2. També determina les responsabilitats exigibles als titulars i als professionals que exerceixen la seva activitat en els laboratoris d’anàlisis clíniques i els centres d’obtenció de mostres biològiques, sense perjudici de les disposicions relatives a la seguretat industrial, a l’accessibilitat i a qualsevol altra normativa vigent aplicable.
+3. Alhora, fixa els principis de les funcions de control i vigilància de les activitats dels laboratoris d’anàlisis clíniques i dels centres d’obtenció de mostres biològiques per part dels mateixos responsables dels laboratoris i dels centres i de l’Administració.

@@ -1,0 +1,3 @@
+# Article 10. Cartera de serveis
+1. Els laboratoris d’anàlisis clíniques han de disposar d’una cartera de serveis actualitzada, que pot consultar qui ho sol·liciti, en la qual es fan constar les determinacions i proves que s’hi fan, així com les que es remeten a altres centres, amb especificació d’aquests centres.
+2. En l’annex IV es detallen les determinacions analítiques mínimes per poder obtenir l’autorització de laboratori d’anàlisis clíniques. En cas que un laboratori es dediqui exclusivament a un tipus d’anàlisi determinat, l’autorització fa referència a aquest tipus d’anàlisi i caldrà especificar-ho en el nom del laboratori.

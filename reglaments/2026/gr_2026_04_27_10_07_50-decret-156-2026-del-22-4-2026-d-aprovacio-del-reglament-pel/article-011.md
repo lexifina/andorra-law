@@ -1,0 +1,5 @@
+# Article 11. Centres d’obtenció de mostres biològiques dependents de laboratoris
+1. Els laboratoris d’anàlisis clíniques poden obrir centres d’obtenció de mostres biològiques fora de les instal·lacions del laboratori. La responsabilitat de l’activitat d’aquests centres recau en el laboratori d’anàlisis clíniques que n’és el titular.
+2. Aquests centres han d’obtenir la corresponent autorització administrativa sanitària.
+3. No podran autoritzar-se COMB independents funcionalment d’un laboratori d’anàlisis clíniques inscrit en el Registre de centres, establiments i serveis sanitaris, i el nom d’aquest laboratori ha de constar a la corresponent autorització administrativa del COMB. Aquests centres no es poden instal·lar físicament en centres mèdics on es prescriguin anàlisis clíniques, a excepció dels centres d’atenció primària del Servei Andorrà d’Atenció Sanitària.
+4. Els COMB no es poden anunciar com a laboratoris, sinó com a‘centres d’obtenció de mostres biològiques’, fent-hi constar el laboratori del qual depenen.
