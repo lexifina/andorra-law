@@ -1,0 +1,4 @@
+# Article 7. Requisits estructurals dels laboratoris
+1. Els laboratoris han de disposar dels espais necessaris d’acord amb el volum, la cartera de serveis i el personal que hi treballa i ha de comptar, almenys, amb les àrees diferenciades que s’especifiquen a l’annex I.
+2. Els laboratoris d’anàlisis clíniques i els COMB han de disposar de les instal·lacions que siguin necessàries per al funcionament correcte de l’activitat específica que s’ha de desenvolupar, i habilitar les mesures de bioseguretat adequades a l’activitat que s’hi porti a terme.
+3. Per als laboratoris d’anàlisis clíniques, la superfície total dels locals ha de ser igual o superior a 100 m2, dels quals almenys 40 m2 són reservats a dos sales dedicades a activitats tècniques, una de les quals s’ha de destinar a anàlisis microbiològiques.
