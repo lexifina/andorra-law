@@ -1,0 +1,2 @@
+# Article 2. Beneficiaris
+Poden beneficiar-se dels ajuts totes les persones físiques o jurídiques que consten com a titulars d’una explotació agrària degudament inscrita al Registre d’explotacions agràries (REA) del departament encarregat de l’agricultura, i també les agrupacions de productors legalment constituïdes que optin per produir i comercialitzar productes agraris, alimentaris i artesanals de qualitat de proximitat que estan directament vinculats al desenvolupament d’una activitat agrícola o ramadera.
