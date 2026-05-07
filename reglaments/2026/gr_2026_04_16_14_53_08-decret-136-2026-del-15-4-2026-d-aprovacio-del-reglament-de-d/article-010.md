@@ -1,0 +1,6 @@
+# Article 10. Resolució i suspensió del procediment
+1. La resolució del procediment ha de ser motivada i s’ha de notificar a la persona sol·licitant. S’hi han d’indicar les possibles reclamacions i recursos que s’hi puguin interposar, i l’òrgan competent i els terminis de què disposa per fer-ho.
+2. La resolució l’ha de dictar, en el termini màxim de dos mesos, la persona titular del ministeri competent en matèria d’afers socials. En cas de silenci administratiu, la sol·licitud s’ha d’entendre denegada.
+3. La sol·licitud de qualsevol dels informes previstos a l’article 9 d’aquest Reglament suspèn el termini de resolució del procediment de sol·licitud de prestació econòmica fins a la recepció, per part del ministeri competent, de l’informe de què es tracti.
+4. En cas que de l’informe previst a l’apartat 3 de l’article 9 d’aquest Reglament se’n desprengui que el cobrament de la indemnització es troba en fase d’execució, se suspèn el termini de resolució de la sol·licitud de la prestació fins que es conegui el resultat de l’execució referida.
+5. Contra la resolució del ministeri competent es pot interposar un recurs davant el Govern en el termini d’un mes a comptar de l’endemà de la notificació de la resolució impugnada d’acord amb el que estableix el Codi de l’Administració.
