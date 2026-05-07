@@ -1,0 +1,3 @@
+# Disposició transitòria. Sol·licituds presentades sobre la base de resolucions penals recaigudes amb anterioritat
+No obstant el que estableix l’article 6 d’aquest Reglament, en el cas de prestacions sol·licitades sobre la base de resolucions penals recaigudes a partir del 12 de febrer del 2015, inclòs, les sol·licituds corresponents s’han de presentar, a tot tardar, el 30 d’octubre del 2027, de conformitat amb la disposició transitòria de la Llei 17/2025, del 9 d’octubre, de modificació de la Llei 1/2015, del 15 de gener, per l’erradicació de la violència de gènere i de la violència domèstica.
+Cosa que es fa pública per a coneixement general.

@@ -1,0 +1,12 @@
+# Article 13. Control administratiu
+L’Administració pot efectuar les comprovacions necessàries per verificar el manteniment dels requisits que van motivar la concessió de la prestació.
+Article 14. Procediment de revisió i revocació de la prestació concedida pel Govern
+1. El ministeri competent en matèria d’afers socials pot iniciar d’ofici el procediment de revisió de la prestació concedida quan tingui coneixement de fets que puguin determinar-ne la revocació total o parcial.
+2. La revocació total o parcial de la prestació només pot acordar-se en els supòsits següents:
+a) Quan, des de la presentació de la sol·licitud o amb posterioritat a la resolució de concessió, la persona beneficiària obtingui, per qualsevol concepte, la reparació total o parcial del perjudici sofert dins dels tres anys següents a la concessió de la prestació.
+La persona beneficiària està obligada a comunicar aquesta circumstància al ministeri.
+b) Quan la prestació s’hagi obtingut mitjançant l’aportació de dades falses o deliberadament incompletes, per qualsevol altra actuació fraudulenta o per l’omissió intencionada de circumstàncies que haurien determinat la denegació o la reducció de la prestació.
+3. L’acord d’inici del procediment s’ha de notificar a la persona beneficiària, amb indicació dels fets i dels motius que el justifiquen. La persona interessada disposa d’un termini de quinze dies hàbils per formular al·legacions i aportar la documentació que consideri pertinent.
+4. Un cop instruït el procediment, el ministeri ha de dictar una resolució motivada. Si escau, la resolució acorda la revocació total o parcial de la prestació, fixa l’import que s’ha de reintegrar i estableix el termini per fer-ne efectiu el pagament. En cas d’incompliment, el ministeri pot adoptar les mesures d’execució forçosa previstes als articles 52 i següents del Codi de l’Administració.
+5. Contra la resolució del ministeri es pot interposar un recurs en els termes establerts pel Codi de l’Administració. La interposició del recurs no suspèn l’execució de la resolució impugnada, d’acord amb l’article 135 del mateix Codi. Contra la desestimació del recurs administratiu es pot interposar un recurs davant la jurisdicció administrativa, d’acord amb l’article 133 del Codi de l’Administració.
+6. El dret d’iniciar el procediment de revisió prescriu al cap de quatre anys des de la data en què s’entén concedida la prestació. Aquest termini s’interromp per qualsevol actuació administrativa notificada a la persona interessada.

@@ -1,0 +1,5 @@
+# Article 9. Tramitació del procediment
+1. El ministeri competent en matèria d’afers socials ha de verificar el compliment dels requisits exigits.
+2. A aquest efecte, es pot sol·licitar a les autoritats policials, al Ministeri Fiscal i als tribunals la informació necessària per resoldre sobre les sol·licituds de prestació.
+3. En tots els casos, el ministeri competent ha de sol·licitar l’informe del tribunal que va dictar la resolució penal per conèixer si la indemnització acordada ha estat satisfeta, totalment o parcialment, per l’autor del delicte. Aquest informe ha de ser emès per l’òrgan judicial competent en el termini màxim d’un mes, de conformitat amb l’apartat 3 de l’article 32 de la Llei per l’erradicació de la violència de gènere i de la violència domèstica.
+4. En tot el que no estigui previst per aquest Reglament, s’apliquen les disposicions del capítol setè de la Llei 14/2023, del 3 de juliol, de text consolidat del Codi de l’Administració (d’ara endavant, “el Codi de l’Administració”).

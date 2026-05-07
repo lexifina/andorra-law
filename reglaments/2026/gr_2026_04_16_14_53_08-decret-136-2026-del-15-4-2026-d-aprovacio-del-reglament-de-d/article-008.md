@@ -1,0 +1,10 @@
+# Article 8. Inici del procediment
+1. El procediment de concessió de la prestació econòmica regulada en aquest Reglament s’inicia a instància de la persona interessada mitjançant la presentació de la sol·licitud a través de la Seu electrònica del Govern o presencialment al Servei de Tràmits del Govern, on s’ha de presentar per tramitar la sol·licitud mitjançant la via telemàtica.
+2. La sol·licitud ha d’anar acompanyada dels documents següents:
+a) La còpia de la resolució judicial que estableix l’import de la indemnització a càrrec de l’autor del delicte.
+b) La còpia de la documentació que consta en l’expedient corresponent al procediment penal seguit que acrediti el grau de menyscabament ocasionat per les lesions o la durada de la incapacitat temporal, segons escaigui.
+c) En cas que la sol·licitud la presentin les víctimes indirectes referides a la lletra b de l’apartat 1 de l’article 3 d’aquest Reglament, la documentació que acrediti la filiació i la condició de persona a càrrec o amb discapacitat, segons el cas, i la documentació que acrediti la seva situació econòmica i patrimonial.
+d) Una declaració jurada en què la persona sol·licitant declari que no ha percebut altres quantitats que, d’acord amb l’article 5 d’aquest Reglament, siguin incompatibles amb la prestació.
+3. La persona sol·licitant ha d’acreditar que compleix els requisits establerts per la Llei per l’erradicació de la violència de gènere i de la violència domèstica i per aquest Reglament, i ha d’aportar tots els documents requerits a aquest efecte.
+Si s’observa que falten informació o dades, o que manquen els documents exigits, el ministeri competent en matèria d’afers socials s’adreça a la persona sol·licitant perquè esmeni les omissions o mancances constatades, i l’adverteix que si no ho fa en el termini de deu dies hàbils, llevat de causa justificada acreditada degudament, es considerarà que desisteix de la seva sol·licitud i s’arxivarà l’expedient corresponent sense cap altre tràmit.
+4. En la mesura que sigui possible, el ministeri no ha d’exigir a la persona sol·licitant que aporti documents que hagi emès l’Administració o dels quals ja disposi.
