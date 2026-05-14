@@ -1,0 +1,2 @@
+# Disposició transitòria cinquena
+Les persones jurídiques que en l’entrada en vigor d’aquest Reglament disposen d’una autorització de llicència del servei de TOI poden continuar la seva activitat fins que caduqui, moment en el qual han d’acollir-se al que està prescrit per aquest Reglament. En cas que el titular de la llicència en sol·liciti una pròrroga, s’atorguen com a màxim dos (2) llicències noves; d’una (1) aquestes n’ha de ser titular el conductor referent que hi havia inscrit a la llicència de la persona jurídica.

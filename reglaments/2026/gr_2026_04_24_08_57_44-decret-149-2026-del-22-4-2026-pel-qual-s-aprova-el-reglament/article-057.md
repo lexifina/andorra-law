@@ -1,0 +1,4 @@
+# Article 57. Llibre de registre
+1. La CRT ha d’enregistrar de forma obligatòria al corresponent llibre de registre i/o suport magnètic tots els serveis efectuats pel sector del taxi, de conformitat amb la regulació de protecció de dades vigent en cada moment. El llibre de registre i/o el suport magnètic han de conservar-se com a mínim durant cinc (5) anys.
+2. El llibre de registre de serveis contractats ha d’incloure un apartat per recollir de forma precisa una referència expressa a qualsevol incidència que es pugui produir en ocasió o a conseqüència de la prestació d’un servei.
+3. El departament competent en matèria de transports pot fer un control dels llibres de registre dels serveis, a través de l’accés de lectura a la plataforma esmentat a l’article 55, que ha de presentar la CRT, perquè s’inscriguin les diligències de comprovació i conformitat o les observacions consegüents.
