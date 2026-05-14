@@ -1,0 +1,4 @@
+# Article 53. Subscripció a una CRT
+1. Tots els titulars de les targetes de transport del Servei de TOI s’han de subscriure a una CRT.
+2. Per subscriure’s, els titulars de les targetes de transport del servei de TOI s’han de comprometre, sota declaració jurada, a complir les obligacions reglamentàries contractuals derivades d’aquest Reglament i del contracte de subscripció a la CRT, quines previsions no poden ser contraries a la normativa vigent.
+3. Tots els contractes de subscripció a una CRT, així com les persones inscrites a les targetes de transport que s’hi han adherit, han de ser formalitzats per escrit. Se n’ha de facilitar una còpia al departament competent en matèria de transports per al seu arxiu i s’ha de comunicar qualsevol modificació i eventualitat que succeeixi relativa a la CRT.

@@ -1,0 +1,3 @@
+# Article 2. Normativa aplicable
+1. En tot allò que no preveu aquest Reglament i la Llei 4/2015, del 15 de gener, dels transports per carretera (d’ara endavant “Llei dels transports per carretera vigent”), s’aplica el que disposa el Codi de la circulació vigent i els reglaments que el desenvolupen.
+2. Fora de l’àmbit territorial esmentat a l’article anterior, s’aplica el que estableixen els convenis internacionals subscrits pel Principat d’Andorra i, en tot cas, els criteris de regulació derivats del principi de reciprocitat, així com la legislació dels estats on té lloc la prestació del servei.

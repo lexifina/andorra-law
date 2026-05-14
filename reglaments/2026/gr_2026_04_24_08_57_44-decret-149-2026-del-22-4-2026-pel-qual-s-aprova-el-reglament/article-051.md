@@ -1,0 +1,12 @@
+## Secció segona. Central de reserves del servei TOI
+# Article 51. Normes generals
+1. La plataforma digital de gestió i comunicació s’efectua a través d’una estació establerta dins el territori nacional, per la persona jurídica autoritzada pel Govern per a l’explotació de l’esmentat servei de la forma prevista en aquest Reglament.
+2. L’estació autoritzada constitueix una CRT i té les característiques tècniques, els equips digitals de comunicació i les altres condicions de funcionament que s’exigeixen en aquest Reglament i, en aquest cas, l’autorització administrativa d’obertura de la CRT.
+3. Les associacions representatives del sector del taxi poden proposar al Govern la creació d’una CRT comuna, en la qual s’integren tots els titulars de llicència sense restriccions d’accés, llevat de les condicions econòmiques que es puguin establir. Aquesta CRT ha de complir els requisits i exercir les funcions previstes en aquest Reglament.
+4. El Govern pot promoure la creació d’una central de reserves de taxi (CRT) i posar-la a disposició del sector. L’adjudicació de la concessió de la CRT es duu a terme mitjançant concurs públic, d’acord amb el que estableixi la Llei de contractació pública vigent. L’adjudicació s’articula mitjançant un contracte de concessió de serveis formalitzat entre el departament competent en matèria de transports i l’adjudicatari del concurs.
+5. L’explotació de la CRT té caràcter mercantil, i és aplicable al seu establiment i a la seva explotació la normativa vigent de les activitats comercials i industrials al Principat.
+6. Per crear una CRT i mantenir-la vigent, el nombre de titulars de llicències de taxi TOI adherits ha de ser com a mínim del 25%, i en tot cas superior a 15 llicències.
+7. La pèrdua del nombre mínim obligatori de titulars de llicències de taxi TOI a la CRT comporta la revocació de l’autorització administrativa per exercir com a CRT. Aquesta previsió es fa efectiva sempre i quan existeixi una altra CRT a la qual es puguin adherir.
+8. Els titulars de les CRT poden establir unes quotes que han de pagar els taxistes afiliats.
+9. La CRT ha de disposar d’una plataforma digital de gestió i comunicació que inclogui, obligatòriament una aplicació mòbil que permeti a les persones usuàries sol·licitar el servei de taxi.
+10. Sempre que una persona usuària sol·liciti un taxi a través de la CRT, ja sigui mitjançant l’aplicació mòbil o altres canals habilitats, aquesta li ha de facilitar el número de llicència i la localització del vehicle en el moment de la sol·licitud.

@@ -1,0 +1,9 @@
+# Article 19. Revocació de la llicència
+1. A proposta del departament competent en matèria de transports, el Govern pot acordar la revocació de les llicències per les causes tipificades a continuació:
+a) L’incompliment de qualsevol dels requisits previstos en l’article 13 d’aquest Reglament o de les obligacions inherents a la titularitat de la llicència i especialment si la persona titular no explota directament el servei i no s’ha fet constar en el document que acredita la titularitat de la llicència de taxi.
+b) La manca d’exercici de l’activitat, en la forma prevista en aquest Reglament.
+c) La pèrdua de les condicions generals de prestació del servei de taxi de la persona titular de la llicència, en la forma prevista en aquest Reglament, sempre que no estigui tipificada reglamentàriament com a causa de caducitat en aquest reglament.
+d) Per als titulars d’una llicència TOI, la manca d’integració a una CRT.
+2. En tots els supòsits previstos en les causes anteriors, el departament competent en matèria de transports, sigui d’ofici o a instància de qualsevol persona amb interès legítim en el funcionament del servei de taxi, instrueix l’expedient sancionador d’acord amb el que està establert en la Llei dels transports per carretera vigent, el Codi de l’Administració i el reglament regulador del procediment sancionador vigents, sense perjudici que, a més, es depurin en la via jurisdiccional les responsabilitats penals o d’una altra naturalesa que tinguin lloc quant a la conducta dolosa de la persona titular.
+3. El Govern resol l’extinció per revocació de la llicència a proposta del departament competent en matèria de transports.
+4. El Govern pot decidir expressament si la llicència revocada queda suprimida del nombre total o si es posa novament a disposició per adjudicar-la mitjançant el procediment establert.

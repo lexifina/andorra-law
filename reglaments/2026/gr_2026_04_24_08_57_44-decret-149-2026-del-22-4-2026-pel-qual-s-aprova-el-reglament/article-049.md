@@ -1,0 +1,4 @@
+# Article 49. Tarifes i preu del servei de TOI
+1. L’explotació del servei de TOI està subjecta al règim tarifari per taxímetre, que pot ser electrònic o digital a través d’una aplicació/plataforma, i és obligatori aplicar-lo per al taxista i la persona usuària.
+2. No obstant això, el servei de TOI es contracta per un preu fix quan es fa a l’exterior del Principat. De la mateixa manera, també es pot contractar el servei de TOI per un preu fix, en recorreguts a l’interior del Principat, quan es lloga el servei per fer recorreguts turístics o altres de durada prolongada.
+3. Quan es contracta el servei de TOI per un preu fix, aquest preu es determina en funció dels quilòmetres i del temps empleat per prestar el servei. El departament competent en matèria de transports estableix la fórmula i les bases de càlcul, sense que en cap moment es pugui posar en funcionament l’aparell taxímetre.

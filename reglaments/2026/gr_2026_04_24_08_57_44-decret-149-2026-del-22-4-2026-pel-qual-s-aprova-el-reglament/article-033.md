@@ -1,0 +1,2 @@
+# Article 33. Situació d’urgència
+Excepcionalment, per causa d’interès públic i en situació de necessitat urgent, el Govern pot imposar la prestació del servei de taxi TOI per complir altres funcions que siguin necessàries quan es produeixen circumstàncies excepcionals, així com exigir la prestació d’uns serveis mínims en situacions de necessitat urgent o circumstàncies excepcionals. El Govern fixa i assumeix l’import de les indemnitzacions derivades d’aquestes obligacions per compensar els professionals del taxi.

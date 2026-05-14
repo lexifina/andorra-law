@@ -1,0 +1,5 @@
+# Article 32. Retolació i disseny oficial dels vehicles
+1. En el servei de TOI, el departament competent en matèria de transports aprova mitjançant decret els colors oficials del vehicle, el disseny dels logotips i dels anagrames, com també la localització dels signes distintius, la composició i la distribució més adequada per identificar fàcilment el vehicle.
+2. Està prohibit utilitzar un vehicle amb el disseny oficial del servei de TOI si no disposa de targeta de transport vigent o no es dedica al servei de taxi.
+3. En el servei de TD, el departament competent en matèria de transports, si ho creu oportú, pot determinar els colors, el disseny i els distintius del vehicle.
+4. La publicitat queda regulada pel Reglament de la publicitat en els vehicles del taxi vigent, de lloguer i de transport públic i privat de viatgers i de mercaderies, i en les infraestructures del transport públic. No obstant això, queda expressament prohibida la incorporació o exhibició de publicitat, marques o distintius propis d’altres sistemes de transport de persones.

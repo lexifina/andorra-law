@@ -1,0 +1,9 @@
+# Article 20. Extinció per anul·lació
+1. A proposta del departament competent en matèria de transports, el Govern pot acordar l’anul·lació de les llicències per les causes tipificades a continuació:
+a) En cas que el departament competent en matèria de transports detecti que la persona titular d’una llicència l’ha obtingut mitjançant falsedat o de forma fraudulenta.
+b) En cas que la llicència caduqui, es revoqui o se suspengui i la persona titular utilitzi mitjans fraudulents per impedir-ne l’anul·lació o la comprovació.
+2. L’expedient d’anul·lació instruït pel departament competent en matèria de transports es pot iniciar d’ofici o a instància de qualsevol persona interessada en el funcionament del servei de taxi, i el Govern el resol a proposta del departament competent en matèria de transports. L’expedient sancionador es du a terme d’acord amb el que està establert en la Llei dels transports per carretera vigent, el Codi de l’Administració i el reglament regulador del procediment sancionador vigents, sense perjudici que, a més, es depurin en la via jurisdiccional les responsabilitats penals o d’una altra naturalesa que tinguin lloc quant a la conducta dolosa de la persona titular.
+3. En tot cas, la iniciació de l’expedient d’anul·lació comporta la suspensió provisional de la llicència i la retirada de la targeta de transport corresponent.
+4. L’acord d’anul·lació adoptat pel Govern determina amb detall els efectes de la nul·litat acordada, i fixa així la sanció administrativa d’acord amb el que està establert en la Llei dels transports per carretera vigent i el Codi de l’Administració.
+5. En tot cas, els efectes de l’acord d’anul·lació s’imputen des de la data en què es va produir la causa d’anul·lació de la llicència.
+6. El Govern pot decidir expressament si la llicència anul·lada queda suprimida del nombre total o si es posa novament a disposició per adjudicar-la mitjançant el procediment establert.
