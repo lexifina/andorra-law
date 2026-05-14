@@ -1,0 +1,2 @@
+# Article 10. Causes de finalització
+L’estada finalitza en extingir-se el contracte d’habitatge, el qual és inicialment d’un any, amb la possibilitat de ser prorrogat per períodes de tres mesos segons criteri clínic; per l’assoliment dels objectius d’autonomia; l’incompliment de les condicions establertes en l’article 9, l’empitjorament clínic de la persona incompatible amb l’estada al recurs o per la renúncia voluntària.
