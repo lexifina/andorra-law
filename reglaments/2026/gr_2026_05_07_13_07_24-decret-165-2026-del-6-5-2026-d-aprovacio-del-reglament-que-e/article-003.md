@@ -1,0 +1,4 @@
+# Article 3. Suport a la pròpia llar
+El recurs de suport a la pròpia llar s’adreça a persones amb trastorn mental que presenten un alt grau d’autonomia funcional i capacitat per desenvolupar les activitats de la vida diària, tant en l’àmbit domiciliari com comunitari, però que requereixen una supervisió mínima i un seguiment puntual per part de l’equip professional.
+Aquest recurs té per objecte oferir orientació i suport en situacions de baixa intensitat, especialment en relació amb el manteniment adequat de l’habitatge, incloent-hi les condicions de neteja, ordre i conservació de les instal·lacions, així com el seguiment de determinats aspectes vinculats a l’autonomia personal.
+Per accedir-hi, la persona ha d’acreditar, mitjançant un informe preceptiu, un grau d’autonomia suficient que permeti una vida independent amb suport professional limitat, així com la capacitat de convivència en un entorn comunitari normalitzat.
