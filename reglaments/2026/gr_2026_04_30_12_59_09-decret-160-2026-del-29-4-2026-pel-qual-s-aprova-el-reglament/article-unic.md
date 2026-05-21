@@ -1,0 +1,3 @@
+# Article únic
+S’aprova el Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer per a les ocupacions d’esportistes professionals dels subgrups primaris 3545001 a 3545010, ambdós inclosos, de la Classificació nacional d’ocupacions (CNO), que entrarà en vigor el mateix dia de ser publicat al Butlletí Oficial del Principat d’Andorra.
+Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer per a les ocupacions d’esportistes professionals dels subgrups primaris 3545001 a 3545010, ambdós inclosos, de la Classificació nacional d’ocupacions (CNO)
