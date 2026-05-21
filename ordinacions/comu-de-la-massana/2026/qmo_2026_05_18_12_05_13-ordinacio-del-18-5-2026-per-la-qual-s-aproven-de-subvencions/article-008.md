@@ -1,0 +1,9 @@
+# Article 8. Drets i deures dels beneficiaris de la subvenció
+1. Sense perjudici del que estableix l’Ordinació de política social, promoció de la igualtat, participació ciutadana i solidaritat del Comú de la Massana, les entitats beneficiàries tenen els drets i les obligacions següents:
+a) Executar les activitats subvencionades dins l’exercici pressupostari corresponent a la concessió de la subvenció.
+b) Destinar la subvenció a la finalitat per a la qual ha estat atorgada i mantenir els objectius que n’han motivat la concessió durant tot el període d’execució.
+c) Sotmetre’s a les actuacions de comprovació, control i seguiment que pugui efectuar el Comú, així com facilitar tota la informació i documentació que els sigui requerida. A aquest efecte, la presentació de la sol·licitud comporta l’autorització al Comú per verificar les dades aportades.
+d) Comunicar al Comú l’obtenció d’altres subvencions, ajuts, ingressos o recursos que financin les activitats subvencionades, tan aviat com es coneguin.
+e) En cas que la subvenció consisteixi en l’ús d’instal·lacions, espais o recursos comunals, utilitzar-los d’acord amb les condicions establertes i retornar-los en el mateix estat en què es van rebre, sens perjudici del desgast derivat de l’ús normal. Amb aquesta finalitat, cal formalitzar prèviament el corresponent compromís per escrit.
+f) Fer constar, en qualsevol acció de difusió, comunicació o publicitat de l’activitat subvencionada, la col·laboració del Comú de la Massana, d’acord amb les indicacions d’imatge institucional que aquest estableixi.
+2. En el cas d’atorgament de subvencions a col·lectius sense personalitat jurídica pròpia, la persona sol·licitant respon solidàriament, juntament amb els membres del col·lectiu que representa, del compliment de les obligacions establertes en aquesta Ordinació.

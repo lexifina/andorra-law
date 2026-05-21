@@ -1,0 +1,2 @@
+# Article 1. Objecte
+Aquesta Ordinació té per objecte regular el règim jurídic, els criteris, el procediment de concessió, la gestió, la justificació i el control de les subvencions, tant dineràries com en espècie, que el Comú de la Massana atorga a entitats sense ànim de lucre per al desenvolupament d’activitats i programes de caràcter social, cultural i esportiu que es duguin a terme dins la parròquia i que, a criteri del Comú, siguin d’interès general.
