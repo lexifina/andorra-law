@@ -1,0 +1,5 @@
+# Article 10. Procediment d’autorització dels usos autoritzables
+10.1. Les persones físiques o jurídiques interessades a dur a terme un ús o activitat autoritzable a l’interior del PNCVC hauran de presentar una sol·licitud al servei de tràmits del Comú de la Massana, utilitzant el formulari establert a l’efecte.
+10.2. El departament de medi ambient del Comú de la Massana estudiarà la proposta, avaluarà l’impacte que l’activitat pugui comportar, comprovarà si s’ajusta als criteris de conservació fixats pel Pla rector, emetrà un informe vinculant i, si escau, expedirà la corresponent autorització en un termini màxim de 2 mesos.
+10.3. L’escrit d’autorització realitzat pel departament de medi ambient del Comú de la Massana podrà establir limitacions addicionals sobre la forma o la intensitat amb què s’hagi de practicar l’ús o activitat autoritzat, així com els mecanismes de control que s’exerciran en cada cas.
+10.4. En cas de silenci administratiu, s’entendrà que la sol·licitud queda denegada.

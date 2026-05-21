@@ -1,0 +1,6 @@
+## Capítol II. Zonificació
+# Article 12. Definició de les zones
+12.1. Zones d’ús especial: àrees de reduïda extensió, en general, on s’ubiquen els edificis destinats a l’ús públic i als serveis de gestió de l’espai natural, i altres infraestructures o equipaments existents.
+12.2. Zones d’ús moderat: àrees on les formacions naturals, generalment de mitjana qualitat o singularitat (encara que poden trobar-se enclavaments o localitats d’alt valor natural), han suportat un major grau d’humanització, o bé presenten una bona capacitat de tolerar un ús públic moderat (fragilitat baixa).
+12.3. Zones d’ús restringit: àrees definides sobre formacions geomorfològiques, biòtiques i paisatgístiques d’alta qualitat i/o singularitat, la fragilitat de les quals davant de l’acció antròpica pot qualificar-se d’alta, i a més bastant sensibles a determinades activitats. Per tant, només toleren un ús públic moderat que no requereixi instal·lacions o infraestructures permanents.
+12.4. Zones de reserva: àrees de característiques excepcionals, que inclouen ecosistemes de rellevants valors ecològics, científics i/o paisatgístics, en els quals la seva singularitat i/o fragilitat comporta, per a la seva conservació, una important limitació de qualsevol activitat humana.
