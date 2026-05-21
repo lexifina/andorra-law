@@ -1,0 +1,3 @@
+# Article 12. Revisió i modificació de la resolució d’atorgament de la subvenció
+El Comú es reserva la facultat de revisar les subvencions atorgades i de modificar-ne la resolució en cas d’alteració de les condicions que van motivar-ne la concessió o de l’obtenció concurrent d’altres ajuts, amb audiència prèvia a la persona beneficiària de la subvenció.
+A aquest efecte, la persona beneficiària haurà de comunicar, amb caràcter immediat, qualsevol circumstància que pugui comportar una alteració de les condicions que van donar lloc a l’atorgament de la subvenció. La manca de comunicació comportarà la suspensió de la subvenció atorgada fins a la recepció de la informació requerida o, si escau, fins a la seva revocació.

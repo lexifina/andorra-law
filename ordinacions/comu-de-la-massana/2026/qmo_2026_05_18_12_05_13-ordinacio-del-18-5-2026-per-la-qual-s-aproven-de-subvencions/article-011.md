@@ -1,0 +1,3 @@
+# Article 11. Potestat de comprovació
+1. Sense perjudici del que disposa l’Ordinació de política social, promoció de la igualtat, participació ciutadana i solidaritat, el Comú pot efectuar, en qualsevol moment, les actuacions de comprovació que consideri necessàries, mitjançant la intervenció comunal o el tècnic designat a tal efecte, per assegurar el compliment de la legislació vigent i de la present Ordinació.
+2. A aquest efecte, els beneficiaris de la subvenció resten obligats a facilitar tota la informació i documentació necessària per al compliment adequat de les potestats de comprovació.

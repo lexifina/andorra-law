@@ -1,0 +1,4 @@
+# Article 13. Revocació i retorn de la subvenció
+1. En el cas que el Comú, prèvia comprovació o revisió de la subvenció atorgada, acordi la seva revocació, l’entitat beneficiària haurà de reintegrar al Comú l’import total o parcial percebut per aquest concepte. Aquest reintegrament meritarà interessos de demora, calculats des de la data del pagament de la subvenció per part del Comú fins a la data del retorn de la totalitat de l’import que es fixi en la resolució de revocació i retorn íntegre de les quantitats establertes en la resolució de revocació de la subvenció.
+2. Sense perjudici de l’anterior, l’entitat beneficiària haurà de reintegrar igualment les quantitats no destinades a la finalitat per a la qual la subvenció va ser concedida.
+3. Respondran subsidiàriament de l’obligació de reintegrament els membres de l’òrgan de govern de l’entitat, associació o fundació beneficiària de la subvenció.
