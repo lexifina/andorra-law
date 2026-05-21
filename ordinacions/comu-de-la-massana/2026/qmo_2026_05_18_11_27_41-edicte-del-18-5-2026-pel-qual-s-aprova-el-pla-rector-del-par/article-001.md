@@ -1,0 +1,5 @@
+## Capítol I. Disposicions de caràcter general
+# Article 1. Objecte del Pla rector
+L’Ordinació del parc natural comunal de les valls del Comapedrosa (en endavant, PNCVC), de 27 de juliol del 2006, estableix, a l’article 4, la necessitat d’aprovar un Pla rector. El Pla rector ha d’establir, dins el seu període de vigència, que és de quatre anys, un pla d’ordenació, en el qual es defineix la normativa de protecció del parc, la regulació dels usos i les activitats al seu àmbit, i la zonificació del territori, amb la reglamentació detallada de cada zona, entre altres aspectes.
+Segons la Llei 7/2019, del 7 de febrer, de conservació del medi natural, de la biodiversitat i del paisatge, el Pla rector és l’instrument de planificació dels parcs naturals, i ha d’incloure, com a mínim, els objectius i les directrius per gestionar cada zona del parc, la normativa aplicable als usos, els aprofitaments i les activitats permeses, i una programació detallada de les actuacions a executar durant el període de vigència del Pla, amb la indicació del calendari.
+El present document desenvolupa els aspectes més rellevants del cinquè Pla rector del parc natural.

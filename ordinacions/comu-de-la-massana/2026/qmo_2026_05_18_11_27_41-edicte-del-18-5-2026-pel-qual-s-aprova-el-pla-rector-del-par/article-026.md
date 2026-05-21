@@ -1,0 +1,3 @@
+# Article 26. Aprofitaments fustaners
+26.1 Els boscos del PNCVC tenen la consideració de boscos protectors o de defensa. Per aquest motiu, l’aprofitament de la fusta amb finalitats comercials tindrà la consideració d’ús no permès a tot el territori del PNCVC, sense perjudici de l’establert a l’article 21 en referència a les propietats privades incorporades a la gestió del parc. Aquest principi s’ha d’incorporar al pla de gestió forestal comunal.
+26.2 Solament es podran realitzar accions dirigides a la repoblació i a la millora silvícola en casos excepcionals d’incendis, plagues i catàstrofes naturals, o bé per raons de seguretat pública o preservació dels valors patrimonials de l’espai.

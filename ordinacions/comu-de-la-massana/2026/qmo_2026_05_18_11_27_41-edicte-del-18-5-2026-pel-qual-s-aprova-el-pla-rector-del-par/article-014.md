@@ -1,0 +1,5 @@
+# Article 14. Normativa específica de la zonificació
+14.1. Zones d’ús especial: es permeten de forma genèrica tots els usos definits com a permesos o autoritzables dins el PNCVC, així com les activitats de servei per al control i manteniment del medi.
+14.2. Zones d’ús moderat: es permeten de forma genèrica tots els usos definits com a permesos o autoritzables dins el PNCVC.
+14.3. Zones d’ús restringit: només es permeten, degudament controlades, les activitats amb finalitat educativa, recreativa, científica, de control del medi i, en alguns casos, excursionista. S’hi admet la pastura, la caça i la pesca. El trànsit públic a peu només es podrà dur a terme en algunes de les zones definides, i exclusivament pels indrets senyalitzats a tal efecte, els quals es llisten a l’article 28.1.b.
+14.4. Zones de reserva: no es permet cap activitat, inclòs l’accés públic lliure. Únicament s’admetran, amb caràcter d’usos autoritzables, actuacions relatives a investigació científica i, en general, aquelles actuacions imprescindibles per garantir la conservació de la zona.

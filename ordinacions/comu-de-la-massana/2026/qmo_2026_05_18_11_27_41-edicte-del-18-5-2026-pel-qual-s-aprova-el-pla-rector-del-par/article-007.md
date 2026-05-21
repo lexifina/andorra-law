@@ -1,0 +1,2 @@
+# Article 7. Tramitació
+El Pla rector del PNCVC, després de ser informat pel comitè consultiu, serà elevat a l’òrgan rector per a la seva aprovació, segons el que disposa l’article 4.c de l’Ordinació del PNCVC i l’article 34.2 de la Llei 7/2019, del 7 de febrer, de conservació del medi natural, de la biodiversitat i del paisatge. El Pla rector haurà de ser aprovat, després de l’aprovació per l’òrgan rector, pel Comú de la Massana.

@@ -1,0 +1,5 @@
+# Article 9. Classificació dels usos i activitats
+L’article 35 de la Llei 7/2019, del 7 de febrer, de conservació del medi natural, de la biodiversitat i del paisatge, classifica els usos en un parc com a “permesos”, “autoritzables” i “no permesos”.
+a) Usos permesos: són tots aquells que, per la seva naturalesa, són compatibles amb els objectius de protecció del PNCVC i que, per tant, poden desenvolupar-se sense limitacions especials, bé en la totalitat de l’espai, bé en les àrees en què la categoria de zonificació ho permeti.
+b) Usos autoritzables: són aquells que, sota determinades condicions, poden ser tolerats pel medi natural sense un deteriorament apreciable dels seus valors. Els usos autoritzables hauran de comptar amb una autorització explícita de l’òrgan gestor del PNCVC per a poder ser executats.
+c) Usos no permesos: són aquells que suposen un perill present o futur, directe o indirecte, per a l’espai natural o qualsevol dels seus elements o característiques. Com en el cas anterior, aquesta catalogació pot ser genèrica, afectant la totalitat de l’àrea, o específica d’alguna categoria de zonificació.

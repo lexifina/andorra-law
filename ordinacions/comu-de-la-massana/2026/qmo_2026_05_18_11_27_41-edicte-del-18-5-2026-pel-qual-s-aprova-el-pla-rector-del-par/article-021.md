@@ -1,0 +1,8 @@
+# Article 21. Normes de protecció als terrenys particulars incorporats a la gestió del parc
+21.1 Quedaran incorporats a la gestió del parc aquells terrenys de propietat privada, adjacents al PNCVC, els propietaris dels quals signin un acord amb el Comú de La Massana amb aquesta finalitat.
+21.2 Els terrenys de propietat privada incorporats a la gestió del parc, malgrat no formar part físicament del PNCVC, sí formen part de l’àmbit territorial del Pla rector.
+21.3 Es mantenen tots els drets i servituds de què disposen els propietaris particulars als terrenys incorporats a la gestió del PNCVC, en el moment de la creació del parc.
+21.4 L’òrgan rector ha de consultar els propietaris de terrenys particulars incorporats a la gestió del parc en aquelles decisions de la gestió del parc que puguin afectar aquests terrenys. Alhora, els propietaris de terrenys particulars incorporats a la gestió del parc hauran de comunicar a l’òrgan gestor qualsevol actuació que pugui afectar els interessos del parc.
+21.5 L’òrgan gestor assessorarà els propietaris privats per qualsevol tràmit relacionat amb el parc, inclosa la tramitació de les línies de subvencions a les quals es puguin acollir per a la conservació del patrimoni cultural i/o el manteniment de l’activitat agrària tradicional.
+21.6 Els propietaris particulars amb terrenys incorporats dins la gestió del parc podran accedir a les seves propietats amb vehicle motoritzat i/o rodat, prèvia autorització de l’òrgan gestor, d’acord amb les condicions establertes a l’article 28.2.
+21.7 Qualsevol actuació als terrenys de propietat privada que requereixi el procediment d’avaluació d’impacte ambiental i/o comporti una modificació dels usos actualment existents, haurà de comptar amb l’autorització de l’òrgan rector.
