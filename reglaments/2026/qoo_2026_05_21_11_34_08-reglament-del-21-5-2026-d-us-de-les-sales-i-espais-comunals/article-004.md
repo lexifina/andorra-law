@@ -1,0 +1,6 @@
+# Article 4. Seguiment i control
+1. El seguiment i control de l’aplicació i compliment del present reglament s’efectuarà:
+a) En primera instància, el seguiment i control s’efectuarà pel personal de consergeria o per la persona responsable de la sala, entesa com el/la tècnic/a designat/da pel departament titular de l’equipament (Cultura, Esports, Turisme o altres), que faran una aplicació concreta del present reglament, amb la intenció de vetllar pel bon ús i el seu funcionament. Quan així ho consideri oportú o sempre que així se li sol·liciti, el mateix farà arribar un informe al cap de departament afectat.
+b) En segona instància, pel departament afectat, que tindrà la facultat d’interpretar el reglament, de fer-ne el seguiment i control i proposar les resolucions i sancions que cregui oportunes.
+2. Qualsevol queixa, observació o suggeriment referent a l’estat de la instal·lació o gestió s’haurà de fer inicialment al conserge o persona responsable de la instal·lació, que ho notificarà al responsable del departament afectat. Als efectes del present Reglament, es considera persona responsable de la instal·lació el/la tècnic/a referent del departament gestor de l’espai.
+En qualsevol cas l’usuari podrà adreçar-se al cap del departament afectat mitjançant escrit, per tal de fer esment de la seva aportació.
