@@ -1,0 +1,8 @@
+## Títol IV. Avaluació, resolució, notificació, pagament, justificació i publicitat
+# Article 13. Avaluació, concessió, resolució, notificació i pagament de la subvenció
+1. Les sol·licituds de subvenció presentades en el marc d’una convocatòria mitjançant concurrència són analitzades i avaluades pels diferents òrgans competents que estableixin les bases reguladores. Aquests òrgans fan arribar una proposta de resolució a la comissió tècnica pertinent que, al seu torn, formula la proposta definitiva de totes les sol·licituds a la Junta de Govern perquè resolgui.
+2. En el cas de les sol·licituds de subvencions per concessió directa, és el mateix departament que tramita la demanda qui eleva a la Junta de Govern la proposta de resolució sobre la petició de la subvenció.
+3. El Comú ha de notificar la resolució de l’atorgament o la denegació de la subvenció al sol·licitant.
+4. Amb caràcter general, el pagament de les subvencions s’efectua contra presentació de les justificacions de l’activitat o servei subvencionat. La concreció dels pagaments s’estableix en el conveni regulador o a les bases reguladores específiques.
+5. En cas que es prevegi el pagament de la subvenció abans de la justificació, aquest ha de quedar reflectit en les bases reguladores específiques o en el conveni de concessió. En aquest cas, es podran exigir garanties als perceptors, per assegurar que l’activitat o servei subvencionat es du a terme i que es compleixen els objectius de la subvenció.
+6. En qualsevol cas, quan el beneficiari sigui deutor del Comú, es fa la compensació del pagament de la subvenció amb els deutes del beneficiari.

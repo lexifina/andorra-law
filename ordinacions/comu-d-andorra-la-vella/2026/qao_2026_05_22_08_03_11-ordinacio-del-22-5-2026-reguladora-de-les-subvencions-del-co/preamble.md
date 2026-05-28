@@ -1,0 +1,10 @@
+Ordinació del 22-5-2026 reguladora de les subvencions del Comú d’Andorra la Vella.
+Exposició de motius
+El 4 de març del 2010, el Comú d’Andorra la Vella aprovava el Reglament per a l’atorgament de subvencions per a l’organització i promoció d’activitats i serveis socials, culturals, esportius i juvenils que es desenvolupin a la parròquia d’Andorra la Vella. Aquest text, que posteriorment va esdevenir ordinació l’any 2015, ha mantingut fins avui el seu articulat original sense modificacions.
+Amb el pas del temps, ha quedat palès que aquest text normatiu ha quedat obsolet, tant des del punt de vista jurídic com pel que fa als procediments que incorpora.
+En aquest sentit, s’han introduït les obligacions que la legislació vigent estableix per a les entitats destinatàries de les subvencions públiques. En particular, s’han incorporat disposicions relatives a l’ús de la llengua oficial en la publicitat de les activitats, així com l’exigència de no haver estat sancionat per conductes discriminatòries per raó de sexe en els tres anys anteriors. Igualment, s’han previst obligacions específiques de publicitat per a aquelles entitats perceptores de subvencions d’un import igual o superior a 10.000 euros.
+Així mateix, s’han introduït millores substancials en el règim de subvencions, destacant l’increment del percentatge general màxim de finançament que passa del 60% al 80% del cost de l’activitat o servei subvencionat, amb la finalitat d’incentivar la realització d’activitats d’utilitat pública o d’interès social per a la parròquia.
+D’altra banda, també s’ha ampliat el ventall de possibles beneficiaris amb la incorporació de les entitats que siguin concessionàries de béns o serveis del Comú.
+Finalment, s’ha considerat oportú separar de l’ordinació el Reglament del registre comunals d’associacions, que ha esdevingut una normativa independent que també ha quedat completament actualitzada.
+Vist, doncs, el que ha estat exposat, el Comú d’Andorra la Vella, en la sessió del Consell de Comú del 22 de maig del 2026, ha aprovat la següent:
+Ordinació reguladora de les subvencions del Comú d’Andorra la Vella

@@ -1,0 +1,2 @@
+# Article 6. Quantia de les subvencions
+Com a regla general i sense perjudici del que estableixin les bases reguladores específiques o el conveni aplicable, l’import de la subvenció no podrà ser superior al 80% del cost de l’activitat o servei subvencionat. En cap cas, no es podran atorgar subvencions que, juntament amb les ja concedides per altres organismes, superin la totalitat del cost de l’activitat subvencionada.
