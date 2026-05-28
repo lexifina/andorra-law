@@ -1,0 +1,2 @@
+# Disposició derogatòria
+Queden derogades totes les normes de rang reglamentari que s’oposin o siguin incompatibles amb les prescripcions contingudes en aquesta ordinació i expressament l’Ordinació del 13-04-2015, relativa a la normativa per a l’atorgament de subvencions per a l’organització i la promoció d’activitats i serveis socials, culturals, esportius, juvenils, d’interès turístic i de dinamització comercial que es desenvolupin a la parròquia d’Andorra la Vella.
