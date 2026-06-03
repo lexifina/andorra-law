@@ -1,0 +1,9 @@
+# Article 6. Relació de la terrassa amb l’establiment
+1. La superfície de la terrassa no podrà excedir, amb caràcter general, el 50% de la superfície del local on s’ubica el negoci al qual està vinculada. En casos especials, degudament justificats, el Comú podrà autoritzar terrasses que excedeixin aquest percentatge.
+Amb independència de l’espai sol·licitat per a la instal·lació de la terrassa, la superfície autoritzada serà aquella que determini el Comú atenent a l’amplada de la vorera, la intensitat del pas dels vianants i altres condicionants.
+2. L’espai autoritzat només es podrà destinar a la finalitat específica per a la qual ha estat atorgat, sense que es pugui dedicar a altres usos ni ser objecte de gravamen.
+Així mateix, queda totalment prohibit utilitzar la terrassa com a zona d’emmagatzematge, en cap cas ni per cap finalitat.
+3. Totes les terrasses instal·lades damunt la vorera hauran d’assegurar un pas lliure per als vianants d’una amplada mínima d’1,20 metres, conforme al previst als croquis de l’annex 2.
+4. La situació de la terrassa sempre serà davant de l’establiment o el més a prop possible, en tot cas, sempre dins del mateix carrer i en la part de la calçada de la mateixa vorera de l’establiment.
+5. Resta expressament prohibida la instal·lació de terrasses sobre tarimes de fusta ubicades a la via pública. Així mateix, es prohibeix la col·locació de qualsevol element fora dels límits de la superfície autoritzada, així com qualsevol actuació que pugui comprometre la lliure accessibilitat, la seguretat de les persones o el correcte accés a sortides d’emergència o accessos i hidrants.
+6. L’element delimitador del perímetre haurà de ser d’una alçada des de terra d’entre 0.5 metres i 1,00 metre. L’element delimitador només podrà consistir en un element de superfície metàl·lica o de fusta.

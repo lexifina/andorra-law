@@ -1,0 +1,6 @@
+# Article 9. Col·laboració cívica
+1. Les terrasses no podran generar fums, olors o altres emissions que puguin resultar molestes. Així mateix, hauran de disposar, en un lloc visible, de papereres o recipients adequats amb la finalitat de garantir el manteniment de la neteja de la via pública.
+2. Els titulars de la llicència seran responsables del manteniment i de la neteja diària de l’espai ocupat i del seu entorn immediat, incloent-hi, com a mínim, les voreres o espais de vianants afectats. En particular, hauran de garantir la retirada de la via pública d’ampolles, envasos, gots i qualsevol altre residu derivat de l’activitat de la terrassa.
+3. Els elements i accessoris mòbils de les terrasses hauran de ser retirats diàriament quan l’establiment romangui tancat, així com en aquells supòsits en què, per causes meteorològiques o de seguretat, puguin comportar un risc de danys a terceres persones.
+4. El titular de la llicència resta obligat, durant els mesos d’hivern, a retirar la neu de la terrassa, i a més a més, la d’1 metre de tot el seu perímetre, per facilitar la realització de les tasques corresponents dels serveis comunals.
+La neu no podrà ser dipositada als llocs de passatge.
