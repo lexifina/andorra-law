@@ -1,0 +1,3 @@
+# Disposició addicional
+Els imports corresponents a les taxes a pagar per l’ocupació del domini públic mitjançant la instal·lació de terrasses estan establerts a l’Ordinació tributària vigent del Comú de Canillo. En cas d’impagament, el Comú podrà procedir a la revocació de la llicència, amb els efectes corresponents.
+No obstant això, i amb la finalitat de facilitar l’adaptació i el compliment de les característiques i condicions de les terrasses previstes en la present Ordinació, fins al 31 de desembre de 2028 no serà exigible el pagament de les esmentades taxes. A partir de l’1 de gener de 2029, aquestes seran plenament exigibles d’acord amb el que estableixi l’Ordinació tributària que estigui vigent en aquell moment.

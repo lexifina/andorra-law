@@ -1,0 +1,14 @@
+# Article 7. Característiques del mobiliari
+1. Les terrasses hauran de mantenir una imatge ordenada, homogènia i integrada amb l’entorn; i el mobiliari haurà de complir criteris de qualitat, seguretat i coherència estètica.
+En tot cas, el mobiliari que integri la terrassa haurà de tenir caràcter mòbil, desmuntable i no permanent, de manera que no impliqui cap ocupació fixa ni transformació estable del domini públic, i permeti la seva retirada immediata quan així ho requereixi el Comú o les condicions d’ús de l’espai.
+2. Els titulars de les llicències podran instal·lar exclusivament mobiliari que compleixi amb el catàleg comunal de mobiliari homologat (annex 1), sense perjudici de les adaptacions específiques que puguin ser autoritzades de forma motivada.
+3. Es prohibeix la publicitat comercial de qualsevol tipus (tant nominal, com logotips o imatges) en tots els elements de la terrassa, excepte la identificació de l’establiment degudament autoritzat amb el nom comercial. Tampoc es podrà tapar la publicitat mitjançant adhesius o altres.
+La retolació també haurà de ser autoritzada en la llicència.
+4. Queda prohibida la instal·lació de neveres i d’elements de cocció en les terrasses, així com preparar menjar o manipular aliments, llevat dels esdeveniments especials i puntuals preceptivament autoritzats pel Comú de Canillo.
+5. No s’admetran elements que generin contaminació acústica o impacte visual negatiu.
+En l’àmbit de la terrassa resta prohibida la instal·lació o utilització de qualsevol sistema de reproducció de música, emissió sonora o realització d’actuacions en viu. Amb caràcter excepcional, i prèvia sol·licitud expressa, el Comú podrà autoritzar-ne l’ús, d’acord amb el que disposi la normativa vigent en matèria de contaminació acústica.
+En el cas de dispositius de reproducció audiovisual, aquests només podran ser autoritzats sempre que no incorporin emissió de so.
+En tot cas, l’activitat desenvolupada a la terrassa haurà de garantir la mínima emissió sonora possible, amb la finalitat d’evitar molèsties a tercers, i haurà de complir estrictament els requisits tècnics, de seguretat i de funcionament que siguin aplicables en funció de la naturalesa dels elements instal·lats.
+6. Es permetrà tapar els escocells que estiguin dins del perímetre de la terrassa amb fusta tractada per a exteriors, amb l’obligatorietat de destapar-los diàriament quan acabi l’activitat. També s’admetran amb d’altres materials com el ferro “corten” o paviment porós, sempre que permeti l’intercanvi líquid i gasós entre el sol i l’exterior.
+Així mateix, es permetrà tapar les arquetes amb registre, amb l’obligatorietat de permetre el seu aixecament cada vegada que s’escaigui.
+7. Qualsevol altre element no descrit en el catàleg comunal de mobiliari homologat o en aquest article haurà de ser expressament autoritzat pel Comú.
