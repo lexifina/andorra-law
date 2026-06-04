@@ -1,0 +1,3 @@
+# Article 39. Cooperació entre els organismes nacionals i el sector privat
+1. Cada estat part pren les mesures que siguin necessàries, de conformitat amb el seu dret intern, per encoratjar la cooperació entre les autoritats nacionals encarregades d’investigar i enjudiciar i les entitats del sector privat, en particular les institucions financeres, en qüestions relatives a la comissió de delictes tipificats de conformitat amb aquest Conveni.
+2. Cada estat part considera la possibilitat d’encoratjar els seus nacionals i altres persones que tinguin la residència habitual al seu territori a denunciar a les autoritats nacionals encarregades d’investigar i enjudiciar la comissió d’un delicte tipificat de conformitat amb aquest Conveni.

@@ -1,0 +1,2 @@
+# Article 47. Remissió d’actuacions penals
+Els estats part consideren la possibilitat de remetre’s a actuacions penals per a l’enjudiciament per un delicte tipificat de conformitat amb aquest Conveni en els casos que es consideri que aquesta remissió és en benefici de la bona administració de la justícia, en particular quan hi intervinguin diverses jurisdiccions, amb l’objectiu de centralitzar les actuacions.

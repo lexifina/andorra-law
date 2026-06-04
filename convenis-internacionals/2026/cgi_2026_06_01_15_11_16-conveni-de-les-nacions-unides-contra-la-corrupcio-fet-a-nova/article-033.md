@@ -1,0 +1,2 @@
+# Article 33. Protecció de les persones que faciliten informació
+Cada estat part considera la possibilitat d’incorporar en el seu ordenament jurídic intern mesures apropiades per garantir la protecció contra qualsevol tracte injustificat de les persones que denunciïn a les autoritats competents, de bona fe i sobre la base de sospites raonables, qualsevol fet relacionat amb els delictes tipificats d’acord amb aquest Conveni.

@@ -1,0 +1,4 @@
+# Article 25. Obstrucció al bon funcionament de la justícia
+Cada estat part adopta les mesures legislatives i d’altres que siguin necessàries per tipificar com a delicte, quan es cometin intencionadament:
+a) El recurs a la força física, a amenaces o a la intimidació, o a prometre, oferir o acordar un avantatge indegut per obtenir un fals testimoni o impedir un testimoni o l’aportació d’elements de prova en processos relatius a la comissió de delictes tipificats de conformitat amb aquest Conveni;
+b) El recurs a la força física, a amenaces o a la intimidació per impedir que un funcionari de la justícia o dels serveis de detecció i de repressió exerceixi les funcions del seu càrrec en relació amb la comissió de delictes tipificats d’acord amb aquest Conveni. Res del que preveu aquesta lletra no menyscaba el dret dels estats part a disposar d’una legislació destinada a protegir altres categories de funcionaris públics.

@@ -1,0 +1,2 @@
+# Article 19. Abús de funcions
+Cada estat part considera la possibilitat d’adoptar les mesures legislatives i d’altres que siguin necessàries per tipificar com a delicte, quan es cometi intencionadament, l’abús de funcions o del càrrec, és a dir, la realització o omissió d’un acte, en violació de les lleis, per part d’un funcionari públic en l’exercici de les seves funcions, a fi d’obtenir un benefici indegut per a ell mateix o per a una altra persona o entitat.

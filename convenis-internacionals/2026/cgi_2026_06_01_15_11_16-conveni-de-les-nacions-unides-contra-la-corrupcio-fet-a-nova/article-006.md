@@ -1,0 +1,6 @@
+# Article 6. Òrgan o òrgans de prevenció de la corrupció
+1. Cada estat part, de conformitat amb els principis fonamentals del seu ordenament jurídic, vetlla per l’existència d’un òrgan o òrgans, segons sigui convenient, encarregats de prevenir la corrupció amb mitjans com ara:
+a) L’aplicació de les polítiques previstes a l’article 5 d’aquest Conveni i, quan escaigui, la supervisió i la coordinació d’aquesta aplicació;
+b) L’augment i la difusió dels coneixements relatius a la prevenció de la corrupció.
+2. Cada estat part atorga a l’òrgan o als òrgans esmentats en l’apartat 1 d’aquest article la independència necessària, de conformitat amb els principis fonamentals del seu ordenament jurídic, perquè puguin exercir les seves funcions eficaçment i sense cap influència indeguda. Els han de proporcionar els recursos materials i el personal especialitzat que siguin necessaris, així com la formació que aquest personal pugui requerir per exercir les seves funcions.
+3. Cada estat part ha de comunicar al secretari general de l’Organització de les Nacions Unides el nom i l’adreça de l’autoritat o les autoritats susceptibles d’ajudar altres estats part a desenvolupar i aplicar mesures específiques de prevenció de la corrupció.

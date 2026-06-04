@@ -1,0 +1,2 @@
+# Article 17. Apropiació indeguda, malversació o altres usos il·lícits de béns per un funcionari públic
+Cada estat part adopta les mesures legislatives i d’altres que siguin necessàries per tipificar com a delicte, quan es cometin intencionadament, l’apropiació indeguda, la malversació o altres usos il·lícits, per un funcionari públic, en benefici propi o de tercers o altres entitats, de qualsevol bé, de qualsevol fons o títols públics o privats, o qualsevol altra cosa de valor que s’hagi confiat al funcionari en virtut de les seves funcions.

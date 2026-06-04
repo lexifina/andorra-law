@@ -1,0 +1,4 @@
+# Article 61. Recopilació, intercanvi i anàlisi d’informació sobre la corrupció
+1. Cada estat part considera analitzar, en coordinació amb experts, les tendències de la corrupció al seu territori, així com les circumstàncies en què es cometen els delictes de corrupció.
+2. Els estats part consideren la possibilitat de desenvolupar i compartir, directament entre ells i per conducte d’organitzacions internacionals i regionals, les seves estadístiques i els seus coneixements analítics de la corrupció, així com informacions amb la finalitat d’elaborar, en la mesura que sigui possible, definicions, normes i metodologies comunes, i informacions sobre les millors pràctiques per prevenir i combatre la corrupció.
+3. Cada estat part considera la possibilitat de supervisar el seguiment de les seves polítiques i mesures concretes de lluita contra la corrupció i d’avaluar-ne l’aplicació i eficàcia.
