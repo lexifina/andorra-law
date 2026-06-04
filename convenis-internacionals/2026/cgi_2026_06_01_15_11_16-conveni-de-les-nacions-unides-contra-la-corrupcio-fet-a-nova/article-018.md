@@ -1,0 +1,4 @@
+# Article 18. Tràfic d’influències
+Cada estat part considera la possibilitat d’adoptar les mesures legislatives i d’altres que siguin necessàries per tipificar com a delicte, quan es cometin intencionadament:
+a) La promesa, l’oferiment o la concessió a un funcionari públic o a qualsevol altra persona, d’una manera directa o indirecta, d’un avantatge indegut a fi que el funcionari públic o la persona abusi de la seva influència real o suposada per obtenir d’una administració o autoritat pública de l’estat part un avantatge indegut en benefici de l’instigador inicial de l’acte o de qualsevol altra persona;
+b) La sol·licitud o l’acceptació, per part d’un funcionari públic o qualsevol altra persona, d’una manera directa o indirecta, d’un avantatge indegut per a ell mateix o per a una altra persona a fi d’abusar de la seva influència real o suposada per obtenir d’una administració o autoritat pública de l’estat part un avantatge indegut.

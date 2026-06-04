@@ -1,0 +1,2 @@
+# Article 20. Enriquiment il·lícit
+Amb subjecció a la seva constitució i als principis fonamentals del seu ordenament jurídic, cada estat part considera la possibilitat d’adoptar les mesures legislatives i d’altres que siguin necessàries per tipificar com a delicte, quan es cometi intencionadament, l’enriquiment il·lícit, és a dir, l’increment substancial del patrimoni d’un funcionari públic respecte dels seus ingressos legítims que el dit funcionari no pugui justificar raonablement.

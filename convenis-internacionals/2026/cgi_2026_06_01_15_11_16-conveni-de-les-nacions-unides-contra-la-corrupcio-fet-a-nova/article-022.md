@@ -1,0 +1,2 @@
+# Article 22. Malversació de béns en el sector privat
+Cada estat part considera la possibilitat d’adoptar les mesures legislatives i d’altres que siguin necessàries per tipificar com a delicte, quan es cometin intencionadament en el marc d’activitats econòmiques, financeres o comercials, la malversació, per part d’una persona que dirigeixi una entitat del sector privat o que hi treballi, de qualsevol bé, qualsevol fons o valor privat o de qualsevol altra cosa de valor que se li hagi confiat en virtut de les seves funcions.

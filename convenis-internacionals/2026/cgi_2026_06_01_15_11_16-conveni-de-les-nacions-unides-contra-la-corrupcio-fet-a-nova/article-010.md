@@ -1,0 +1,5 @@
+# Article 10. Informació pública
+Tenint en compte la necessitat de lluitar contra la corrupció, cada estat part, de conformitat amb els principis fonamentals del seu dret intern, pren les mesures que siguin necessàries per augmentar la transparència de la seva administració pública, fins i tot en relació amb la seva organització, el seu funcionament i els seus processos de presa de decisions, si escau. Aquestes mesures poden incloure, entre d’altres:
+a) L’adopció de procediments o de reglaments que permetin als usuaris obtenir, si escau, informació sobre l’organització, el funcionament i els processos de presa de decisions de l’Administració pública, així com, tenint degudament en compte la protecció de la vida privada i de les dades personals, sobre les decisions i els actes jurídics que els concerneixin;
+b) La simplificació, si escau, dels procediments administratius a fi de facilitar l’accés dels usuaris a les autoritats competents encarregades de la presa de decisions, i
+c) La publicació d’informació, la qual cosa pot incloure informes periòdics sobre els riscs de corrupció a l’Administració pública.

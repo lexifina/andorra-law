@@ -1,0 +1,2 @@
+# Article 41. Antecedents penals
+Cada estat part pot adoptar les mesures legislatives o d’altres que siguin necessàries per tenir en compte, en les condicions i per als fins que es considerin apropiats, qualsevol condemna a la qual el presumpte autor d’un delicte hagi estat objecte anteriorment en un altre Estat, per tal d’utilitzar aquesta informació en els procediments penals relacionats amb un delicte tipificat d’acord amb aquest Conveni.

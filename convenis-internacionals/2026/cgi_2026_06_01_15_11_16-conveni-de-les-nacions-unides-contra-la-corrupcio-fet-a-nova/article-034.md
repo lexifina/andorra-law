@@ -1,0 +1,2 @@
+# Article 34. Conseqüències dels actes de corrupció
+Cada estat part, tenint degudament en compte els drets adquirits per tercers de bona fe, i de conformitat amb els principis fonamentals del seu dret intern, pren mesures per eliminar les conseqüències de la corrupció. En aquest sentit, els estats part poden considerar la corrupció com un factor pertinent en un procediment judicial per decidir l’anul·lació o la rescissió d’un contracte, la retirada d’una concessió o de qualsevol altre acte jurídic anàleg, o prendre qualsevol altra mesura correctiva.

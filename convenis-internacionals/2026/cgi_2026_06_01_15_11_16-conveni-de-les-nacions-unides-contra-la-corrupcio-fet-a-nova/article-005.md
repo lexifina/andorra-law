@@ -1,0 +1,6 @@
+## CAPÍTOL II. Mesures preventives
+# Article 5. Polítiques i pràctiques de prevenció de la corrupció
+1. Cada estat part, de conformitat amb els principis fonamentals del seu ordenament jurídic, elabora i aplica o manté polítiques coordinades i eficaces de prevenció de la corrupció que afavoreixin la participació de la societat i reflecteixin els principis de l’estat de dret, de la bona gestió dels assumptes i els béns públics, d’integritat, de transparència i de responsabilitat.
+2. Cada estat part s’esforça per implementar i promoure pràctiques eficaces encaminades a prevenir la corrupció.
+3. Cada estat part s’esforça per avaluar periòdicament els instruments jurídics i les mesures administratives pertinents a fi de determinar si són adequats per prevenir i combatre la corrupció.
+4. Els estats part, segons sigui procedent i de conformitat amb els principis fonamentals del seu ordenament jurídic, col·laboren entre si i amb les organitzacions regionals i internacionals competents per a la promoció i el desenvolupament de les mesures previstes en aquest article. En el marc d’aquesta col·laboració, els estats part poden participar en programes i projectes internacionals destinats a prevenir la corrupció.

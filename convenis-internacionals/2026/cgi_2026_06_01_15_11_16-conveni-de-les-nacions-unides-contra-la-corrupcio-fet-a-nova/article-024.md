@@ -1,0 +1,2 @@
+# Article 24. Encobriment
+Sense perjudici del que disposa l’article 23 d’aquest Conveni, cada estat part considera la possibilitat d’adoptar les mesures legislatives i d’altres que siguin necessàries per tipificar com a delicte, quan es cometin intencionadament després de la comissió de qualsevol delicte tipificat d’acord amb aquest Conveni però sense haver-hi participat, la dissimulació o la retenció continuada de béns sabent que són producte de qualsevol delicte tipificat de conformitat amb aquest Conveni.

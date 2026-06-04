@@ -1,0 +1,2 @@
+# Article 45. Trasllat de persones condemnades
+Els estats part poden considerar la possibilitat de subscriure acords o arranjaments bilaterals o multilaterals relatius al trasllat al seu territori de persones que hagin estat condemnades a pena de presó o altres formes de privació de llibertat per algun delicte tipificat de conformitat amb aquest Conveni a fi que puguin complir allí la resta de la pena.

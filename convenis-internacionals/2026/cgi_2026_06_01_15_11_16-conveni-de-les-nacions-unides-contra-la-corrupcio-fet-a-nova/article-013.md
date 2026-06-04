@@ -1,0 +1,9 @@
+# Article 13. Participació de la societat
+1. Cada estat part pren les mesures apropiades, segons els mitjans de què disposi i de conformitat amb els principis fonamentals del seu dret intern, per fomentar la participació activa de persones i grups que no pertanyin al sector públic, com ara la societat civil, les organitzacions no governamentals i les comunitats de persones, en la prevenció i la lluita contra aquest fenomen, així com per sensibilitzar encara més l’opinió pública respecte de l’existència, les causes i la gravetat de la corrupció, i l’amenaça que aquesta última representa. Aquesta participació s’hauria de reforçar amb mesures consistents, en particular, a:
+a) Augmentar la transparència dels processos de presa de decisions i promoure la participació del públic en general en aquests processos;
+b) Garantir l’accés efectiu del públic a la informació;
+c) Emprendre activitats d’informació del públic per incitar aquest últim a no tolerar la corrupció, així com programes d’educació del públic, especialment en escoles i universitats;
+d) Respectar, promoure i protegir la llibertat de cercar, rebre, publicar i difondre informació relativa a la corrupció. Aquesta llibertat pot estar subjecta a determinades restriccions, que han d’estar expressament fixades per la llei i ser necessàries per:
+i) Garantir el respecte dels drets o la reputació de tercers;
+ii) Salvaguardar la seguretat nacional o l’ordre públic o la salut o la moral públiques.
+2. Cada estat part pren les mesures apropiades per vetllar perquè els organismes competents en matèria de prevenció de la corrupció esmentats en aquest Conveni siguin coneguts pel públic i vetlla perquè siguin accessibles, si escau, de manera que se’ls pugui comunicar qualsevol fet que pugui considerar-se constitutiu d’un delicte tipificat de conformitat amb aquest Conveni, inclús sota la cobertura de l’anonimat.

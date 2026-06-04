@@ -1,0 +1,2 @@
+# Article 58. Servei d’intel·ligència financera
+Els estats part cooperen amb la finalitat de prevenir i combatre la transferència del producte de delictes tipificats de conformitat amb aquest Conveni, així com promoure mitjans per recuperar aquest producte, i, a aquest efecte, consideren la possibilitat d’establir un servei d’intel·ligència financera que s’encarregui de rebre, analitzar i comunicar a les autoritats competents les declaracions d’operacions financeres sospitoses.

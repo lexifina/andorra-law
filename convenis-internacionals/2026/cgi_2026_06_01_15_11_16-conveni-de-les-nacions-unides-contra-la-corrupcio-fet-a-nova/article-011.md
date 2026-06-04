@@ -1,0 +1,3 @@
+# Article 11. Mesures relatives als jutges i al ministeri fiscal
+1. Tenint en compte la independència dels magistrats i el seu rol crucial en la lluita contra la corrupció, cada estat part, de conformitat amb els principis fonamentals del seu ordenament jurídic, pren mesures per reforçar la seva integritat i prevenir les possibilitats de corrompre’ls, sense perjudici de la seva independència. Aquestes mesures poden incloure normes relatives a la seva conducta.
+2. Es poden instituir i aplicar al ministeri públic mesures en el mateix sentit que les preses en aplicació de l’apartat 1 d’aquest article en els estats part en què el ministeri públic formi un cos diferent però que gaudeixi d’una independència similar a la dels jutges.
