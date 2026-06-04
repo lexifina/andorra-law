@@ -1,0 +1,2 @@
+# Article 8. Actes
+De cada sessió s’aixeca acta, la qual ha de contenir la relació dels membres assistents, la relació de les persones expertes o dels representants d’organismes o entitats convidades que hi hagin participat, amb indicació del punt o punts de l’ordre del dia en què hagin intervingut, les circumstàncies de lloc i temps, els punts principals de la deliberació, els acords i, si n’hi ha, les reserves formulades.
