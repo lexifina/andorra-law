@@ -1,0 +1,2 @@
+# Article 1
+S’aprova un suplement de crèdit per a la partida 200 Urbanisme – 45920 Edifici CCCL – 60910 Estudis i projectes d’inversió, per un import de 40.500,00 euros, destinat a finançar la contractació d’una empresa externa per a la direcció facultativa relativa al control d’estructures i d’una empresa de control de qualitat i seguretat dels treballs de reconstrucció del Centre Cultural Lauredià.
