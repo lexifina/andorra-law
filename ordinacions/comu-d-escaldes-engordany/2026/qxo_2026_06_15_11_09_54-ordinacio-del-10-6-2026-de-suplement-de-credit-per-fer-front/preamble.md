@@ -1,0 +1,6 @@
+Ordinació del 10-6-2026 de suplement de crèdit per fer front a la compra, substitució i adequació de la gespa del camp de futbol del Prat del Roure.
+Vista la Llei qualificada de delimitació de competències dels comuns, títol II, capítol 2, article 5.1, i la Llei 36/2021, del 16 de desembre, de les finances comunals;
+Vista la proposta del departament d’esports per procedir a la compra, substitució i adequació de la gespa del camp de futbol del Prat del Roure, atès el deteriorament de l’actual que per termini d’ús es troba totalment amortitzada i que es vol adequar les dimensions del camp amb la normativa de camp de Fútbol 7;
+Vist que seria recomanable procedir al canvi de gespa abans del començament del nou curs escolar i esportiu en comptes de realitzar els treballs per l’exercici econòmic següent;
+Vist que a la partida del pressupost vigent a tal efecte només es disposa d’un crèdit pressupostari de 14.500,00 €;
+El Comú d’Escaldes-Engordany, previ informe de la Intervenció i conforme a l’article 80 de la Llei 36/2021, del 16 de desembre de les finances comunals, en la sessió de Consell de Comú celebrada en data 10 de juny de 2026, ha aprovat la següent l’Ordinació del 10-6-2026, de suplement de crèdit per fer front a la compra, substitució i adequació de la gespa del camp de futbol del Prat del Roure;
