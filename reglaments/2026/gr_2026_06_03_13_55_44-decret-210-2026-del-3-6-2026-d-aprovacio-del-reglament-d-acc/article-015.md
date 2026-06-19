@@ -1,0 +1,2 @@
+# Article 15. Actualització del preu assequible
+El preu assequible establert és objecte d’actualització d’acord amb l’índex de preus de consum un cop a l’any. Les variacions de preus de mercat a l’alça no comporten la modificació del preu assequible establert, un cop s’han formalitzat els contractes de cessió d’ús administratiu d’un habitatge de preu assequible, els quals són objecte d’actualització d’acord amb l’article 12.
