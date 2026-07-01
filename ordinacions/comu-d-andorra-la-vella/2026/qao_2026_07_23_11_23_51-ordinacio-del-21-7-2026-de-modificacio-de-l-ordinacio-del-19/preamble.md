@@ -1,0 +1,7 @@
+Ordinació del 21-7-2026 de modificació de l’Ordinació del 19-10-2023 de la funció pública del Comú d’Andorra la Vella.
+Exposició de motius
+Vist el Decret 253/2026, de l’1 de juliol, del Govern on s’aprova un increment extraordinari del salari mínim interprofessional del 2,8%, fixant-lo en 9,05 €/hora i en 1.568,67 € mensuals, amb efectes de l’1 de juliol de 2026.
+Com a conseqüència directa d’aquesta modificació, la taula salarial vigent deixa de complir el que disposa la disposició final segona de l’Ordinació de la funció pública, ja que les retribucions corresponents al nivell C2 banda 80%, nivell C2 banda 85% i nivell C3 banda 80% resulten inferiors al nou salari mínim interprofessional.
+D’acord amb l’apartat 2 de la disposició final segona de l’Ordinació, cada vegada que el Govern revisa el salari mínim interprofessional, el Comú ha d’efectuar la verificació corresponent i actualitzar la taula retributiva perquè la banda mínima de cap grup i nivell sigui inferior al salari mínim vigent.
+Així mateix, l’apartat 3 de la mateixa disposició habilita expressament la Junta de Govern per introduir, quan sigui necessari i de manera justificada, els ajustaments complementaris que garanteixin la coherència interna, l’estabilitat i la proporcionalitat de la taula retributiva entre grups, nivells i bandes salarials derivats de l’actualització del salari mínim interprofessional.
+Ordinació del 21-7-2026 de modificació de l’Ordinació del 19-10-2023 de la funció pública del Comú d’Andorra la Vella
