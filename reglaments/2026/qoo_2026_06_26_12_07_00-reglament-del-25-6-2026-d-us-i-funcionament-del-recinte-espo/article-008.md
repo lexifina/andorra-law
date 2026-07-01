@@ -1,0 +1,6 @@
+# Article 8. Videovigilància.
+1. El recinte disposa de sistemes de videovigilància amb la finalitat exclusiva de garantir la seguretat de les persones i els animals, prevenir actes vandàlics i protegir les instal·lacions i el material comunal. Les imatges obtingudes podran ser utilitzades com a prova en procediments interns, sancionadors o judicials relacionats amb l’ús del recinte.
+2. El responsable del tractament de les imatges és el Comú d’Ordino, que tracta les dades de conformitat amb la Llei 29/2021, del 28 d’octubre, qualificada de protecció de dades personals, i la normativa que la desplega.
+3. Les càmeres es limiten a captar únicament les zones imprescindibles del recinte, aplicant els principis de proporcionalitat i minimització, i no enregistren so.
+4. Les imatges es conserven durant un termini màxim de 30 dies, llevat que hagin de conservar-se durant més temps per la existència d’una incidència, procediment sancionador o requeriment judicial o policial.
+5. El recinte disposa de la corresponent senyalització informativa visible, amb indicació de l’existència del sistema, el responsable del tractament i la manera d’exercir els drets d’accés, rectificació, supressió i oposició.
