@@ -1,0 +1,10 @@
+## Títol III. Normes generals d’ús i protocols
+# Article 5. Conductes generals
+1. L’espai és exclusiu per a la pràctica esportiva d’agilitat canina. Resta prohibit fer forats, moure terres, alterar estructures o destinar-lo a activitats no permeses. També està prohibit llençar residus de qualsevol tipus així com donar menjar als animals dins del recinte. Dins del recinte només poden accedir entrenadors o responsables dels animals directament implicats en la sessió.
+2. La pràctica de l’agilitat canina al recinte s’ha de desenvolupar amb una conducta basada en el respecte, la calma i la col·laboració entre usuaris, d’acord amb els criteris de benestar animal. Els guies han de mantenir el gos sota control en tot moment i respectar estrictament els torns d’ús establerts. Resta expressament prohibit qualsevol comportament contrari a l’ètica esportiva, incloent-hi el càstig físic, els colps, les sacsejades o les estrebades; els crits, insults o actituds intimidatòries; l’ús de collars d’ofec, de punxes, elèctrics o altres eines coercitives; així com qualsevol acció que pugui generar por, estrès o conductes agressives en els animals. Les discussions o actituds hostils entre usuaris seran considerades conductes sancionables. La pràctica esportiva s’ha de fonamentar en el reforç positiu, promovent el joc i els estímuls adequats, i queda prohibit forçar els gossos a superar obstacles o exercicis que no s’adeqüin al seu nivell físic, tècnic o d’aprenentatge.
+3. Els usuaris tenen l’obligació de mantenir l’espai net i en bon estat.
+4. El recinte disposa del següent aforament:
+a) Aforament general: màxim 2 gossos entrenant simultàniament i un màxim de 3 persones dins del recinte.
+b) Entrenament professional dirigit: màxim 3 gossos actius, la resta en zona d’espera controlada. El professional garantirà les distàncies de seguretat. Es recomana establir torns segons nivell i temperament.
+c) Entrenaments de velocitat, seqüències avançades o gossos reactius: ús exclusiu del recinte 1 gos per franja horària.
+d) Cadells (<12 mesos): Màxim 2 cadells entrenant simultàniament.
