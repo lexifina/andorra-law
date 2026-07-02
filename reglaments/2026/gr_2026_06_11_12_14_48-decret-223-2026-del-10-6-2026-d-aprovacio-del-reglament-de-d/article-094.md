@@ -1,0 +1,2 @@
+# Article 94. Facultats de l’instructor
+L’instructor pot sol·licitar que s’emetin tots els informes de caràcter tècnic o jurídic que siguin necessaris, en funció de la complexitat del procediment, per portar a bon fi la seva instrucció, els quals formen part dels actes d’instrucció d’acord amb el que s’estableix a l’article 113 de la Llei 14/2023, del 3 de juliol, de text consolidat del Codi de l’Administració.

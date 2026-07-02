@@ -1,0 +1,6 @@
+# Article 93. Acord d’incoació
+La competència per instruir i dictar l’acord d’incoació correspon al supervisor d’auditoria de comptes, que l’adopta d’ofici, ja sigui per iniciativa pròpia, com a conseqüència de actuacions prèvies o de control, o arran d’una denúncia.
+L’acord d’incoació ha de contenir, com a mínim, les mencions previstes al Reglament regulador del procediment sancionador i, supletòriament, al Codi de l’Administració.
+L’acord d’incoació s’ha de notificar a les persones interessades de conformitat amb el Codi de l’Administració, amb indicació expressa del règim de recusació establert.
+Quan el presumpte responsable sigui un auditor de comptes autoritzat originàriament en un estat tercer, es podrà comunicar a l’autoritat competent d’aquest estat de procedència que s’ha acordat la incoació d’un procediment sancionador.
+El plec de càrrecs s’ha d’elaborar, en tot cas, bé conjuntament amb l’acord d’incoació, bé amb posterioritat, i ha de contenir les mencions previstes al Reglament regulador del procediment sancionador. Una vegada s’hagi notificat, els interessats disposen d’un termini de deu dies hàbils per formular al·legacions i aportar els documents o les informacions que considerin convenients, així com, si escau, proposar una prova i concretar els mitjans de què es pretenguin valer.

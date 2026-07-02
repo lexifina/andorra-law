@@ -1,0 +1,2 @@
+# Article 77. Facultats per a l’exercici de les actuacions de control
+Les persones que participin en l’activitat de control nomenades pel supervisor d’auditoria de comptes han d’actuar sota la seva supervisió, han de ser elegides entre persones amb qualificació tècnica o jurídica adequada i independents respecte dels subjectes afectats i han de disposar, en l’exercici de les tasques, de facultats d’accés i examen de la documentació.

@@ -1,0 +1,2 @@
+# Article 83. Abast de les actuacions d’investigació
+D’acord amb la finalitat que preveu l’article 26 de la Llei d’auditoria de comptes del Principat d’Andorra, en les actuacions d’investigació es poden utilitzar les tècniques i els procediments que es considerin més apropiats a les circumstàncies i amb l’abast necessari en cada cas per determinar l’existència o no de fets o circumstàncies que puguin suposar un incompliment de la normativa reguladora de l’activitat d’auditoria de comptes.

@@ -1,0 +1,2 @@
+# Article 22. Normes de gestió de qualitat interna dels auditors de comptes
+Les normes de gestió de qualitat interna tenen per objecte establir els principis i requisits que han de seguir els auditors de comptes en la implantació i el manteniment d’un sistema de control de qualitat intern que els permeti assegurar raonablement que l’activitat d’auditoria de comptes es duu a terme de conformitat amb el que exigeixen la Llei d’auditoria de comptes del Principat d’Andorra i les normes internacionals d’auditoria i d’ètica.
