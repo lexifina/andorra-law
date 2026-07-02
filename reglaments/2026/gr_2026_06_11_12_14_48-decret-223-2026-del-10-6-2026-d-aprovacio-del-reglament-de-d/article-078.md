@@ -1,0 +1,4 @@
+# Article 78. Iniciació de les actuacions de control
+Els controls de l’activitat d’auditoria de comptes s’inicien d’ofici per mitjà d’un acord del supervisor d’auditoria de comptes, en el marc del pla de control.
+L’acord d’inici ha d’indicar la naturalesa i l’abast de les actuacions de control i, en particular, si l’actuació de control es refereix a una investigació o a una inspecció. En cas necessari, ha de designar la persona responsable de dirigir les actuacions de control.
+Aquest acord es pot adoptar de manera individualitzada, per a un auditor de comptes, o de manera conjunta, per a diversos auditors o societats d’auditoria. En cas que l’acord d’inici sigui conjunt, la notificació s’ha d’efectuar de manera individualitzada i amb garantia de la protecció de les dades personals de la resta d’auditors inclosos en l’acord esmentat. La comunicació de la data d’inici a l’auditor de comptes l’ha d’efectuar el supervisor d’auditoria de comptes.

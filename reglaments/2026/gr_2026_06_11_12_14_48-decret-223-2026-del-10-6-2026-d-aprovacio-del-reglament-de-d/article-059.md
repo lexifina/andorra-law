@@ -1,0 +1,3 @@
+# Article 59. Deure de secret professional
+El deure de secret que preveu l’article 18 de la Llei d’auditoria de comptes del Principat d’Andorra és aplicable a totes les persones que hagin participat o col·laborat en l’exercici de l’activitat d’auditoria de l’auditor de comptes, tant si formen part de la seva organització interna com si no, o que hagin tingut coneixement de la informació relativa a aquesta activitat.
+Aquesta obligació de secret es manté fins i tot una vegada s’hagin donat de baixa en el Registre d’auditors de comptes l’auditor de comptes o la societat d’auditoria, així com els socis d’aquesta societat, o hagi cessat la vinculació amb els auditors de comptes per part de les persones que van intervenir en la realització de l’activitat d’auditoria.

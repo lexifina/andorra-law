@@ -1,0 +1,2 @@
+# Disposició transitòria segona. Règim transitori de liquidació de la taxa associada a la prestació de serveis d’auditoria de comptes
+Amb caràcter excepcional, el primer exercici d’aplicació de la taxa associada a la prestació de serveis d’auditoria de comptes els obligats tributaris d’aquesta taxa han de presentar i subscriure la declaració per aquesta taxa durant el mes de novembre amb el formulari, en el lloc i en la forma que estableixi el ministeri encarregat de les finances.

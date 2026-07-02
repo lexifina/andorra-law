@@ -1,0 +1,13 @@
+## Capítol sisè. Taxes de manteniment del Registre d’auditors de comptes del Principat d’Andorra (RACA) i per a la prestació de serveis en l’àmbit de l’auditoria de comptes
+# Article 101. Liquidació i pagament de la taxa de manteniment del RACA
+1. L’Administració tributària liquida la taxa de manteniment del RACA l’últim dia del mes següent a la meritació de la taxa.
+2. La presentació del rebut a la domiciliació bancària té efectes de notificació de la liquidació practicada per l’Administració.
+3. Els obligats tributaris han d’ingressar l’import de la taxa mitjançant domiciliació bancària. L’ordre de domiciliació s’ha de comunicar al supervisor d’auditoria de comptes.
+4. La manca de pagament comporta l’augment del deute tributari amb l’import de les despeses de retorn.
+5. L’Administració tributària ha de comunicar al supervisor d’auditoria de comptes, durant el mes d’abril, els obligats tributaris de la taxa de manteniment del Registre d’auditors de comptes que no hagin ingressat l’import de la taxa.
+Article 102. Autoliquidació i pagament de la taxa associada a la prestació de serveis d’auditoria de comptes
+1. Els obligats tributaris de la taxa associada a la prestació de serveis d’auditoria de comptes han de presentar i subscriure la declaració per aquesta taxa durant el mes d’octubre davant l’Administració tributària, de forma telemàtica, mitjançant el formulari habilitat a aquest efecte.
+Els obligats tributaris han de declarar, en la forma que s’estableixi en el formulari habilitat, la facturació corresponent al servei d’auditoria de comptes tenint en compte la totalitat dels honoraris corresponents als informes d’auditoria, acordats en el contracte d’auditoria o en la carta d’encàrrec, emesos durant el període de dotze mesos anteriors a l’1 de octubre de l’any en curs, amb independència de la data de facturació o de cobrament. Cada informe d’auditoria emès s’imputa íntegrament a l’exercici en què s’emet l’informe, d’acord amb el criteri temporal anterior, sense prorrateig entre exercicis.
+2. La presentació de declaracions addicionals o substitutives de la taxa associada a la prestació de serveis d’auditoria de comptes s’ha de fer de forma telemàtica.
+Si, en el cas de presentar-se una declaració addicional o substitutiva, la quota resultant de la liquidació final és negativa, s’hi ha d’adjuntar el formulari 020 per instar la rectificació de la declaració i sol·licitar la devolució de l’import, així com la documentació que justifiqui la rectificació i, si escau, els justificants de l’ingrés efectuat per l’obligat tributari.
+3. Els obligats tributaris han d’ingressar l’import de la taxa mitjançant domiciliació bancària o transferència o mitjançant la passarel·la de pagament de la Seu electrònica del Govern.

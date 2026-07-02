@@ -1,0 +1,2 @@
+# Disposició transitòria tercera. Règim transitori per canviar de la condició de no exercent a la d’exercent
+Durant els tres anys següents a l’entrada en vigor d’aquest Reglament, els auditors inscrits al RACA en la modalitat de no exercent poden sol·licitar el canvi a la d’exercent amb només 40 hores anuals de formació calculades proporcionalment des de l’entrada en vigor del Reglament fins a la sol·licitud de canvi de modalitat.

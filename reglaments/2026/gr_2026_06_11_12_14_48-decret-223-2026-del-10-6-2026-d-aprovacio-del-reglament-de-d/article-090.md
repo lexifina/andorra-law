@@ -1,0 +1,8 @@
+## Capítol cinquè. Infraccions i sancions
+## Secció primera. Procediment sancionador
+# Article 90. Denúncia
+Qualsevol persona amb un interès legítim pot posar en coneixement del supervisor d’auditoria de comptes, per escrit, l’existència de fets que puguin ser constitutius d’una infracció tipificada a la Llei d’auditoria de comptes del Principat d’Andorra, i aportar tota la informació i les dades que estiguin en poder seu, fent referència expressa a les normes reguladores de l’activitat d’auditoria que s’hagin pogut incomplir en l’actuació de l’auditor de comptes.
+S’ha d’acordar l’arxivament de les denúncies quan es considerin infundades, o quan els fets denunciats no tinguin prou entitat o transcendència o sigui impossible investigar-los, o quan es refereixin als mateixos auditors i treballs successius als que s’hagin denunciat i investigat amb anterioritat.
+Es pot sol·licitar al denunciant que aporti altres dades o mitjans de prova que estiguin en poder seu.
+El denunciant no té la condició d’interessat en l’actuació administrativa que s’iniciï arran de la denúncia ni ha de ser informat del resultat de les actuacions efectuades en relació amb els fets denunciats, que poden donar lloc a l’arxivament de les actuacions o a la incoació d’un expedient sancionador. S’han d’establir els procediments necessaris per garantir la protecció de les dades del denunciant.
+Sense perjudici dels instruments i els procediments de col·laboració entre administracions públiques, els òrgans i les institucions públiques en general han de cooperar amb el supervisor d’auditoria de comptes per facilitar-li l’exercici de les competències de control i disciplinàries dels auditors de comptes i les societats d’auditoria de comptes.

@@ -1,0 +1,5 @@
+# Article 17. Acreditació de la competència professional per a auditors legals autoritzats en altres estats
+Per acreditar la competència professional dels auditors legals autoritzats en altres estats, cal complir acumulativament els requisits següents:
+a) Disposar d’un certificat emès per l’organisme regulador de l’altre estat que acrediti la condició legal d’auditor.
+b) Superar una prova d’aptitud professional, en la llengua oficial del Principat d’Andorra, sobre les especificitats del marc jurídic, comptable i d’auditoria aplicable al Principat d’Andorra, o bé, alternativament, efectuar un període de pràctiques de tres anys sota la responsabilitat d’un professional inscrit al RACA, acompanyat de la formació complementària, que ha de ser com l’exigida als auditors exercents, indicada a l’article 19 d’aquest Reglament.
+El programa, el format i els criteris d’avaluació de la prova d’aptitud professional s’han de determinar en la convocatòria corresponent, atenent les especificitats del marc jurídic, comptable i d’auditoria vigent al Principat d’Andorra. La prova s’ha de convocar almenys cada tres anys quan existeixin sol·licituds pendents

@@ -1,0 +1,4 @@
+# Article 69. Recursos materials del sistema de supervisió
+El supervisor d’auditoria de comptes ha de disposar dels recursos materials necessaris per a l’exercici de les seves funcions, incloent-hi oficines, equipament tecnològic, accés a bases de dades, eines d’anàlisi i altres recursos necessaris per garantir l’eficiència operativa del sistema de supervisió, inclosos els professionals externs contractats.
+Els recursos materials els proporciona el ministeri encarregat de les finances, d’acord amb un pressupost aprovat pel Govern, que ha de tenir en compte les necessitats operatives del sistema de supervisió, incloent-hi els requisits associats a la contractació de serveis professionals.
+El supervisor pot sol·licitar la dotació de recursos addicionals si es consideren necessaris per complir amb les seves obligacions legals i tècniques. Aquesta sol·licitud ha de ser degudament justificada i especificar si afecta recursos interns o externs (contractats).
