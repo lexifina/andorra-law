@@ -1,0 +1,3 @@
+# Article 31. Contractació i incorporació
+1. Les persones que accedeixin a un lloc de treball dins de l’estructura organitzativa del CRAJ són contractades amb un contracte de treball indefinit, d’acord amb la normativa laboral i en les condicions generals previstes en aquest Reglament. Aquest contracte pot establir un període de prova pel termini màxim permès per la legislació laboral.
+2. Al personal de nova contractació se li fa un procés d’acollida formalitzat, coordinat entre la Direcció General i la resta de serveis tècnics del CRAJ. Entre altres qüestions, s’informa la persona dels principals aspectes organitzatius i de funcionament de l’entitat.

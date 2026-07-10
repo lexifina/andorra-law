@@ -1,0 +1,3 @@
+# Article 2. Àmbit d’aplicació
+1. Aquest Reglament és aplicable als òrgans de govern del Consell Regulador Andorrà del Joc, és a dir, al Consell d’Administració, com a òrgan col·legiat de tots els seus membres, a la Presidència i a la Direcció General, i al personal que ocupa els diversos serveis tècnics i administratius.
+2. No obstant el que estableix l’apartat precedent, les disposicions relatives als serveis tècnics i administratius, la relació dels llocs de treball, el sistema de provisió de places, la formació i el desenvolupament professional, així com la seguretat i salut laboral i la conciliació de la vida familiar i laboral, s’apliquen únicament al personal del Consell Regulador Andorrà del Joc amb contractació laboral.
