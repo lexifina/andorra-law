@@ -1,0 +1,3 @@
+# Article 10. Abstenció i recusació
+1. L’instructor en el qual es doni alguna de les circumstàncies o els motius recollits en les disposicions del Codi de l’Administració relatives a l’abstenció i recusació s’ha d’abstenir d’intervenir en el procediment i ho ha de comunicar al seu superior immediat, el qual resol el que sigui adient.
+2. En aquests casos pot promoure’s recusació en qualsevol moment de la tramitació del procediment davant el mateix instructor o el seu superior immediat. La recusació es planteja mitjançant un escrit en el qual es detalla la causa o les causes en què es fonamenta i segons com s’estableix al Codi de l’Administració vigent.
