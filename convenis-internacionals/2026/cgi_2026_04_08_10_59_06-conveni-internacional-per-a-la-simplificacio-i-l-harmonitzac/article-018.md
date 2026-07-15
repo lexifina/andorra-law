@@ -1,0 +1,5 @@
+# Article 18
+1. Aquest Conveni entra en vigor tres mesos després que cinc de les entitats a les quals es refereixen els apartats 1 i 5 de l’article 8 anterior hagin signat aquest Conveni sense reserva de ratificació o hagin dipositat el seu instrument de ratificació o d’adhesió.
+2. Aquest Conveni entra en vigor per a les Parts contractants tres mesos després d’haver esdevingut Part contractant de conformitat amb les disposicions de l’article 8.
+3. Tot annex específic d’aquest Conveni o els seus capítols entren en vigor tres mesos després que cinc Parts contractants els hagin acceptat.
+4. Tan bon punt un annex específic o un dels seus capítols hagin entrat en vigor de conformitat amb l’apartat 3 d’aquest article, aquest annex específic o aquests capítols entren en vigor per a qualsevol Part contractant, tres mesos després d’haver-ne notificat l’acceptació. No obstant això, els annexos específics o els capítols només entren en vigor per a una Part contractant quan aquest Conveni hagi entrat en vigor per a la Part contractant esmentada.
