@@ -1,0 +1,2 @@
+# Article 2
+Cada Part contractant es compromet a promoure la simplificació i l’harmonització dels règims i les pràctiques duaners i, a aquest efecte, complir, de conformitat amb les disposicions d’aquest Conveni, amb les normes, les normes transitòries i les pràctiques recomanades que s’estableixen en els annexos d’aquest Conveni. No obstant això, no hi haurà cap impediment perquè una Part contractant atorgui més facilitats que les previstes en aquest Conveni, i es recomana a cada Part contractant que concedeixi les facilitats esmentades tan àmpliament com li sigui possible.
