@@ -1,0 +1,2 @@
+# Disposició transitòria primera
+En el moment de constitució del present pla de pensions, aquells partícips que mantinguessin drets consolidats en el pla de pensions dels funcionaris i agents de l’administració de caràcter indefinit del Comú de la Massana, de data 18 de desembre del 2014, tot i concórrer causes de baixa, sense haver-ne efectuat el rescat, disposaran d’un període transitori de 6 mesos per al rescat dels drets consolidats corresponents.
