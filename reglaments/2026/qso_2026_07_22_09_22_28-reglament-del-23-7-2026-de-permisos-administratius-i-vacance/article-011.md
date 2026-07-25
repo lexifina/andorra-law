@@ -1,0 +1,3 @@
+# Article 11. Permís administratiu per intervenció quirúrgica, malaltia o estat greu d’un familiar
+1. En cas que el cònjuge, la persona amb qui conviu o un familiar fins al segon grau de consanguinitat o afinitat o un familiar a càrrec pateixi una malaltia greu, o es trobi ingressat en un centre mèdic per una intervenció quirúrgica, la persona treballadora té dret a obtenir un permís administratiu de tres dies naturals.
+2. En la sol·licitud, que s’haurà d’adreçar d’acord amb el model establert a tal efecte al seu superior jeràrquic, i posteriorment al Departament de Gestió i Desenvolupament de Persones, la persona treballadora haurà de fer constar el grau de parentiu que l’uneix amb el familiar afectat.

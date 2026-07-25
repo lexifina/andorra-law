@@ -1,0 +1,4 @@
+# Article 17. Permís administratiu per compliment de deures inexcusables
+1. En cas d’haver de complir un deure inexcusable de caràcter públic i personal, i sigui ineludible la seva presència, la persona treballadora té dret a obtenir un permís administratiu pel temps necessari per a tal cosa.
+2. A aquests efectes es considera deure inexcusable aquell incompliment del qual pugui fer incórrer en responsabilitat, o bé no pugui ser portat a terme mitjançant representant, i el compliment del qual estigui determinat per una norma legal o decisió o actuació de caràcter administratiu, civil o judicial.
+3. La persona interessada haurà de trametre una sol·licitud, d’acord amb el model establert a tal efecte, que haurà de presentar al seu superior jeràrquic i posteriorment traslladar-la al Departament de Gestió i Desenvolupament de Persones.

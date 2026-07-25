@@ -1,0 +1,7 @@
+# Article 9. Permís administratiu per raó de naixement, adopció o acolliment familiar
+1. La persona treballadora té dret a obtenir un permís administratiu de 4 dies naturals, en els casos següents:
+a) En cas de naixement, a partir del dia del part. En cas de part per cesària, tindrà dret a 1 dia natural més.
+b) Adopció, a partir del dia de l’arribada de l’infant o adolescent.
+c) Acolliment familiar superior a un any i en família aliena d’infants menors de 6 anys o d’infants adolescents d’entre 6 i 18 anys amb una discapacitat igual o superior al 33% dictaminada per un metge pediatra que hagi atorgat un conveni amb la Caixa Andorrana de Seguretat Socials, d’acord amb el barem de valoració de la Comissió Nacional de Valoració (Conava), a partir del dia de l’arribada efectiva de l’infant o adolescent.
+2. La persona interessada ha de formalitzar una sol·licitud amb la màxima antelació possible. La sol·licitud ha de lliurar-se, d’acord amb el model habilitat a tal efecte, al seu superior jeràrquic, i posteriorment, trametre-la al Departament de Gestió i Desenvolupament de Persones.
+3. La persona beneficiària del permís disposa d’un termini de trenta dies naturals a comptar des de la data d’acabament del permís administratiu per lliurar una còpia simple del certificat de naixement del Registre Civil, de l’adopció o de l’acolliment, emès per l’organisme públic competent al Departament de Gestió i Desenvolupament de Persones.

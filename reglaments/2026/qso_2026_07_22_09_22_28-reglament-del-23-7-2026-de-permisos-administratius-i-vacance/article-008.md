@@ -1,0 +1,4 @@
+# Article 8. Permís administratiu per raó de matrimoni
+1. En cas de matrimoni, la persona treballadora té dret a obtenir un permís administratiu de deu dies naturals. La data de celebració ha de quedar forçosament inclosa dins del període dels deu dies.
+2. La persona interessada ha de formalitzar una sol·licitud amb la màxima antelació possible, indicant-hi la data de celebració. La sol·licitud ha de lliurar-se d’acord amb el model habilitat a tal efecte al seu superior jeràrquic, i posteriorment, trametre-la al Departament de Gestió i Desenvolupament de Persones. Aquest permís només es podrà tornar a sol·licitar un cop hagin transcorregut cinc anys.
+3. Posteriorment a la celebració del matrimoni i en el termini de trenta dies naturals, la persona beneficiària del permís ha de trametre al Departament de Gestió i Desenvolupament de Persones la documentació acreditativa del matrimoni, expedida per l’autoritat eclesiàstica o bé pel Registre Civil.
