@@ -1,0 +1,3 @@
+# Article 14. Permís administratiu per realització de proves o exàmens
+1. En cas d’assistència a exàmens o proves que hagi de realitzar per motius de formació relacionada amb el seu lloc de treball, la persona treballadora té dret a obtenir un permís administratiu de sis dies o dotze mitges jornades dins d’un any natural.
+2. En la sol·licitud, que ha d’anar adreçada al seu superior jeràrquic, i posteriorment traslladada al Departament de Gestió i Desenvolupament de Persones, d’acord amb el model establert a tal efecte, caldrà adjuntar el document justificatiu de la convocatòria de la prova o examen. El Comú, o en el seu defecte, el superior jeràrquic de la persona interessada, podrà sol·licitar el justificant d’assistència a la prova o examen.

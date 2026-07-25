@@ -1,0 +1,3 @@
+# Article 18. Permís administratiu per causa del desenvolupament de funcions sindicals i associació de treballadors
+1. Les persones treballadores del Comú que desenvolupin funcions sindicals o associació de treballadors que representin la resta de treballadors podran disposar de sis hores mensuals a tal efecte.
+2. La persona interessada haurà de trametre una sol·licitud, d’acord amb el model establert, adjuntant la documentació justificativa emesa per l’organització que representa i l’haurà de presentar al seu superior jeràrquic i posteriorment traslladar-la al Departament de Gestió i Desenvolupament de Persones.
