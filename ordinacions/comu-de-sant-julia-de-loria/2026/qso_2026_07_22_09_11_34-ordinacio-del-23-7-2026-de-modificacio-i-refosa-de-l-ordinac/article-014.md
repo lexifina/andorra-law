@@ -1,0 +1,2 @@
+# Article 14. Control de la circulació
+Els agents de medi ambient del Departament de Boscos del Comú de Sant Julià de Lòria amb la col·laboració dels agents de circulació comunals; el Servei de Policia; i els agents del Cos de Banders, actuen com a servei de control de la circulació de vehicles motoritzats i/o rodats pels espais naturals de la parròquia de Sant Julià de Lòria, d’acord amb la present Ordinació, les lleis i els reglaments que la desenvolupin i les normes complementàries.
