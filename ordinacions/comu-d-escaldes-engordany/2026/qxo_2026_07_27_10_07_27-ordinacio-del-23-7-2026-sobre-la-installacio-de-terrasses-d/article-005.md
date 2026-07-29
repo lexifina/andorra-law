@@ -1,0 +1,17 @@
+# Article 5. Instal·lació de terrasses en espais públics
+5.1. Condicions generals d’instal·lació
+Amb independència de l’espai sol·licitat per a la instal·lació de la terrassa, el Comú determinarà quin és el lloc i la superfície autoritzada sobre la base d’una millor distribució dels espais públics i en la preferència del pas de vianants enfront de les terrasses.
+En general, les terrasses solament es poden instal·lar davant de la projecció de la façana de l’establiment del què depenen, amb l’excepció d’aquells casos expressament autoritzats pel Comú. Es podrà autoritzar l’ocupació de superfície de la projecció de les façanes d’establiments contigus sempre que es disposi de l’autorització dels titulars dels referits establiments. En cap cas s’autoritzarà la instal·lació de terrasses davant de guals.
+En qualsevol cas, es respectaran els arbres, els escocells, els enjardinaments, i en general, el mobiliari urbà instal·lat, així com els passos de vianants.
+L’espai autoritzat per la terrassa serà degudament delimitat pel Comú, anant a càrrec del titular de l’autorització la seva conservació i neteja. La superfície assignada no podrà ser mai excedida.
+No es permeten elements d’obra. Cap element de la terrassa es podrà recolzar, lligar o ancorar al paviment, a l’arbrat, als elements artístics ni a altres elements de mobiliari urbà.
+Solament s’autoritzarà la col·locació de para-sols desmuntables quina projecció en planta sigui de com a màxim 9 m2. El nombre màxim de para-sols autoritzats per cada establiment serà l’equivalent a la superfície autoritzada.
+Es prohibeix la instal·lació de mobiliari auxiliar destinat a l’elaboració, conservació i/o manipulació d’aliments.
+5.2. Vies i carrers de circulació de vehicles.
+En la calçada dels carrers, les terrasses només podran instal·lar-se en les zones habilitades per estacionament de vehicles (zones blaves), sense poder sobrepassar la línia d’estacionament.
+Tota l’àrea ocupada per la terrassa ha de quedar recoberta amb una tarima a la mateixa alçada de la voravia, sense superar, en cap cas, l’espai autoritzat.
+Per tal de garantir la seguretat dels usuaris de les terrasses que s’instal·lin a la calçada, aquestes han de quedar totalment tancades a l’exterior, excepte el costat que dona accés a la voravia, de tal manera que no puguin ésser accessibles des de la calçada. L’alçada d’aquesta protecció serà de 70 cm, comptats des de damunt la tarima.
+Opcionalment es podrà preveure la instal·lació d’una estructura per poder recobrir la terrassa sempre que sigui desmuntable, sense obres permanents ni ancoratges al paviment, la seva alçada no excedeixi els 2,60 m i que el material de recobriment sigui autoritzat pel Comú. En aquest cas concret, el sol·licitant ha de preveure pel seu compte, el sistema d’il·luminació de l’interior de l’estructura, sota les condicions tècniques i de seguretat previstes per la legislació que regula aquesta matèria. En cap cas el sistema d’il·luminació es podrà embrancar a la xarxa d’enllumenat públic.
+En tot cas, a les vies de circulació de vehicles, les terrasses no podran sobrepassar l’amplada màxima de 1,80 metres, comptats des del límit de la voravia.
+5.3. Voravies i sobreamples.
+D’acord amb la Llei 24/2025, del 13 de novembre, d’accessibilitat universal i la normativa de desplegament, les ocupacions de voravies i sobreamples per a la instal·lació de terrasses han d’assegurar itineraris de vianants accessibles i lliures d’obstacles, havent de quedar a tal efecte, en tots els casos, una amplada de pas mínima de 1,5 metres.
