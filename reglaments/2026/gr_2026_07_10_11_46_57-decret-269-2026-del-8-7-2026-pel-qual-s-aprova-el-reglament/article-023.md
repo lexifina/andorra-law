@@ -1,0 +1,3 @@
+# Article 23. Permís administratiu per raó de participació en esdeveniments esportius o culturals
+1. El funcionari de Policia pot obtenir un permís administratiu d’un mes a l’any com a màxim quan, en representació oﬁcial d’Andorra, s’ha de preparar per a esdeveniments esportius o culturals i participar-hi, a petició d’una entitat cultural o federació esportiva i després de la valoració del ministeri encarregat de la cultura o dels esports.
+2. En la sol·licitud prèvia adreçada al director de la Policia, la persona interessada hi ha d’adjuntar tota la documentació relativa a l’esdeveniment, així com un certiﬁcat expedit per l’organisme esportiu o cultural que acrediti la seva participació oﬁcial.

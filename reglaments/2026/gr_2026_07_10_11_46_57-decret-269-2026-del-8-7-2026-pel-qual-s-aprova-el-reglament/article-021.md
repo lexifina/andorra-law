@@ -1,0 +1,5 @@
+# Article 21. Permís administratiu per cuidar un familiar
+1. El funcionari de Policia pot obtenir un permís administratiu de ﬁns a un màxim d’un any, com a màxim en dos períodes consecutius, per cuidar el cònjuge, la persona amb qui conviu o un familiar ﬁns al segon grau de consanguinitat, el cònjuge d’aquests familiars consanguinis i els pares polítics, per raons familiars greus.
+2. En el cas que el cònjuge de la persona interessada també treballi a l’Administració general i ambdós puguin obtenir aquest permís, només es pot concedir a un d’ells indistintament.
+3. En la sol·licitud prèvia adreçada al director de la Policia, la persona interessada ha de fer constar el nom del familiar i el parentiu que l’uneix amb ell, així com els fets o les circumstàncies que justiﬁquen l’atenció i el certiﬁcat mèdic corresponent.
+4. Per poder sol·licitar un nou permís per aquesta raó, ha d’haver transcorregut un mínim de dos anys a comptar de l’acabament del darrer permís administratiu no retribuït obtingut.
