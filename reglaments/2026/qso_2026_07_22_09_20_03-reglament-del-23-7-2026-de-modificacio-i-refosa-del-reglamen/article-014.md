@@ -1,0 +1,5 @@
+# Article 14. Complement per les tasques de pintura de la senyalització viària
+1. El complement per les tasques de pintura de senyalització viària, retribueix la circumstància per la qual un agent del Servei de Circulació Comunal realitza les tasques de pintura de senyalització horitzontal a les vies públiques quina titularitat competeixi, en el terme de la parròquia, fora de la seva jornada laboral.
+2. Per la realització d’aquests treballs, els agents del Servei de Circulació Comunal no podran vestir l’uniforme reglamentari d’agent de circulació, estant els mateixos fora de servei, havent d’utilitzar la indumentària corresponent a tal efecte.
+3. Tret de circumstàncies excepcionals que el Cap del Servei de Circulació Comunal justifiqui davant del/de la Conseller/a de Circulació, únicament seran els agents de circulació de l’escala bàsica i l’escala tècnica qui podran realitzar les tasques de pintura de la senyalització horitzontal, de manera rotativa i equitativa.
+4. L’agent del Servei de Circulació Comunal del Comú de Sant Julià de Lòria que efectuï les tasques de pintura de senyalització, serà compensat amb 16,50 € bruts per hora treballada.
