@@ -1,0 +1,3 @@
+# Article 3. Caràcter no consolidable
+1. La compensació per les circumstàncies laborals, estructurals i no estructurals, i també pels conceptes no salarials definits en aquest reglament, no té caràcter consolidable i es deixen de percebre quan finalitzen les causes que han motivat la seva concessió, o per raó d’un canvi de lloc de treball.
+2. Per defecte, i tret dels casos en que aquest reglament així ho estableixi, la compensació dels complements s’efectua en retribució monetària. El pagament dels complements continguts en aquest reglament, en els casos que correspongui, sempre serà acordat expressament per la Junta de Govern, amb informe del Cap del Servei de Circulació, endemés de la validació per part del Departament de Gestió i Desenvolupament de Persones.
