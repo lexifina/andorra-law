@@ -1,0 +1,2 @@
+# Article 9. Assegurança de despeses de salut
+La persona beneficiària del Programa adherida a l’assegurança col·lectiva de cobertura de despeses de salut contractada pel Comú pot continuar gaudint d’aquesta prestació amb un cofinançament del 50% del cost de la pòlissa, sempre que no desenvolupi cap altra activitat professional remunerada. Si desenvolupa una altra activitat professional remunerada i opta per mantenir l’adhesió a l’assegurança, haurà d’assumir el 100% del cost de la pòlissa.
