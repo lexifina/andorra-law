@@ -1,0 +1,5 @@
+# Article primer
+Es modifica l’article 115, Efectes dels serveis prestats en règim interí, que queda redactat com segueix:
+“Article 115. Efectes dels serveis prestats en règim interí
+1. La prestació de serveis en règim interí no pot constituir dret preferent per accedir a la condició de personal funcionari. No obstant això, el personal interí que ha prestat els seus serveis, de forma ininterrompuda, durant més de cinc anys en el mateix lloc de treball pot concórrer als processos de mobilitat interna per consolidar el lloc de treball que ocupa. L’experiència i la formació són valorades, en tot cas, com a mèrit, quan siguin adequades al lloc de treball a què corresponguin les places convocades.
+2. La prestació de serveis en règim interí computa a l’efecte del complement d’antiguitat, independentment dels canvis de lloc de treball i a condició que s’hagin prestat serveis al Comú de manera continuada, sense interrupcions superiors a tres mesos. Les interrupcions entre nomenaments inferiors a tres mesos es prenen en consideració per al temps que s’ha de computar per generar la retribució del complement d’antiguitat i tenir-hi dret.”
