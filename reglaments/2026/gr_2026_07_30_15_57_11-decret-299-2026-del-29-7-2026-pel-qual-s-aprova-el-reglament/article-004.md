@@ -1,0 +1,6 @@
+# Article 4. Convocatòria del referèndum
+1. Aprovada la realització d’un referèndum consultiu sobre una qüestió d’ordre polític, segons el que es preveu en l’article 76 de la Constitució, el cap de Govern es dirigeix als coprínceps perquè el convoquin.
+2. La data i la pregunta del referèndum les fixa el Govern amb l’acord del Consell General, i en cap cas no es poden establir abans que hagin transcorregut trenta dies des de la comunicació als coprínceps. A més, la pregunta ha de ser clara, unívoca i no pot donar lloc a una resposta contrària a la Constitució o a una norma amb rang de llei.
+3. En la convocatòria d’un referèndum consultiu, el Govern fixa la durada del període de campanya referendària, que no pot ser inferior a deu dies naturals ni superior a quinze dies naturals, tal com disposa l’article 27 de la Llei 44/2022, del 12 de desembre.
+4. Entre la convocatòria i la realització del referèndum ha d’haver-hi un termini mínim de quatre setmanes.
+5. Al cap de tres dies hàbils des de la publicació al Butlletí Oficial del Principat d’Andorra del decret de convocatòria de referèndum, els comuns han de fer públiques les llistes d’electors. Aquestes llistes tenen la consideració de definitives, sense perjudici de les reclamacions pertinents, que han de solucionar-se en un termini de tres dies hàbils des de la publicació.

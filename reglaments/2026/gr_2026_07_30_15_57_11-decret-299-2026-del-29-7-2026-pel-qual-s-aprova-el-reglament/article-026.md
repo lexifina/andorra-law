@@ -1,0 +1,2 @@
+# Article 26. Fiscalització de l’activitat econòmica de propaganda de les diverses opcions
+Correspon al Tribunal de Comptes la fiscalització de l’activitat econòmica financera de l’Administració pública, dels partits polítics inscrits en el Registre de partits polítics, així com de les entitats vinculades o dependents d’ells i de les coalicions electorals dels grups d’electors constituïts en plataforma que donin suport a una opció en el referèndum.
