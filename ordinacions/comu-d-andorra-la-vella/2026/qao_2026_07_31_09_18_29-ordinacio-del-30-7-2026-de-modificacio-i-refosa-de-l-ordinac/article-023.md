@@ -1,0 +1,2 @@
+# Article 23. Inventari de famílies professionals
+L’inventari de famílies professionals és un instrument per ordenar el sistema dels recursos humans, els processos de reclutament i de selecció que escaiguin, el disseny de projectes formatius i de desenvolupament professional i la mobilitat i la carrera professional, agrupant tots els llocs de treball inclosos en l’organització dels serveis prestats al Comú.

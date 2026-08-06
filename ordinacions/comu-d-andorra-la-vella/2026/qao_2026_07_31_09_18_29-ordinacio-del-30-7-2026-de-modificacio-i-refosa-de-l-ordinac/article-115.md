@@ -1,0 +1,2 @@
+# Article 115. Cessament del personal interí
+El personal interí perd la seva condició quan no calen els seus serveis, quan la plaça a la qual estan adscrits és ocupada per personal funcionari, pel transcurs del temps especificat en el nomenament, per causes disciplinàries o en cas de renúncia. Perden també la seva condició quan s’acorda revocar-ne el nomenament, per manca de rendiment, per incapacitat manifesta o sobrevinguda, o per altra causa justificada, sempre prèvia audiència de l’interessat. El cessament del personal interí no genera dret a indemnització.

@@ -1,0 +1,4 @@
+# Article 47. Comissió d’Igualtat
+1. El Comú ha d’impulsar un espai de treball igualitari, respectuós i segur a partir de la concreció i aplicació de diferents mesures per la qual cosa crea la Comissió d’Igualtat que és l’òrgan col·legiat de participació, consulta i proposta en matèria d’igualtat d’oportunitats i no-discriminació. Correspon al Comú establir les normes d’organització i funcionament d’aquesta comissió.
+2. Correspon a la Comissió d’Igualtat promoure iniciatives i formular propostes dirigides a fomentar la igualtat efectiva entre dones i homes, prevenir qualsevol forma de discriminació, impulsar accions de sensibilització i formació, i col·laborar en el seguiment de les mesures escaients contingudes al Pla d’Igualtat del Comú.
+3. La Comissió d’Igualtat pot emetre recomanacions i informes de caràcter no vinculant sobre les qüestions relacionades amb les seves funcions.

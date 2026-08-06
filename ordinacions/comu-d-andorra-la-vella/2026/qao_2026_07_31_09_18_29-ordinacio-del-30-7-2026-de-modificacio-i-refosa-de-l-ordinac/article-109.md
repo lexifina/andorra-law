@@ -1,0 +1,3 @@
+# Article 109. Extinció de la responsabilitat
+1. La responsabilitat disciplinària s’extingeix pel compliment de la sanció, la defunció de la persona treballadora, la prescripció de la falta o la prescripció de la sanció.
+2. Si durant la instrucció del procediment disciplinari es produeix la pèrdua de la condició de personal funcionari o personal interí de la persona expedientada, s’ha de dictar una resolució en què es declara extingida la responsabilitat disciplinària i s’arxiva el procediment, llevat que una persona interessada insti la continuació de la tramitació de l’expedient, i sense perjudici de la responsabilitat civil o penal que es derivi de les faltes comeses eventualment durant el temps en què la persona treballadora hagi estat en servei actiu.

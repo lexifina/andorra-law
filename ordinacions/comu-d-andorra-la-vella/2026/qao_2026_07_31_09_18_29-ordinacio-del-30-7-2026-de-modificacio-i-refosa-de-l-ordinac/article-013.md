@@ -1,0 +1,3 @@
+# Article 13. Integració en cossos del personal funcionari i del personal interí
+1. El personal funcionari i el personal interí del Comú s’integren en el Cos General o en el cos especial del Servei de Circulació Comunal segons la naturalesa de la seva prestació; en qualsevol dels casos, la integració esmentada implica l’adscripció a un lloc de treball classificat dins d’un grup professional i vinculat a una plaça amb dotació pressupostària.
+2. Les condicions de treball del personal funcionari integrat en el cos especial del Servei de Circulació Comunal es regeixen supletòriament per aquesta ordinació i per les normes que la desenvolupen, en tot el que no estigui expressament regulat per la llei dels agents de circulació comunals i per les normes que la desenvolupen.

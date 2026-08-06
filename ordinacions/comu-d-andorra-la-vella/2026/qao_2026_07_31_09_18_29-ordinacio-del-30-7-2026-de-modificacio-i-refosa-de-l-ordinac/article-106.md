@@ -1,0 +1,21 @@
+## Secció quarta. Sancions
+# Article 106. Sancions disciplinàries
+1. Les sancions que es poden imposar per raó de les faltes tipificades a l’Ordinació, són les següents:
+a) Per la comissió d’una falta molt greu
+- Separació del servei i inhabilitació, temporal o definitiva, per prestar serveis en qualsevol lloc de treball del Comú.
+- Suspensió temporal de funcions i de retribucions d’un mes i un dia fins a sis mesos.
+- Reubicació obligatòria definitiva a un altre lloc de treball, amb l’adaptació corresponent de l’estructura retributiva al nou lloc de treball.
+- La penalització a l’efecte de no progrés en la carrera o promoció ni mobilitat voluntària d’entre dos i quatre anys.
+- La prohibició d’ocupar llocs de comandament per un període d’entre dos i quatre anys.
+- Destitució del càrrec de comandament, amb l’adaptació corresponent de l’estructura retributiva al nou lloc de treball. Aquest fet comporta la prohibició d’ocupar llocs de comandament per un període d’entre dos a quatre anys.
+b) Per la comissió d’una falta greu
+- Suspensió temporal de funcions i de retribucions de quinze dies a un mes.
+- Adscripció temporal a un altre lloc de treball per un període no superior a un any, amb l’adaptació corresponent de l’estructura retributiva al nou lloc de treball.
+- La penalització a l’efecte de no progrés en carrera o promoció ni mobilitat voluntària de fins a un màxim de dos anys.
+- La prohibició d’ocupar llocs de comandament per a un període màxim de dos anys.
+- Destitució temporal del càrrec de comandament, de dos a quatre anys, i adscripció temporal pel mateix període, amb l’adaptació corresponent de l’estructura retributiva al nou lloc de treball. Aquest fet comporta la prohibició d’ocupar llocs de comandament pel mateix període que l’acordat.
+c) Per la comissió d’una falta lleu
+- Amonestació escrita.
+- Suspensió temporal de funcions i de retribucions fins a un màxim de catorze dies.
+2. Quan, de forma dolosa o per culpa greu, la persona treballadora hagi produït danys materials al Comú, se li pot imposar, així mateix, l’obligació d’indemnitzar-los; aquesta obligació es pot exigir dins del mateix expedient disciplinari o bé en un expedient separat de naturalesa administrativa.
+3. En els casos de manca de compliment horari o absència al lloc de treball, al marge i amb independència de la sanció que eventualment s’imposi, s’han de descomptar les retribucions corresponents al període no treballat.

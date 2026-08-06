@@ -1,0 +1,3 @@
+# Article 15. Famílies professionals
+1. Tots els llocs de treball del Comú han d’estar integrats en una determinada família professional que permet agrupar els llocs de treball per raó del caràcter homogeni de les funcions a desenvolupar, les capacitats, les habilitats i els coneixements comuns acreditats a través dels procediments selectius per a l’accés.
+2. Amb la finalitat d’optimitzar la gestió del sistema de recursos humans, es poden crear les famílies professionals adients o canviar la integració dels llocs de treball a les mateixes, d’acord amb el manual d’ocupacions professional tipus.
