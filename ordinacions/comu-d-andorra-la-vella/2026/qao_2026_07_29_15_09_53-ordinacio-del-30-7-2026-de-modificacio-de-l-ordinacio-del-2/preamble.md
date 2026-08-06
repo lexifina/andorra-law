@@ -1,0 +1,5 @@
+Ordinació del 30-7-2026 de modificació de l’Ordinació del 2-8-2022 de prohibició de l’accés rodat al territori indivís i d’administració conjunta de les parròquies d’Andorra la Vella i d’Escaldes-Engordany, situat a la Vall del Madriu-Perafita-Claror.
+Vista l’Ordinació del 2-8-2022 de prohibició de l’accés rodat al territori indivís i d’administració conjunta de les parròquies d’Andorra la Vella i d’Escaldes-Engordany, situat a la Vall del Madriu-Perafita-Claror;
+Vista la necessitat d’actualitzar l’import de les sancions previstes a l’Ordinació del 2-8-2022 de prohibició de l’accés rodat al territori indivís i d’administració conjunta de les parròquies d’Andorra la Vella i d’Escaldes-Engordany, situat a la Vall del Madriu-Perafita-Claror, amb la finalitat de dissuadir l’accés motoritzat a aquest espai.
+El Comú d’Andorra la Vella, en la sessió del Consell de Comú del 30 de juliol del 2026, ha aprovat la següent:
+Ordinació del 30-7-2026 de modificació de l’Ordinació del 2-8-2022 de prohibició de l’accés rodat al territori indivís i d’administració conjunta de les parròquies d’Andorra la Vella i d’Escaldes-Engordany, situat a la Vall del Madriu-Perafita-Claror
