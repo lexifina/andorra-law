@@ -1,0 +1,3 @@
+# Article 8. Topall màxim i garantia mínima de l’import de la prestació
+1. L’import de la prestació no pot superar el salari medià total andorrà publicat pel Departament d’Estadística del Govern d’Andorra corresponent al mes de juliol de l’any en què es formalitza la sol·licitud.
+2. L’import de la prestació calculada sobre la base de la jornada laboral ordinària no pot ser inferior al salari mínim interprofessional vigent, sempre que no es desenvolupin altres activitats professionals remunerades. En els casos de jornada laboral reduïda, l’import de la prestació s’ajusta proporcionalment d’acord amb el percentatge de jornada treballada.
