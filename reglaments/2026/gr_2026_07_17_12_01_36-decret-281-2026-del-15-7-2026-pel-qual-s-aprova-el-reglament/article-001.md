@@ -1,0 +1,2 @@
+# Article 1. Objecte
+L’objecte d’aquest Reglament és determinar els procediments d’actuació en relació amb la tinença, el port i l’ús de les armes de foc, de dotació individual i col·lectiva, i dels mitjans de subjecció i coercitius de control, seguretat i defensa autoritzats per part dels membres del Cos de Policia en l’exercici de les funcions que tenen encomanades, així com establir les obligacions de registre, formació, custòdia i manteniment associades a les armes de foc i als mitjans de subjecció i coercitius autoritzats.

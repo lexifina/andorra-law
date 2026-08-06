@@ -1,0 +1,2 @@
+# Article 2. Àmbit d’aplicació
+Aquest Reglament és aplicable als membres del Cos de Policia que, en l’exercici de les funcions que els són pròpies, siguin portadors i puguin fer ús de les armes de foc i dels mitjans coercitius de control, seguretat i defensa autoritzats, d’acord amb les disposicions de les lletres d i e de l’apartat tercer de l’article 5, i dels articles 26, 27 i 28 de la Llei 8/2004.
