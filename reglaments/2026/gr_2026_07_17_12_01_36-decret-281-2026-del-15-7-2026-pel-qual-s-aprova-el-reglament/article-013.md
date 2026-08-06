@@ -1,0 +1,7 @@
+# Article 13. Manteniment i custòdia
+1. El director del Cos de Policia ha d’establir mitjançant una circular els procediments interns de manipulació de les armes de foc i dels mitjans coercitius en el moment d’iniciar i finalitzar un servei, així com el seu manteniment i custòdia.
+2. Les armes de foc i els mitjans coercitius d’ús col·lectiu són dipositats en armaris o armers situats en dependències policials que es consideren idònies. La seva situació concreta queda regulada per circular.
+3. Les armes de foc i els mitjans coercitius de control i seguretat, a títol personal, són custodiats pels membres del Cos que els tenen assignats, els quals són responsables del seu manteniment, segons regula la circular emesa a aquest efecte.
+4. El control de l’estoc, la reposició o l’adquisició de les armes de foc i de la seva munició, i dels mitjans coercitius autoritzats, d’acord amb les demandes que puguin efectuar els formadors o els altres membres del Cos de Policia autoritzats, queden regulats per circular.
+En cas que, d’acord amb les innovacions en la matèria, calgui adquirir mitjans coercitius diferents dels que es detallen en aquest Reglament, el director del Cos adreça un informe motivat al ministre competent en matèria d’interior a fi que valori la possibilitat i la conveniència de promoure les modificacions reglamentàries oportunes a aquest efecte.
+5. La importació i l’adquisició d’armes de foc i mitjans coercitius autoritzats en aquest Reglament resten sotmeses a les disposicions del Reglament d’armes.
