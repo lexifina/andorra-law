@@ -1,0 +1,4 @@
+# Article 67. Mobilitat funcional
+1. La direcció o la persona responsable del departament, de manera raonada i en interès del servei, pot encomanar a la persona funcionària qualsevol de les funcions que corresponen als llocs de treball que s’integren en la mateixa família professional de la plaça a la qual està adscrita.
+2. Prèviament, la direcció o persona responsable del departament informa d’aquesta mobilitat funcional al responsable del departament el qual ho comunica al departament encarregat dels recursos humans, que validarà, si escau, l’atribució de funcions proposada.
+3. Quan el Comú requereixi atendre els serveis públics mitjançant la mobilitat prevista en aquest article, aquesta circumstància és valorada com a desenvolupament professional de la persona concernida, quan s’hagi desenvolupat de forma continuada durant un període no inferior als sis mesos i es disposi d’un informe favorable de la direcció o del responsable del departament corresponent.

@@ -1,0 +1,2 @@
+# Article 120. Nomenament i cessament d’una persona funcionària en règim de relació especial
+Quan la persona nomenada com a personal de relació especial té la condició de personal funcionari passa a la situació d’excedència amb reserva de plaça mentre dura la relació especial. Una vegada cessa com a personal de relació especial, la persona funcionària es pot reintegrar a la plaça que ocupava anteriorment; el temps de servei prestat es computa com de servei actiu a tots els efectes.
