@@ -1,0 +1,3 @@
+# Article 25. Imports subvencionables
+1. De conformitat amb el que estableix l’article 45 de la Llei 43/2022, del 12 de desembre, de text consolidat qualificada de partits polítics i finançament electoral pel que fa als vots aconseguits per cada candidatura en circumscripció nacional, l’Estat subvenciona amb cinc euros cada vot aconseguit per les dos opcions –“Sí” o “No”– en el referèndum consultiu.
+2. En el cas d’haver-se presentat més d’una proposta de campanya pel “Sí” o més d’una proposta de campanya pel “No”, la suma total que correspongui a la subvenció pels vots “Sí” o pels vots “No” es divideix i reparteix entre les opcions que hagin formalitzat la seva constitució d’acord amb el que estableix l’article 6 d’aquest Reglament.

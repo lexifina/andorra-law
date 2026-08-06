@@ -1,0 +1,5 @@
+# Article 7. Recurs davant la Junta Electoral
+D’acord amb el que estableix l’article 25 de la Llei 44/2022 del 12 de desembre, de text consolidat qualificada del règim electoral i del referèndum:
+1. Contra la denegació motivada o la proclamació d’alguna de les opcions presentades per partits polítics o grups d’electors, els seus representants legals poden presentar, en el termini d’un dia hàbil a comptar de la data de publicació de la denegació o la proclamació, un recurs davant la Junta Electoral.
+2. La Junta Electoral reclama immediatament els antecedents al Govern, que els remet en el termini d’un dia hàbil, amb la citació prèvia dels representants de les altres opcions, els quals disposen d’un altre dia hàbil per efectuar al·legacions davant la Junta Electoral.
+3. Contra l’acord de la Junta Electoral, que ha de dictar-se en el termini d’un dia hàbil següent al termini de la presentació de les al·legacions, es pot presentar el recurs davant la Sala Administrativa del Tribunal Superior de Justícia regulat en la Llei 44/2022, del 12 de desembre, de text consolidat qualificada del règim electoral i del referèndum.
