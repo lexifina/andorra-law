@@ -1,0 +1,4 @@
+# Article 12. Conservació de les dades
+1. D’acord amb l’article 24 de la Llei 31/2021, del 22 de novembre, de text consolidat qualificada de seguretat pública, les gravacions s’eliminen automàticament després d’un mes, excepte si estan relacionades amb delictes o infraccions administratives en matèria d’ordre públic, amb una investigació policial en curs, o amb un procés judicial o administratiu no arxivat definitivament.
+2. Als tractaments en matèria de videovigilància no els és d’aplicació l’obligació de bloqueig prevista a l’article 30 de la Llei 29/2021, del 28 d’octubre, qualificada de protecció de dades personals.
+3. Quan no es pugui atendre una sol·licitud d’accés abans que transcorri el termini de conservació de les gravacions, s’ha de conservar una còpia de les imatges afectades fins que es lliurin a la persona afectada o, en cas de desestimació, fins un termini de tres mesos des que es notifiqui la denegació de la sol·licitud.
