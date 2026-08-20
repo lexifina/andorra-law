@@ -1,0 +1,2 @@
+# Article 1. Finalitat de la Prova pilot
+1. La Prova pilot té per finalitat implementar i avaluar un model d’atenció integrada i centrada en la persona per als pacients crònics complexos, que garanteixi la coordinació i la continuïtat assistencial entre els diferents nivells i dispositius sanitaris, amb vista a valorar-ne l’efectivitat, l’eficiència, la sostenibilitat i la possible consolidació o extensió al conjunt del sistema sanitari.
