@@ -1,0 +1,6 @@
+Decret 309/2026, del 14-8-2026, d’aprovació del Reglament d’aplicació de la Llei 15/2026, del 14 de juliol, de mesures temporals per fer front a l’increment dels preus dels hidrocarburs.
+Exposició de motius
+La Llei 15/2026, del 14 de juliol, de mesures temporals per fer front a l’increment dels preus dels hidrocarburs preveu el dret dels importadors i dels distribuïdors d’hidrocarburs a una devolució parcial de l’impost especial de les quotes suportades de l’impost especial sobre els hidrocarburs per disminuir l’impacte de l’augment dels preus dels hidrocarburs. Aquestes mesures, però, són temporals i s’han establert per al període comprès entre el 15 de juliol i el 30 de setembre del 2026.
+La Llei autoritza el Govern a determinar els requisits i les modalitats pràctiques per fer efectiva aquesta devolució.
+En aquest sentit, es promou aquest Reglament, que estableix el procediment per sol·licitar la devolució parcial de l’impost especial sobre els hidrocarburs i habilita el Departament de Tributs i de Fronteres a requerir informació addicional per comprovar que s’han aplicat els descomptes en el preu de venda al públic establerts en la Llei.
+A proposta del ministre de Finances, el Govern, en la sessió del 14 d’agost del 2026, aprova aquest Decret amb el contingut següent:
