@@ -1,0 +1,9 @@
+# Article 1
+Afegir a l’Annex 2. Activitats per a infants i adults (Articles 6, 7, 8, 9 i 10), Activitats esportives, apartat D) Activitats esportives puntuals i altres serveis, el preu de l’activitat “Bosc Encantat d’Aventura”, que queda redactat com segueix:
+Activitats esportives
+.../...
+D) Activitats esportives puntuals i altres serveis
+.../...
+Activitat Bosc encantat d’aventura
+Entrada individual infant | 3,50 euros
+.../...
