@@ -1,0 +1,3 @@
+# Article 8. Accidents
+1. Els accidents produïts durant els desplaçaments de la persona treballadora en règim de treball no presencial es consideren accidents laborals sempre que tinguin origen en la necessitat d’interrompre el treball presencial per desplaçar-se al domicili per treball no presencial, o d’interrompre aquest per acudir a prestar serveis de manera presencial a les instal·lacions del Comú.
+2. També tenen consideració d’accidents laborals aquells que es produeixin puntualment durant els desplaçaments dins de la jornada laboral en modalitat de treball no presencial i que estiguin degudament acreditats i justificats.
