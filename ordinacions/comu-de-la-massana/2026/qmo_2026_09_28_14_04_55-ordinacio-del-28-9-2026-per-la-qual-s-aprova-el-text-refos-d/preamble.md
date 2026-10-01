@@ -1,0 +1,6 @@
+Ordinació del 28-9-2026 per la qual s’aprova el text refós de l’Ordinació de circulació de vianants i de vehicles.
+Vist que l’Ordinació de circulació de vianants i de vehicles ha estat objecte de diverses modificacions puntuals al llarg dels darrers anys, es considera convenient refondre’n el contingut en un únic text, amb la finalitat de facilitar-ne la consulta i l’aplicació;
+Atès que, en el marc d’aquesta refosa, s’ha revisat, actualitzat i ordenat el contingut de l’Ordinació de manera sistemàtica i coherent, per adaptar-lo a la normativa vigent i a les necessitats actuals en matèria de circulació, mobilitat i estacionament, i s’han suprimit les disposicions relatives a matèries que ja es troben regulades pel Codi de la circulació;
+Atès que aquesta revisió també ha comportat l’adequació del règim d’infraccions i sancions, mitjançant la revisió de la tipificació de determinades conductes i la reclassificació d’algunes infraccions d’acord amb la seva naturalesa i gravetat;
+El Comú de la Massana, en la seva sessió ordinària del Consell de Comú del 28 de setembre del 2026, ha aprovat la següent,
+Ordinació del 28-9-2026 per la qual s’aprova el text refós de l’Ordinació de circulació de vianants i de vehicles
