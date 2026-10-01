@@ -1,0 +1,5 @@
+# Article 10. Règim econòmic de les activitats
+1. En funció de les seves característiques, les activitats organitzades pel Rusc poden ser gratuïtes o de pagament, d’acord amb l’ordinació de preus públics vigent.
+2. En les activitats de pagament, el Comú d’Andorra la Vella subvenciona una part significativa del cost amb l’objectiu de facilitar-ne l’accés i afavorir la igualtat d’oportunitats entre les persones joves, amb independència de la situació econòmica de les seves famílies.
+3. Igualment, mitjançant les prestacions econòmiques socials previstes en la normativa vigent, el Comú dona suport a les persones i famílies que disposen de recursos econòmics limitats per fer front al cost de les activitats, contribuint així a prevenir situacions de desigualtat o exclusió social a la parròquia d’Andorra la Vella.
+4. Les persones residents a la parròquia d’Andorra la Vella poden beneficiar-se de condicions preferents, d’acord amb els criteris establerts a l’ordinació de preus públics vigents.
