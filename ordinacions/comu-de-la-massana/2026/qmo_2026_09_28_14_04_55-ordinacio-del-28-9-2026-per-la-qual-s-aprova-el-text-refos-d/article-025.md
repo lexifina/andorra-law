@@ -1,0 +1,3 @@
+# Article 25. Despeses i suspensió de la retirada
+Llevat del que es disposa en l’article precedent, i sense perjudici de la sanció que pugui correspondre, les despeses que s’originin a conseqüència de la retirada i trasllat del vehicle i la seva estada al dipòsit comunal seran a compte del seu titular. La recuperació del vehicle només podrà fer-la el titular o persona autoritzada previ pagament de la despesa liquidada i dipòsit de l’import de l’eventual sanció.
+La retirada del vehicle se suspendrà immediatament si, durant l’operació de retirada del vehicle, el conductor compareix i pren les mesures per fer cessar la situació irregular en què es troba, sense perjudici de l’abonament de l’import de la grua.
