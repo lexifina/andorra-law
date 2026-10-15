@@ -1,0 +1,3 @@
+# Article 18. Control de la circulació
+1. Els banders comunals i els agents del medi ambient, amb la col·laboració dels agents de circulació comunals, el Servei de Policia i els agents del Cos de Banders, actuen com a servei de control de la circulació al medi natural, i en especial de la circulació de vehicles motoritzats o rodats pels espais naturals i rurals de la parròquia d’Encamp. Poden aixecar atestats d’infracció, d’acord amb la present Ordinació, les lleis i els reglaments que la desenvolupin i les normes complementàries.
+2. Els conductors que circulin pel medi natural i rural d’Encamp estan obligats a presentar la documentació en cas que sigui requerida per un agent comunal o un altre agent de l’autoritat.

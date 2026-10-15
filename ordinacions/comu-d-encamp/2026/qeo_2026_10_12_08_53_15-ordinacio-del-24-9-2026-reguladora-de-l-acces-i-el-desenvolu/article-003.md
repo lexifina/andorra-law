@@ -1,0 +1,29 @@
+# Article 3. Definicions
+1. Als efectes d’aquesta Ordinació, s’entén per:
+a) Medi natural: Conjunt de béns i recursos de la natura com a font de diversitat biològica i geològica.
+b) Conservació: Manteniment i restabliment en un estat favorable del medi natural, així com el conjunt de mesures necessàries per aconseguir-ho i per garantir que l’ús que se’n faci sigui sostenible.
+c) Usuaris: Qualsevol persona que utilitzi el medi natural, els propietaris de terrenys o immobles, els arrendadors o masovers de propietats i els treballadors de les explotacions agràries o d’empreses que efectuïn qualsevol tasca autoritzada pel Comú i que accedeixen als terrenys i les finques pels camins corresponents.
+d) Camins: Vials no pavimentats que no estiguin classificats com a carreteres, segons el que estableix la normativa vigent, tant naturals com construïts. Engloben, a títol enunciatiu i no limitatiu, camins ramaders, camins de bast (o ferradura), corriols i senders, etc.
+e) Camins comunals: Vies empedrades o de terra de circulació permanent, construïdes i mantingudes per al desenvolupament d’activitats agrícoles, ramaderes i forestals, d’unió entre finques rústiques o d’accés a cases o nuclis habitats.
+f) Camí forestal: Infraestructura lineal territorial que dona accés al territori. Són camins forestals tots els vials no pavimentats, fora del nucli urbà, tant naturals com construïts, sense asfalt o pedra en la seva totalitat, o que no estiguin classificats com a carreteres, segons la normativa vigent. S’hi inclouen els camins de ramaders i de bast (o ferradura), corriols i senders.
+g) Pista forestal: Camí de muntanya, no pavimentat, d’amplada mínima de 2,5 metres, pel qual poden circular vehicles.
+h) Camins ramaders: Camins seguits tradicionalment pel bestiar en els desplaçaments periòdics per aprofitar el pasturatge.
+i) Camins de bast (o ferradura): Antics camins aptes per al pas d’animals amb càrrega.
+j) Corriols i senders: Vials únicament aptes per al pas de persones o de bestiar.
+k) Callisses/callissos: Caminals, camins entre bancals o parterres d’un hort o d’un jardí.
+l) Camins de muntanya: Conjunt de camins comunals, ramaders i de bast (o ferradura), així com corriols i senders fora dels nuclis habitats, al medi natural o rural.
+m) Veïns: Propietaris de terrenys o immobles, arrendadors o masovers de propietats, treballadors de les explotacions agràries o d’empreses que executin qualsevol tasca autoritzada pel Comú, i que accedeixin als terrenys i les finques pels camins corresponents.
+n) Ramaders: Veïns que tinguin bestiar inscrit al padral com a bestiar propi de la parròquia paixent a les pastures comunals, que tinguin una autorització expressa del Comú per portar bestiar a les pastures comunals i que estigui paixent a les pastures comunals, o que tinguin bestiar paixent en terreny privat.
+o) Vehicle: Qualsevol mitjà de transport construït per al desplaçament de persones o coses que circula pel sòl i que, per les seves característiques, pot transitar per vies o camins, incloent-hi els vehicles motoritzats i els vehicles rodats. Se n’exclouen expressament els ginys infantils, els aparells recreatius no destinats al transport, així com els trineus i altres mitjans de lliscament.
+p) Vehicle motoritzat: Tot aparell guiat per una persona, dotat de mitjans de propulsió mecànica propis i independents de l’exterior, que permet dur a terme desplaçaments d’un lloc a un altre.
+q) Motocicletes de trial: Vehicles motoritzats de dues rodes, proveïts de motor de combustió interna o elèctric, d’un pes inferior a vuitanta-cinc (85) kg, que poden transportar un sol passatger i amb una alçària del seient a terra inferior a setanta-cinc (75) cm.
+r) Motocicletes de neu: Vehicles motoritzats impulsats comunament per una única roda de tracció d’eruga i dirigits per esquís, aptes per al transport de passatgers sobre el mantell nival.
+s) Bicicletes: Vehicles rodats de dues rodes, normalment de la mateixa mida. Els pedals transmeten el moviment a la roda de darrere per mitjà d’un plat, un pinyó i una cadena. S’inclouen en aquesta categoria les bicicletes assistides per un motor elèctric.
+t) Circulació motoritzada o rodada en grup: Circulació de diversos vehicles motoritzats o rodats que, de mutu acord i sense finalitat competitiva, segueixen el mateix itinerari.
+u) Circulació motoritzada o rodada organitzada: Circulació promoguda sense finalitat competitiva per una entitat o un particular, que en són els responsables.
+v) Competició esportiva: Pràctica de proves esportives amb vehicles motoritzats o rodats amb finalitats competitives reconegudes per la legislació vigent.
+w) Esportista professional: Persona que, estant subjecta a una relació establerta amb caràcter regular amb una entitat esportiva, es dedica a la pràctica de l’esport per compte i dins l’àmbit d’organització i direcció d’aquesta entitat a canvi d’una retribució. També és la persona que es dedica a la pràctica de l’esport com a activitat per compte propi.
+x) Entrenament: Pràctica efectuada per un professional abans d’una competició.
+y) Estació de muntanya: Activitat mercantil que, en l’àmbit territorial d’un domini i per mitjà d’un conjunt coordinat d’instal·lacions, desenvolupa la prestació de serveis relacionats amb la pràctica de l’esquí i els esports de muntanya, així com activitats turístiques i lúdiques en el seu àmbit territorial.
+z) Entitat explotadora (explotador): Qualsevol persona física o jurídica, pública o privada, que disposi de l’autorització del Govern per explotar les estacions de muntanya.
+2. No tenen la consideració de vehicle, als efectes d’aquesta Ordinació, les ajudes tècniques de mobilitat personal utilitzades per persones amb discapacitat o mobilitat reduïda, com ara cadires de rodes, caminadors o dispositius similars, encara que disposin d’assistència elèctrica.
