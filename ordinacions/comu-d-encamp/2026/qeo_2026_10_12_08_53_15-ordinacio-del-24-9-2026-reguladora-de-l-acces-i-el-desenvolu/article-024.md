@@ -1,0 +1,2 @@
+# Article 24. Exigibilitat
+L’infractor ha d’assumir l’import de les multes i de les despeses ocasionades per l’execució subsidiària de les actuacions de restitució dels béns a l’estat que tenien abans de la comissió de la infracció, les quals es poden exigir per la via administrativa i executiva. En cas que no les satisfaci, el Comú d’Encamp s’ha de fer càrrec d’aquestes actuacions de restitució dels béns, que també s’han de reclamar per la via administrativa i l’executiva.
