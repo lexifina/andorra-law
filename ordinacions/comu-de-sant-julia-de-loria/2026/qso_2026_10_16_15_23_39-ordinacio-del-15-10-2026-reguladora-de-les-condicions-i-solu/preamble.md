@@ -1,0 +1,10 @@
+Ordinació del 15-10-2026 reguladora de les condicions i solucions alternatives en què les llicències urbanístiques podran acollir-se al règim excepcional establert en el Reglament de construcció sobre l’exigència de places d’aparcament.
+Exposició de motius
+Vista la Llei qualificada de delimitació de competències dels Comuns, del 4 de novembre de 1993 i posteriors modificacions.
+Vista la Llei general d’ordenació del territori i urbanisme (LGOTU), del 29 de desembre del 2000, i les seves successives modificacions.
+Vist el Reglament del 13 de maig del 2020, de construcció.
+Vist el vigent POUP del Comú de Sant Julià de Lòria, revisat l’any 2015, refós l’any 2021 i les seves successives modificacions.
+Atenent a que l’article 29.2 del vigent Reglament de construcció estableix que quan les condicions del solar no permetin la ubicació de la totalitat o part de les places d’aparcament dintre de l’àmbit del solar, es pot satisfer l’exigència d’aparcament d’acord amb les exigències d’aparcament establertes per ampliacions i canvi d’ús en edificis existents.
+Atès l’article 30.2 del Reglament de construcció, el quin determina que amb la finalitat de regular els motius que impossibilitin la ubicació de places d’aparcament en el mateix solar i satisfer l’exigència de places d’aparcament, el Comú ha d’aprovar una ordinació específica que reguli les condicions de les solucions alternatives que s’han d’adoptar i els criteris de valoració de les aportacions i compensacions.
+El Comú de Sant Julià de Lòria, fent ús de la potestat normativa que li és pròpia i d’acord amb el que estableixen sobre aquest fet els articles 79 de la Constitució del Principat d’Andorra i 5 de la Llei qualificada de delimitació de competències dels comuns, en la sessió de Ordinària del Consell de Comú celebrada el dia 15 d’octubre del 2026, ha acordat l’aprovació de la següent,
+Ordinació reguladora de les condicions i solucions alternatives en què les llicències urbanístiques podran acollir-se al règim excepcional establert en el Reglament de construcció sobre l’exigència de places d’aparcament
