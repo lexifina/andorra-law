@@ -1,0 +1,5 @@
+# Article 4. Formalització
+1. En el moment d’atorgament de la llicència urbanística de construcció, reforma o canvi d’ús, el sol·licitant de la llicència i el propietari del terreny han d’aportar un document signat, assenyalant a quina de les opcions descrites a l’article 3 s’acull el projecte.
+2. En cas d’optar per l’opció establerta a l’article 3.a), caldrà aportar escriptura de propietat de les places d’aparcament abans de l’atorgament de la llicència urbanística.
+3. En cas d’optar per l’opció establerta a l’article 3.b), es generarà l’obligació de satisfer l’import generat pel dèficit de les places d’aparcament requerides en el projecte en el mateix moment en què s’atorgui la llicència urbanística.
+4. L’obligació de formalitzar qualsevol de les dues opcions referides es pot ajornar, a instància de l’interessat, fins al moment d’atorgar l’autorització de la primera ocupació de les obres, sempre que, en el moment d’obtenir l’autorització de llicència urbanística, es presenti un aval bancari que garanteixi el pagament al Comú del dèficit de places generat.
