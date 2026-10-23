@@ -1,0 +1,3 @@
+# Disposició derogatòria
+Aquest Reglament deroga el Decret 159/2026, del 29 d’abril del 2026, pel qual s’aprova el Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer per a totes les ocupacions professionals a excepció de les ocupacions dels subgrups principals 40, 41, 42, 43 i 44 i dels subgrups primaris 3545001 a 3545010, ambdós inclosos, de la Classificació nacional d’ocupacions (CNO) i el Decret 231/2026, del 19 de juny del 2026, pel qual s’aprova el Reglament d’ampliació de la quota general de les autoritzacions de residència i treball i de treball fronterer per a diferents ocupacions.
+Cosa que es fa pública per a coneixement general.
