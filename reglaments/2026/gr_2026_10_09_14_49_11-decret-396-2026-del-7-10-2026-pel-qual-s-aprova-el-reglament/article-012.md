@@ -1,0 +1,3 @@
+# Article 12. Drets de protecció de dades
+Les persones interessades poden exercir, quan sigui aplicable, els drets d’accés, rectificació, supressió, limitació, oposició i portabilitat en relació amb les dades personals que constin en el Registre, en els termes establerts per la Llei 29/2021, del 28 d’octubre, qualificada de protecció de dades personals, així com de conformitat amb la legislació vigent en cada moment en matèria de protecció de dades personals.
+En cas que considerin que els seus drets no han estat atesos adequadament o no rebin resposta dins els terminis establerts, poden presentar una reclamació davant l’Agència Andorrana de Protecció de Dades.
