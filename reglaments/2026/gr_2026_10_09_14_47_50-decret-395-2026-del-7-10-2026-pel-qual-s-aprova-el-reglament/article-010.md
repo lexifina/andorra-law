@@ -1,0 +1,5 @@
+# Article 10. Finalització del procediment
+1. Una vegada efectuades les proves complementàries necessàries, el Comitè Mèdic analitza la informació. Els acords del Comitè Mèdic s’adopten per majoria simple. En cas d’empat, el vot del metge especialista en medicina en el treball és diriment. El Comitè Mèdic elabora un dictamen i l’entrega a la Comissió Tècnica d’Assessorament TES. Aquest dictamen ha de determinar les restriccions necessàries per garantir la seguretat i la salut de la persona treballadora d’acord amb l’article 6 d’aquest mateix Reglament.
+2. El dictamen del Comitè Mèdic és preceptiu i vinculant pel que fa a les restriccions mèdiques i a la determinació de l’aptitud laboral del treballador.
+3. Aquest dictamen s’ha de trametre en el termini màxim d’un mes des de la realització de la darrera prova complementària, prorrogable en les condicions previstes al Codi de l’Administració.
+4. La persona treballadora té dret d’accés a la informació mèdica que l’afecta, amb els límits establerts legalment.
