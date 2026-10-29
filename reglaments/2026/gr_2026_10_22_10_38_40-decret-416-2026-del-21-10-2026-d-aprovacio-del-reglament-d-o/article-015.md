@@ -1,0 +1,5 @@
+## Capítol quart. Atenció a la diversitat
+# Article 15. Diferenciació pedagògica
+La diferenciació pedagògica és un conjunt de recursos humans i materials, mesures i estratègies educatives i organitzatives que permeten donar resposta a l’heterogeneïtat d’alumnes del sistema educatiu andorrà, amb la finalitat que tots desenvolupin de manera òptima les competències establertes als programes.
+A banda de la flexibilització metodològica que fan tots els docents a les aules mitjançant l’ajustament de les variables metodològiques, les mesures de diferenciació pedagògica són la modificació curricular, l’exempció curricular i l’adequació temporal.
+En matèria d’atenció a la diversitat i per planificar les mesures de diferenciació pedagògica, és obligatori fer un traspàs d’informació entre els equips professionals dels centres i nivells educatius, especialment en el cas d’alumnes amb necessitats educatives específiques ja detectades anteriorment i que han tingut un pla de treball individual en nivells educatius anteriors.

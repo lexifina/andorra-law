@@ -1,0 +1,6 @@
+# Article 88. Candidat declarat no apte
+1. És declarat no apte el candidat que no compleix els requisits de l’article 85.
+2. En finalitzar el procés, el candidat presencial declarat no apte per a l’obtenció del títol de batxiller pot:
+a) Cursar de nou el segon curs de batxillerat sempre que es respectin els requisits establerts en l’article 29 d’aquest Decret. En aquest cas, no es reserva cap qualificació generada, ni en l’avaluació de centre ni en la prova oficial de batxillerat.
+b) Inscriure’s com a candidat lliure. En aquest cas, el candidat pot conservar les qualificacions obtingudes com a candidat presencial a l’avaluació de centre i a la prova oficial de batxillerat de les competències, completant i signant un formulari oficial facilitat per l’àrea encarregada dels exàmens oficials, en què precisi les competències que vol conservar tot i que aquestes competències no formin part del pla d’estudis del Centre de Formació al Llarg de la Vida.
+Un cop exhaurides les convocatòries de les quals disposa com a candidat lliure, si no és declarat apte, el candidat pot reiniciar un nou procés, però no conserva cap de les qualificacions obtingudes com a candidat lliure al llarg de les convocatòries anteriors.

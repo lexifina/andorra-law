@@ -1,0 +1,2 @@
+# Article 12. Mapa d’unitats de programació
+El mapa d’unitats de programació és una eina de planificació de la intervenció docent que reflecteix la distribució i la progressió de les competències específiques i transversals juntament amb els recursos de cada assignatura al llarg del cicle. Aquests elements es treballen de manera integrada segons la naturalesa de cada assignatura i d’acord amb les orientacions metodològiques.

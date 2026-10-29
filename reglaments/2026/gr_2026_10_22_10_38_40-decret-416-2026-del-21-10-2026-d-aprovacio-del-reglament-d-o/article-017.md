@@ -1,0 +1,6 @@
+# Article 17. Exempció curricular
+L’exempció curricular és una mesura educativa extraordinària que consisteix en eliminar una o més competències específiques o transversals del programa o eliminar un criteri d’avaluació de la competència i la part de l’expectativa de final de cicle corresponent.
+L’exempció curricular s’aplica en situacions mèdiques, degudament justificades, i en casos de discapacitat reconeguda per l’organisme oficialment competent en la valoració de la discapacitat, que impedeixen el desenvolupament d’alguna competència i per a la qual no es poden aplicar mesures compensatòries.
+L’exempció curricular ha de quedar recollida en el pla de treball individual de l’alumne.
+L’exempció curricular no compromet l’obtenció del títol de batxiller.
+La família o l’alumne major d’edat, orientats, si escau, pel tutor i el psicopedagog, sol·licita a la direcció del centre l’exempció curricular corresponent, aportant els justificants necessaris. Si la direcció del centre estima la demanda, la tramet a l’àrea encarregada de la inspecció educativa, que resol la sol·licitud d’exempció curricular en un termini màxim de deu dies hàbils a partir de la tramesa per part de la direcció del centre.

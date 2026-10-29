@@ -1,0 +1,3 @@
+# Article 80. Comunicació dels resultats
+Als candidats presencials i també als candidats lliures que finalitzen el procés de certificació, l’àrea encarregada dels exàmens oficials, seguint els procediments establerts a l’avís d’exàmens corresponent, els envia el butlletí que recull les qualificacions obtingudes a cada competència, la valoració del projecte de participació, actuació i servei (només per als candidats presencials) i del projecte de recerca, així com la resolució d’apte o no apte per obtenir el títol de batxiller.
+A més, el butlletí conté la nota numèrica de cada assignatura i la nota numèrica global, establertes d’acord amb el sistema de traducció detallat a l’article 86.
