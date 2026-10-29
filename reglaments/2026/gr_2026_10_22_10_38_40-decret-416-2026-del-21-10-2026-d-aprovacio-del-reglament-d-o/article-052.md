@@ -1,0 +1,10 @@
+# Article 52. Configuració de l’itinerari d’avaluació del candidat lliure
+1. L’itinerari d’avaluació del candidat lliure es compon de nou assignatures.
+2. Tots els candidats lliures són avaluats obligatòriament de les competències de les assignatures de filosofia i de comunicació en llengua anglesa.
+3. Tots els candidats lliures han de ser avaluats obligatòriament de les competències de l’assignatura de comunicació en llengua catalana o de llengua i literatura catalanes. El candidat lliure escull quina d’aquestes dos assignatures formarà part del seu itinerari d’avaluació.
+4. Tots els candidats lliures completen el seu itinerari d’avaluació amb sis assignatures escollides entre els blocs 2, 3, 4 i 5 establerts a l’article 51. L’itinerari d’avaluació del candidat lliure ha de contenir, com a mínim, una assignatura de cadascun dels blocs.
+Les assignatures de llengua i literatura castellanes i comunicació en llengua castellana són excloents, no poden escollir-se totes dos. Les assignatures de llengua i literatura franceses i comunicació en llengua francesa són excloents, no poden escollir-se totes dos. Les assignatures de matemàtiques cientificotècniques i de matemàtiques aplicades a les ciències socials són excloents, no poden escollir-se totes dos.
+5. Per a cada assignatura dels blocs 2, 3, 4 i 5 que consten a l’article 51, s’estableix un índex en funció del còmput horari de l’assignatura definit en el Pla d’estudis de batxillerat.
+Les assignatures de quatre hores en el Pla d’estudis de batxillerat reben la consideració d’índex 4 per a tots els candidats lliures. Les assignatures de dos hores en el Pla d’estudis de batxillerat reben la consideració d’índex 2.
+En cas que el candidat lliure esculli l’assignatura de comunicació en llengua catalana, el seu itinerari ha d’incloure tres assignatures d’índex 4 i tres assignatures d’índex 2 escollides en els blocs 2, 3, 4 i 5.
+En cas que el candidat lliure esculli l’assignatura de llengua i literatura catalanes, el seu itinerari ha d’incloure dos assignatures d’índex 4 i quatre assignatures d’índex 2 escollides en els blocs 2, 3, 4 i 5.

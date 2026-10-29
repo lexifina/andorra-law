@@ -1,0 +1,3 @@
+# Article 77. Avaluació dels candidats inscrits al batxillerat internacional
+Els candidats inscrits al batxillerat internacional passen les darreres proves d’avaluació de les assignatures del batxillerat internacional del seu itinerari amb les quals s’ha establert una equivalència amb el batxillerat general del sistema educatiu andorrà, que es detalla a l’annex 3.
+La qualificació de les competències d’aquestes assignatures s’obté a partir de la traducció, cap a l’escala literal descrita a l’article 25, de la nota numèrica obtinguda en la darrera prova d’avaluació continuada, feta en el marc del batxillerat internacional. Aquesta traducció es du a terme a partir de la taula d’equivalències de l’annex 4.

@@ -1,0 +1,7 @@
+# Article 8. Elements curriculars del programa
+Els elements curriculars dels programes són les competències específiques o transversals, els recursos d’aprenentatge, les expectatives de final de cicle i els criteris d’avaluació. S’acompanyen d’orientacions pedagògiques que afavoreixen la interpretació i en guien la concreció en els documents curriculars de centre i d’aula.
+1. Les competències específiques són les actuacions que integren i mobilitzen el conjunt organitzat de recursos d’aprenentatge per resoldre amb èxit una situació complexa o un problema de la vida relacionats amb una assignatura o més d’un àmbit de coneixement.
+2. Les competències transversals són les actuacions que integren i mobilitzen el conjunt organitzat de recursos d’aprenentatge per resoldre amb èxit una situació complexa o un problema de la vida relacionats amb totes les disciplines escolars o amb aspectes metadisciplinaris.
+3. Els recursos d’aprenentatge són els sabers conceptuals, procedimentals i actitudinals necessaris per desenvolupar cada competència específica i transversal.
+4. Les expectatives de final de cicle descriuen el nivell de desenvolupament esperat de cada competència específica o transversal al final de cada cicle.
+5. Els criteris d’avaluació són les qualitats de la competència específica o transversal que permeten emetre un judici de valor sobre el desenvolupament competencial de l’alumne.

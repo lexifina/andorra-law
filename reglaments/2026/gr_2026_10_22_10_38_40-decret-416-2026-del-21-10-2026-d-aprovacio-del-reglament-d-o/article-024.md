@@ -1,0 +1,2 @@
+# Article 24. Responsabilitat de l’avaluació
+Al llarg del nivell de batxillerat, la responsabilitat de l’avaluació del desenvolupament de les competències correspon a cada docent individualment per a les competències específiques i al conjunt de l’equip educatiu per a les competències transversals, d’acord amb el sistema de qualificació i els procediments descrits respectivament als articles 25, 26 i 27.

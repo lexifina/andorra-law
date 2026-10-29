@@ -1,0 +1,3 @@
+# Article 73. Correcció dels exàmens
+L’àrea encarregada dels exàmens oficials designa els correctors dels exàmens entre el personal tècnic adscrit al Cos Especial d’Ensenyament que tingui, almenys, la titulació equivalent a la necessària per exercir la docència al nivell educatiu de batxillerat, preferentment en l’especialitat que ha de corregir. En casos excepcionals, el Comitè Tècnic de Batxillerat pot sol·licitar la participació de correctors externs al ministeri encarregat de l’educació amb el mateix nivell de qualificació.
+L’àrea encarregada dels exàmens oficials facilita als correctors dels exàmens les consignes, la guia de correcció i la rúbrica de cada examen per a la qualificació de les competències.

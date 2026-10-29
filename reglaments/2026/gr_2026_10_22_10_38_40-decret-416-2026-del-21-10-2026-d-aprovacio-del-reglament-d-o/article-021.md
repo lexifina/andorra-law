@@ -1,0 +1,2 @@
+# Article 21. Característiques de l’avaluació
+L’avaluació del desenvolupament de les competències dels alumnes és global, individual i contínua. És global en el sentit que l’alumne, en les seves actuacions, utilitza i mobilitza de manera integrada els diversos sabers i recursos que va adquirint. És individual perquè informa dels resultats i del procés personal de l’alumne. És contínua i inherent al procés d’ensenyament i d’aprenentatge perquè tant l’ensenyant com l’alumne recullen evidències sobre el desenvolupament progressiu de les competències.

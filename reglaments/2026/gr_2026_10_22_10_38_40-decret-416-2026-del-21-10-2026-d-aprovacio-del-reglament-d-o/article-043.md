@@ -1,0 +1,4 @@
+# Article 43. Criteris de promoció i permanència al final del primer curs
+En finalitzar el primer curs de batxillerat, per a la promoció a segon curs, l’alumne ha de superar el 50% de les competències desenvolupades (A, B o C) tant en el bloc d’assignatures obligatòries com en el conjunt d’assignatures de quatre hores i en el conjunt d’assignatures de dos hores del seu itinerari.
+Els alumnes que vulguin millorar el seu perfil competencial o bé modificar algunes de les assignatures que configuren el seu itinerari formatiu o totes, independentment del percentatge de competències desenvolupades al nivell esperat (C, B o A), tenen la possibilitat de reiniciar la totalitat del primer curs del nivell de batxillerat.
+Els alumnes que reinicien el primer curs del nivell de batxillerat no poden mantenir les qualificacions obtingudes anteriorment.
