@@ -1,0 +1,10 @@
+# Article 8. Comprovacions
+1. El ministeri responsable de l’habitatge efectua les comprovacions que consideri oportunes per verificar l’exactitud i el manteniment dels requisits per continuar gaudint de la prestació i, amb aquesta finalitat, pot demanar a les persones beneficiàries de la prestació tota la documentació que resulti adequada i també pot sol·licitar a les administracions i entitats públiques, així com a les entitats bancàries o a qualsevol altre organisme o entitat privada, les dades relatives a les persones sol·licitants, o als membres de la unitat familiar de convivència, que es trobin en el seu poder.
+2. El ministeri responsable de l’habitatge pot fer, discrecionalment i potestativament, directament o indirectament, controls sobre els expedients que han estat resolts de forma favorable per instar, si escau, la revocació i el reintegrament dels ajuts.
+3. Són causes de revocació total o parcial de l’ajut:
+a) El falsejament de les condicions requerides per obtenir l’ajut o l’ocultament de les que l’haurien impedit.
+b) L’incompliment de les obligacions imposades a les persones beneficiàries amb motiu de la concessió de l’ajut.
+c) En general, l’incompliment de qualsevol dels requisits previstos en aquest Reglament.
+4. La revocació, total o parcial, de l’ajut comporta el reintegrament de les quantitats percebudes indegudament més els interessos legals generats des de la data d’incompliment i qualsevol altra despesa que s’hagi generat.
+5. Davant la constatació de les causes de revocació establertes, el ministeri responsable de l’habitatge instrueix l’expedient corresponent, amb audiència a l’interessat, i la seva resolució l’acorda el Govern. Contra aquesta decisió, que no exhaureix la via administrativa, es pot interposar un recurs en els termes establerts pel Codi de l’Administració.
+6. En el cas que s’incompleixin alguns dels requisits establerts en aquest Reglament, el Govern insta les accions legals, administratives, civils i penals que consideri adequades, inclosa la reclamació de les parts satisfetes.

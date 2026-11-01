@@ -1,0 +1,3 @@
+# Disposició final segona. Habilitació per a l’intercanvi de dades personals
+El ministeri responsable de l’habitatge queda legitimat per sol·licitar l’accés a les dades personals necessàries per valorar la sol·licitud d’accés a aquest Programa, siguin el Govern, els comuns, les entitats parapúbliques, les entitats bancàries i la Cambra de Notaris o els notaris els responsables de tractar-les. L’accés a aquestes dades i el seu tractament han d’ajustar-se a la normativa vigent de protecció de dades personals.
+El Govern pot establir els convenis que regulin la política del tractament d’aquestes dades amb les administracions i les entitats concernides.
