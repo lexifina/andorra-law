@@ -1,0 +1,3 @@
+# Article 5. Incompatibilitat
+1. Amb caràcter general, l’obtenció d’aquest ajut és incompatible amb l’obtenció de qualsevol altre ajut atorgat amb la mateixa finalitat per persones o entitats públiques o privades, nacionals o estrangeres.
+2. Les persones o unitats de convivència que compleixin el requisit de residència de quinze anys i d’ingressos establert en aquest Programa han de sol·licitar de forma preferent aquest ajut. Només en el supòsit que la sol·licitud sigui resolta desfavorablement, poden sol·licitar l’ajut per a l’habitatge de lloguer previst a la Cartera de serveis socials i sociosanitaris.
