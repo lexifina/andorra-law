@@ -1,0 +1,6 @@
+# Article 3. Prestadors
+Poden dur a terme la prestació d’oxigenoteràpia hiperbàrica els centres que disposin de la corresponent autorització administrativa sanitària per dur a terme aquesta activitat, per a la qual, a part dels requisits tècnics adients, cal disposar d’un metge amb formació específica en medicina hiperbàrica i altre personal amb formació adequada en seguretat hiperbàrica i gestió d’emergències.
+Article 4. Condicions de finançament i tarifa
+1. A excepció de les indicacions urgents a què es refereix l’article 2, apartat 2, d’aquest Reglament, per al finançament de les sessions d’oxigenoteràpia hiperbàrica cal la prescripció d’un metge especialista en la patologia que s’ha de tractar, en què s’especifiqui la indicació concreta, de les que recull l’article 2, amb el diagnòstic, l’evolució i els tractaments concomitants o previs.
+2. El metge amb formació específica en medicina hiperbàrica du a terme una primera visita per valorar el tractament que cal efectuar i, una vegada finalitzat el tractament, fa una darrera visita de control.
+3. La lletra clau, la tarifa i el percentatge de reembossament de cada sessió d’oxigenoteràpia hiperbàrica són els que estableix l’annex d’aquest Reglament.
