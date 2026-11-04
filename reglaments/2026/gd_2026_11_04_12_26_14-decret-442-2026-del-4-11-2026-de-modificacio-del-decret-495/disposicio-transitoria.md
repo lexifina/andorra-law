@@ -1,0 +1,3 @@
+# Disposició transitòria
+Les persones que, en la data d’entrada en vigor d’aquest Decret, ja siguin beneficiàries del servei d’acord amb la valoració i prescripció efectuades per la Conava, poden continuar beneficiant-se’n encara que no compleixin el requisit específic relatiu a la residència, sempre que es mantinguin les necessitats de suport que van motivar-ne l’admissió i sens perjudici del compliment dels altres requisits i de les causes de finalització del servei previstes per la normativa aplicable.
+Aquesta previsió no eximeix del compliment del límit màxim d’edat establert per al servei, sens perjudici de les mesures transitòries que, d’acord amb la normativa aplicable, es puguin establir per garantir la continuïtat assistencial.
