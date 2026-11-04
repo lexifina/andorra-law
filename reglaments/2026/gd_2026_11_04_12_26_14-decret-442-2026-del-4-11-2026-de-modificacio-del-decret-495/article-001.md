@@ -1,0 +1,2 @@
+# Article 1. Modificació de l’article 4
+Es modifica, a l’apartat 1 de l’article 4 del Reglament de la Cartera de serveis socials i sociosanitaris, únicament la denominació “Servei de joves en inclusió”, que passa a anomenar-se “Servei especialitzat per a persones amb discapacitat que requereixen suports continuats i d’alta intensitat”, i es manté inalterada la seva naturalesa com a prestació de concurrència.
