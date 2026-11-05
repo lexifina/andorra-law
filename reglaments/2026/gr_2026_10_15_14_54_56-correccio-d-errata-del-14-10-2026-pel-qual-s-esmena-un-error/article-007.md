@@ -1,0 +1,5 @@
+# Article 7. Verificació formal
+1. Presentada la sol·licitud, l’òrgan competent verifica el compliment dels requisits formals i documentals establerts.
+2. Quan la sol·licitud o la documentació presentada no compleixi els requisits establerts, l’òrgan competent requereix a la part interessada perquè esmeni els defectes o aporti la documentació exigida en el termini de 10 dies hàbils, a comptar de l’endemà de la notificació del requeriment.
+3. Si la part interessada no atén el requeriment dins del termini concedit, llevat de causa justificada acreditada degudament, es considera que desisteix de la seva sol·licitud i s’arxiva l’expedient corresponent sense cap altre tràmit.
+4. L’Administració obté directament les dades i els documents necessaris que estiguin en el seu poder. La persona sol·licitant no està obligada a aportar aquesta documentació, sens perjudici que l’Administració la pugui requerir quan no sigui possible obtenir-la per aquesta via, quan calgui actualitzar-la o quan sigui necessari acreditar-ne algun aspecte.

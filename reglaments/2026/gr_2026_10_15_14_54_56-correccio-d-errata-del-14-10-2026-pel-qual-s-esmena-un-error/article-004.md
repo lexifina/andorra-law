@@ -1,0 +1,2 @@
+# Article 4. Àmbit d’aplicació
+Aquest Reglament és aplicable a les organitzacions i empreses, públiques o privades, legalment establertes al Principat d’Andorra que disposin de personal contractat, incloses les entitats parapúbliques, els organismes autònoms, les societats públiques, les entitats socials sense afany de lucre i les associacions, amb independència de la seva forma jurídica i dimensió, sempre que compleixin els requisits establerts en aquest Reglament.
