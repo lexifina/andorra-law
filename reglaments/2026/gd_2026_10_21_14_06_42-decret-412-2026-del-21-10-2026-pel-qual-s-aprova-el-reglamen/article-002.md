@@ -1,0 +1,3 @@
+# Article 2. Activitats laborals concernides
+1. Les activitats laborals que concerneixen aquesta quota especial són totes les que estan directament relacionades amb les empreses de neteja que tenen com a codi d’activitat econòmica principal o secundària el 81 2 1 (codi CAEA 2018), així com les empreses de rentatge i neteja de roba que tenen com a codi d’activitat econòmica principal o secundària el 96 0 1 (codi CAEA 2018).
+2. Per aplicar aquest Reglament, el Servei d’Immigració pot comprovar i determinar quina serà l’ocupació laboral concreta del treballador, amb independència de les dades que s’hagin fet constar a la demanda d’autorització d’immigració.
