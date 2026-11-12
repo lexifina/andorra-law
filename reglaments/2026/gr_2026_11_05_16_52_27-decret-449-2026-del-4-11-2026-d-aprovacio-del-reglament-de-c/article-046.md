@@ -1,0 +1,9 @@
+# Article 46. Façanes de les instal·lacions destinades a un ús forestal, agrícola o ramader
+1. A les façanes de les instal·lacions destinades a un ús forestal, agrícola o ramader, s’han d’emprar sempre tècniques, materials i acabats exteriors que afavoreixin al màxim la seva integració paisatgística.
+2. En el cas de les instal·lacions destinades a usos ramaders, la cara interna de les façanes ha de disposar d’un acabat continu lliscat i de material durador d’una alçària d’entre 1 i 1,5 metres per afavorir la neteja i la desinfecció de les corts.
+3. La cara exterior de les façanes s’ha de revestir amb pedra, taulons de fusta tractada o altres materials de qualitat, prefabricats o no, que imitin la fusta o la pedra, sempre que siguin d’un únic color mat, que pot ser marró, verd fosc o gris fosc. Està permès intercalar materials translúcids o transparents que deixin passar la llum natural.
+Això no obstant, la part inferior, d’una alçària de com a màxim 1,5 metres, únicament pot ser pintada amb un color mat, que pot ser marró, verd fosc o gris fosc.
+4. Es poden preveure a les façanes unes obertures laterals per millorar el benestar animal, facilitar-ne el maneig i dur a terme amb mitjans mecànics totes les tasques habituals i pròpies de la ramaderia.
+5. Es poden aprofitar també les façanes per crear mànegues de conducció i de contenció del bestiar, sigui a l’interior o a l’exterior de les construccions, i que poden ser fixes o desmuntables.
+6. Les façanes de les instal·lacions destinades a un ús forestal, agrícola o ramader no han de complir els requisits d’aïllament previstos a la normativa vigent en matèria d’eficiència energètica.
+7. Els comuns no poden imposar a les façanes de les instal·lacions a ús forestal, agrícola o ramader unes condicions constructives més restrictives que les que s’estableixen en aquest article.
