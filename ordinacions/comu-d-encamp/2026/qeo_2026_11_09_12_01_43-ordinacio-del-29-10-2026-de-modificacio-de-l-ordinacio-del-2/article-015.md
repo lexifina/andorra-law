@@ -1,0 +1,2 @@
+# Article 15. Responsabilitat i assegurança
+El titular de la terrassa autoritzada ha de tenir contractada una assegurança sobre la instal·lació, i alhora es fa directament responsable dels danys a tercers i dels ocupants de l’establiment. S’obliga, doncs, a cobrir aquests riscos mitjançant una pòlissa d’assegurança que inclogui, almenys, els riscos d’incendi, explosió, filtracions o fuites d’aigua, caigudes de neu o de gel de les teulades i acumulació de neu.
