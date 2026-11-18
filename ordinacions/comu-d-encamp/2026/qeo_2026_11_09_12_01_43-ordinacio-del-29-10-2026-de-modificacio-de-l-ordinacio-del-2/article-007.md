@@ -1,0 +1,16 @@
+# Article 7. Condicions generals
+La sol·licitud de llicència s’ha d’adreçar al Comú d’Encamp, que, d’acord amb la normativa vigent, pot autoritzar, si escau, la instal·lació de la terrassa per un període determinat, previst a l’article 11 d’aquesta Ordinació.
+Juntament amb aquesta sol·licitud de llicència, cal presentar una memòria descriptiva de la composició de para-sols, taules, cadires i altres elements que s’integrin a la terrassa.
+Les terrasses han d’estar situades davant de la façana de l’establiment corresponent situat a la planta baixa, amb l’excepció dels casos especialment definits i expressament autoritzats pel Comú d’Encamp.
+En cas d’ocupar la façana d’un altre establiment o edifici per instal·lar una terrassa a la via pública, cal acreditar documentalment l’autorització corresponent.
+En cas que el titular d’un comerç del ram de la restauració de la parròquia vulgui instal·lar una terrassa en un altre indret, a una distància des de la porta principal d’accés del seu establiment inferior a 25 metres, ha de precisar-ne el lloc, la superfície i el termini d’explotació.
+A requeriment del Comú d’Encamp, el titular de l’autorització queda obligat a retirar la terrassa i deixar lliure l’espai públic ocupat i a plena disposició del Comú en el termini màxim de 24 hores per a les terrasses sense tarima, en el termini màxim d’una setmana per a les terrasses obertes sobre tarima amb barana, i en el termini màxim de 15 dies per a les terrasses tancades, comptats des de la data de la notificació del requeriment.
+En aquest cas, el titular de l’autorització té dret a obtenir del Comú d’Encamp el reemborsament de la part proporcional de la taxa pagada a aquest efecte, sense que hi hagi lloc a cap altra reclamació d’indemnització sobre qualsevol altre concepte.
+En tots els casos, la instal·lació d’una terrassa ha de respectar les escales de veïns, els accessos als edificis, així com les sortides d’emergència, els passos de vianants, les places d’aparcament reservades a persones amb discapacitat, taxis o guals, els arbres, els escocells, els enjardinaments, els elements de mobiliari urbà, les senyalitzacions, les cruïlles i els contenidors de residus.
+En cas que hi hagi risc de caiguda de neu o de gel de les teulades, la terrassa ha de ser de tipus tancat, amb l’excepció de les terrasses que se sol·licitin per a la temporada d’estiu.
+La instal·lació de terrasses no pot obstaculitzar l’accés a hidrants, boques de reg, boques d’incendis, registres de clavegueram o altres elements similars. A aquest efecte, la terrassa ha de tenir un dispositiu que permeti accedir-hi o accionar-los.
+La delimitació de l’espai autoritzat que pot ocupar la terrassa ha de ser degudament definida pel Comú d’Encamp en el sòl de les places, els carrers i altres espais públics, i està sotmesa a les variacions que comporti qualsevol modificació urbanística del territori.
+La instal·lació d’una terrassa no pot afectar la visibilitat dels vehicles ni la seguretat viària.
+La superfície de terrassa autoritzada mai no es pot excedir.
+La simple concurrència dels requisits establerts per aquesta Ordinació no atorga el dret a obtenir la llicència corresponent.
+El Comú disposa de plena llibertat i discrecionalitat per concedir, denegar o revocar tota llicència en virtut de l’interès general.
