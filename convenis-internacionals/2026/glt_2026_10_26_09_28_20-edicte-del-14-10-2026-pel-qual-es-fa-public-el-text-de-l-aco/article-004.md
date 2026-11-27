@@ -1,0 +1,2 @@
+# Article 4
+Si un ciutadà de qualsevol de les parts titular d’un dels passaports als quals fa referència aquest Acord perd el passaport en el territori de l’altra part, ho ha de notificar immediatament a les autoritats competents d’aquesta part o a les missions diplomàtiques o consulars pertinents, per tal de seguir els procediments necessaris amb la finalitat de garantir la legalitat de la seva estada temporal o de la seva sortida del territori de l’altra part.

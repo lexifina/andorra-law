@@ -1,0 +1,2 @@
+# Article 5
+Si, per causes de força major, els ciutadans d’una part no poden abandonar el territori de l’altra part dins dels trenta (30) dies des de la seva entrada o durant el període del seu visat o del seu permís de residència, un cop presentada la prova documental a l’autoritat competent de l’altra part, s’allargarà el seu visat o el seu permís de residència de conformitat amb la legislació aplicable per l’altra part pel període necessari per retornar al país del qual són ciutadans, o al país de la seva residència permanent.

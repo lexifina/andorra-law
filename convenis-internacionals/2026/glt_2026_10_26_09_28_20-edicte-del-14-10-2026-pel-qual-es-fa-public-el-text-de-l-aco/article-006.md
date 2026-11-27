@@ -1,0 +1,3 @@
+# Article 6
+1. Les parts intercanviaran, a través dels canals diplomàtics i en el decurs dels 30 dies següents a la data de la signatura d’aquest Acord, un model dels seus documents de viatge vàlids que figuren en l’annex d’aquest Acord.
+2. En el cas que una part introdueixi un nou document de viatge en la llista de l’annex adjunt o que modifiqui els existents, ha d’informar-ne, sense demora, l’altra part i, com a molt tard, trenta (30) dies abans d’introduir-los formalment li ha de transmetre, a través dels canals diplomàtics, models d’aquests documents de viatge juntament amb la informació sobre la seva aplicació.
