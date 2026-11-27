@@ -1,0 +1,4 @@
+# Article 7
+1. Amb l’objectiu de protegir la seva seguretat nacional, l’ordre públic o la salut pública, qualsevol de les parts té el dret de suspendre temporalment, totalment o parcialment, l’aplicació d’aquest acord. La notificació de la suspensió temporal s’ha de fer a l’altra part a través dels canals diplomàtics i, com a molt tard, quaranta-vuit hores (48) abans de la dita suspensió.
+2. La part que decideixi suspendre temporalment l’aplicació d’aquest Acord pels motius que figuren a l’apartat 1 d’aquest article ho ha de notificar immediatament a l’altra part, i de la mateixa manera ha de notificar la represa de l’aplicació de l’Acord.
+3. La suspensió de conformitat amb l’apartat 1 d’aquest article no afecta els drets dels ciutadans de l’altra part que estiguin en el territori de la part que aplica la suspensió de l’Acord.
