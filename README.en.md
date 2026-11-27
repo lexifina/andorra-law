@@ -77,7 +77,7 @@ A provision that enters into force on a different day from the rest of its law c
 | [Butlletí Oficial del Principat d'Andorra](https://www.bopa.ad) | Official gazette: the Constitution and the laws of the Consell General | no, each law once, as enacted | 1,065 documents under the themes "Lleis" and "Constitució", retrieved 2026-10-29; 24 of them are corrections of errata ([`SOURCES.md`](SOURCES.md)) |
 
 <!-- more-sources -->
-Texts published in the BOPA as regulations (5), delegated legislation (0), international conventions (0), parish ordinances (0) and agreements (0), each as published and dated the day it enters into force by its own text (or, with no date, fifteen days after publication for regulations and delegated legislation); folders `reglaments/`, `legislacio-delegada/`, `convenis-internacionals/`, `ordinacions/`, `acords/` (`<year>/<document>-<title>`).
+Texts published in the BOPA as regulations (1196), delegated legislation (9), international conventions (0), parish ordinances (0) and agreements (0), each as published and dated the day it enters into force by its own text (or, with no date, fifteen days after publication for regulations and delegated legislation); folders `reglaments/`, `legislacio-delegada/`, `convenis-internacionals/`, `ordinacions/`, `acords/` (`<year>/<document>-<title>`).
 <!-- /more-sources -->
 
 ## Licence
