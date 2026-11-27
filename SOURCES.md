@@ -12,7 +12,7 @@ and the Constitution are built and 24 are corrections of errata, listed only.
 - Retrieved 2026-10-29; the sha256 of every document read is in `data/source-sha256.tsv`.
 
 <!-- more-sources -->
-Texts published in the BOPA as regulations (2279), delegated legislation (126), international conventions (0), parish ordinances (0) and agreements (0), each as published and dated the day it enters into force by its own text (or, with no date, fifteen days after publication for regulations and delegated legislation); folders `reglaments/`, `legislacio-delegada/`, `convenis-internacionals/`, `ordinacions/`, `acords/` (`<year>/<document>-<title>`).
+Texts published in the BOPA as regulations (2567), delegated legislation (126), international conventions (196), parish ordinances (716) and agreements (0), each as published and dated the day it enters into force by its own text (or, with no date, fifteen days after publication for regulations and delegated legislation); folders `reglaments/`, `legislacio-delegada/`, `convenis-internacionals/`, `ordinacions/`, `acords/` (`<year>/<document>-<title>`).
 <!-- /more-sources -->
 
 ## Legal basis for reuse
