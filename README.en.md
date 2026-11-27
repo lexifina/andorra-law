@@ -76,6 +76,10 @@ A provision that enters into force on a different day from the rest of its law c
 | --- | --- | --- | --- |
 | [Butlletí Oficial del Principat d'Andorra](https://www.bopa.ad) | Official gazette: the Constitution and the laws of the Consell General | no, each law once, as enacted | 1,065 documents under the themes "Lleis" and "Constitució", retrieved 2026-10-29; 24 of them are corrections of errata ([`SOURCES.md`](SOURCES.md)) |
 
+<!-- more-sources -->
+Texts published in the BOPA as regulations (5), delegated legislation (0), international conventions (0), parish ordinances (0) and agreements (0), each as published and dated the day it enters into force by its own text (or, with no date, fifteen days after publication for regulations and delegated legislation); folders `reglaments/`, `legislacio-delegada/`, `convenis-internacionals/`, `ordinacions/`, `acords/` (`<year>/<document>-<title>`).
+<!-- /more-sources -->
+
 ## Licence
 
 See [`LICENSE`](LICENSE). Official texts are not protected by copyright in Andorra (Llei sobre drets d'autor i drets veïns, del 10 de juny de 1999, article 4(2)), and the BOPA's legal notice allows reuse on the conditions quoted in `LICENSE`, one of which is that nothing suggests the BOPA Service takes part in, sponsors or supports it: this repository is not made, sponsored or endorsed by the Servei del Butlletí Oficial del Principat d'Andorra. Lexifina's own contributions are CC0 1.0.
