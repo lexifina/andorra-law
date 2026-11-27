@@ -76,6 +76,10 @@ Una disposició que entra en vigor un dia diferent de la resta de la llei porta 
 | --- | --- | --- | --- |
 | [Butlletí Oficial del Principat d’Andorra](https://www.bopa.ad) | Butlletí oficial: la Constitució i les lleis del Consell General | no, cada llei una sola vegada, tal com es va aprovar | 1.065 documents dels temes «Lleis» i «Constitució», obtinguts el 2026-10-29; 24 són correccions d’errates ([`SOURCES.md`](SOURCES.md)) |
 
+<!-- more-sources -->
+Textos publicats al BOPA com a reglaments (5), legislacio delegada (0), convenis internacionals (0), ordinacions dels comuns (0) i acords (0), cadascun tal com es va publicar i datat pel dia que entra en vigor segons el seu propi text (o, sense data, quinze dies després de la publicació per a reglaments i legislació delegada); carpetes `reglaments/`, `legislacio-delegada/`, `convenis-internacionals/`, `ordinacions/`, `acords/` (`<any>/<document>-<títol>`).
+<!-- /more-sources -->
+
 ## Llicència
 
 Vegeu [`LICENSE`](LICENSE). Els textos oficials no estan protegits per drets d’autor a Andorra (Llei sobre drets d'autor i drets veïns, del 10 de juny de 1999, article 4(2)), i l’avís legal del BOPA en permet la reutilització amb les condicions citades a `LICENSE`, una de les quals és que res no suggereixi que el Servei del BOPA hi participa, la patrocina o hi dona suport: aquest repositori no l’ha elaborat, patrocinat ni avalat el Servei del Butlletí Oficial del Principat d’Andorra. Les aportacions pròpies de Lexifina són CC0 1.0.
