@@ -77,7 +77,7 @@ Una disposició que entra en vigor un dia diferent de la resta de la llei porta 
 | [Butlletí Oficial del Principat d’Andorra](https://www.bopa.ad) | Butlletí oficial: la Constitució i les lleis del Consell General | no, cada llei una sola vegada, tal com es va aprovar | 1.065 documents dels temes «Lleis» i «Constitució», obtinguts el 2026-10-29; 24 són correccions d’errates ([`SOURCES.md`](SOURCES.md)) |
 
 <!-- more-sources -->
-Textos publicats al BOPA com a reglaments (2888), legislacio delegada (126), convenis internacionals (201), ordinacions dels comuns (3755) i acords (35), cadascun tal com es va publicar i datat pel dia que entra en vigor segons el seu propi text (o, sense data, quinze dies després de la publicació per a reglaments i legislació delegada); carpetes `reglaments/`, `legislacio-delegada/`, `convenis-internacionals/`, `ordinacions/`, `acords/` (`<any>/<document>-<títol>`).
+Textos publicats al BOPA com a reglaments (2959), legislacio delegada (126), convenis internacionals (204), ordinacions dels comuns (3830) i acords (35), cadascun tal com es va publicar i datat pel dia que entra en vigor segons el seu propi text (o, sense data, quinze dies després de la publicació per a reglaments i legislació delegada); carpetes `reglaments/`, `legislacio-delegada/`, `convenis-internacionals/`, `ordinacions/`, `acords/` (`<any>/<document>-<títol>`).
 <!-- /more-sources -->
 
 ## Llicència
