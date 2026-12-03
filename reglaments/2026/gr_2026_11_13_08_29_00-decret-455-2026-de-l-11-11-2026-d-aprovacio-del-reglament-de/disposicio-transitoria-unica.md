@@ -1,0 +1,2 @@
+# Disposició transitòria única. Constitució de la Comissió Permanent
+En el termini de tres mesos des de l’entrada en vigor d’aquest Reglament, l’INH ha de promoure la confirmació de les designacions del Ple, la verificació dels requisits de representació de les noves entitats i la convocatòria de la sessió constitutiva de la Comissió Permanent. Fins a aquesta constitució, el Ple i els grups de treball poden continuar funcionant conforme a les disposicions d’aquest Reglament.
