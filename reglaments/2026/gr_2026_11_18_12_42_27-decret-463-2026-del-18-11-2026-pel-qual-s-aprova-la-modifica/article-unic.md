@@ -1,0 +1,6 @@
+# Article únic
+S’afegeix l’apartat 4 a l’article 7 al Reglament de modificació del Decret 160/2026, del 29-4-2026, pel qual s’aprova el Reglament de quota general de les autoritzacions de residència i treball i de les autoritzacions de treball fronterer per a les ocupacions d’esportistes professionals dels subgrups primaris 3545001 a 3545010, ambdós inclosos, de la Classificació nacional d’ocupacions, immediatament després de l’article 7, apartat 3, el qual queda redactat de la manera següent:
+“ Article 7. Renovació d’autoritzacions
+[…]
+4. El Servei d’Immigració acorda excepcionalment la renovació de l’autorització concedida a l’empara d’aquest Reglament a la persona que ha treballat de manera global un màxim de 52 hores setmanals, de les quals tan sols dotze hores setmanals en una ocupació o en un sector d’activitat econòmica diferents dels que van motivar l’atorgament de l’autorització. Cal que es respecti, d’una banda, el requisit salarial previst a l’article 4 d’aquest Reglament i, de l’altra, les disposicions relatives al descans de la persona assalariada previstes en la Llei 31/2018, del 6 de desembre, de relacions laborals. El Servei d’Immigració denega la renovació de l’autorització d’immigració si s’excedeixen aquests límits.”
+Cosa que es fa pública per a coneixement general.
