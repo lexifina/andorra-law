@@ -1,0 +1,3 @@
+# Article 26. Registre d’incidències
+1. Qualsevol incidència que afecti el registre de la jornada laboral, com ara absències no justificades o anomalies en els horaris, s’ha de comunicar immediatament, per qualsevol mitjà escrit que en deixi constància, al superior jeràrquic, que n’informa degudament la direcció del departament. Aquesta direcció en manté un registre detallat i aplica el protocol de control de les hores de treball efectiu aprovat per la Junta de Govern, d’acord amb l’OFPCE, per corregir-les o investigar-les.
+2. En cas de discrepàncies en el registre horari, el personal al servei del Comú d’Encamp té dret a sol·licitar una revisió dels registres amb el suport del Departament de Recursos Humans.

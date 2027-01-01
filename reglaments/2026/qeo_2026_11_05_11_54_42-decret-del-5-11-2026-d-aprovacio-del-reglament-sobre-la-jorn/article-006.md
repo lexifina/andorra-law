@@ -1,0 +1,3 @@
+# Article 6. Establiment de la jornada de treball, els torns i els serveis
+1. La direcció de cada departament adscrit al Comú d’Encamp, amb l’aprovació prèvia de la Junta de Govern, determina la jornada de treball, els torns i els serveis que s’han d’efectuar en cada àrea i secció, en funció de l’especificitat, de les necessitats i de la missió encomanada a cadascun dels seus membres.
+2. La jornada de treball, els torns i els serveis que s’han d’efectuar es publiquen mitjançant una circular interna i s’inclouen en la planificació anyal, mensual o setmanal de cada departament adscrit al Comú d’Encamp.

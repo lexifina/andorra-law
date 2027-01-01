@@ -1,0 +1,3 @@
+# Article 10. Situacions d’emergència, de necessitat, i serveis excepcionals
+1. Les situacions d’emergència o de necessitat o els serveis excepcionals que permeten mobilitzar els funcionaris i els treballadors públics interins del Comú d’Encamp que estiguin fora de servei, amb la finalitat d’assegurar el compliment de la normativa vigent o el desplegament dels mitjans imposats per la necessitat o per la tasca encomanada, són les urgències en què no es poden cobrir les necessitats del servei o d’interès públic mitjançant el personal que es troba treballant.
+2. Aquestes situacions d’emergència, de necessitat o de serveis excepcionals són apreciades per ordre dels cònsols del Comú d’Encamp, amb la consulta prèvia a la direcció de cada departament adscrit al Comú.

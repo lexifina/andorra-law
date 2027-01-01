@@ -1,0 +1,4 @@
+## Títol III. Registre de la jornada
+# Article 25. Enregistrament electrònic
+1. El Comú d’Encamp ha d’establir un sistema electrònic de registre horari per controlar el temps de treball dels funcionaris i els treballadors públics interins, amb l’objectiu de garantir el compliment de la jornada laboral establerta i l’equilibri entre el treball i el descans. Aquest mecanisme permet registrar l’inici, les pauses, les absències i la finalització de la jornada laboral, tal com es regula a l’article 18.
+2. El Departament de Recursos Humans és responsable de la gestió i la supervisió del sistema d’enregistrament. S’ha d’assegurar que les dades siguin tractades amb respecte a la privacitat dels funcionaris i els treballadors públics interins del Comú d’Encamp i utilitzades exclusivament per verificar el degut compliment de la jornada laboral, i sempre segons el que preveu la Llei qualificada de protecció de dades personals vigent.

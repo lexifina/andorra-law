@@ -1,0 +1,10 @@
+## Capítol cinquè. Vacances anuals
+# Article 22. Definició
+1. S’entén per vacances anuals els dies de descans retribuït que es concedeix dins de cada període anual, atorgats als funcionaris i als treballadors públics interins del Comú d’Encamp inclosos dins l’àmbit d’aplicació d’aquest Reglament. Tenen lloc durant els períodes i en les condicions que es determinen en aquest capítol i sempre que siguin compatibles amb les necessitats del servei, les quals han de ser suficientment motivades i tenen caràcter excepcional.
+2. Són jornades de descans per festiu treballat:
+Les que resulten de la compensació en temps de descans prevista al Reglament de sistemes de compensació per haver treballat un dia festiu del calendari oficial.
+3. Són considerats dies compensatoris:
+Els que corresponen al desajust entre el calendari laboral aprovat pel Comú d’Encamp i la jornada anual legal. No requereixen que el funcionari o el treballador públic hagi prestat servei efectiu en dia festiu:
+a) Els dies que corresponen als festius no especials del calendari parroquial que cauen en cap de setmana, a través de la figura del pont, en els termes que acordi la Junta de Govern per a cada any natural. Aquests dies compensatoris es gestionen conjuntament amb les vacances d’acord amb l’article 24.
+b) El dia que correspon al festiu no especial del calendari parroquial del qual els treballadors del Pas de la Casa no gaudeixen i els d’Encamp sí, en els termes que acordi la Junta de Govern per a cada any natural. Aquests dies compensatoris es gestionen conjuntament amb les vacances d’acord amb l’article 24.
+c) Els dies festius de caràcter especial del calendari oficial publicat que coincideixin amb un dia no laborable per al funcionari o treballador públic (dissabte, diumenge o dia de descans setmanal establert en la seva planificació) donen dret a un dia de descans compensatori addicional, que s’afegeix al còmput de dies compensatoris i es gaudeix conjuntament amb les vacances d’acord amb l’article 24.
